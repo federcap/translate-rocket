@@ -5,7 +5,7 @@ Tags: translate, translation, multilingual, language, woocommerce
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.8.62
+Stable tag: 1.8.63
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -235,6 +235,13 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 6. Design the language switcher — dropdown or list, flags, colours — with a live preview.
 
 == Changelog ==
+
+= 1.8.63 =
+* Fixed: on a big site the one-click translation now tells the truth about time. Before the click, a site of 300 pages or more is told how long the browser's translator alone takes (one sentence at a time, only with the tab open) and gets the faster way next to it, a free AI key; the setup wizard says it too. While it works, the card shows the time left at the real pace.
+* Fixed: each language now goes online as soon as it is finished, instead of waiting for the last one: a big shop no longer shows nothing to visitors after hours of work.
+* Fixed: after «Stop», «Translate my site» now really continues from where it stopped: the pages already read are not read again (on a 2,000-page shop that was hours), and a site read in the last day goes straight to translating.
+* New: on the pages of a language that is not online yet, the administrator sees a small «Preview» bar saying that visitors do not see it yet.
+* Fixed: on a phone, the setup wizard's buttons go to a new line instead of running off the screen.
 
 = 1.8.62 =
 * Fixed: with Polylang (or WPML) running the languages, TranslateRocket now says so from the start: the setup wizard explains that it works side by side and gives the two ways (import its translations, or deactivate it); the one-click card says «Shows you a preview» instead of «Puts it online»; and the site scan no longer reads the other plugin's own language copies (its French pages) as text to translate.
@@ -812,6 +819,9 @@ plugin and readable at
 https://plugins.svn.wordpress.org/translate-rocket/trunk/changelog.txt
 
 == Upgrade Notice ==
+
+= 1.8.63 =
+Big sites: the one-click card says how long the translation takes and offers the faster free way, each language goes online as soon as it is done, and «Stop» really resumes where it stopped.
 
 = 1.8.62 =
 With Polylang or WPML on the site, the setup and the one-click card say clearly that only you see the translations for now, and the scan skips their language copies.

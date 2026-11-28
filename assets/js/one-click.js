@@ -104,6 +104,16 @@
 		if ( x && x.stopped ) { stopped = true; throw new Error( STOP ); }
 	}
 	function wait( s ) { return new Promise( function ( ok ) { setTimeout( ok, s * 1000 ); } ); }
+	// 1.8.63 (28/11/2026, the 88,695-sentence shop: 10 hours and no word on how long it would take): the time left at the
+	// pace of this run, once it is known (after a minute and a few steps). Days are said as hours with the tab open.
+	function eta( left, done, since, reading ) {
+		var secs = ( Date.now() - since ) / 1000;
+		if ( done < 10 || secs < 60 || left <= 0 ) { return ''; }
+		var rest = left * secs / done;
+		if ( rest < 90 ) { return ''; }
+		if ( rest < 5400 ) { return ' · ' + fmt( reading ? T.readMin : T.etaMin, String( Math.round( rest / 60 ) ) ); }
+		return ' · ' + fmt( reading ? T.readHours : T.etaHours, String( Math.round( rest / 3600 ) ) );
+	}
 
 	/* ---- the browser's own translator ---- */
 	function onAPhone() {
@@ -173,15 +183,21 @@
 		return p;
 	}
 
-	function inBrowser( l, tr, share ) {
-		var tried = {}, seen = 0, total = Math.max( 1, l.missing );
+	// Sentences a language had to do when it started: the languages still to come have about as many (same site).
+	var perLang = 0;
+	function inBrowser( l, tr, share, after ) {
+		var tried = {}, seen = 0, total = Math.max( 1, l.missing ), since = Date.now();
 		function round() {
 			return post( { action: 'trrocket_browser_pending', nonce: C.brNonce, lang: l.code, first: seen ? '' : '1' } ).then( function ( j ) {
 				var d = ( j && j.data ) || {};
 				guard( d );
 				var items =( d.items || [] ).filter( function ( it ) { return ! Object.prototype.hasOwnProperty.call( tried, it.text ); } );
 				if ( ! items.length ) { return; }
+				// 1.8.63: the server says how many are still missing — the real total, not the count from when the page opened
+				var miss = parseInt( d.missing, 10 );
+				if ( miss >= 0 ) { total = seen + miss; }
 				total = Math.max( total, seen + items.length );
+				perLang = Math.max( perLang, total );
 				var out = [], halt = null;
 				return items.reduce( function ( ch, it ) {
 					return ch.then( function () {
@@ -197,7 +213,7 @@
 							if ( t && t.trim() ) { out.push( { text: it.text, ids: it.ids, translation: t } ); }
 						}, function () {} ).then( function () {
 							seen++;
-							say( fmt( T.translating, l.label, seen, total ) );
+							say( fmt( T.translating, l.label, seen, total ) + eta( total - seen + ( after || 0 ) * perLang, seen, since ) );
 							share( seen / total );
 						} );
 					} );
@@ -214,9 +230,9 @@
 	}
 
 	/* ---- on the server: the owner's key, or MyMemory ---- */
-	function onServer( l, engine, share ) {
+	function onServer( l, engine, share, after ) {
 		now(); // the server works on many sentences at once: no single one to show
-		var done = 0, laps = 0, retry = 0;
+		var done = 0, laps = 0, retry = 0, since = Date.now(), first = -1;
 		function lap() {
 			return gate().then( function () {
 				return post( { action: 'trrocket_translate_step', trrocket_auto_nonce: C.stepNonce, lang: l.code, engine: engine, done: done } ).then( function ( j ) {
@@ -227,7 +243,9 @@
 				done = x.total || done;
 				laps++;
 				var left = x.left >= 0 ? x.left : 0;
-				say( fmt( T.translating, l.label, done, done + left ) );
+				if ( first < 0 ) { first = done; }
+				perLang = Math.max( perLang, done + left );
+				say( fmt( T.translating, l.label, done, done + left ) + eta( left + ( after || 0 ) * perLang, done - first, since ) );
 				share( done / Math.max( 1, done + left ) );
 				if ( x.wait && laps < 2000 ) { return wait( x.wait ).then( lap ); }
 				if ( x.error && ! x.count ) {
@@ -251,7 +269,24 @@
 		var S = C.scan || {};
 		var urls = ( S.urls || [] ).slice();
 		var total = Math.max( urls.length, 1 + ( parseInt( S.total, 10 ) || 0 ) );
+		var planned = total; // the server's own count: a page it lists but cannot link must not look like a site that grew
 		var given = urls.length - 1, block = parseInt( S.block, 10 ) || 500, i = 0;
+		// 1.8.63 (28/11/2026): «Stop» said «continue from where it stopped» and the next click read every page again from
+		// the first (2,023 pages, 3.7 hours on the test shop). The server keeps the place; read in the last day: skipped.
+		var R = C.read || {};
+		if ( R.fresh ) {
+			say( T.readSkip || '' );
+			share( 1 );
+			return wait( 1.5 );
+		}
+		i = Math.max( 0, parseInt( R.from, 10 ) || 0 );
+		var startAt = i, since = Date.now();
+		function keep( last ) {
+			var d = { action: 'trrocket_oneclick_read', nonce: C.nonce, i: String( i ), total: String( planned ) };
+			if ( last ) { d.done = '1'; }
+			C.read = last ? { fresh: true } : { from: i }; // a second click without reloading the page
+			return post( d ).catch( function () {} );
+		}
 		function more() {
 			if ( given >= total - 1 ) { return Promise.resolve( false ); }
 			return post( { action: 'trrocket_scan_urls', _ajax_nonce: S.nonce, offset: String( given ) } ).then( function ( j ) {
@@ -265,11 +300,12 @@
 			if ( i >= urls.length && i < total ) {
 				return more().then( function ( ok ) { if ( ! ok ) { total = urls.length; } return next(); } );
 			}
-			if ( i >= total || i >= urls.length ) { return Promise.resolve(); }
-			return gate().then( readOne );
+			if ( i >= total || i >= urls.length ) { return keep( true ); }
+			return gate().then( readOne, function ( e ) { return keep( false ).then( function () { throw e; } ); } );
 		}
 		function readOne() {
-			say( fmt( T.reading, i + 1, total ) );
+			if ( i > startAt && 0 === ( i - startAt ) % 20 ) { keep( false ); }
+			say( fmt( T.reading, i + 1, total ) + eta( total - i, i - startAt, since, true ) );
 			now( T.nowPage, pagePath( urls[ i ] ) );
 			share( i / total );
 			// The visit itself collects the page's sentences; the answer is thrown away.
@@ -279,6 +315,25 @@
 			} );
 		}
 		return next();
+	}
+
+	var live = document.getElementById( 'trr-oneclick-live' );
+	function langDone( l ) {
+		return post( { action: 'trrocket_oneclick_done', nonce: C.nonce, lang: l.code } ).then( function ( j ) {
+			var d = ( j && j.success && j.data ) || {};
+			if ( ! d.online || ! live ) { return; }
+			var row = document.createElement( 'span' );
+			row.className = 'trr-oneclick-live-row';
+			row.appendChild( document.createTextNode( '✅ ' + fmt( T.langOnline, d.label || l.label ) + ' ' ) );
+			var a = document.createElement( 'a' );
+			a.href = d.home;
+			a.target = '_blank';
+			a.rel = 'noopener';
+			a.textContent = T.see + ' ↗';
+			row.appendChild( a );
+			live.appendChild( row );
+			live.hidden = false;
+		} ).catch( function () {} );
 	}
 
 	function finish( left, limited ) {
@@ -470,6 +525,8 @@
 		C.langs.forEach( function ( l ) { translators[ l.code ] = prepare( l ); } );
 		var limited = false, left = 0;
 		var nL = C.langs.length;
+		perLang = 0;
+		if ( live ) { live.innerHTML = ''; live.hidden = true; }
 		// The owner ticked the box: the e-mail is saved before the first sentence, so the larger day counts from the start.
 		var agreed = ( consent && ! consent.hidden && consentBox && consentBox.checked && ! C.mmEmail )
 			? post( { action: 'trrocket_oneclick_mm', nonce: C.nonce, email: C.myEmail || '' } ).then( function ( j ) {
@@ -482,23 +539,27 @@
 			return C.langs.reduce( function ( ch, l, k ) {
 				return ch.then( function () {
 					var share = function ( f ) { bar( 20 + ( 78 * ( k + Math.min( 1, f ) ) ) / nL ); };
+					var after = nL - k - 1;
 					return translators[ l.code ].then( function ( tr ) {
 						if ( C.hasKey ) {
 							eng.textContent = T.withKey;
-							return onServer( l, '', share );
+							return onServer( l, '', share, after );
 						}
 						if ( tr ) {
 							eng.textContent = T.withBrowser;
-							return inBrowser( l, tr, share );
+							return inBrowser( l, tr, share, after );
 						}
 						eng.textContent = C.mmEmail && T.withFreeMail ? T.withFreeMail : T.withFree;
 						// d998 (26/11/2026): MyMemory's day is over — the other languages are not asked one by one
 						// («Español: 0 of 69», «Français: 0 of 69»… for 74 languages, five minutes of a bar that moved for nothing).
 						if ( limited ) { return { left: l.missing || 0 }; }
-						return onServer( l, C.free, share );
+						return onServer( l, C.free, share, after );
 					} ).then( function ( r ) {
 						left += ( r && r.left ) || 0;
 						if ( r && r.error ) { limited = true; }
+						// 1.8.63 (28/11/2026): a language that is finished goes online now, not after the last one — the
+						// 88,695-sentence shop had nothing public after 10 hours. Half-done languages still wait for the end.
+						if ( r && ! r.left && ! r.error && after > 0 ) { return langDone( l ); }
 					} );
 				} );
 			}, Promise.resolve() );

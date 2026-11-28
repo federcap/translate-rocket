@@ -8299,3 +8299,55 @@ msgstr "为你显示预览"
 #, php-format
 msgid "%s keeps your public site"
 msgstr "公开网站仍由 %s 负责"
+
+#, php-format
+msgid "A big site: about %s pages."
+msgstr "大型网站：约 %s 个页面。"
+
+#, php-format
+msgid "About %1$s sentences are still to translate. The translator in this browser does one sentence at a time and works only while this tab is open: roughly %2$s hours."
+msgstr "还有约 %1$s 句待翻译。此浏览器的翻译器一次只译一句，且只在此标签页打开时工作：约需 %2$s 小时。"
+
+msgid "The translator in this browser does one sentence at a time and works only while this tab is open: for a site this size, many hours, often days."
+msgstr "此浏览器的翻译器一次只译一句，且只在此标签页打开时工作：这种规模的网站需要很多小时，常常是几天。"
+
+msgid "Much faster: a free AI key translates many sentences at once."
+msgstr "快得多：免费的 AI 密钥可一次翻译许多句子。"
+
+msgid "Each language goes online as soon as it is finished; until then your visitors see the site as it is now."
+msgstr "每种语言一完成就会上线；在此之前，访客看到的仍是现在的网站。"
+
+msgid "Your pages were read less than a day ago: going straight to translating."
+msgstr "你的页面在一天内已读取过：直接开始翻译。"
+
+#, php-format
+msgid "about %s minutes left at this pace"
+msgstr "按此速度约剩 %s 分钟"
+
+#, php-format
+msgid "about %s hours left at this pace, with this tab open"
+msgstr "按此速度约剩 %s 小时（保持此标签页打开）"
+
+#, php-format
+msgid "about %s minutes to read the other pages"
+msgstr "读取其余页面约需 %s 分钟"
+
+#, php-format
+msgid "about %s hours to read the other pages, then the translation starts"
+msgstr "读取其余页面约需 %s 小时，之后开始翻译"
+
+#, php-format
+msgid "%s is translated: see it with Preview."
+msgstr "%s 已翻译：用预览查看。"
+
+#, php-format
+msgid "%s is online: your visitors can see it now."
+msgstr "%s 已上线：访客现在可以看到。"
+
+#, php-format
+msgid "Your site has about %s pages, so the free way without a key takes a long time — many hours, with the tab open. A free AI key in «More options» goes much faster."
+msgstr "你的网站约有 %s 个页面，所以不用密钥的免费方式耗时很长——保持标签页打开需要很多小时。在「更多选项」中使用免费的 AI 密钥会快得多。"
+
+#, php-format
+msgid "Preview: %s is not online yet. Only you see this page in this language; visitors still get your site as before."
+msgstr "预览：%s 尚未上线。只有你能看到此页面的这种语言版本；访客看到的仍是原来的网站。"

@@ -8327,3 +8327,55 @@ msgstr "Size önizleme gösterir"
 #, php-format
 msgid "%s keeps your public site"
 msgstr "%s herkese açık sitede kalır"
+
+#, php-format
+msgid "A big site: about %s pages."
+msgstr "Büyük bir site: yaklaşık %s sayfa."
+
+#, php-format
+msgid "About %1$s sentences are still to translate. The translator in this browser does one sentence at a time and works only while this tab is open: roughly %2$s hours."
+msgstr "Çevrilecek yaklaşık %1$s cümle kaldı. Bu tarayıcının çevirmeni cümleleri tek tek çevirir ve yalnızca bu sekme açıkken çalışır: yaklaşık %2$s saat."
+
+msgid "The translator in this browser does one sentence at a time and works only while this tab is open: for a site this size, many hours, often days."
+msgstr "Bu tarayıcının çevirmeni cümleleri tek tek çevirir ve yalnızca bu sekme açıkken çalışır: bu büyüklükte bir site için saatler, çoğu zaman günler sürer."
+
+msgid "Much faster: a free AI key translates many sentences at once."
+msgstr "Çok daha hızlı: ücretsiz bir yapay zekâ anahtarı birçok cümleyi aynı anda çevirir."
+
+msgid "Each language goes online as soon as it is finished; until then your visitors see the site as it is now."
+msgstr "Her dil bitince hemen yayına alınır; o zamana kadar ziyaretçileriniz siteyi şu anki hâliyle görür."
+
+msgid "Your pages were read less than a day ago: going straight to translating."
+msgstr "Sayfalarınız bir günden kısa süre önce okundu: doğrudan çeviriye geçiliyor."
+
+#, php-format
+msgid "about %s minutes left at this pace"
+msgstr "bu hızla yaklaşık %s dakika kaldı"
+
+#, php-format
+msgid "about %s hours left at this pace, with this tab open"
+msgstr "bu hızla yaklaşık %s saat kaldı, bu sekme açıkken"
+
+#, php-format
+msgid "about %s minutes to read the other pages"
+msgstr "diğer sayfaları okumak için yaklaşık %s dakika"
+
+#, php-format
+msgid "about %s hours to read the other pages, then the translation starts"
+msgstr "diğer sayfaları okumak için yaklaşık %s saat, ardından çeviri başlar"
+
+#, php-format
+msgid "%s is translated: see it with Preview."
+msgstr "%s çevrildi: Önizleme ile görün."
+
+#, php-format
+msgid "%s is online: your visitors can see it now."
+msgstr "%s yayında: ziyaretçileriniz artık görebilir."
+
+#, php-format
+msgid "Your site has about %s pages, so the free way without a key takes a long time — many hours, with the tab open. A free AI key in «More options» goes much faster."
+msgstr "Sitenizde yaklaşık %s sayfa var, bu yüzden anahtarsız ücretsiz yol uzun sürer — sekme açıkken saatlerce. «Diğer seçenekler» içindeki ücretsiz bir yapay zekâ anahtarı çok daha hızlıdır."
+
+#, php-format
+msgid "Preview: %s is not online yet. Only you see this page in this language; visitors still get your site as before."
+msgstr "Önizleme: %s henüz yayında değil. Bu sayfayı bu dilde yalnızca siz görüyorsunuz; ziyaretçiler sitenizi eskisi gibi görmeye devam ediyor."

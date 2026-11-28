@@ -7480,3 +7480,55 @@ msgstr "Mostra uma pré-visualização"
 #, php-format
 msgid "%s keeps your public site"
 msgstr "%s continua no seu site público"
+
+#, php-format
+msgid "A big site: about %s pages."
+msgstr "Um site grande: cerca de %s páginas."
+
+#, php-format
+msgid "About %1$s sentences are still to translate. The translator in this browser does one sentence at a time and works only while this tab is open: roughly %2$s hours."
+msgstr "Faltam traduzir cerca de %1$s frases. O tradutor deste navegador traduz uma frase por vez e só funciona enquanto esta aba estiver aberta: cerca de %2$s horas."
+
+msgid "The translator in this browser does one sentence at a time and works only while this tab is open: for a site this size, many hours, often days."
+msgstr "O tradutor deste navegador traduz uma frase por vez e só funciona enquanto esta aba estiver aberta: para um site deste tamanho, muitas horas, muitas vezes dias."
+
+msgid "Much faster: a free AI key translates many sentences at once."
+msgstr "Muito mais rápido: uma chave de IA gratuita traduz muitas frases de uma vez."
+
+msgid "Each language goes online as soon as it is finished; until then your visitors see the site as it is now."
+msgstr "Cada idioma vai ao ar assim que termina; até lá, seus visitantes veem o site como está agora."
+
+msgid "Your pages were read less than a day ago: going straight to translating."
+msgstr "Suas páginas foram lidas há menos de um dia: vamos direto para a tradução."
+
+#, php-format
+msgid "about %s minutes left at this pace"
+msgstr "cerca de %s minutos restantes neste ritmo"
+
+#, php-format
+msgid "about %s hours left at this pace, with this tab open"
+msgstr "cerca de %s horas restantes neste ritmo, com esta aba aberta"
+
+#, php-format
+msgid "about %s minutes to read the other pages"
+msgstr "cerca de %s minutos para ler as outras páginas"
+
+#, php-format
+msgid "about %s hours to read the other pages, then the translation starts"
+msgstr "cerca de %s horas para ler as outras páginas; depois começa a tradução"
+
+#, php-format
+msgid "%s is translated: see it with Preview."
+msgstr "%s está traduzido: veja com Pré-visualização."
+
+#, php-format
+msgid "%s is online: your visitors can see it now."
+msgstr "%s está no ar: seus visitantes já podem vê-lo."
+
+#, php-format
+msgid "Your site has about %s pages, so the free way without a key takes a long time — many hours, with the tab open. A free AI key in «More options» goes much faster."
+msgstr "Seu site tem cerca de %s páginas, então o caminho gratuito sem chave demora bastante — muitas horas, com a aba aberta. Uma chave de IA gratuita em «Mais opções» é muito mais rápida."
+
+#, php-format
+msgid "Preview: %s is not online yet. Only you see this page in this language; visitors still get your site as before."
+msgstr "Pré-visualização: %s ainda não está no ar. Só você vê esta página neste idioma; os visitantes continuam vendo seu site como antes."

@@ -734,6 +734,19 @@ class Admin {
 	const SCAN_BLOCK = 500;
 
 	/**
+	 * 1.8.63 (28/11/2026, the 88,695-sentence shop: «Nothing else to set up» and not a word on the time): on a big site the
+	 * wizard says the free way without a key takes long, and where the faster one is.
+	 */
+	private static function wiz_big_note(): string {
+		$pages = self::scannable_total() + 1;
+		if ( ! OneClick::is_big( $pages ) ) {
+			return '';
+		}
+		/* translators: %s: number of pages. */
+		return ' <strong class="trr-wiz-big" style="display:block;margin-top:8px">' . esc_html( sprintf( __( 'Your site has about %s pages, so the free way without a key takes a long time — many hours, with the tab open. A free AI key in «More options» goes much faster.', 'translate-rocket' ), number_format_i18n( $pages ) ) ) . '</strong>';
+	}
+
+	/**
 	 * 5/11/2026: what the one-click translation needs to read the site by itself (same addresses as «Scan site for text»).
 	 *
 	 * @return array<string,mixed>
@@ -6927,9 +6940,9 @@ JS;
 					// 3/11/2026 (second «too complicated» of the day: Chrome, 8 minutes, no language saved — the wall was the key in
 					// step 2): ONE screen for everybody. Where this browser cannot translate by itself, it says how to go on anyway.
 					?>
-					<p class="trr-wiz-slow" id="trr-wiz-slow" style="margin:22px 0 0;padding:12px 16px;border-left:4px solid #2271b1;background:#f0f6fc;border-radius:6px;font-size:14px;line-height:1.55" hidden><?php esc_html_e( 'Press «Finish & start translating»: your languages are saved and one button translates your whole site for free with MyMemory, with no key, in any browser. For more words a day and better quality, add a free AI key now in «More options», or later in AI Translation.', 'translate-rocket' ); ?></p>
+					<p class="trr-wiz-slow" id="trr-wiz-slow" style="margin:22px 0 0;padding:12px 16px;border-left:4px solid #2271b1;background:#f0f6fc;border-radius:6px;font-size:14px;line-height:1.55" hidden><?php esc_html_e( 'Press «Finish & start translating»: your languages are saved and one button translates your whole site for free with MyMemory, with no key, in any browser. For more words a day and better quality, add a free AI key now in «More options», or later in AI Translation.', 'translate-rocket' ); ?><?php echo self::wiz_big_note(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped inside ?></p>
 					<?php if ( ! \TranslateRocket\Coexistence::on() ) : // d1054: side by side the homepage is not translated in front of you (see the box above). ?>
-					<p class="trr-wiz-quick" id="trr-wiz-quick" style="margin:22px 0 0;padding:12px 16px;border-left:4px solid #00a32a;background:#edfaef;border-radius:6px;font-size:14px;line-height:1.55" hidden><strong><?php esc_html_e( 'Nothing else to set up: this browser translates your site for free, with no key.', 'translate-rocket' ); ?></strong> <?php esc_html_e( 'Press «Finish & start translating» and your homepage is translated in front of you. The switcher goes in your menu (or floats in a corner).', 'translate-rocket' ); ?></p>
+					<p class="trr-wiz-quick" id="trr-wiz-quick" style="margin:22px 0 0;padding:12px 16px;border-left:4px solid #00a32a;background:#edfaef;border-radius:6px;font-size:14px;line-height:1.55" hidden><strong><?php esc_html_e( 'Nothing else to set up: this browser translates your site for free, with no key.', 'translate-rocket' ); ?></strong> <?php esc_html_e( 'Press «Finish & start translating» and your homepage is translated in front of you. The switcher goes in your menu (or floats in a corner).', 'translate-rocket' ); ?><?php echo self::wiz_big_note(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped inside ?></p>
 					<?php endif; ?>
 				</section>
 

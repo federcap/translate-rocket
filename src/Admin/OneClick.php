@@ -27,9 +27,85 @@ class OneClick {
 
 	const NONCE = 'trrocket_oneclick';
 
+	/**
+	 * 1.8.63 (28/11/2026, a deactivation «translations not good enough»: a shop of 88,695 sentences in 4 languages, the
+	 * browser's translator only, 5% done after 10 hours): how far the reading of the pages got — array( i, total, done ).
+	 * «Stop» promised «continue from where it stopped» and the next click read the 2,023 pages again from the first.
+	 */
+	const READ = 'trrocket_oneclick_read';
+
+	/** A site this size (pages) is told before the click how long the browser alone takes. Filter: trrocket_big_site_pages. */
+	const BIG = 300;
+
+	/** Sentences an hour with the browser's translator, roughly (one at a time; the 28/11 shop: ~2,000-2,700). */
+	const BROWSER_PER_HOUR = 2500;
+
 	public function register(): void {
 		add_action( 'wp_ajax_trrocket_oneclick_done', array( $this, 'ajax_done' ) );
 		add_action( 'wp_ajax_trrocket_oneclick_mm', array( $this, 'ajax_mm' ) );
+		add_action( 'wp_ajax_trrocket_oneclick_read', array( $this, 'ajax_read' ) );
+	}
+
+	/**
+	 * Is this a big site for the one-click run (pages read, home included)?
+	 *
+	 * @param int $pages Pages the run reads.
+	 */
+	public static function is_big( int $pages ): bool {
+		return $pages >= (int) apply_filters( 'trrocket_big_site_pages', self::BIG );
+	}
+
+	/**
+	 * Where the reading of the pages starts again: 'from' (a page index) and 'fresh' (the whole site was read in the
+	 * last 24 hours, so the run goes straight to translating).
+	 *
+	 * @param int $total Pages the run reads now.
+	 * @return array{from:int,fresh:bool}
+	 */
+	public static function read_state( int $total ): array {
+		$r   = get_option( self::READ );
+		$out = array(
+			'from'  => 0,
+			'fresh' => false,
+		);
+		if ( ! is_array( $r ) ) {
+			return $out;
+		}
+		$done = (int) ( $r['done'] ?? 0 );
+		if ( $done > 0 ) {
+			// read to the end not long ago, and the site has not grown since: nothing to read again
+			$out['fresh'] = ( time() - $done ) < DAY_IN_SECONDS && $total <= (int) ( $r['total'] ?? 0 );
+			return $out;
+		}
+		$i = (int) ( $r['i'] ?? 0 );
+		// pages go by ID (oldest first): a page added since only comes after, so the same index is still the place
+		if ( $i > 0 && $i < $total ) {
+			$out['from'] = $i;
+		}
+		return $out;
+	}
+
+	/**
+	 * How far the reading got (sent every few pages and at the end).
+	 */
+	public function ajax_read(): void {
+		check_ajax_referer( self::NONCE, 'nonce' );
+		if ( ! current_user_can( 'manage_options' ) ) {
+			wp_send_json_error( array(), 403 );
+		}
+		$i     = isset( $_POST['i'] ) ? absint( wp_unslash( $_POST['i'] ) ) : 0;
+		$total = isset( $_POST['total'] ) ? absint( wp_unslash( $_POST['total'] ) ) : 0;
+		$done  = ! empty( $_POST['done'] );
+		update_option(
+			self::READ,
+			array(
+				'i'     => $done ? $total : $i,
+				'total' => $total,
+				'done'  => $done ? time() : 0,
+			),
+			false
+		);
+		wp_send_json_success();
 	}
 
 	/**
@@ -69,6 +145,12 @@ class OneClick {
 			);
 		}
 		$names = implode( ', ', wp_list_pluck( $langs, 'label' ) );
+		$scan  = Admin::scan_data();
+		$pages = max( count( (array) $scan['urls'] ), 1 + (int) $scan['total'] );
+		// 1.8.63 (28/11/2026): the big shop of the deactivation was promised «one click» and never told the browser alone
+		// would take days. Said before the click now, with the faster way next to it.
+		$hours = $missing > 0 ? (int) ceil( $missing / self::BROWSER_PER_HOUR ) : 0;
+		$big   = empty( Registry::ordered() ) && self::is_big( $pages ) && ( 0 === $hours || $hours > 2 );
 		// d1054 (26/11/2026): side by side nothing goes online. «Done! Your site is now in…» and /es/ (a 404, or the other
 		// plugin's own page) made a working translation look like nothing had happened.
 		$coex = \TranslateRocket\Coexistence::on() ? \TranslateRocket\Coexistence::active_names() : '';
@@ -104,6 +186,29 @@ class OneClick {
 					<button type="button" class="button button-primary button-hero" id="trr-oneclick-go" disabled><span class="trr-go-rocket" aria-hidden="true">🚀<span class="trr-go-fire"></span><span class="trr-go-smoke"></span><span class="trr-go-smoke"></span><span class="trr-go-smoke"></span></span><span class="trr-go-label"><?php esc_html_e( 'Translate my site', 'translate-rocket' ); ?></span></button>
 				</p>
 				<p class="description trr-oneclick-free"><span class="trr-ocf-pill">🎁 <strong><?php esc_html_e( 'Free', 'translate-rocket' ); ?></strong></span> <span class="trr-ocf-pill">🔑 <strong><?php esc_html_e( 'No key, no account', 'translate-rocket' ); ?></strong></span> <span class="trr-ocf-pill">🖥️ <?php esc_html_e( 'Keep this tab open while it works', 'translate-rocket' ); ?></span></p>
+				<?php if ( $big ) : ?>
+					<div class="trr-oneclick-big" id="trr-oneclick-big" data-trrocket="big-site">
+						<p><strong>
+						<?php
+						/* translators: %s: number of pages. */
+						echo esc_html( sprintf( __( 'A big site: about %s pages.', 'translate-rocket' ), number_format_i18n( $pages ) ) );
+						?>
+						</strong>
+						<?php
+						if ( $hours > 0 ) {
+							/* translators: 1: number of sentences, 2: number of hours. */
+							echo esc_html( sprintf( __( 'About %1$s sentences are still to translate. The translator in this browser does one sentence at a time and works only while this tab is open: roughly %2$s hours.', 'translate-rocket' ), number_format_i18n( $missing ), number_format_i18n( $hours ) ) );
+						} else {
+							esc_html_e( 'The translator in this browser does one sentence at a time and works only while this tab is open: for a site this size, many hours, often days.', 'translate-rocket' );
+						}
+						?>
+						</p>
+						<p><?php esc_html_e( 'Much faster: a free AI key translates many sentences at once.', 'translate-rocket' ); ?> <a class="button" href="<?php echo esc_url( admin_url( 'admin.php?page=translate-rocket-ai' ) ); ?>"><?php esc_html_e( 'Get a free Groq key: 2 minutes, no card', 'translate-rocket' ); ?></a></p>
+						<?php if ( '' === $coex ) : ?>
+							<p class="description"><?php esc_html_e( 'Each language goes online as soon as it is finished; until then your visitors see the site as it is now.', 'translate-rocket' ); ?></p>
+						<?php endif; ?>
+					</div>
+				<?php endif; ?>
 				<?php // 7/11/2026 (1.8.34): the guide link lost in the one-click redesign of 1.8.32, back on Start. ?>
 				<p class="trr-guide-link">📘 <a href="<?php echo esc_url( Admin::doc( '/getting-started/' ) ); ?>" target="_blank" rel="noopener"><?php esc_html_e( 'Step-by-step setup guide ↗', 'translate-rocket' ); ?></a></p>
 			</div>
@@ -138,6 +243,8 @@ class OneClick {
 				<?php // 7/11/2026 (Federico): which page is being read / which sentence is being translated right now. ?>
 				<p class="trr-oneclick-now" id="trr-oneclick-now" hidden><span class="trr-oneclick-now-lab" id="trr-oneclick-now-lab"></span> <span class="trr-oneclick-now-what" id="trr-oneclick-now-what"></span></p>
 				<p class="description" id="trr-oneclick-engine"></p>
+				<?php // 1.8.63: each language that is finished goes online at once, and is listed here with its link. ?>
+				<p class="trr-oneclick-live" id="trr-oneclick-live" hidden></p>
 				<p class="trr-oneclick-ctrl">
 					<button type="button" class="button" id="trr-oneclick-pause" disabled>⏸ <?php esc_html_e( 'Pause', 'translate-rocket' ); ?></button>
 					<button type="button" class="button" id="trr-oneclick-stop" disabled>⏹ <?php esc_html_e( 'Stop', 'translate-rocket' ); ?></button>
@@ -146,7 +253,6 @@ class OneClick {
 			<div class="trr-oneclick-end" id="trr-oneclick-end" hidden></div>
 		</div>
 		<?php
-		$scan = Admin::scan_data();
 		wp_enqueue_script( 'trrocket-oneclick', TRROCKET_URL . 'assets/js/one-click.js', array(), \TranslateRocket\Plugin::asset_ver( 'assets/js/one-click.js' ), true );
 		wp_localize_script(
 			'trrocket-oneclick',
@@ -157,6 +263,8 @@ class OneClick {
 				'stepNonce' => wp_create_nonce( 'trrocket_auto_translate' ),
 				'brNonce'   => wp_create_nonce( 'trrocket_browser' ),
 				'scan'      => $scan,
+				'read'      => self::read_state( $pages ),
+				'coex'      => '' !== $coex,
 				'source'    => BrowserEngine::bcp47( $source ),
 				'langs'     => $langs,
 				'missing'   => $missing,
@@ -207,6 +315,18 @@ class OneClick {
 					'paused'     => __( 'Paused. Press «Resume» to go on from here.', 'translate-rocket' ),
 					'stopping'   => __( 'Stopping after the current sentence…', 'translate-rocket' ),
 					'stopped'    => __( 'Stopped. Everything translated so far is saved. Press «Translate my site» to continue from where it stopped.', 'translate-rocket' ),
+					// 1.8.63 (28/11/2026): the time left, at the pace of this run, and each language online as soon as it is done.
+					'readSkip'   => __( 'Your pages were read less than a day ago: going straight to translating.', 'translate-rocket' ),
+					/* translators: %s: number of minutes. */
+					'etaMin'     => __( 'about %s minutes left at this pace', 'translate-rocket' ),
+					/* translators: %s: number of hours. */
+					'etaHours'   => __( 'about %s hours left at this pace, with this tab open', 'translate-rocket' ),
+					/* translators: %s: number of minutes. */
+					'readMin'    => __( 'about %s minutes to read the other pages', 'translate-rocket' ),
+					/* translators: %s: number of hours. */
+					'readHours'  => __( 'about %s hours to read the other pages, then the translation starts', 'translate-rocket' ),
+					/* translators: %s: language name. */
+					'langOnline' => '' !== $coex ? __( '%s is translated: see it with Preview.', 'translate-rocket' ) : __( '%s is online: your visitors can see it now.', 'translate-rocket' ),
 				),
 			)
 		);
@@ -256,6 +376,27 @@ class OneClick {
 		}
 		$s       = Settings::get();
 		$targets = self::targets();
+		// 1.8.63 (28/11/2026): one language, as soon as its run is finished — the others stay as they are (offline while
+		// they wait), so a big site shows its first language after a quarter of the time, not only at the very end.
+		$one = isset( $_POST['lang'] ) ? sanitize_key( wp_unslash( $_POST['lang'] ) ) : '';
+		if ( '' !== $one ) {
+			if ( ! in_array( $one, $targets, true ) ) {
+				wp_send_json_error( array(), 400 );
+			}
+			$online = 0 < \TranslateRocket\Strings::translated_count( $one );
+			if ( $online ) {
+				$s['offline_languages'] = array_values( array_diff( array_map( 'strval', (array) ( $s['offline_languages'] ?? array() ) ), array( $one ) ) );
+				Settings::update( $s );
+				\TranslateRocket\Cache::flush();
+			}
+			wp_send_json_success(
+				array(
+					'label'  => Languages::label( $one ),
+					'home'   => \TranslateRocket\Coexistence::on() ? \TranslateRocket\Coexistence::preview_url( $one ) : \TranslateRocket\Plugin::instance()->router()->home_for_language( $one ),
+					'online' => $online,
+				)
+			);
+		}
 		// d998 (26/11/2026): with 76 languages and MyMemory's free day, 74 of them had 0 sentences and all 76 went online —
 		// the Dutch pages under /es/, /fr/… with hreflang, while the card said «Done! Your site is now in» all of them.
 		// A language with nothing translated yet stays offline; it goes online on the run that translates it.

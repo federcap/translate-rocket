@@ -7510,3 +7510,55 @@ msgstr "Показывает предпросмотр"
 #, php-format
 msgid "%s keeps your public site"
 msgstr "%s остаётся на публичном сайте"
+
+#, php-format
+msgid "A big site: about %s pages."
+msgstr "Большой сайт: около %s страниц."
+
+#, php-format
+msgid "About %1$s sentences are still to translate. The translator in this browser does one sentence at a time and works only while this tab is open: roughly %2$s hours."
+msgstr "Осталось перевести около %1$s фраз. Переводчик этого браузера переводит по одной фразе и работает, только пока эта вкладка открыта: примерно %2$s ч."
+
+msgid "The translator in this browser does one sentence at a time and works only while this tab is open: for a site this size, many hours, often days."
+msgstr "Переводчик этого браузера переводит по одной фразе и работает, только пока эта вкладка открыта: для сайта такого размера это много часов, часто дни."
+
+msgid "Much faster: a free AI key translates many sentences at once."
+msgstr "Гораздо быстрее: бесплатный ключ ИИ переводит много фраз сразу."
+
+msgid "Each language goes online as soon as it is finished; until then your visitors see the site as it is now."
+msgstr "Каждый язык публикуется, как только он готов; до тех пор посетители видят сайт таким, как сейчас."
+
+msgid "Your pages were read less than a day ago: going straight to translating."
+msgstr "Ваши страницы были прочитаны меньше суток назад: сразу переходим к переводу."
+
+#, php-format
+msgid "about %s minutes left at this pace"
+msgstr "осталось около %s мин при таком темпе"
+
+#, php-format
+msgid "about %s hours left at this pace, with this tab open"
+msgstr "осталось около %s ч при таком темпе, с открытой вкладкой"
+
+#, php-format
+msgid "about %s minutes to read the other pages"
+msgstr "около %s мин, чтобы прочитать остальные страницы"
+
+#, php-format
+msgid "about %s hours to read the other pages, then the translation starts"
+msgstr "около %s ч, чтобы прочитать остальные страницы, затем начнётся перевод"
+
+#, php-format
+msgid "%s is translated: see it with Preview."
+msgstr "%s переведён: посмотрите в предпросмотре."
+
+#, php-format
+msgid "%s is online: your visitors can see it now."
+msgstr "%s опубликован: посетители уже его видят."
+
+#, php-format
+msgid "Your site has about %s pages, so the free way without a key takes a long time — many hours, with the tab open. A free AI key in «More options» goes much faster."
+msgstr "На вашем сайте около %s страниц, поэтому бесплатный способ без ключа займёт много времени — много часов с открытой вкладкой. Бесплатный ключ ИИ в «Другие настройки» работает гораздо быстрее."
+
+#, php-format
+msgid "Preview: %s is not online yet. Only you see this page in this language; visitors still get your site as before."
+msgstr "Предпросмотр: %s ещё не опубликован. Только вы видите эту страницу на этом языке; посетители по-прежнему видят сайт как раньше."

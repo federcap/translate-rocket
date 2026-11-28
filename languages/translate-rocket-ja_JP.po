@@ -7454,3 +7454,55 @@ msgstr "プレビューを表示"
 #, php-format
 msgid "%s keeps your public site"
 msgstr "公開サイトは %s のまま"
+
+#, php-format
+msgid "A big site: about %s pages."
+msgstr "大規模なサイト：約 %s ページ。"
+
+#, php-format
+msgid "About %1$s sentences are still to translate. The translator in this browser does one sentence at a time and works only while this tab is open: roughly %2$s hours."
+msgstr "翻訳が残っている文は約 %1$s 件です。このブラウザーの翻訳機能は 1 文ずつ処理し、このタブを開いている間しか動きません：約 %2$s 時間かかります。"
+
+msgid "The translator in this browser does one sentence at a time and works only while this tab is open: for a site this size, many hours, often days."
+msgstr "このブラウザーの翻訳機能は 1 文ずつ処理し、このタブを開いている間しか動きません：この規模のサイトでは何時間も、しばしば数日かかります。"
+
+msgid "Much faster: a free AI key translates many sentences at once."
+msgstr "はるかに速い方法：無料の AI キーなら多くの文をまとめて翻訳します。"
+
+msgid "Each language goes online as soon as it is finished; until then your visitors see the site as it is now."
+msgstr "各言語は完了しだい公開されます。それまで訪問者には現在のサイトが表示されます。"
+
+msgid "Your pages were read less than a day ago: going straight to translating."
+msgstr "ページは 1 日以内に読み込み済みです：すぐに翻訳に進みます。"
+
+#, php-format
+msgid "about %s minutes left at this pace"
+msgstr "このペースで残り約 %s 分"
+
+#, php-format
+msgid "about %s hours left at this pace, with this tab open"
+msgstr "このペースで残り約 %s 時間（このタブを開いたまま）"
+
+#, php-format
+msgid "about %s minutes to read the other pages"
+msgstr "残りのページの読み込みに約 %s 分"
+
+#, php-format
+msgid "about %s hours to read the other pages, then the translation starts"
+msgstr "残りのページの読み込みに約 %s 時間、その後翻訳が始まります"
+
+#, php-format
+msgid "%s is translated: see it with Preview."
+msgstr "%s の翻訳が完了しました：プレビューで確認できます。"
+
+#, php-format
+msgid "%s is online: your visitors can see it now."
+msgstr "%s を公開しました：訪問者に表示されています。"
+
+#, php-format
+msgid "Your site has about %s pages, so the free way without a key takes a long time — many hours, with the tab open. A free AI key in «More options» goes much faster."
+msgstr "サイトには約 %s ページあるため、キーなしの無料の方法では時間がかかります（タブを開いたまま何時間も）。「その他のオプション」で無料の AI キーを使うとずっと速くなります。"
+
+#, php-format
+msgid "Preview: %s is not online yet. Only you see this page in this language; visitors still get your site as before."
+msgstr "プレビュー：%s はまだ公開されていません。この言語のこのページはあなたにだけ表示され、訪問者には従来どおりのサイトが表示されます。"

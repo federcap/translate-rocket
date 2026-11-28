@@ -102,6 +102,52 @@ class Preview {
 		// and the browser-language Redirect (1), so a hidden viewer never
 		// receives translated output from any of them.
 		add_action( 'template_redirect', array( $this, 'enforce' ), -1 );
+		add_action( 'wp_footer', array( $this, 'offline_bar' ), 1000 );
+	}
+
+	/**
+	 * 1.8.63 (28/11/2026, the 88,695-sentence shop: the administrator opened /it/ while the run was at 5%, saw the
+	 * pages nearly all in English and nothing said they were a private preview): on a language still offline, a small
+	 * bar tells the administrator that visitors do not see it yet.
+	 */
+	public function offline_bar(): void {
+		if ( ! is_user_logged_in() || isset( $_GET['trr-edit'] ) ) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read only
+			return;
+		}
+		$router = Plugin::instance()->router();
+		$lang   = $router->current_language();
+		if ( $router->is_default( $lang ) || ! $router->is_offline( $lang ) ) {
+			return;
+		}
+		/** This filter is documented above. */
+		if ( ! current_user_can( apply_filters( 'trrocket_preview_capability', 'manage_options' ) ) ) {
+			return;
+		}
+		$label = \TranslateRocket\Languages::label( $lang );
+		// In the administrator's own language, not the page's (on /es/ an Italian owner reads it in Italian): the page
+		// runs in Spanish, so the owner's catalogue is read here directly — the plugin language chosen, else the profile.
+		$ul = \TranslateRocket\Admin\PluginLanguage::chosen();
+		$ul = '' !== $ul ? $ul : get_user_locale();
+		$ul = 'ja' === $ul ? 'ja_JP' : $ul;
+		$mo = null;
+		if ( 'en_US' !== $ul && is_readable( TRROCKET_PATH . 'languages/translate-rocket-' . $ul . '.mo' ) ) {
+			require_once ABSPATH . WPINC . '/pomo/mo.php';
+			$mo = new \MO();
+			if ( ! $mo->import_from_file( TRROCKET_PATH . 'languages/translate-rocket-' . $ul . '.mo' ) ) {
+				$mo = null;
+			}
+		}
+		$t = static function ( string $s ) use ( $mo ): string {
+			return $mo ? (string) $mo->translate( $s ) : $s;
+		};
+		echo '<div class="notranslate" translate="no" data-no-translation data-trrocket="offline-bar" style="position:fixed;left:12px;bottom:12px;z-index:99998;max-width:min(420px,calc(100vw - 24px));padding:10px 14px;border-radius:8px;background:#1d2327;color:#fff;font:13px/1.45 system-ui,-apple-system,sans-serif;box-shadow:0 4px 16px rgba(0,0,0,.25)">'
+			. '👁️ ' . esc_html(
+				sprintf(
+					$t( 'Preview: %s is not online yet. Only you see this page in this language; visitors still get your site as before.' ),
+					$label
+				)
+			)
+			. ' <a href="' . esc_url( admin_url( 'admin.php?page=translate-rocket' ) ) . '" style="color:#9ec2ff">' . esc_html( $t( 'Translate my site' ) ) . '</a></div>';
 	}
 
 	/**

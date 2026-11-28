@@ -8299,3 +8299,55 @@ msgstr "미리보기 표시"
 #, php-format
 msgid "%s keeps your public site"
 msgstr "공개 사이트는 %s 유지"
+
+#, php-format
+msgid "A big site: about %s pages."
+msgstr "큰 사이트: 약 %s페이지."
+
+#, php-format
+msgid "About %1$s sentences are still to translate. The translator in this browser does one sentence at a time and works only while this tab is open: roughly %2$s hours."
+msgstr "번역할 문장이 약 %1$s개 남았습니다. 이 브라우저의 번역기는 한 번에 한 문장씩 처리하며 이 탭이 열려 있는 동안에만 작동합니다: 약 %2$s시간."
+
+msgid "The translator in this browser does one sentence at a time and works only while this tab is open: for a site this size, many hours, often days."
+msgstr "이 브라우저의 번역기는 한 번에 한 문장씩 처리하며 이 탭이 열려 있는 동안에만 작동합니다: 이 규모의 사이트는 여러 시간, 종종 며칠이 걸립니다."
+
+msgid "Much faster: a free AI key translates many sentences at once."
+msgstr "훨씬 빠른 방법: 무료 AI 키는 여러 문장을 한꺼번에 번역합니다."
+
+msgid "Each language goes online as soon as it is finished; until then your visitors see the site as it is now."
+msgstr "각 언어는 완료되는 즉시 공개됩니다. 그때까지 방문자는 지금의 사이트를 봅니다."
+
+msgid "Your pages were read less than a day ago: going straight to translating."
+msgstr "페이지를 하루 이내에 이미 읽었습니다: 바로 번역으로 넘어갑니다."
+
+#, php-format
+msgid "about %s minutes left at this pace"
+msgstr "이 속도로 약 %s분 남음"
+
+#, php-format
+msgid "about %s hours left at this pace, with this tab open"
+msgstr "이 속도로 약 %s시간 남음(이 탭을 열어 둔 상태)"
+
+#, php-format
+msgid "about %s minutes to read the other pages"
+msgstr "나머지 페이지를 읽는 데 약 %s분"
+
+#, php-format
+msgid "about %s hours to read the other pages, then the translation starts"
+msgstr "나머지 페이지를 읽는 데 약 %s시간, 그다음 번역이 시작됩니다"
+
+#, php-format
+msgid "%s is translated: see it with Preview."
+msgstr "%s 번역 완료: 미리보기로 확인하세요."
+
+#, php-format
+msgid "%s is online: your visitors can see it now."
+msgstr "%s 공개됨: 이제 방문자에게 보입니다."
+
+#, php-format
+msgid "Your site has about %s pages, so the free way without a key takes a long time — many hours, with the tab open. A free AI key in «More options» goes much faster."
+msgstr "사이트에 약 %s페이지가 있어 키 없이 무료로 하면 오래 걸립니다(탭을 열어 둔 채 여러 시간). «추가 옵션»에서 무료 AI 키를 쓰면 훨씬 빠릅니다."
+
+#, php-format
+msgid "Preview: %s is not online yet. Only you see this page in this language; visitors still get your site as before."
+msgstr "미리보기: %s은(는) 아직 공개되지 않았습니다. 이 언어의 이 페이지는 회원님만 보며, 방문자는 이전과 같은 사이트를 봅니다."

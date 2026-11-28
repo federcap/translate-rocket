@@ -8439,3 +8439,55 @@ msgstr "يعرض لك معاينة"
 #, php-format
 msgid "%s keeps your public site"
 msgstr "%s يبقى على موقعك العام"
+
+#, php-format
+msgid "A big site: about %s pages."
+msgstr "موقع كبير: نحو %s صفحة."
+
+#, php-format
+msgid "About %1$s sentences are still to translate. The translator in this browser does one sentence at a time and works only while this tab is open: roughly %2$s hours."
+msgstr "بقي نحو %1$s جملة للترجمة. مترجم هذا المتصفح يترجم جملة واحدة في كل مرة ولا يعمل إلا ما دامت هذه العلامة مفتوحة: نحو %2$s ساعة."
+
+msgid "The translator in this browser does one sentence at a time and works only while this tab is open: for a site this size, many hours, often days."
+msgstr "مترجم هذا المتصفح يترجم جملة واحدة في كل مرة ولا يعمل إلا ما دامت هذه العلامة مفتوحة: لموقع بهذا الحجم، ساعات كثيرة، وغالبًا أيام."
+
+msgid "Much faster: a free AI key translates many sentences at once."
+msgstr "أسرع بكثير: مفتاح ذكاء اصطناعي مجاني يترجم جملًا كثيرة دفعة واحدة."
+
+msgid "Each language goes online as soon as it is finished; until then your visitors see the site as it is now."
+msgstr "تُنشر كل لغة فور اكتمالها؛ وحتى ذلك الحين يرى زوارك الموقع كما هو الآن."
+
+msgid "Your pages were read less than a day ago: going straight to translating."
+msgstr "قُرئت صفحاتك قبل أقل من يوم: ننتقل مباشرة إلى الترجمة."
+
+#, php-format
+msgid "about %s minutes left at this pace"
+msgstr "بقي نحو %s دقيقة بهذه الوتيرة"
+
+#, php-format
+msgid "about %s hours left at this pace, with this tab open"
+msgstr "بقي نحو %s ساعة بهذه الوتيرة، مع بقاء هذه العلامة مفتوحة"
+
+#, php-format
+msgid "about %s minutes to read the other pages"
+msgstr "نحو %s دقيقة لقراءة الصفحات الأخرى"
+
+#, php-format
+msgid "about %s hours to read the other pages, then the translation starts"
+msgstr "نحو %s ساعة لقراءة الصفحات الأخرى، ثم تبدأ الترجمة"
+
+#, php-format
+msgid "%s is translated: see it with Preview."
+msgstr "%s مترجمة: شاهدها عبر المعاينة."
+
+#, php-format
+msgid "%s is online: your visitors can see it now."
+msgstr "%s منشورة: يمكن لزوارك رؤيتها الآن."
+
+#, php-format
+msgid "Your site has about %s pages, so the free way without a key takes a long time — many hours, with the tab open. A free AI key in «More options» goes much faster."
+msgstr "يحتوي موقعك على نحو %s صفحة، لذا يستغرق الطريق المجاني بلا مفتاح وقتًا طويلًا — ساعات كثيرة مع بقاء العلامة مفتوحة. مفتاح ذكاء اصطناعي مجاني في «خيارات أخرى» أسرع بكثير."
+
+#, php-format
+msgid "Preview: %s is not online yet. Only you see this page in this language; visitors still get your site as before."
+msgstr "معاينة: %s ليست منشورة بعد. أنت وحدك ترى هذه الصفحة بهذه اللغة؛ ويرى الزوار موقعك كما كان."

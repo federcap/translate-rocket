@@ -8299,3 +8299,55 @@ msgstr "Menampilkan pratinjau"
 #, php-format
 msgid "%s keeps your public site"
 msgstr "%s tetap di situs publik Anda"
+
+#, php-format
+msgid "A big site: about %s pages."
+msgstr "Situs besar: sekitar %s halaman."
+
+#, php-format
+msgid "About %1$s sentences are still to translate. The translator in this browser does one sentence at a time and works only while this tab is open: roughly %2$s hours."
+msgstr "Masih ada sekitar %1$s kalimat untuk diterjemahkan. Penerjemah di browser ini menerjemahkan satu kalimat sekali jalan dan hanya bekerja selama tab ini terbuka: sekitar %2$s jam."
+
+msgid "The translator in this browser does one sentence at a time and works only while this tab is open: for a site this size, many hours, often days."
+msgstr "Penerjemah di browser ini menerjemahkan satu kalimat sekali jalan dan hanya bekerja selama tab ini terbuka: untuk situs sebesar ini, berjam-jam, sering berhari-hari."
+
+msgid "Much faster: a free AI key translates many sentences at once."
+msgstr "Jauh lebih cepat: kunci AI gratis menerjemahkan banyak kalimat sekaligus."
+
+msgid "Each language goes online as soon as it is finished; until then your visitors see the site as it is now."
+msgstr "Setiap bahasa langsung tayang begitu selesai; sampai saat itu pengunjung melihat situs seperti sekarang."
+
+msgid "Your pages were read less than a day ago: going straight to translating."
+msgstr "Halaman Anda dibaca kurang dari sehari yang lalu: langsung lanjut ke penerjemahan."
+
+#, php-format
+msgid "about %s minutes left at this pace"
+msgstr "sekitar %s menit lagi dengan kecepatan ini"
+
+#, php-format
+msgid "about %s hours left at this pace, with this tab open"
+msgstr "sekitar %s jam lagi dengan kecepatan ini, dengan tab ini terbuka"
+
+#, php-format
+msgid "about %s minutes to read the other pages"
+msgstr "sekitar %s menit untuk membaca halaman lainnya"
+
+#, php-format
+msgid "about %s hours to read the other pages, then the translation starts"
+msgstr "sekitar %s jam untuk membaca halaman lainnya, lalu penerjemahan dimulai"
+
+#, php-format
+msgid "%s is translated: see it with Preview."
+msgstr "%s sudah diterjemahkan: lihat dengan Pratinjau."
+
+#, php-format
+msgid "%s is online: your visitors can see it now."
+msgstr "%s sudah tayang: pengunjung Anda bisa melihatnya sekarang."
+
+#, php-format
+msgid "Your site has about %s pages, so the free way without a key takes a long time — many hours, with the tab open. A free AI key in «More options» goes much faster."
+msgstr "Situs Anda memiliki sekitar %s halaman, jadi cara gratis tanpa kunci butuh waktu lama — berjam-jam dengan tab terbuka. Kunci AI gratis di «Opsi lainnya» jauh lebih cepat."
+
+#, php-format
+msgid "Preview: %s is not online yet. Only you see this page in this language; visitors still get your site as before."
+msgstr "Pratinjau: %s belum tayang. Hanya Anda yang melihat halaman ini dalam bahasa ini; pengunjung tetap melihat situs Anda seperti sebelumnya."
