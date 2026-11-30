@@ -2787,6 +2787,7 @@ class Admin {
 		<div class="wrap trrocket-wrap trrocket-wide">
 			<?php self::header( 'translate-rocket-switcher' ); ?>
 			<h1 class="trr-page-title"><?php esc_html_e( 'Language switcher', 'translate-rocket' ); ?></h1>
+			<?php \TranslateRocket\Admin\PremiumNote::hint( 'switcher' ); ?>
 			<?php if ( isset( $_GET['updated'] ) ) : // phpcs:ignore WordPress.Security.NonceVerification ?>
 				<div class="notice notice-success is-dismissible"><p><?php esc_html_e( 'Switcher saved.', 'translate-rocket' ); ?></p></div>
 			<?php endif; ?>
@@ -6299,6 +6300,7 @@ JS
 		<div class="wrap trrocket-wrap">
 			<?php self::header( 'translate-rocket-diagnostics' ); ?>
 			<h1 class="trr-page-title"><?php esc_html_e( 'Diagnostics', 'translate-rocket' ); ?></h1>
+			<?php \TranslateRocket\Admin\PremiumNote::hint( 'diagnostics' ); ?>
 			<?php if ( isset( $_GET['cleared'] ) ) : // phpcs:ignore WordPress.Security.NonceVerification ?>
 				<div class="notice notice-success is-dismissible"><p><?php esc_html_e( 'Log cleared.', 'translate-rocket' ); ?></p></div>
 			<?php endif; ?>
@@ -7901,6 +7903,7 @@ JS;
 		echo '<div class="wrap trrocket-wrap">';
 		self::header( 'translate-rocket-strings' );
 		echo '<h1 class="trr-page-title">' . esc_html__( 'Translations', 'translate-rocket' ) . '</h1>';
+		\TranslateRocket\Admin\PremiumNote::hint( 'list' );
 		// Chiesto da chi migra: i testi che il JavaScript aggiunge (banner dei cookie, pop-up,
 		// menu dentro un pop-up) non esistono finche' non si aprono, quindi qui non compaiono
 		// e sembra che il plugin non li veda.

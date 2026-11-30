@@ -166,6 +166,7 @@ class Router {
 		// Priority 0: Redirection hooks the same filter at 1 and, on nginx + php-cgi, sends the Location
 		// header and exits right there — whoever comes later never runs.
 		add_filter( 'wp_redirect', array( $this, 'keep_language_on_redirect' ), 0 );
+		add_filter( 'rank_math/redirection/add_query_string', array( $this, 'watch_rank_math' ) );
 
 		if ( ! is_admin() ) {
 			add_action( 'wp_head', array( $this, 'hreflang_tags' ) );
@@ -336,6 +337,44 @@ class Router {
 		$host = (string) wp_parse_url( $home, PHP_URL_HOST );
 		$path = rtrim( (string) wp_parse_url( $home, PHP_URL_PATH ), '/' );
 		return \TranslateRocket\Frontend\Engine::localize_link( $location, $host, $path, $lang, $this->secondary_languages() );
+	}
+
+	/**
+	 * 30/11/2026 (compatibility pass, reproduced): Rank Math's Redirections read the address without its language, so
+	 * the rule «about-us → /it/about-us/» also matched /it/about-us/ and sent it to itself for ever. Rank Math calls
+	 * this just before it redirects: the redirect that follows is checked once.
+	 *
+	 * @param mixed $keep Whether Rank Math adds the query string (returned as it is).
+	 * @return mixed
+	 */
+	public function watch_rank_math( $keep ) {
+		add_filter( 'wp_redirect', array( $this, 'stop_redirect_to_itself' ), 1 );
+		return $keep;
+	}
+
+	/**
+	 * No redirect to the very address being served (false: wp_redirect() does nothing and the page is shown).
+	 *
+	 * @param mixed $location Target of the redirect.
+	 * @return mixed
+	 */
+	public function stop_redirect_to_itself( $location ) {
+		remove_filter( 'wp_redirect', array( $this, 'stop_redirect_to_itself' ), 1 );
+		$lang = $this->request_language();
+		if ( ! is_string( $location ) || '' === $lang || $this->is_default( $lang ) ) {
+			return $location;
+		}
+		$there = wp_parse_url( $location );
+		if ( ! is_array( $there ) ) {
+			return $location;
+		}
+		$here = (string) wp_parse_url( 'https://host.invalid/' . ltrim( $this->original_uri, '/' ), PHP_URL_PATH );
+		$host = isset( $_SERVER['HTTP_HOST'] ) ? strtolower( sanitize_text_field( wp_unslash( $_SERVER['HTTP_HOST'] ) ) ) : '';
+		$to   = strtolower( (string) ( $there['host'] ?? '' ) . ( isset( $there['port'] ) ? ':' . $there['port'] : '' ) );
+		if ( ( '' !== $to && $to !== $host ) || ( isset( $there['scheme'] ) && is_ssl() !== ( 'https' === strtolower( $there['scheme'] ) ) ) ) {
+			return $location; // Another address: another host, or http to https.
+		}
+		return rawurldecode( untrailingslashit( (string) ( $there['path'] ?? '/' ) ) ) === rawurldecode( untrailingslashit( $here ) ) ? false : $location;
 	}
 
 	/**

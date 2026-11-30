@@ -7506,3 +7506,15 @@ msgstr "サイトには約 %s ページあるため、キーなしの無料の�
 #, php-format
 msgid "Preview: %s is not online yet. Only you see this page in this language; visitors still get your site as before."
 msgstr "プレビュー：%s はまだ公開されていません。この言語のこのページはあなたにだけ表示され、訪問者には従来どおりのサイトが表示されます。"
+
+msgid "For companies and agencies: a history of every change with the way back, external collaborators without an account, a temporary support access with a log, a domain for each language, and OVHcloud AI, hosted in Europe, with no key."
+msgstr "企業や代理店向け：元に戻せるすべての変更の履歴、アカウント不要の外部協力者、記録付きの一時的なサポートアクセス、言語ごとのドメイン、そしてヨーロッパでホストされキー不要の OVHcloud AI。"
+
+msgid "Working with a translator or an agency? With Premium you send them a secret link: no account, only the pages you choose, and nothing goes online before you approve it."
+msgstr "翻訳者や代理店と作業していますか？Premium では秘密のリンクを送るだけです。アカウントは不要、選んだページだけ、承認するまで何も公開されません。"
+
+msgid "With Premium each language can have its own domain: mysite.de instead of mysite.com/de/."
+msgstr "Premium では言語ごとに独自のドメインを使えます：mysite.com/de/ の代わりに mysite.de。"
+
+msgid "With Premium you can give support a temporary access that opens only the translation tools and keeps a log of every visit: no password to share."
+msgstr "Premium では、翻訳ツールだけを開き、すべての訪問を記録する一時的なアクセスをサポートに渡せます。パスワードの共有は不要です。"

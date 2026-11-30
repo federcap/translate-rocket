@@ -467,7 +467,19 @@ class InlineText {
 		// pagina in lingua originale mentre l'elenco diceva «tradotta». Adesso si guarda
 		// quali numeri ci sono e che siano annidati bene, come fa chi la rimette in pagina.
 		return self::numeri( $source ) === self::numeri( self::normalize( $source, $translation ) )
-			&& self::ben_formata( self::normalize( $source, $translation ) );
+			&& self::ben_formata( self::normalize( $source, $translation ) )
+			&& ! self::ripetuti( self::normalize( $source, $translation ) );
+	}
+
+	/**
+	 * A number used twice («<1>a</1> <1>b</1>»): apply() wants each exactly once, so the sentence was saved as translated
+	 * and the page stayed in the original language (30/11/2026).
+	 *
+	 * @param string $text Text.
+	 */
+	private static function ripetuti( string $text ): bool {
+		preg_match_all( '#<(\d{1,3})/?>#', $text, $m );
+		return count( $m[1] ) !== count( array_unique( array_map( 'intval', $m[1] ) ) );
 	}
 
 	/**

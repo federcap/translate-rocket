@@ -7532,3 +7532,15 @@ msgstr "Tu sitio tiene unas %s páginas, así que la vía gratuita sin clave tar
 #, php-format
 msgid "Preview: %s is not online yet. Only you see this page in this language; visitors still get your site as before."
 msgstr "Vista previa: %s aún no está publicado. Solo tú ves esta página en este idioma; los visitantes siguen viendo tu sitio como antes."
+
+msgid "For companies and agencies: a history of every change with the way back, external collaborators without an account, a temporary support access with a log, a domain for each language, and OVHcloud AI, hosted in Europe, with no key."
+msgstr "Para empresas y agencias: un historial de cada cambio con vuelta atrás, colaboradores externos sin cuenta, un acceso temporal de soporte con registro, un dominio para cada idioma y OVHcloud AI, alojada en Europa, sin clave."
+
+msgid "Working with a translator or an agency? With Premium you send them a secret link: no account, only the pages you choose, and nothing goes online before you approve it."
+msgstr "¿Trabajas con un traductor o una agencia? Con Premium les envías un enlace secreto: sin cuenta, solo las páginas que elijas, y nada se publica antes de que lo apruebes."
+
+msgid "With Premium each language can have its own domain: mysite.de instead of mysite.com/de/."
+msgstr "Con Premium cada idioma puede tener su propio dominio: misitio.de en lugar de misitio.com/de/."
+
+msgid "With Premium you can give support a temporary access that opens only the translation tools and keeps a log of every visit: no password to share."
+msgstr "Con Premium puedes dar al soporte un acceso temporal que solo abre las herramientas de traducción y guarda un registro de cada visita: sin compartir contraseñas."

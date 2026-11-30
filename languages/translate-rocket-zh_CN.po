@@ -8351,3 +8351,15 @@ msgstr "你的网站约有 %s 个页面，所以不用密钥的免费方式耗�
 #, php-format
 msgid "Preview: %s is not online yet. Only you see this page in this language; visitors still get your site as before."
 msgstr "预览：%s 尚未上线。只有你能看到此页面的这种语言版本；访客看到的仍是原来的网站。"
+
+msgid "For companies and agencies: a history of every change with the way back, external collaborators without an account, a temporary support access with a log, a domain for each language, and OVHcloud AI, hosted in Europe, with no key."
+msgstr "面向公司和代理商：可撤回的每次更改历史、无需账户的外部协作者、带日志的临时支持访问、每种语言独立域名，以及托管于欧洲、无需密钥的 OVHcloud AI。"
+
+msgid "Working with a translator or an agency? With Premium you send them a secret link: no account, only the pages you choose, and nothing goes online before you approve it."
+msgstr "与译者或代理商合作？使用 Premium，您只需发送一个秘密链接：无需账户，仅限您选择的页面，未经您批准不会上线。"
+
+msgid "With Premium each language can have its own domain: mysite.de instead of mysite.com/de/."
+msgstr "使用 Premium，每种语言都可以拥有自己的域名：mysite.de，而不是 mysite.com/de/。"
+
+msgid "With Premium you can give support a temporary access that opens only the translation tools and keeps a log of every visit: no password to share."
+msgstr "使用 Premium，您可以给支持人员一个临时访问权限，仅能打开翻译工具，并记录每次访问：无需分享密码。"

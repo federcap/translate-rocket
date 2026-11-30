@@ -39,14 +39,21 @@ final class KeepTerms {
 			if ( mb_strlen( $term ) < 2 ) {
 				continue;
 			}
+			// The name as each text really writes it (another apostrophe or space): that is what has to come back unchanged.
+			$pattern = '/' . NoTranslate::fold_pattern( $term ) . '/u';
+			$folded  = NoTranslate::fold( $term );
 			foreach ( $texts as $text ) {
-				if ( false !== strpos( (string) $text, $term ) && trim( (string) $text ) !== $term ) {
-					$found[ $term ] = true;
-					break;
+				if ( NoTranslate::fold( (string) $text ) === $folded ) {
+					continue;
+				}
+				if ( preg_match_all( $pattern, (string) $text, $m ) ) {
+					foreach ( $m[0] as $written ) {
+						$found[ $written ] = true;
+					}
 				}
 			}
 		}
-		$terms = array_keys( $found );
+		$terms = array_map( 'strval', array_keys( $found ) );
 		usort(
 			$terms,
 			static function ( $a, $b ) {
@@ -144,7 +151,7 @@ final class KeepTerms {
 			return '';
 		}
 		$list = array();
-		foreach ( array_slice( $terms, 0, 40 ) as $t ) {
+		foreach ( array_slice( $terms, 0, 300 ) as $t ) {
 			$list[] = wp_json_encode( $t, JSON_UNESCAPED_UNICODE );
 		}
 		return ' These are names: copy them exactly as they are, never translate or change them: ' . implode( ', ', $list ) . '.';

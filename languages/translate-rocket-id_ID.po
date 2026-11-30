@@ -8351,3 +8351,15 @@ msgstr "Situs Anda memiliki sekitar %s halaman, jadi cara gratis tanpa kunci but
 #, php-format
 msgid "Preview: %s is not online yet. Only you see this page in this language; visitors still get your site as before."
 msgstr "Pratinjau: %s belum tayang. Hanya Anda yang melihat halaman ini dalam bahasa ini; pengunjung tetap melihat situs Anda seperti sebelumnya."
+
+msgid "For companies and agencies: a history of every change with the way back, external collaborators without an account, a temporary support access with a log, a domain for each language, and OVHcloud AI, hosted in Europe, with no key."
+msgstr "Untuk perusahaan dan agensi: riwayat setiap perubahan yang bisa dikembalikan, kolaborator luar tanpa akun, akses dukungan sementara dengan log, satu domain untuk setiap bahasa, dan OVHcloud AI yang dihosting di Eropa, tanpa kunci."
+
+msgid "Working with a translator or an agency? With Premium you send them a secret link: no account, only the pages you choose, and nothing goes online before you approve it."
+msgstr "Bekerja dengan penerjemah atau agensi? Dengan Premium Anda mengirim tautan rahasia: tanpa akun, hanya halaman yang Anda pilih, dan tidak ada yang tayang sebelum Anda setujui."
+
+msgid "With Premium each language can have its own domain: mysite.de instead of mysite.com/de/."
+msgstr "Dengan Premium setiap bahasa bisa memiliki domain sendiri: mysite.de, bukan mysite.com/de/."
+
+msgid "With Premium you can give support a temporary access that opens only the translation tools and keeps a log of every visit: no password to share."
+msgstr "Dengan Premium Anda dapat memberi dukungan akses sementara yang hanya membuka alat penerjemahan dan mencatat setiap kunjungan: tanpa berbagi kata sandi."

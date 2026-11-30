@@ -8379,3 +8379,15 @@ msgstr "Sitenizde yaklaşık %s sayfa var, bu yüzden anahtarsız ücretsiz yol 
 #, php-format
 msgid "Preview: %s is not online yet. Only you see this page in this language; visitors still get your site as before."
 msgstr "Önizleme: %s henüz yayında değil. Bu sayfayı bu dilde yalnızca siz görüyorsunuz; ziyaretçiler sitenizi eskisi gibi görmeye devam ediyor."
+
+msgid "For companies and agencies: a history of every change with the way back, external collaborators without an account, a temporary support access with a log, a domain for each language, and OVHcloud AI, hosted in Europe, with no key."
+msgstr "Şirketler ve ajanslar için: geri dönüş imkânıyla her değişikliğin geçmişi, hesapsız dış çalışanlar, kayıt tutan geçici destek erişimi, her dil için bir alan adı ve Avrupa'da barındırılan, anahtar gerektirmeyen OVHcloud AI."
+
+msgid "Working with a translator or an agency? With Premium you send them a secret link: no account, only the pages you choose, and nothing goes online before you approve it."
+msgstr "Bir çevirmen veya ajansla mı çalışıyorsunuz? Premium ile onlara gizli bir bağlantı gönderirsiniz: hesap yok, yalnızca seçtiğiniz sayfalar ve siz onaylamadan hiçbir şey yayınlanmaz."
+
+msgid "With Premium each language can have its own domain: mysite.de instead of mysite.com/de/."
+msgstr "Premium ile her dilin kendi alan adı olabilir: mysite.com/de/ yerine mysite.de."
+
+msgid "With Premium you can give support a temporary access that opens only the translation tools and keeps a log of every visit: no password to share."
+msgstr "Premium ile desteğe yalnızca çeviri araçlarını açan ve her ziyareti kaydeden geçici bir erişim verebilirsiniz: paylaşılacak şifre yok."

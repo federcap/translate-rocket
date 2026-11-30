@@ -140,7 +140,38 @@ class NoTranslate {
 	 */
 	public static function text_excluded( string $text ): bool {
 		$set = self::string_set();
-		return array() !== $set && isset( $set[ trim( $text ) ] );
+		return array() !== $set && isset( $set[ self::fold( $text ) ] );
+	}
+
+	/**
+	 * The same name whichever apostrophe and space it is written with (30/11/2026, reproduced for an art shop: WordPress
+	 * prints D'ART with a curly apostrophe, so the name typed in Words & phrases was not recognised). Capitals still count.
+	 */
+	public static function fold( string $text ): string {
+		return trim(
+			str_replace(
+				array( '&#8217;', '&#8216;', '&rsquo;', '&lsquo;', '&#039;', '&#39;', '&apos;', "\u{2019}", "\u{2018}", "\u{02BC}", '&nbsp;', '&#160;', "\u{00A0}", "\u{202F}" ),
+				array( "'", "'", "'", "'", "'", "'", "'", "'", "'", "'", ' ', ' ', ' ', ' ' ),
+				$text
+			)
+		);
+	}
+
+	/**
+	 * A pattern (no delimiters, for «/u») that finds a name with any of those apostrophes and spaces.
+	 */
+	public static function fold_pattern( string $term ): string {
+		$out = '';
+		foreach ( (array) preg_split( "/(['\\x20])/", self::fold( $term ), -1, PREG_SPLIT_DELIM_CAPTURE ) as $part ) {
+			if ( "'" === $part ) {
+				$out .= "(?:['\\x{2019}\\x{2018}\\x{02BC}]|&#8217;|&#8216;|&rsquo;|&lsquo;|&#0?39;|&apos;)";
+			} elseif ( ' ' === $part ) {
+				$out .= '(?:[ \\x{00A0}\\x{202F}]|&nbsp;|&#160;)';
+			} else {
+				$out .= preg_quote( (string) $part, '/' );
+			}
+		}
+		return $out;
 	}
 
 	/**
@@ -188,7 +219,7 @@ class NoTranslate {
 		if ( null === $cache ) {
 			$cache = array();
 			foreach ( self::strings() as $s ) {
-				$cache[ $s ] = true;
+				$cache[ self::fold( $s ) ] = true;
 			}
 		}
 		return $cache;

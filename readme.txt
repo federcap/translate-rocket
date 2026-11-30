@@ -5,7 +5,7 @@ Tags: translate, translation, multilingual, language, woocommerce
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.8.63
+Stable tag: 1.8.64
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -235,6 +235,11 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 6. Design the language switcher — dropdown or list, flags, colours — with a live preview.
 
 == Changelog ==
+
+= 1.8.64 =
+* Fixed: with Rank Math's Redirections, a rule that leads to a page of another language (about-us to /it/about-us/) no longer sends that page to itself for ever. Every other redirect is left as it is.
+* Fixed: a name in Exclusions, «Words & phrases», is now recognised whichever apostrophe or space the page writes it with (D'ART typed, D’ART printed by WordPress), also inside a sentence sent to the AI; and up to 300 names that appear in the same texts are protected, instead of 40.
+* Fixed: a translation that repeats a mark of the sentence (the place of a link or of a bold word) is no longer saved as good: the page could not use it and stayed in the original language.
 
 = 1.8.63 =
 * Fixed: on a big site the one-click translation now tells the truth about time. Before the click, a site of 300 pages or more is told how long the browser's translator alone takes (one sentence at a time, only with the tab open) and gets the faster way next to it, a free AI key; the setup wizard says it too. While it works, the card shows the time left at the real pace.
@@ -819,6 +824,9 @@ plugin and readable at
 https://plugins.svn.wordpress.org/translate-rocket/trunk/changelog.txt
 
 == Upgrade Notice ==
+
+= 1.8.64 =
+Rank Math redirections no longer loop on translated pages, and excluded names are recognised with any apostrophe.
 
 = 1.8.63 =
 Big sites: the one-click card says how long the translation takes and offers the faster free way, each language goes online as soon as it is done, and «Stop» really resumes where it stopped.

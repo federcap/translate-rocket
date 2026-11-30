@@ -7532,3 +7532,15 @@ msgstr "Votre site compte environ %s pages : la voie gratuite sans clé prend do
 #, php-format
 msgid "Preview: %s is not online yet. Only you see this page in this language; visitors still get your site as before."
 msgstr "Aperçu : %s n'est pas encore en ligne. Vous seul voyez cette page dans cette langue ; les visiteurs voient toujours votre site comme avant."
+
+msgid "For companies and agencies: a history of every change with the way back, external collaborators without an account, a temporary support access with a log, a domain for each language, and OVHcloud AI, hosted in Europe, with no key."
+msgstr "Pour les entreprises et les agences : un historique de chaque modification avec retour en arrière, des collaborateurs externes sans compte, un accès temporaire pour le support avec journal, un domaine par langue et OVHcloud AI, hébergée en Europe, sans clé."
+
+msgid "Working with a translator or an agency? With Premium you send them a secret link: no account, only the pages you choose, and nothing goes online before you approve it."
+msgstr "Vous travaillez avec un traducteur ou une agence ? Avec Premium, vous leur envoyez un lien secret : sans compte, seulement les pages de votre choix, et rien n'est mis en ligne avant votre approbation."
+
+msgid "With Premium each language can have its own domain: mysite.de instead of mysite.com/de/."
+msgstr "Avec Premium, chaque langue peut avoir son propre domaine : monsite.de au lieu de monsite.com/de/."
+
+msgid "With Premium you can give support a temporary access that opens only the translation tools and keeps a log of every visit: no password to share."
+msgstr "Avec Premium, vous pouvez donner au support un accès temporaire qui n'ouvre que les outils de traduction et garde un journal de chaque visite : aucun mot de passe à partager."

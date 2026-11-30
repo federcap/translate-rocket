@@ -2805,6 +2805,8 @@ textarea.trr-etr { width: 100%; box-sizing: border-box; resize: vertical; overfl
 .trr-premium-note .trr-premium-note-tit { font-size: 15px; font-weight: 600; color: #1e1b4b; }
 .trr-premium-note .trr-premium-note-tit .dashicons { color: #6d5df0; vertical-align: text-bottom; }
 .trr-premium-note .trr-premium-note-free { color: #166534; font-weight: 600; }
+.trr-premium-hint { display: flex; align-items: flex-start; gap: 10px; max-width: 980px; margin: 4px 0 14px; color: #50575e; font-size: 13px; line-height: 1.5; }
+.trr-premium-hint-x { flex: none; padding: 8px 12px; margin: -8px 0; font-size: 18px; line-height: 20px; color: #646970; text-decoration: none; }
 .trr-ov .trr-premium-note { margin: 4px 0 14px; max-width: none; }
 
 /* 1.8.63 (28/11/2026): a big site is told before the click how long the browser alone takes; each finished language goes online at once. */
