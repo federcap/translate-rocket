@@ -8521,3 +8521,13 @@ msgstr "أوقف الترجمة الجارية"
 
 msgid "Details"
 msgstr "التفاصيل"
+
+#, php-format
+msgid "Your site is now in %s, but not all of it yet."
+msgstr "أصبح موقعك الآن بـ %s، لكن ليس بالكامل بعد."
+
+msgid "To finish today, for free: an AI key translates the rest in a few minutes."
+msgstr "لإنهاء الترجمة اليوم مجانًا: مفتاح ذكاء اصطناعي يترجم الباقي في بضع دقائق."
+
+msgid "TranslateRocket reads your pages the way a visitor opens them. A security plugin, a firewall of your hosting or a maintenance mode can stop it. Open your home page in a new tab to check that it shows, then press «Translate my site» again. If it still finds nothing, write to us with «Help» and we will look at it."
+msgstr "يقرأ TranslateRocket صفحاتك كما يفتحها الزائر. قد تمنع ذلك إضافة أمان أو جدار حماية لدى الاستضافة أو وضع الصيانة. افتح صفحتك الرئيسية في تبويب جديد لتتأكد من ظهورها، ثم اضغط «ترجم موقعي» مرة أخرى. إذا لم يجد شيئًا بعد، راسلنا من «المساعدة» وسنتحقق من الأمر."

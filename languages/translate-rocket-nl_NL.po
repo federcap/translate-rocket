@@ -7564,3 +7564,13 @@ msgstr "De lopende vertaling stoppen"
 
 msgid "Details"
 msgstr "Details"
+
+#, php-format
+msgid "Your site is now in %s, but not all of it yet."
+msgstr "Je site is nu in het %s, maar nog niet helemaal."
+
+msgid "To finish today, for free: an AI key translates the rest in a few minutes."
+msgstr "Vandaag nog klaar, gratis: een AI-sleutel vertaalt de rest in een paar minuten."
+
+msgid "TranslateRocket reads your pages the way a visitor opens them. A security plugin, a firewall of your hosting or a maintenance mode can stop it. Open your home page in a new tab to check that it shows, then press «Translate my site» again. If it still finds nothing, write to us with «Help» and we will look at it."
+msgstr "TranslateRocket leest je pagina’s zoals een bezoeker ze opent. Een beveiligingsplugin, een firewall van je hosting of een onderhoudsmodus kan dat tegenhouden. Open je startpagina in een nieuw tabblad om te controleren dat die verschijnt en klik dan opnieuw op «Mijn site vertalen». Vindt hij nog steeds niets, schrijf ons dan via «Help» en wij kijken ernaar."

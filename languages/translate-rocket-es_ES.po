@@ -7562,3 +7562,13 @@ msgstr "Detener la traducción en curso"
 
 msgid "Details"
 msgstr "Detalles"
+
+#, php-format
+msgid "Your site is now in %s, but not all of it yet."
+msgstr "Tu sitio ya está en %s, pero todavía no entero."
+
+msgid "To finish today, for free: an AI key translates the rest in a few minutes."
+msgstr "Para terminar hoy, gratis: una clave de IA traduce el resto en pocos minutos."
+
+msgid "TranslateRocket reads your pages the way a visitor opens them. A security plugin, a firewall of your hosting or a maintenance mode can stop it. Open your home page in a new tab to check that it shows, then press «Translate my site» again. If it still finds nothing, write to us with «Help» and we will look at it."
+msgstr "TranslateRocket lee tus páginas como las abre un visitante. Un plugin de seguridad, un cortafuegos de tu hosting o un modo de mantenimiento pueden impedirlo. Abre tu página de inicio en una pestaña nueva para comprobar que se ve y vuelve a pulsar «Traducir mi sitio». Si sigue sin encontrar nada, escríbenos desde «Ayuda» y lo revisamos."

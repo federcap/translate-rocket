@@ -2646,6 +2646,8 @@ textarea.trr-etr { width: 100%; box-sizing: border-box; resize: vertical; overfl
 .trr-oneclick-ok{font-size:16px;font-weight:600;color:#065f46}
 .trr-oneclick-part{font-size:15px;font-weight:600;color:#92400e}
 .trr-oneclick-end .button{margin:0 6px 6px 0}
+/* 3/12/2026: the free key offered when the daily limit ends; the long label wraps on a phone */
+.trr-oneclick-key .button{white-space:normal;height:auto;line-height:1.4;padding-top:6px;padding-bottom:6px;max-width:100%}
 .trr-oneclick-first{font-size:15px;max-width:760px}
 /* 5/11/2026: in the Simple view «Translate my site» does it all: no per-language Translate button, no online switch */
 .trr-simple .trr-lang-state-go,

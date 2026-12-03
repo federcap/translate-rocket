@@ -1,3 +1,7 @@
+= 1.8.66 =
+* Improved: when the free daily limit runs out before the whole site is translated, the «Translate my site» card no longer says «Done!». It says how much is still waiting and offers the free way to finish today: a Groq key, two minutes, no card.
+* Fixed: when TranslateRocket could not read any text on your pages (a security plugin, a firewall or a maintenance mode in the way), «Translate my site» said the free daily limit was reached. It now says that no text was found, why it can happen and what to do; and the next click reads the pages again instead of skipping them.
+
 = 1.8.65 =
 * New: the Translations list shows, under each page, the address it has in the language (/rooms/ → /it/stanze/) or «Address not translated yet», so you see at a glance which addresses are done.
 * New: the big «Translate my site» button is on the Languages screen in the Advanced view too, not only in the Simple one.

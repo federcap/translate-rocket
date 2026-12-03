@@ -5,7 +5,7 @@ Tags: translate, translation, multilingual, language, woocommerce
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.8.65
+Stable tag: 1.8.66
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -235,6 +235,10 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 6. Design the language switcher — dropdown or list, flags, colours — with a live preview.
 
 == Changelog ==
+
+= 1.8.66 =
+* Improved: when the free daily limit runs out before the whole site is translated, the «Translate my site» card no longer says «Done!». It says how much is still waiting and offers the free way to finish today: a Groq key, two minutes, no card.
+* Fixed: when TranslateRocket could not read any text on your pages (a security plugin, a firewall or a maintenance mode in the way), «Translate my site» said the free daily limit was reached. It now says that no text was found, why it can happen and what to do; and the next click reads the pages again instead of skipping them.
 
 = 1.8.65 =
 * New: the Translations list shows, under each page, the address it has in the language (/rooms/ → /it/stanze/) or «Address not translated yet», so you see at a glance which addresses are done.
@@ -831,6 +835,9 @@ plugin and readable at
 https://plugins.svn.wordpress.org/translate-rocket/trunk/changelog.txt
 
 == Upgrade Notice ==
+
+= 1.8.66 =
+When the free daily limit runs out, Translate my site now says so and shows how to finish today for free.
 
 = 1.8.65 =
 See at a glance which page addresses are translated, and find «Translate my site» in the Advanced view too.

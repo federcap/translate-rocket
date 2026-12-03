@@ -73,8 +73,9 @@ class OneClick {
 		}
 		$done = (int) ( $r['done'] ?? 0 );
 		if ( $done > 0 ) {
-			// read to the end not long ago, and the site has not grown since: nothing to read again
-			$out['fresh'] = ( time() - $done ) < DAY_IN_SECONDS && $total <= (int) ( $r['total'] ?? 0 );
+			// read to the end not long ago, and the site has not grown since: nothing to read again. 3/12/2026: only if
+			// that reading found text — a reading that found none (pages blocked, or the texts deleted since) is done again.
+			$out['fresh'] = ( time() - $done ) < DAY_IN_SECONDS && $total <= (int) ( $r['total'] ?? 0 ) && self::has_text();
 			return $out;
 		}
 		$i = (int) ( $r['i'] ?? 0 );
@@ -83,6 +84,15 @@ class OneClick {
 			$out['from'] = $i;
 		}
 		return $out;
+	}
+
+	/**
+	 * At least one sentence was collected from the pages.
+	 */
+	private static function has_text(): bool {
+		global $wpdb;
+		$t = \TranslateRocket\Database::strings_table();
+		return (bool) $wpdb->get_var( "SELECT 1 FROM {$t} LIMIT 1" ); // phpcs:ignore WordPress.DB
 	}
 
 	/**
@@ -270,6 +280,7 @@ class OneClick {
 				'missing'   => $missing,
 				// The owner's own key (or Labs engines in the chain): it stays the engine, nothing changes for them.
 				'hasKey'    => ! empty( Registry::ordered() ),
+				'aiUrl'     => admin_url( 'admin.php?page=translate-rocket-ai' ),
 				'free'      => MyMemoryProvider::ID,
 				'freeLeft'  => ! MyMemoryProvider::used_up(),
 				// 5/11/2026: when MyMemory's free day runs out, one click lets it use the owner's e-mail (ten times more).
@@ -298,7 +309,12 @@ class OneClick {
 					/* translators: %s: number of sentences. */
 					'partial'    => __( '%s sentences are still waiting. Press the button again tomorrow to finish them — or open this page in Chrome or Edge on a computer, which translates without a daily limit.', 'translate-rocket' ),
 					'limit'      => __( 'The free daily limit is reached for today.', 'translate-rocket' ),
+					/* translators: %s: list of languages. */
+					'doneSome'   => __( 'Your site is now in %s, but not all of it yet.', 'translate-rocket' ),
+					'keyToday'   => __( 'To finish today, for free: an AI key translates the rest in a few minutes.', 'translate-rocket' ),
+					'keyBtn'     => __( 'Get a free Groq key: 2 minutes, no card', 'translate-rocket' ),
 					'nothing'    => __( 'Nothing to translate yet: no text found on your pages.', 'translate-rocket' ),
+					'nothingWhy' => __( 'TranslateRocket reads your pages the way a visitor opens them. A security plugin, a firewall of your hosting or a maintenance mode can stop it. Open your home page in a new tab to check that it shows, then press «Translate my site» again. If it still finds nothing, write to us with «Help» and we will look at it.', 'translate-rocket' ),
 					/* translators: %s: error message. */
 					'error'      => __( 'Something went wrong: %s. Press the button again to continue where it stopped.', 'translate-rocket' ),
 					/* translators: %s: e-mail address. */

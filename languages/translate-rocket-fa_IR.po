@@ -8409,3 +8409,13 @@ msgstr "توقف ترجمهٔ در حال اجرا"
 
 msgid "Details"
 msgstr "جزئیات"
+
+#, php-format
+msgid "Your site is now in %s, but not all of it yet."
+msgstr "سایت شما اکنون به %s است، اما هنوز نه به‌طور کامل."
+
+msgid "To finish today, for free: an AI key translates the rest in a few minutes."
+msgstr "برای تمام کردن همین امروز، رایگان: یک کلید هوش مصنوعی بقیه را در چند دقیقه ترجمه می‌کند."
+
+msgid "TranslateRocket reads your pages the way a visitor opens them. A security plugin, a firewall of your hosting or a maintenance mode can stop it. Open your home page in a new tab to check that it shows, then press «Translate my site» again. If it still finds nothing, write to us with «Help» and we will look at it."
+msgstr "TranslateRocket صفحه‌های شما را همان‌طور می‌خواند که یک بازدیدکننده باز می‌کند. یک افزونهٔ امنیتی، دیوار آتش میزبانی یا حالت تعمیر می‌تواند جلوی آن را بگیرد. صفحهٔ اصلی خود را در یک زبانهٔ تازه باز کنید تا مطمئن شوید نمایش داده می‌شود، سپس دوباره «ترجمهٔ سایت من» را بزنید. اگر باز هم چیزی پیدا نکرد، از «راهنما» برای ما بنویسید تا بررسی کنیم."

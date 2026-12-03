@@ -8381,3 +8381,13 @@ msgstr "停止正在进行的翻译"
 
 msgid "Details"
 msgstr "详情"
+
+#, php-format
+msgid "Your site is now in %s, but not all of it yet."
+msgstr "您的网站现在已是%s，但还没有全部完成。"
+
+msgid "To finish today, for free: an AI key translates the rest in a few minutes."
+msgstr "想今天就免费完成：AI 密钥几分钟内就能翻译剩下的内容。"
+
+msgid "TranslateRocket reads your pages the way a visitor opens them. A security plugin, a firewall of your hosting or a maintenance mode can stop it. Open your home page in a new tab to check that it shows, then press «Translate my site» again. If it still finds nothing, write to us with «Help» and we will look at it."
+msgstr "TranslateRocket 会像访客打开页面那样读取您的页面。安全插件、主机的防火墙或维护模式可能会阻止它。请在新标签页中打开您的首页，确认能正常显示，然后再次点击「翻译我的网站」。如果仍然找不到任何内容，请通过「帮助」联系我们，我们会帮您查看。"

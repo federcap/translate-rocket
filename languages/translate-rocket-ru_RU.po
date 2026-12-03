@@ -7592,3 +7592,13 @@ msgstr "Остановить текущий перевод"
 
 msgid "Details"
 msgstr "Подробнее"
+
+#, php-format
+msgid "Your site is now in %s, but not all of it yet."
+msgstr "Ваш сайт теперь на языке: %s, но пока не полностью."
+
+msgid "To finish today, for free: an AI key translates the rest in a few minutes."
+msgstr "Чтобы закончить сегодня, бесплатно: ключ ИИ переведёт остальное за несколько минут."
+
+msgid "TranslateRocket reads your pages the way a visitor opens them. A security plugin, a firewall of your hosting or a maintenance mode can stop it. Open your home page in a new tab to check that it shows, then press «Translate my site» again. If it still finds nothing, write to us with «Help» and we will look at it."
+msgstr "TranslateRocket читает ваши страницы так, как их открывает посетитель. Этому может помешать плагин безопасности, файрвол хостинга или режим обслуживания. Откройте главную страницу в новой вкладке и убедитесь, что она показывается, затем снова нажмите «Перевести мой сайт». Если текст всё равно не найден, напишите нам через «Помощь», и мы посмотрим."

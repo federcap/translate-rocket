@@ -349,12 +349,23 @@
 			var h = document.createElement( 'p' );
 			h.className = live.length === langs.length ? 'trr-oneclick-ok' : 'trr-oneclick-part';
 			var names = live.map( function ( x ) { return x.label; } ).join( ', ' );
-			h.textContent = live.length === langs.length ? fmt( T.done, names )
-				: ( live.length ? fmt( T.donePart, names, langs.length - live.length ) : ( T.noneYet || '' ) );
+			langs.forEach( function ( x ) { missing += x.missing || 0; } );
+			// 3/12/2026 (disattivazione «Passo a TranslatePress»: Safari, nessuna chiave, 55% dopo 33 minuti): con il
+			// limite del giorno finito la scheda diceva «Done!» con 68 frasi ancora da fare, e solo «riprova domani».
+			// 3/12/2026: no sentence at all (the reading found no text) is not «the free daily limit» — say what it is.
+			var empty = ! limited && 0 === missing && ! live.length;
+			h.textContent = live.length === langs.length ? fmt( missing > 0 && T.doneSome ? T.doneSome : T.done, names )
+				: ( live.length ? fmt( T.donePart, names, langs.length - live.length ) : ( empty ? ( T.nothing || '' ) : ( T.noneYet || '' ) ) );
+			if ( missing > 0 ) { h.className = 'trr-oneclick-part'; }
 			end.appendChild( h );
+			if ( empty && T.nothingWhy ) {
+				var nw = document.createElement( 'p' );
+				nw.className = 'description trr-oneclick-nothing';
+				nw.textContent = T.nothingWhy;
+				end.appendChild( nw );
+			}
 			var p = document.createElement( 'p' );
 			langs.forEach( function ( x ) {
-				missing += x.missing || 0;
 				if ( false === x.online ) { return; }
 				var a = document.createElement( 'a' );
 				a.className = 'button';
@@ -371,6 +382,18 @@
 				w.className = 'description';
 				w.textContent = ( limited ? T.limit + ' ' : '' ) + fmt( T.partial, missing );
 				end.appendChild( w );
+				// the free way to finish today: an AI key, offered only to who has none
+				if ( ! C.hasKey && C.aiUrl && T.keyToday ) {
+					var g = document.createElement( 'p' );
+					g.className = 'trr-oneclick-key';
+					g.appendChild( document.createTextNode( T.keyToday + ' ' ) );
+					var ga = document.createElement( 'a' );
+					ga.className = 'button button-primary';
+					ga.href = C.aiUrl;
+					ga.textContent = T.keyBtn;
+					g.appendChild( ga );
+					end.appendChild( g );
+				}
 				// MyMemory's free day ran out: ten times more with the owner's e-mail, only if they say so.
 				if ( limited && ! C.mmEmail && C.myEmail ) {
 					var mm = document.createElement( 'p' );
