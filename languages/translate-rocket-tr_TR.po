@@ -8391,3 +8391,21 @@ msgstr "Premium ile her dilin kendi alan adı olabilir: mysite.com/de/ yerine my
 
 msgid "With Premium you can give support a temporary access that opens only the translation tools and keeps a log of every visit: no password to share."
 msgstr "Premium ile desteğe yalnızca çeviri araçlarını açan ve her ziyareti kaydeden geçici bir erişim verebilirsiniz: paylaşılacak şifre yok."
+
+msgid "Address not translated yet"
+msgstr "Adres henüz çevrilmedi"
+
+msgid "It works in the background with WP-Cron: it starts about a minute after you switch this on and save, makes the addresses a few seconds at a time until every page is done, then looks again every hour for pages translated since. A page gets its address once its title is translated; a title that stays the same in a language (a name) keeps the original address. WP-Cron runs when someone opens the site. The Translations list shows each page's address."
+msgstr "WP-Cron ile arka planda çalışır: bu seçeneği açıp kaydettikten yaklaşık bir dakika sonra başlar, tüm sayfalar bitene kadar adresleri birkaç saniyelik adımlarla oluşturur, sonra her saat o arada çevrilen sayfalara yeniden bakar. Bir sayfa, başlığı çevrildiğinde adresini alır; bir dilde aynı kalan bir başlık (bir ad) özgün adresi korur. WP-Cron, biri siteyi açtığında çalışır. Çeviriler listesi her sayfanın adresini gösterir."
+
+msgid "WP-Cron is switched off on this site (DISABLE_WP_CRON): the addresses are made only when your server runs wp-cron.php."
+msgstr "Bu sitede WP-Cron kapalı (DISABLE_WP_CRON): adresler yalnızca sunucunuz wp-cron.php dosyasını çalıştırdığında oluşturulur."
+
+msgid "The last pass is more than two hours late: WP-Cron does not seem to run on this site."
+msgstr "Son geçiş iki saatten fazla gecikti: bu sitede WP-Cron çalışmıyor gibi görünüyor."
+
+msgid "Stop the translation running now"
+msgstr "Süren çeviriyi durdur"
+
+msgid "Details"
+msgstr "Ayrıntılar"

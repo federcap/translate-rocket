@@ -7546,3 +7546,21 @@ msgstr "Met Premium kan elke taal een eigen domein hebben: mijnsite.de in plaats
 
 msgid "With Premium you can give support a temporary access that opens only the translation tools and keeps a log of every visit: no password to share."
 msgstr "Met Premium kun je support tijdelijke toegang geven die alleen de vertaalhulpmiddelen opent en elk bezoek vastlegt: geen wachtwoord om te delen."
+
+msgid "Address not translated yet"
+msgstr "Adres nog niet vertaald"
+
+msgid "It works in the background with WP-Cron: it starts about a minute after you switch this on and save, makes the addresses a few seconds at a time until every page is done, then looks again every hour for pages translated since. A page gets its address once its title is translated; a title that stays the same in a language (a name) keeps the original address. WP-Cron runs when someone opens the site. The Translations list shows each page's address."
+msgstr "Dit werkt op de achtergrond met WP-Cron: het begint ongeveer een minuut nadat je deze optie inschakelt en opslaat, maakt de adressen telkens een paar seconden lang tot alle pagina's klaar zijn, en kijkt daarna elk uur opnieuw naar pagina's die intussen vertaald zijn. Een pagina krijgt haar adres zodra haar titel vertaald is; een titel die in een taal gelijk blijft (een naam) houdt het oorspronkelijke adres. WP-Cron draait wanneer iemand de site opent. De lijst Vertalingen toont het adres van elke pagina."
+
+msgid "WP-Cron is switched off on this site (DISABLE_WP_CRON): the addresses are made only when your server runs wp-cron.php."
+msgstr "WP-Cron staat uit op deze site (DISABLE_WP_CRON): de adressen worden alleen gemaakt wanneer je server wp-cron.php uitvoert."
+
+msgid "The last pass is more than two hours late: WP-Cron does not seem to run on this site."
+msgstr "De laatste ronde is meer dan twee uur te laat: WP-Cron lijkt niet te draaien op deze site."
+
+msgid "Stop the translation running now"
+msgstr "De lopende vertaling stoppen"
+
+msgid "Details"
+msgstr "Details"

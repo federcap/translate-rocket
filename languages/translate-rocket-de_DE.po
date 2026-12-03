@@ -7544,3 +7544,21 @@ msgstr "Mit Premium kann jede Sprache ihre eigene Domain haben: meineseite.de st
 
 msgid "With Premium you can give support a temporary access that opens only the translation tools and keeps a log of every visit: no password to share."
 msgstr "Mit Premium können Sie dem Support einen befristeten Zugang geben, der nur die Übersetzungswerkzeuge öffnet und jeden Besuch protokolliert: kein Passwort muss weitergegeben werden."
+
+msgid "Address not translated yet"
+msgstr "Adresse noch nicht übersetzt"
+
+msgid "It works in the background with WP-Cron: it starts about a minute after you switch this on and save, makes the addresses a few seconds at a time until every page is done, then looks again every hour for pages translated since. A page gets its address once its title is translated; a title that stays the same in a language (a name) keeps the original address. WP-Cron runs when someone opens the site. The Translations list shows each page's address."
+msgstr "Das läuft im Hintergrund mit WP-Cron: Es startet etwa eine Minute, nachdem Sie diese Option einschalten und speichern, erstellt die Adressen jeweils ein paar Sekunden lang, bis alle Seiten fertig sind, und schaut dann jede Stunde nach Seiten, die inzwischen übersetzt wurden. Eine Seite bekommt ihre Adresse, sobald ihr Titel übersetzt ist; ein Titel, der in einer Sprache gleich bleibt (ein Name), behält die ursprüngliche Adresse. WP-Cron läuft, wenn jemand die Website aufruft. Die Liste „Übersetzungen“ zeigt die Adresse jeder Seite."
+
+msgid "WP-Cron is switched off on this site (DISABLE_WP_CRON): the addresses are made only when your server runs wp-cron.php."
+msgstr "WP-Cron ist auf dieser Website ausgeschaltet (DISABLE_WP_CRON): Die Adressen werden nur erstellt, wenn Ihr Server wp-cron.php ausführt."
+
+msgid "The last pass is more than two hours late: WP-Cron does not seem to run on this site."
+msgstr "Der letzte Durchlauf ist mehr als zwei Stunden überfällig: WP-Cron scheint auf dieser Website nicht zu laufen."
+
+msgid "Stop the translation running now"
+msgstr "Laufende Übersetzung stoppen"
+
+msgid "Details"
+msgstr "Details"

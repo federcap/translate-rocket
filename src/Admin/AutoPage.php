@@ -501,7 +501,7 @@ class AutoPage {
 				'labs'  => admin_url( 'admin.php?page=translate-rocket-labs#trrlabs-auto' ),
 				// 7/11/2026 (Federico: «nessun pulsante interrompi quando c'è la clessidra»).
 				'sNonce' => wp_create_nonce( 'trrocket_stop_all' ),
-				'sLabel' => __( 'Stop', 'translate-rocket' ),
+				'sLabel' => __( 'Stop the translation running now', 'translate-rocket' ), // 1.8.65: «Stop» alone did not say what
 				'sAsk'   => __( 'Stop every translation running now (this tab, other tabs, Labs in the background)? What was translated stays.', 'translate-rocket' ),
 				// no window.confirm(): a browser dialog freezes the page (and the other tabs' scripts wait on it) — a second click confirms
 				'sSure'  => __( 'Click again to stop everything', 'translate-rocket' ),

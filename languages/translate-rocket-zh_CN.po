@@ -8363,3 +8363,21 @@ msgstr "使用 Premium，每种语言都可以拥有自己的域名：mysite.de�
 
 msgid "With Premium you can give support a temporary access that opens only the translation tools and keeps a log of every visit: no password to share."
 msgstr "使用 Premium，您可以给支持人员一个临时访问权限，仅能打开翻译工具，并记录每次访问：无需分享密码。"
+
+msgid "Address not translated yet"
+msgstr "地址尚未翻译"
+
+msgid "It works in the background with WP-Cron: it starts about a minute after you switch this on and save, makes the addresses a few seconds at a time until every page is done, then looks again every hour for pages translated since. A page gets its address once its title is translated; a title that stays the same in a language (a name) keeps the original address. WP-Cron runs when someone opens the site. The Translations list shows each page's address."
+msgstr "它通过 WP-Cron 在后台运行：在你开启此选项并保存约一分钟后开始，每次用几秒钟生成地址，直到所有页面完成，之后每小时再检查期间新翻译的页面。页面的标题翻译后，该页面就会得到自己的地址；在某种语言中保持不变的标题（名称）会保留原地址。有人打开网站时 WP-Cron 才会运行。“翻译”列表会显示每个页面的地址。"
+
+msgid "WP-Cron is switched off on this site (DISABLE_WP_CRON): the addresses are made only when your server runs wp-cron.php."
+msgstr "此网站已关闭 WP-Cron（DISABLE_WP_CRON）：只有当你的服务器运行 wp-cron.php 时才会生成地址。"
+
+msgid "The last pass is more than two hours late: WP-Cron does not seem to run on this site."
+msgstr "上一次处理已延迟超过两小时：此网站上的 WP-Cron 似乎没有运行。"
+
+msgid "Stop the translation running now"
+msgstr "停止正在进行的翻译"
+
+msgid "Details"
+msgstr "详情"

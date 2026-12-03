@@ -7847,3 +7847,21 @@ msgstr "Con Premium ogni lingua può avere il suo dominio: miosito.de al posto d
 
 msgid "With Premium you can give support a temporary access that opens only the translation tools and keeps a log of every visit: no password to share."
 msgstr "Con Premium puoi dare all'assistenza un accesso temporaneo che apre solo gli strumenti di traduzione e tiene un registro di ogni visita: nessuna password da condividere."
+
+msgid "Address not translated yet"
+msgstr "Indirizzo non ancora tradotto"
+
+msgid "It works in the background with WP-Cron: it starts about a minute after you switch this on and save, makes the addresses a few seconds at a time until every page is done, then looks again every hour for pages translated since. A page gets its address once its title is translated; a title that stays the same in a language (a name) keeps the original address. WP-Cron runs when someone opens the site. The Translations list shows each page's address."
+msgstr "Lavora in sottofondo con WP-Cron: parte circa un minuto dopo che accendi questa opzione e salvi, crea gli indirizzi pochi secondi alla volta finché tutte le pagine sono fatte, poi ripassa ogni ora per le pagine tradotte nel frattempo. Una pagina riceve il suo indirizzo quando il suo titolo è tradotto; un titolo che resta uguale in una lingua (un nome) tiene l'indirizzo originale. WP-Cron gira quando qualcuno apre il sito. L'elenco Traduzioni mostra l'indirizzo di ogni pagina."
+
+msgid "WP-Cron is switched off on this site (DISABLE_WP_CRON): the addresses are made only when your server runs wp-cron.php."
+msgstr "WP-Cron è spento su questo sito (DISABLE_WP_CRON): gli indirizzi vengono creati solo quando il tuo server esegue wp-cron.php."
+
+msgid "The last pass is more than two hours late: WP-Cron does not seem to run on this site."
+msgstr "L'ultimo passaggio è in ritardo di più di due ore: WP-Cron non sembra girare su questo sito."
+
+msgid "Stop the translation running now"
+msgstr "Ferma la traduzione in corso"
+
+msgid "Details"
+msgstr "Dettagli"

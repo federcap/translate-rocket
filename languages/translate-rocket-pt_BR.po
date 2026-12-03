@@ -7544,3 +7544,21 @@ msgstr "Com o Premium cada idioma pode ter seu próprio domínio: meusite.de em 
 
 msgid "With Premium you can give support a temporary access that opens only the translation tools and keeps a log of every visit: no password to share."
 msgstr "Com o Premium você pode dar ao suporte um acesso temporário que abre só as ferramentas de tradução e registra cada visita: nenhuma senha para compartilhar."
+
+msgid "Address not translated yet"
+msgstr "Endereço ainda não traduzido"
+
+msgid "It works in the background with WP-Cron: it starts about a minute after you switch this on and save, makes the addresses a few seconds at a time until every page is done, then looks again every hour for pages translated since. A page gets its address once its title is translated; a title that stays the same in a language (a name) keeps the original address. WP-Cron runs when someone opens the site. The Translations list shows each page's address."
+msgstr "Funciona em segundo plano com o WP-Cron: começa cerca de um minuto depois de você ativar esta opção e salvar, cria os endereços alguns segundos por vez até terminar todas as páginas e depois verifica a cada hora as páginas traduzidas desde então. Uma página recebe seu endereço quando o título dela está traduzido; um título que fica igual em um idioma (um nome) mantém o endereço original. O WP-Cron roda quando alguém abre o site. A lista Traduções mostra o endereço de cada página."
+
+msgid "WP-Cron is switched off on this site (DISABLE_WP_CRON): the addresses are made only when your server runs wp-cron.php."
+msgstr "O WP-Cron está desativado neste site (DISABLE_WP_CRON): os endereços só são criados quando o seu servidor executa o wp-cron.php."
+
+msgid "The last pass is more than two hours late: WP-Cron does not seem to run on this site."
+msgstr "A última passagem está atrasada há mais de duas horas: parece que o WP-Cron não roda neste site."
+
+msgid "Stop the translation running now"
+msgstr "Parar a tradução em andamento"
+
+msgid "Details"
+msgstr "Detalhes"

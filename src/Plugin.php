@@ -178,6 +178,7 @@ final class Plugin {
 		\TranslateRocket\Integrations\Brizy::boot(); // 1.8.24: Brizy photos and links on translated pages
 		\TranslateRocket\Integrations\Themify::boot(); // 1.8.26: Themify's page cache, one file per language
 		\TranslateRocket\Integrations\ConsentBanners::boot(); // 1.8.18: Complianz consent on the whole site, not per language
+		\TranslateRocket\Integrations\RedirectionPlugin::boot(); // 1.8.65: Redirection's rules written with a language, no loop
 		// The CDN purge (NitroPack, Cloudflare), a minute after the last change.
 		add_action( Cache::REMOTE_EVENT, array( 'TranslateRocket\\Cache', 'purge_remote' ) );
 		// The flush booked by background work (Labs, WP-CLI), at most every ten minutes.

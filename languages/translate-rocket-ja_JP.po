@@ -7518,3 +7518,21 @@ msgstr "Premium では言語ごとに独自のドメインを使えます：mysi
 
 msgid "With Premium you can give support a temporary access that opens only the translation tools and keeps a log of every visit: no password to share."
 msgstr "Premium では、翻訳ツールだけを開き、すべての訪問を記録する一時的なアクセスをサポートに渡せます。パスワードの共有は不要です。"
+
+msgid "Address not translated yet"
+msgstr "アドレスはまだ翻訳されていません"
+
+msgid "It works in the background with WP-Cron: it starts about a minute after you switch this on and save, makes the addresses a few seconds at a time until every page is done, then looks again every hour for pages translated since. A page gets its address once its title is translated; a title that stays the same in a language (a name) keeps the original address. WP-Cron runs when someone opens the site. The Translations list shows each page's address."
+msgstr "WP-Cron でバックグラウンド処理します。このオプションをオンにして保存してから約 1 分後に始まり、すべてのページが終わるまで数秒ずつアドレスを作成し、その後は 1 時間ごとに、その間に翻訳されたページを確認します。ページのタイトルが翻訳されると、そのページにアドレスが付きます。言語によって変わらないタイトル（名前）は元のアドレスのままです。WP-Cron は誰かがサイトを開いたときに動きます。「翻訳」一覧に各ページのアドレスが表示されます。"
+
+msgid "WP-Cron is switched off on this site (DISABLE_WP_CRON): the addresses are made only when your server runs wp-cron.php."
+msgstr "このサイトでは WP-Cron がオフになっています（DISABLE_WP_CRON）。アドレスはサーバーが wp-cron.php を実行したときにだけ作成されます。"
+
+msgid "The last pass is more than two hours late: WP-Cron does not seem to run on this site."
+msgstr "前回の処理が 2 時間以上遅れています。このサイトでは WP-Cron が動いていないようです。"
+
+msgid "Stop the translation running now"
+msgstr "実行中の翻訳を停止"
+
+msgid "Details"
+msgstr "詳細"

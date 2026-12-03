@@ -7574,3 +7574,21 @@ msgstr "W Premium każdy język może mieć własną domenę: mojastrona.de zami
 
 msgid "With Premium you can give support a temporary access that opens only the translation tools and keeps a log of every visit: no password to share."
 msgstr "W Premium możesz dać pomocy technicznej tymczasowy dostęp, który otwiera tylko narzędzia tłumaczeń i zapisuje każdą wizytę: bez udostępniania hasła."
+
+msgid "Address not translated yet"
+msgstr "Adres jeszcze nieprzetłumaczony"
+
+msgid "It works in the background with WP-Cron: it starts about a minute after you switch this on and save, makes the addresses a few seconds at a time until every page is done, then looks again every hour for pages translated since. A page gets its address once its title is translated; a title that stays the same in a language (a name) keeps the original address. WP-Cron runs when someone opens the site. The Translations list shows each page's address."
+msgstr "Działa w tle przez WP-Cron: zaczyna około minuty po włączeniu tej opcji i zapisaniu, tworzy adresy po kilka sekund naraz, aż wszystkie strony będą gotowe, a potem co godzinę sprawdza strony przetłumaczone w międzyczasie. Strona dostaje swój adres, gdy jej tytuł jest przetłumaczony; tytuł, który w danym języku pozostaje taki sam (nazwa), zachowuje oryginalny adres. WP-Cron działa, gdy ktoś otwiera witrynę. Lista Tłumaczenia pokazuje adres każdej strony."
+
+msgid "WP-Cron is switched off on this site (DISABLE_WP_CRON): the addresses are made only when your server runs wp-cron.php."
+msgstr "WP-Cron jest wyłączony w tej witrynie (DISABLE_WP_CRON): adresy powstają tylko wtedy, gdy serwer uruchamia wp-cron.php."
+
+msgid "The last pass is more than two hours late: WP-Cron does not seem to run on this site."
+msgstr "Ostatnie przejście spóźnia się o ponad dwie godziny: WP-Cron chyba nie działa w tej witrynie."
+
+msgid "Stop the translation running now"
+msgstr "Zatrzymaj trwające tłumaczenie"
+
+msgid "Details"
+msgstr "Szczegóły"

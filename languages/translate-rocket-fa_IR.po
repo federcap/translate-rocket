@@ -8391,3 +8391,21 @@ msgstr "با Premium هر زبان می‌تواند دامنهٔ خودش را 
 
 msgid "With Premium you can give support a temporary access that opens only the translation tools and keeps a log of every visit: no password to share."
 msgstr "با Premium می‌توانید به پشتیبانی دسترسی موقتی بدهید که فقط ابزارهای ترجمه را باز می‌کند و هر بازدید را ثبت می‌کند: بدون اشتراک رمز عبور."
+
+msgid "Address not translated yet"
+msgstr "نشانی هنوز ترجمه نشده است"
+
+msgid "It works in the background with WP-Cron: it starts about a minute after you switch this on and save, makes the addresses a few seconds at a time until every page is done, then looks again every hour for pages translated since. A page gets its address once its title is translated; a title that stays the same in a language (a name) keeps the original address. WP-Cron runs when someone opens the site. The Translations list shows each page's address."
+msgstr "در پس‌زمینه با WP-Cron کار می‌کند: حدود یک دقیقه پس از روشن کردن این گزینه و ذخیره شروع می‌شود، نشانی‌ها را هر بار چند ثانیه می‌سازد تا همهٔ برگه‌ها تمام شوند، سپس هر ساعت دوباره برگه‌هایی را که در این فاصله ترجمه شده‌اند بررسی می‌کند. هر برگه وقتی عنوانش ترجمه شد نشانی خود را می‌گیرد؛ عنوانی که در یک زبان همان می‌ماند (یک نام) نشانی اصلی را نگه می‌دارد. WP-Cron زمانی اجرا می‌شود که کسی سایت را باز کند. فهرست ترجمه‌ها نشانی هر برگه را نشان می‌دهد."
+
+msgid "WP-Cron is switched off on this site (DISABLE_WP_CRON): the addresses are made only when your server runs wp-cron.php."
+msgstr "WP-Cron در این سایت خاموش است (DISABLE_WP_CRON): نشانی‌ها فقط وقتی ساخته می‌شوند که سرور شما wp-cron.php را اجرا کند."
+
+msgid "The last pass is more than two hours late: WP-Cron does not seem to run on this site."
+msgstr "آخرین گذر بیش از دو ساعت عقب افتاده است: به نظر می‌رسد WP-Cron در این سایت اجرا نمی‌شود."
+
+msgid "Stop the translation running now"
+msgstr "توقف ترجمهٔ در حال اجرا"
+
+msgid "Details"
+msgstr "جزئیات"

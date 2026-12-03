@@ -8363,3 +8363,21 @@ msgstr "Premium에서는 언어마다 자체 도메인을 사용할 수 있습�
 
 msgid "With Premium you can give support a temporary access that opens only the translation tools and keeps a log of every visit: no password to share."
 msgstr "Premium에서는 번역 도구만 열리고 모든 방문이 기록되는 임시 접근 권한을 지원팀에 줄 수 있습니다. 비밀번호를 공유할 필요가 없습니다."
+
+msgid "Address not translated yet"
+msgstr "주소가 아직 번역되지 않았습니다"
+
+msgid "It works in the background with WP-Cron: it starts about a minute after you switch this on and save, makes the addresses a few seconds at a time until every page is done, then looks again every hour for pages translated since. A page gets its address once its title is translated; a title that stays the same in a language (a name) keeps the original address. WP-Cron runs when someone opens the site. The Translations list shows each page's address."
+msgstr "WP-Cron으로 백그라운드에서 작동합니다. 이 옵션을 켜고 저장한 뒤 약 1분 후에 시작하여 모든 페이지가 끝날 때까지 몇 초씩 주소를 만들고, 그 뒤에는 매시간 그사이 번역된 페이지를 다시 확인합니다. 페이지의 제목이 번역되면 그 페이지에 주소가 생깁니다. 어떤 언어에서 그대로인 제목(이름)은 원래 주소를 유지합니다. WP-Cron은 누군가 사이트를 열 때 실행됩니다. 번역 목록에 각 페이지의 주소가 표시됩니다."
+
+msgid "WP-Cron is switched off on this site (DISABLE_WP_CRON): the addresses are made only when your server runs wp-cron.php."
+msgstr "이 사이트에서는 WP-Cron이 꺼져 있습니다(DISABLE_WP_CRON). 서버가 wp-cron.php를 실행할 때만 주소가 만들어집니다."
+
+msgid "The last pass is more than two hours late: WP-Cron does not seem to run on this site."
+msgstr "마지막 처리가 2시간 넘게 지연되었습니다. 이 사이트에서 WP-Cron이 실행되지 않는 것 같습니다."
+
+msgid "Stop the translation running now"
+msgstr "진행 중인 번역 중지"
+
+msgid "Details"
+msgstr "자세히"

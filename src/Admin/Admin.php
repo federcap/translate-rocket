@@ -4102,6 +4102,9 @@ JS;
 						val.appendChild(document.createTextNode(v));r.appendChild(val);I.appendChild(r);
 					});
 					I.className='trr-engine-info trr-engine-info-'+(a(o,'tier')||'auto');I.hidden=!I.firstChild;
+					// 1.8.65 (3/12/2026, a Premium customer found the list confusing): in the Simple view only the quality shows,
+					// the limit, needs, where and where-it-goes open with «Details».
+					if(I.firstChild&&document.body.classList.contains('trr-simple')&&I.querySelector('.trr-einfo-row:not(.trr-einfo-quality)')){var mb=el('button','button-link trr-einfo-more');mb.type='button';mb.setAttribute('aria-expanded','false');mb.appendChild(document.createTextNode(a(I,'l-more')||'Details'));mb.addEventListener('click',function(){var on=I.classList.toggle('is-open');mb.setAttribute('aria-expanded',on?'true':'false');});I.appendChild(mb);}
 				}
 				function pannello(){
 					var bx=document.getElementById('trr-browser-engine'),bg=document.getElementById('trr-browser-go');
@@ -4684,6 +4687,37 @@ JS;
 		}
 		$defs = self::provider_defs();
 		return isset( $defs[ $id ]['label'] ) ? (string) $defs[ $id ]['label'] : ucfirst( str_replace( array( '-', '_' ), ' ', $id ) );
+	}
+
+	/**
+	 * 1.8.65 (3/12/2026, a Premium customer: «not easy to see if a slug is translated in the listing overview»): under
+	 * the original address, the one this language uses — «→ /it/stanze/» — or, while «Page addresses» is on and this
+	 * page has none yet, «Address not translated yet». Nothing for addresses that are not a page or post.
+	 *
+	 * @param string $url  The page's address as filed (base-relative path).
+	 * @param string $lang Language.
+	 */
+	private static function address_line( string $url, string $lang ): string {
+		$router = \TranslateRocket\Plugin::instance()->router();
+		$path   = (string) wp_parse_url( $url, PHP_URL_PATH );
+		if ( $router->is_default( $lang ) || '' === $path || '/' === $path ) {
+			return '';
+		}
+		$id = (int) url_to_postid( home_url( $path ) );
+		if ( $id <= 0 ) {
+			return '';
+		}
+		if ( '' !== Slugs::active( $id, $lang ) ) {
+			$base = $router->language_base( $lang );
+			$home = rtrim( (string) get_option( 'home' ), '/' );
+			$pre  = 0 === strpos( $base, $home ) ? substr( $base, strlen( $home ) ) : $base;
+			$to   = $pre . $router->translated_link_path( $path, $lang );
+			return '<span class="trr-addr-line is-done">&rarr; ' . esc_html( $to ) . '</span>';
+		}
+		if ( \TranslateRocket\AutoSlugs::enabled() ) {
+			return '<span class="trr-addr-line is-wait">' . esc_html__( 'Address not translated yet', 'translate-rocket' ) . '</span>';
+		}
+		return '';
 	}
 
 	/**
@@ -7293,6 +7327,13 @@ JS;
 				<?php endif; ?>
 			<?php else : ?>
 				<h1 class="trr-page-title"><?php esc_html_e( 'Languages &amp; general', 'translate-rocket' ); ?></h1>
+				<?php
+				// 1.8.65 (3/12/2026, a Premium customer: «I was missing the BIG TRANSLATE ALL button in advanced view and
+				// switched to simple»): the one-button card in the Advanced view too, above the settings.
+				if ( array_diff( array_map( 'strval', $targets ), array( (string) $source ) ) ) {
+					\TranslateRocket\Admin\OneClick::render();
+				}
+				?>
 			<?php endif; ?>
 			<?php // 9/10/2026: the map of what is free (core and Labs) replaces the one-line Labs banner here. ?>
 			<div class="trr-adv"><?php \TranslateRocket\Admin\Overview::render(); ?></div>
@@ -7679,11 +7720,21 @@ JS;
 									<?php esc_html_e( 'Translate the addresses of pages and posts', 'translate-rocket' ); ?>
 								</label>
 								<?php
+								// 1.8.65 (3/12/2026, a Premium customer: «optimize the text… it runs with wp-cron in the next
+								// hour»): when the work happens, said plainly, as AutoSlugs does it.
+								echo '<p class="description">' . esc_html__( 'It works in the background with WP-Cron: it starts about a minute after you switch this on and save, makes the addresses a few seconds at a time until every page is done, then looks again every hour for pages translated since. A page gets its address once its title is translated; a title that stays the same in a language (a name) keeps the original address. WP-Cron runs when someone opens the site. The Translations list shows each page\'s address.', 'translate-rocket' ) . '</p>';
 								if ( ! empty( $settings['translate_slugs'] ) ) {
 									global $wpdb;
 									$trr_fatti = (int) $wpdb->get_var( "SELECT COUNT(*) FROM {$wpdb->postmeta} WHERE meta_key LIKE '\_trrocket\_slug\_auto\_%'" ); // phpcs:ignore WordPress.DB
 									/* translators: %d: number of addresses made so far. */
 									echo '<p class="description">' . esc_html( sprintf( __( 'Translated addresses made so far: %d. New translations get theirs within the hour.', 'translate-rocket' ), $trr_fatti ) ) . '</p>';
+									// 1.8.65: WP-Cron switched off, or the next pass long overdue: said here, where one waits for it.
+									$trr_next = wp_next_scheduled( \TranslateRocket\AutoSlugs::HOOK );
+									if ( defined( 'DISABLE_WP_CRON' ) && DISABLE_WP_CRON ) {
+										echo '<p class="description trr-addr-cron">' . esc_html__( 'WP-Cron is switched off on this site (DISABLE_WP_CRON): the addresses are made only when your server runs wp-cron.php.', 'translate-rocket' ) . '</p>';
+									} elseif ( $trr_next && $trr_next < time() - 2 * HOUR_IN_SECONDS ) {
+										echo '<p class="description trr-addr-cron">' . esc_html__( 'The last pass is more than two hours late: WP-Cron does not seem to run on this site.', 'translate-rocket' ) . '</p>';
+									}
 								}
 								?>
 							</td>
@@ -8290,7 +8341,8 @@ JS;
 					data-l-setup="<?php esc_attr_e( 'Set up this engine', 'translate-rocket' ); ?>"
 					data-t-free="<?php esc_attr_e( 'FREE', 'translate-rocket' ); ?>"
 					data-t-limit="<?php esc_attr_e( 'FREE · daily limit', 'translate-rocket' ); ?>"
-					data-t-paid="<?php esc_attr_e( 'Your paid key', 'translate-rocket' ); ?>"></span>
+					data-t-paid="<?php esc_attr_e( 'Your paid key', 'translate-rocket' ); ?>"
+					data-l-more="<?php esc_attr_e( 'Details', 'translate-rocket' ); ?>"></span>
 				<span class="trr-engine-labsnote" id="trr-engine-labsnote" role="note" hidden></span>
 				<?php
 				// 13/10/2026 (Federico: «50,000 with an e-mail address… and how is the e-mail entered?»): the box
@@ -8474,6 +8526,7 @@ JS;
 						<td>
 							<strong><?php echo esc_html( $label ); ?></strong><br>
 							<span class="description"><?php echo esc_html( $page->url ); ?></span>
+							<?php echo wp_kses_post( self::address_line( (string) $page->url, $lang ) ); ?>
 							<?php echo wp_kses_post( self::engine_tags( $per_motore[ (string) $page->url_hash ] ?? array() ) ); ?>
 						</td>
 						<td data-label="<?php esc_attr_e( 'Strings', 'translate-rocket' ); ?>"><?php echo (int) $total; ?></td>

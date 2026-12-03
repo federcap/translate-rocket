@@ -2828,3 +2828,18 @@ textarea.trr-etr { width: 100%; box-sizing: border-box; resize: vertical; overfl
 	.trr-wiz-nav .trr-wiz-spacer { display: none; }
 	.trr-wiz-nav .button { white-space: normal; height: auto; line-height: 1.4; padding-top: 6px; padding-bottom: 6px; max-width: 100%; }
 }
+
+/* 1.8.65: the address a page uses in this language, under its original one (Translations list) */
+.trr-addr-line { display: block; margin-top: 2px; font-size: 12px; line-height: 1.5; overflow-wrap: anywhere; }
+.trr-addr-line.is-done { color: #00713a; }
+.trr-addr-line.is-wait { color: #8a6100; font-style: italic; }
+
+/* 1.8.65, Simple view of the Translations list (a Premium customer: «confusing»): the bar says it all, the three
+   number columns stay in Advanced; who translated a page in one grey line; the engine's facts behind «Details». */
+.trr-simple #trr-ptable th:nth-child(2), .trr-simple #trr-ptable th:nth-child(3), .trr-simple #trr-ptable th:nth-child(4),
+.trr-simple #trr-ptable td:nth-child(2), .trr-simple #trr-ptable td:nth-child(3), .trr-simple #trr-ptable td:nth-child(4) { display: none !important; }
+.trr-simple .trr-etags { gap: 0 10px; margin-top: 3px; }
+.trr-simple .trr-etag { padding: 0; background: none !important; color: #646970 !important; font-size: 11px; line-height: 16px; }
+.trr-simple .trr-engine-info:not(.is-open) .trr-einfo-row:not(.trr-einfo-quality) { display: none; }
+.trr-einfo-more { align-self: center; justify-self: start; font-size: 12px; }
+.trr-addr-cron { color: #8a6100 !important; }

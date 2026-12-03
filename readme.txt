@@ -5,7 +5,7 @@ Tags: translate, translation, multilingual, language, woocommerce
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.8.64
+Stable tag: 1.8.65
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -235,6 +235,13 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 6. Design the language switcher — dropdown or list, flags, colours — with a live preview.
 
 == Changelog ==
+
+= 1.8.65 =
+* New: the Translations list shows, under each page, the address it has in the language (/rooms/ → /it/stanze/) or «Address not translated yet», so you see at a glance which addresses are done.
+* New: the big «Translate my site» button is on the Languages screen in the Advanced view too, not only in the Simple one.
+* Improved: «Page addresses» says when the work happens: in the background with WP-Cron, starting about a minute after you switch it on, then every hour. It also tells you when WP-Cron is switched off or late on your site.
+* Improved: in the Simple view the Translations list is lighter: one progress bar instead of three number columns, who translated each page in one grey line, the engine's details behind «Details», and «Stop the translation running now» instead of a bare «Stop».
+* Fixed: with the Redirection plugin, a rule written with a language (/it/old-page/ to /it/new-page/) now works, and a rule that leads to the same page in another language (/contact/ to /it/contact/) no longer sends that page to itself for ever. Rules without a language work on every language, as before.
 
 = 1.8.64 =
 * Fixed: with Rank Math's Redirections, a rule that leads to a page of another language (about-us to /it/about-us/) no longer sends that page to itself for ever. Every other redirect is left as it is.
@@ -824,6 +831,9 @@ plugin and readable at
 https://plugins.svn.wordpress.org/translate-rocket/trunk/changelog.txt
 
 == Upgrade Notice ==
+
+= 1.8.65 =
+See at a glance which page addresses are translated, and find «Translate my site» in the Advanced view too.
 
 = 1.8.64 =
 Rank Math redirections no longer loop on translated pages, and excluded names are recognised with any apostrophe.

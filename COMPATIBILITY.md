@@ -185,3 +185,15 @@ Federico: «se è tutto ok rilascia direttamente» → pubblicata senza OK final
 - Bacheca in italiano (`ADMIN_LOCALE=it_IT`, nuovo in import-comune `accedi`): walker 19, preset 10, anteprima switcher
   13, traduzione nel browser 9 (sonda resa indipendente dalla lingua: «Sto traducendo X di Y», «Fatto»).
 - Nessun difetto del plugin trovato in questa fase. Aggiunte 13 suite nuove a `collaudo-tutto.sh`.
+
+## 1.8.65 (3/12/2026) — Redirection 5.10, regole con la lingua
+
+Domanda di un cliente Premium («is TranslateRocket compatible with the Redirection plugin?»). Banco MySQL nuovo
+(Redirection non crea le sue tabelle su SQLite/Playground), 20 indirizzi provati prima e dopo.
+- Già a posto: regola senza lingua valida in ogni lingua (/old-rooms/ → /rooms/ manda /it/old-rooms/ a /it/stanze/),
+  regola verso una pagina tradotta, hreflang, registro 404 e registro dei reindirizzamenti.
+- 🐞 Regola scritta con la lingua (/it/vecchia/ → /it/stanze/) non scattava mai: Redirection legge l'indirizzo senza
+  lingua. 🐞 Regola verso la stessa pagina in una lingua (/contact/ → /it/contact/): giro infinito su /it/contact/.
+  Corretti in `Integrations/RedirectionPlugin.php` con i filtri documentati `redirection_url_source` e
+  `redirection_url_target`.
+- Non provati: regole con espressioni regolari, regole create da sole al cambio di indirizzo di una pagina.

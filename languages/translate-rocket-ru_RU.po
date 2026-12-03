@@ -7574,3 +7574,21 @@ msgstr "В Premium у каждого языка может быть свой д�
 
 msgid "With Premium you can give support a temporary access that opens only the translation tools and keeps a log of every visit: no password to share."
 msgstr "В Premium можно дать поддержке временный доступ, который открывает только инструменты перевода и записывает каждое посещение: не нужно передавать пароль."
+
+msgid "Address not translated yet"
+msgstr "Адрес ещё не переведён"
+
+msgid "It works in the background with WP-Cron: it starts about a minute after you switch this on and save, makes the addresses a few seconds at a time until every page is done, then looks again every hour for pages translated since. A page gets its address once its title is translated; a title that stays the same in a language (a name) keeps the original address. WP-Cron runs when someone opens the site. The Translations list shows each page's address."
+msgstr "Работает в фоне через WP-Cron: начинает примерно через минуту после того, как вы включите эту опцию и сохраните, создаёт адреса по несколько секунд за раз, пока не будут готовы все страницы, а затем каждый час проверяет страницы, переведённые за это время. Страница получает свой адрес, когда её заголовок переведён; заголовок, который в языке остаётся тем же (название), сохраняет исходный адрес. WP-Cron запускается, когда кто-то открывает сайт. Список «Переводы» показывает адрес каждой страницы."
+
+msgid "WP-Cron is switched off on this site (DISABLE_WP_CRON): the addresses are made only when your server runs wp-cron.php."
+msgstr "WP-Cron отключён на этом сайте (DISABLE_WP_CRON): адреса создаются только тогда, когда ваш сервер запускает wp-cron.php."
+
+msgid "The last pass is more than two hours late: WP-Cron does not seem to run on this site."
+msgstr "Последний проход опаздывает более чем на два часа: похоже, WP-Cron на этом сайте не работает."
+
+msgid "Stop the translation running now"
+msgstr "Остановить текущий перевод"
+
+msgid "Details"
+msgstr "Подробнее"

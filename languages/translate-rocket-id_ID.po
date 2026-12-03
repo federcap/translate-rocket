@@ -8363,3 +8363,21 @@ msgstr "Dengan Premium setiap bahasa bisa memiliki domain sendiri: mysite.de, bu
 
 msgid "With Premium you can give support a temporary access that opens only the translation tools and keeps a log of every visit: no password to share."
 msgstr "Dengan Premium Anda dapat memberi dukungan akses sementara yang hanya membuka alat penerjemahan dan mencatat setiap kunjungan: tanpa berbagi kata sandi."
+
+msgid "Address not translated yet"
+msgstr "Alamat belum diterjemahkan"
+
+msgid "It works in the background with WP-Cron: it starts about a minute after you switch this on and save, makes the addresses a few seconds at a time until every page is done, then looks again every hour for pages translated since. A page gets its address once its title is translated; a title that stays the same in a language (a name) keeps the original address. WP-Cron runs when someone opens the site. The Translations list shows each page's address."
+msgstr "Ini berjalan di latar belakang dengan WP-Cron: mulai sekitar satu menit setelah Anda mengaktifkan opsi ini dan menyimpan, membuat alamat beberapa detik sekali hingga semua halaman selesai, lalu memeriksa lagi setiap jam halaman yang diterjemahkan sejak itu. Sebuah halaman mendapat alamatnya setelah judulnya diterjemahkan; judul yang tetap sama dalam suatu bahasa (sebuah nama) mempertahankan alamat aslinya. WP-Cron berjalan saat seseorang membuka situs. Daftar Terjemahan menampilkan alamat setiap halaman."
+
+msgid "WP-Cron is switched off on this site (DISABLE_WP_CRON): the addresses are made only when your server runs wp-cron.php."
+msgstr "WP-Cron dimatikan di situs ini (DISABLE_WP_CRON): alamat hanya dibuat saat server Anda menjalankan wp-cron.php."
+
+msgid "The last pass is more than two hours late: WP-Cron does not seem to run on this site."
+msgstr "Putaran terakhir terlambat lebih dari dua jam: WP-Cron tampaknya tidak berjalan di situs ini."
+
+msgid "Stop the translation running now"
+msgstr "Hentikan terjemahan yang sedang berjalan"
+
+msgid "Details"
+msgstr "Detail"
