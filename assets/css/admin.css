@@ -2647,7 +2647,8 @@ textarea.trr-etr { width: 100%; box-sizing: border-box; resize: vertical; overfl
 .trr-oneclick-part{font-size:15px;font-weight:600;color:#92400e}
 .trr-oneclick-end .button{margin:0 6px 6px 0}
 /* 3/12/2026: the free key offered when the daily limit ends; the long label wraps on a phone */
-.trr-oneclick-key .button{white-space:normal;height:auto;line-height:1.4;padding-top:6px;padding-bottom:6px;max-width:100%}
+/* 1.8.67: every button of the end box wraps on a phone (the e-mail offer was 701 px wide at 360) */
+#trr-oneclick-end .button,.trr-oneclick-key .button{white-space:normal;height:auto;line-height:1.4;padding-top:6px;padding-bottom:6px;max-width:100%}
 .trr-oneclick-first{font-size:15px;max-width:760px}
 /* 5/11/2026: in the Simple view «Translate my site» does it all: no per-language Translate button, no online switch */
 .trr-simple .trr-lang-state-go,
@@ -2845,3 +2846,18 @@ textarea.trr-etr { width: 100%; box-sizing: border-box; resize: vertical; overfl
 .trr-simple .trr-engine-info:not(.is-open) .trr-einfo-row:not(.trr-einfo-quality) { display: none; }
 .trr-einfo-more { align-self: center; justify-self: start; font-size: 12px; }
 .trr-addr-cron { color: #8a6100 !important; }
+
+/* 1.8.67 (4/12/2026): the «Premium» page and its button in the bar — what Premium adds, nothing locked here */
+.trr-nav-item.trr-nav-premium .dashicons{color:#b8860b}
+.trr-prem-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:18px 0;max-width:1180px}
+.trr-prem-card{background:#fff;border:1px solid #dcdcde;border-radius:12px;padding:16px 20px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.trr-prem-card h2{font-size:16px;margin:0 0 10px;display:flex;align-items:center;gap:8px}
+.trr-prem-card h2 .dashicons{color:#5b4bdb}
+.trr-prem-card ul{margin:0;padding:0;list-style:none}
+.trr-prem-card li{position:relative;padding:4px 0 4px 24px;line-height:1.5}
+.trr-prem-card li:before{content:"\2713";position:absolute;left:2px;top:4px;color:#00a32a;font-weight:700}
+.trr-prem-cta .button-hero{white-space:normal;height:auto;max-width:100%}
+
+/* 1.8.67 (4/12/2026, layout check of every screen at 360 px): on a phone no button of ours is wider than the
+   screen — a long label goes on two lines (the «Translate again: remove this page's translations…» button was 597 px) */
+@media (max-width:782px){.trrocket-wrap .button{white-space:normal;height:auto;min-height:40px;max-width:100%;line-height:1.4;padding-top:6px;padding-bottom:6px;text-align:center}}

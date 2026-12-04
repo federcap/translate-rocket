@@ -1,3 +1,8 @@
+= 1.8.67 =
+* New: a «Premium» page in the TranslateRocket menu lists what the separate TranslateRocket Premium plugin adds. Nothing in this plugin is locked or limited, and the page disappears when Premium is active. Two short lines, closed with the ×, mention the matching Premium function next to «Page addresses» and in the page editor.
+* Improved: on a phone every button of TranslateRocket fits the screen. A long label now goes on two lines: the page editor's «Translate again» button and the MyMemory e-mail offer at the end of «Translate my site» made the page scroll sideways. The bulk bar of «Independent copies» wraps too.
+* Developers: new filter trrocket_translate_chain (the engines used for one language, in order).
+
 = 1.8.66 =
 * Improved: when the free daily limit runs out before the whole site is translated, the «Translate my site» card no longer says «Done!». It says how much is still waiting and offers the free way to finish today: a Groq key, two minutes, no card.
 * Fixed: when TranslateRocket could not read any text on your pages (a security plugin, a firewall or a maintenance mode in the way), «Translate my site» said the free daily limit was reached. It now says that no text was found, why it can happen and what to do; and the next click reads the pages again instead of skipping them.

@@ -5,7 +5,7 @@ Tags: translate, translation, multilingual, language, woocommerce
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.8.66
+Stable tag: 1.8.67
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -235,6 +235,11 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 6. Design the language switcher — dropdown or list, flags, colours — with a live preview.
 
 == Changelog ==
+
+= 1.8.67 =
+* New: a «Premium» page in the TranslateRocket menu lists what the separate TranslateRocket Premium plugin adds. Nothing in this plugin is locked or limited, and the page disappears when Premium is active. Two short lines, closed with the ×, mention the matching Premium function next to «Page addresses» and in the page editor.
+* Improved: on a phone every button of TranslateRocket fits the screen. A long label now goes on two lines: the page editor's «Translate again» button and the MyMemory e-mail offer at the end of «Translate my site» made the page scroll sideways. The bulk bar of «Independent copies» wraps too.
+* Developers: new filter trrocket_translate_chain (the engines used for one language, in order).
 
 = 1.8.66 =
 * Improved: when the free daily limit runs out before the whole site is translated, the «Translate my site» card no longer says «Done!». It says how much is still waiting and offers the free way to finish today: a Groq key, two minutes, no card.
@@ -835,6 +840,9 @@ plugin and readable at
 https://plugins.svn.wordpress.org/translate-rocket/trunk/changelog.txt
 
 == Upgrade Notice ==
+
+= 1.8.67 =
+Every screen fits a phone, and a page lists what TranslateRocket Premium adds.
 
 = 1.8.66 =
 When the free daily limit runs out, Translate my site now says so and shows how to finish today for free.

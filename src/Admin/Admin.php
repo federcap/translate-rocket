@@ -4936,7 +4936,7 @@ JS;
 		foreach ( $pages as $slug => $p ) {
 			echo wp_kses( $pillola( $slug, $p ), \TranslateRocket\Kses::html_rules() );
 		}
-		if ( $semplice && ! isset( $pages[ $current ] ) && 0 === strpos( $current, 'translate-rocket' ) ) {
+		if ( $semplice && ! isset( $pages[ $current ] ) && 0 === strpos( $current, 'translate-rocket' ) && ! in_array( $current, array( \TranslateRocket\Admin\PremiumNote::SLUG, \TranslateRocket\Admin\LabsPromo::slug() ), true ) ) {
 			// A screen of Advanced opened from a link (a notice, Diagnostics with an error): its button, so the bar says where you are.
 			echo '<span class="trr-nav-item is-active">' . esc_html( (string) get_admin_page_title() ) . '</span>';
 		}
@@ -4965,6 +4965,12 @@ JS;
 			. '<span class="dashicons dashicons-star-filled"></span> ' . esc_html__( 'Labs ✨', 'translate-rocket' )
 			. ' <span class="trr-free-badge">FREE</span>' // 14/10/2026 (Federico: «in green FREE, make it clear it is really free»)
 			. '</a>';
+		// 1.8.67 (4/12/2026, Federico: «fai sì che spuntino le caratteristiche del premium»): what Premium adds, one click away.
+		if ( \TranslateRocket\Admin\PremiumNote::shown() ) {
+			$prem = \TranslateRocket\Admin\PremiumNote::SLUG;
+			echo '<a class="trr-nav-item trr-nav-premium' . ( $prem === $current ? ' is-active' : '' ) . '" href="' . esc_url( admin_url( 'admin.php?page=' . $prem ) ) . '">'
+				. '<span class="dashicons dashicons-awards"></span> Premium</a>';
+		}
 		if ( ! $semplice ) :
 		// Optional donation link: keeps the plugin free + supporters get priority help.
 		echo '<a class="trr-nav-item trr-nav-support" href="https://translaterocket.com/donate/" target="_blank" rel="noopener" title="'
@@ -5115,8 +5121,8 @@ JS;
 		<form method="post">
 			<?php wp_nonce_field( 'trr_copies', 'trr_copies_nonce' ); ?>
 			<input type="hidden" name="lang" value="<?php echo esc_attr( $lang ); ?>" />
-			<div style="display:flex;gap:8px;align-items:center;margin:8px 0 12px">
-				<select name="bulk_action">
+			<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0 12px">
+				<select name="bulk_action" style="max-width:100%">
 					<option value="create"><?php esc_html_e( 'Create independent copy', 'translate-rocket' ); ?></option>
 					<option value="pause"><?php esc_html_e( 'Back to strings (reattach)', 'translate-rocket' ); ?></option>
 					<option value="delete"><?php esc_html_e( 'Delete copy', 'translate-rocket' ); ?></option>
@@ -7737,6 +7743,7 @@ JS;
 									}
 								}
 								?>
+								<?php \TranslateRocket\Admin\PremiumNote::hint( 'addresses' ); ?>
 							</td>
 						</tr>
 						<tr id="trr-set-term-slugs">
@@ -8818,6 +8825,7 @@ JS;
 			echo '<p class="description">' . esc_html( $info->url ) . '</p>';
 		}
 
+		\TranslateRocket\Admin\PremiumNote::hint( 'check' );
 		$post_id = ( $info && $info->url ) ? (int) url_to_postid( home_url( $info->url ) ) : 0;
 
 		// If this page is set to anything other than "Translate" for this

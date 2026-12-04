@@ -8419,3 +8419,78 @@ msgstr "Bugün bitirmek için, ücretsiz: bir yapay zekâ anahtarı geri kalanı
 
 msgid "TranslateRocket reads your pages the way a visitor opens them. A security plugin, a firewall of your hosting or a maintenance mode can stop it. Open your home page in a new tab to check that it shows, then press «Translate my site» again. If it still finds nothing, write to us with «Help» and we will look at it."
 msgstr "TranslateRocket sayfalarınızı bir ziyaretçinin açtığı gibi okur. Bir güvenlik eklentisi, barındırma firmanızın güvenlik duvarı ya da bakım modu buna engel olabilir. Görüntülendiğini kontrol etmek için ana sayfanızı yeni bir sekmede açın, sonra yeniden «Sitemi çevir» düğmesine basın. Hâlâ bir şey bulamazsa «Yardım» üzerinden bize yazın, inceleyelim."
+
+msgid "Double-checked translation"
+msgstr "Çift kontrollü çeviri"
+
+msgid "Two or three translators of different families on every sentence, with your own keys"
+msgstr "Her cümlede farklı ailelerden iki ya da üç çevirmen, kendi anahtarlarınızla"
+
+msgid "Free checks on every version: numbers, prices, opening times, links, e-mail addresses, HTML, protected names, glossary, form of address"
+msgstr "Her sürümde ücretsiz kontroller: sayılar, fiyatlar, çalışma saatleri, bağlantılar, e-posta adresleri, HTML, korunan adlar, sözlük, hitap şekli"
+
+msgid "An AI judge only for the sentences where the translators disagree, with the reason"
+msgstr "Yalnızca çevirmenlerin anlaşamadığı cümleler için, gerekçesiyle birlikte bir yapay zekâ hakem"
+
+msgid "A confidence score for every sentence: the doubtful ones wait for you in a «To review» list"
+msgstr "Her cümle için bir güven puanı: şüpheli olanlar «İncelenecek» listesinde sizi bekler"
+
+msgid "The site translated by itself"
+msgstr "Site kendi kendine çevrilir"
+
+msgid "A page translated in the background as soon as you publish or update it"
+msgstr "Bir sayfa, yayımladığınız ya da güncellediğiniz anda arka planda çevrilir"
+
+msgid "The whole site kept translated, with a weekly report"
+msgstr "Tüm site çevrili tutulur, haftalık bir raporla"
+
+msgid "The cost shown before you translate, and a recheck of what is already translated"
+msgstr "Çeviriden önce gösterilen maliyet ve zaten çevrilmiş olanın yeniden kontrolü"
+
+msgid "The AI built into Chrome, with no key"
+msgstr "Chrome’a yerleşik yapay zekâ, anahtarsız"
+
+msgid "It weighs the sentences in «To review» and helps you choose"
+msgstr "«İncelenecek» listesindeki cümleleri değerlendirir ve seçmenize yardım eder"
+
+msgid "It points out typos in your original texts"
+msgstr "Özgün metinlerinizdeki yazım hatalarını gösterir"
+
+msgid "It runs on your computer: the texts do not leave it"
+msgstr "Bilgisayarınızda çalışır: metinler oradan çıkmaz"
+
+msgid "SEO and addresses"
+msgstr "SEO ve adresler"
+
+msgid "Addresses not found, per language: a similar page proposed, and a 301 in one click"
+msgstr "Bulunamayan adresler, dil başına: benzer bir sayfa önerisi ve tek tıkla 301"
+
+msgid "A domain for each language: mysite.de instead of mysite.com/de/"
+msgstr "Her dil için bir alan adı: mysite.com/de/ yerine mysite.de"
+
+msgid "For companies and agencies"
+msgstr "Şirketler ve ajanslar için"
+
+msgid "A history of every change, with «Put back»"
+msgstr "Her değişikliğin geçmişi, «Geri koy» ile"
+
+msgid "External translators with a secret link: no account, only the pages you choose"
+msgstr "Gizli bir bağlantıyla dış çevirmenler: hesap yok, yalnızca seçtiğiniz sayfalar"
+
+msgid "A temporary access for support, with a log of every visit"
+msgstr "Destek için geçici bir erişim, her ziyaretin kaydıyla"
+
+msgid "OVHcloud AI, hosted in Europe, with no key"
+msgstr "Avrupa’da barındırılan OVHcloud yapay zekâsı, anahtarsız"
+
+msgid "What TranslateRocket Premium adds"
+msgstr "TranslateRocket Premium neler ekler"
+
+msgid "Premium is a separate plugin that works next to this one, with your own keys. Nothing is taken away from the free plugin: it stays free, with everything it has today."
+msgstr "Premium, bu eklentinin yanında, kendi anahtarlarınızla çalışan ayrı bir eklentidir. Ücretsiz eklentiden hiçbir şey alınmaz: bugün sahip olduğu her şeyle ücretsiz kalır."
+
+msgid "With Premium, the translated addresses that answered «not found» are listed for each language, with a similar page proposed: one click and the address leads there with a 301."
+msgstr "Premium ile «bulunamadı» yanıtı veren çevrilmiş adresler her dil için listelenir ve benzer bir sayfa önerilir: tek tıkla adres oraya 301 ile yönlenir."
+
+msgid "With Premium, two or three translators translate every sentence, free checks compare numbers, prices, links and names, and only the sentences in doubt wait for you in a «To review» list."
+msgstr "Premium ile her cümleyi iki ya da üç çevirmen çevirir, ücretsiz kontroller sayıları, fiyatları, bağlantıları ve adları karşılaştırır ve yalnızca şüpheli cümleler «İncelenecek» listesinde sizi bekler."

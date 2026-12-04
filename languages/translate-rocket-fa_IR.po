@@ -8419,3 +8419,78 @@ msgstr "برای تمام کردن همین امروز، رایگان: یک کل
 
 msgid "TranslateRocket reads your pages the way a visitor opens them. A security plugin, a firewall of your hosting or a maintenance mode can stop it. Open your home page in a new tab to check that it shows, then press «Translate my site» again. If it still finds nothing, write to us with «Help» and we will look at it."
 msgstr "TranslateRocket صفحه‌های شما را همان‌طور می‌خواند که یک بازدیدکننده باز می‌کند. یک افزونهٔ امنیتی، دیوار آتش میزبانی یا حالت تعمیر می‌تواند جلوی آن را بگیرد. صفحهٔ اصلی خود را در یک زبانهٔ تازه باز کنید تا مطمئن شوید نمایش داده می‌شود، سپس دوباره «ترجمهٔ سایت من» را بزنید. اگر باز هم چیزی پیدا نکرد، از «راهنما» برای ما بنویسید تا بررسی کنیم."
+
+msgid "Double-checked translation"
+msgstr "ترجمه با بررسی دوگانه"
+
+msgid "Two or three translators of different families on every sentence, with your own keys"
+msgstr "دو یا سه مترجم از خانواده‌های مختلف برای هر جمله، با کلیدهای خودتان"
+
+msgid "Free checks on every version: numbers, prices, opening times, links, e-mail addresses, HTML, protected names, glossary, form of address"
+msgstr "بررسی‌های رایگان برای هر نسخه: عددها، قیمت‌ها، ساعت کاری، پیوندها، نشانی‌های ایمیل، HTML، نام‌های محافظت‌شده، واژه‌نامه، شیوهٔ خطاب"
+
+msgid "An AI judge only for the sentences where the translators disagree, with the reason"
+msgstr "یک داور هوش مصنوعی فقط برای جمله‌هایی که مترجم‌ها بر سرشان توافق ندارند، همراه با دلیل"
+
+msgid "A confidence score for every sentence: the doubtful ones wait for you in a «To review» list"
+msgstr "یک امتیاز اطمینان برای هر جمله: جمله‌های مشکوک در فهرست «برای بازبینی» منتظر شما هستند"
+
+msgid "The site translated by itself"
+msgstr "سایت خودش ترجمه می‌شود"
+
+msgid "A page translated in the background as soon as you publish or update it"
+msgstr "یک صفحه به محض انتشار یا به‌روزرسانی، در پس‌زمینه ترجمه می‌شود"
+
+msgid "The whole site kept translated, with a weekly report"
+msgstr "کل سایت همیشه ترجمه‌شده می‌ماند، با یک گزارش هفتگی"
+
+msgid "The cost shown before you translate, and a recheck of what is already translated"
+msgstr "هزینه پیش از ترجمه نشان داده می‌شود، و آنچه ترجمه شده دوباره بررسی می‌شود"
+
+msgid "The AI built into Chrome, with no key"
+msgstr "هوش مصنوعی داخلی Chrome، بدون کلید"
+
+msgid "It weighs the sentences in «To review» and helps you choose"
+msgstr "جمله‌های «برای بازبینی» را می‌سنجد و به شما در انتخاب کمک می‌کند"
+
+msgid "It points out typos in your original texts"
+msgstr "غلط‌های تایپی متن‌های اصلی شما را نشان می‌دهد"
+
+msgid "It runs on your computer: the texts do not leave it"
+msgstr "روی رایانهٔ شما کار می‌کند: متن‌ها از آن بیرون نمی‌روند"
+
+msgid "SEO and addresses"
+msgstr "سئو و نشانی‌ها"
+
+msgid "Addresses not found, per language: a similar page proposed, and a 301 in one click"
+msgstr "نشانی‌های یافت‌نشده، برای هر زبان: یک صفحهٔ مشابه پیشنهاد می‌شود و با یک کلیک ۳۰۱"
+
+msgid "A domain for each language: mysite.de instead of mysite.com/de/"
+msgstr "یک دامنه برای هر زبان: mysite.de به‌جای mysite.com/de/"
+
+msgid "For companies and agencies"
+msgstr "برای شرکت‌ها و آژانس‌ها"
+
+msgid "A history of every change, with «Put back»"
+msgstr "تاریخچهٔ هر تغییر، با «برگرداندن»"
+
+msgid "External translators with a secret link: no account, only the pages you choose"
+msgstr "مترجمان بیرونی با یک پیوند مخفی: بدون حساب، فقط صفحه‌هایی که شما انتخاب می‌کنید"
+
+msgid "A temporary access for support, with a log of every visit"
+msgstr "یک دسترسی موقت برای پشتیبانی، با ثبت هر بازدید"
+
+msgid "OVHcloud AI, hosted in Europe, with no key"
+msgstr "هوش مصنوعی OVHcloud، میزبانی‌شده در اروپا، بدون کلید"
+
+msgid "What TranslateRocket Premium adds"
+msgstr "آنچه TranslateRocket Premium اضافه می‌کند"
+
+msgid "Premium is a separate plugin that works next to this one, with your own keys. Nothing is taken away from the free plugin: it stays free, with everything it has today."
+msgstr "Premium افزونه‌ای جداست که کنار این افزونه و با کلیدهای خودتان کار می‌کند. چیزی از افزونهٔ رایگان کم نمی‌شود: رایگان می‌ماند، با همهٔ آنچه امروز دارد."
+
+msgid "With Premium, the translated addresses that answered «not found» are listed for each language, with a similar page proposed: one click and the address leads there with a 301."
+msgstr "با Premium نشانی‌های ترجمه‌شده‌ای که «یافت نشد» پاسخ داده‌اند برای هر زبان فهرست می‌شوند، با یک صفحهٔ مشابه پیشنهادی: با یک کلیک نشانی با ۳۰۱ به آنجا می‌رود."
+
+msgid "With Premium, two or three translators translate every sentence, free checks compare numbers, prices, links and names, and only the sentences in doubt wait for you in a «To review» list."
+msgstr "با Premium دو یا سه مترجم هر جمله را ترجمه می‌کنند، بررسی‌های رایگان عددها، قیمت‌ها، پیوندها و نام‌ها را مقایسه می‌کنند، و فقط جمله‌های مشکوک در فهرست «برای بازبینی» منتظر شما هستند."

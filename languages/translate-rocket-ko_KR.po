@@ -8391,3 +8391,78 @@ msgstr "오늘 무료로 끝내려면: AI 키가 나머지를 몇 분 안에 번
 
 msgid "TranslateRocket reads your pages the way a visitor opens them. A security plugin, a firewall of your hosting or a maintenance mode can stop it. Open your home page in a new tab to check that it shows, then press «Translate my site» again. If it still finds nothing, write to us with «Help» and we will look at it."
 msgstr "TranslateRocket은 방문자가 여는 방식 그대로 페이지를 읽습니다. 보안 플러그인, 호스팅의 방화벽 또는 유지보수 모드가 이를 막을 수 있습니다. 새 탭에서 홈페이지를 열어 표시되는지 확인한 뒤 «내 사이트 번역»를 다시 누르세요. 그래도 아무것도 찾지 못하면 «도움말»에서 저희에게 알려 주세요. 확인해 드리겠습니다."
+
+msgid "Double-checked translation"
+msgstr "이중 확인 번역"
+
+msgid "Two or three translators of different families on every sentence, with your own keys"
+msgstr "문장마다 서로 다른 계열의 번역기 2~3개, 본인 키로"
+
+msgid "Free checks on every version: numbers, prices, opening times, links, e-mail addresses, HTML, protected names, glossary, form of address"
+msgstr "모든 번역본 무료 점검: 숫자, 가격, 영업시간, 링크, 이메일 주소, HTML, 보호된 이름, 용어집, 존댓말 형태"
+
+msgid "An AI judge only for the sentences where the translators disagree, with the reason"
+msgstr "번역기들의 의견이 갈린 문장에만 AI 심판, 이유와 함께"
+
+msgid "A confidence score for every sentence: the doubtful ones wait for you in a «To review» list"
+msgstr "문장마다 신뢰도 점수: 의심스러운 문장은 «검토 필요» 목록에서 기다립니다"
+
+msgid "The site translated by itself"
+msgstr "스스로 번역되는 사이트"
+
+msgid "A page translated in the background as soon as you publish or update it"
+msgstr "페이지를 게시하거나 업데이트하면 바로 백그라운드에서 번역"
+
+msgid "The whole site kept translated, with a weekly report"
+msgstr "사이트 전체를 항상 번역된 상태로, 주간 보고서와 함께"
+
+msgid "The cost shown before you translate, and a recheck of what is already translated"
+msgstr "번역 전에 비용 표시, 이미 번역된 내용도 다시 점검"
+
+msgid "The AI built into Chrome, with no key"
+msgstr "Chrome에 내장된 AI, 키 없이"
+
+msgid "It weighs the sentences in «To review» and helps you choose"
+msgstr "«검토 필요»의 문장을 평가하고 선택을 도와줍니다"
+
+msgid "It points out typos in your original texts"
+msgstr "원본 텍스트의 오타를 알려 줍니다"
+
+msgid "It runs on your computer: the texts do not leave it"
+msgstr "사용자 컴퓨터에서 실행: 텍스트가 밖으로 나가지 않습니다"
+
+msgid "SEO and addresses"
+msgstr "SEO와 주소"
+
+msgid "Addresses not found, per language: a similar page proposed, and a 301 in one click"
+msgstr "언어별 찾을 수 없는 주소: 비슷한 페이지 제안과 클릭 한 번으로 301"
+
+msgid "A domain for each language: mysite.de instead of mysite.com/de/"
+msgstr "언어마다 도메인: mysite.com/de/ 대신 mysite.de"
+
+msgid "For companies and agencies"
+msgstr "기업과 에이전시를 위해"
+
+msgid "A history of every change, with «Put back»"
+msgstr "모든 변경의 기록, «되돌리기» 포함"
+
+msgid "External translators with a secret link: no account, only the pages you choose"
+msgstr "비밀 링크로 외부 번역가: 계정 없이, 선택한 페이지만"
+
+msgid "A temporary access for support, with a log of every visit"
+msgstr "지원팀을 위한 임시 접근, 모든 방문 기록"
+
+msgid "OVHcloud AI, hosted in Europe, with no key"
+msgstr "유럽에서 호스팅되는 OVHcloud AI, 키 없이"
+
+msgid "What TranslateRocket Premium adds"
+msgstr "TranslateRocket Premium이 더하는 것"
+
+msgid "Premium is a separate plugin that works next to this one, with your own keys. Nothing is taken away from the free plugin: it stays free, with everything it has today."
+msgstr "Premium은 이 플러그인 옆에서 본인 키로 작동하는 별도의 플러그인입니다. 무료 플러그인에서 빠지는 것은 없습니다. 오늘 가진 모든 것과 함께 계속 무료입니다."
+
+msgid "With Premium, the translated addresses that answered «not found» are listed for each language, with a similar page proposed: one click and the address leads there with a 301."
+msgstr "Premium에서는 «찾을 수 없음»으로 응답한 번역된 주소가 언어별로 나열되고 비슷한 페이지가 제안됩니다. 클릭 한 번이면 그 주소가 301로 그곳에 연결됩니다."
+
+msgid "With Premium, two or three translators translate every sentence, free checks compare numbers, prices, links and names, and only the sentences in doubt wait for you in a «To review» list."
+msgstr "Premium에서는 번역기 2~3개가 모든 문장을 번역하고, 무료 점검이 숫자·가격·링크·이름을 비교하며, 의심스러운 문장만 «검토 필요» 목록에서 기다립니다."

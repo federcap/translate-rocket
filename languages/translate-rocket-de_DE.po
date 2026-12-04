@@ -7572,3 +7572,78 @@ msgstr "Heute noch fertig werden, kostenlos: Ein KI-Schlüssel übersetzt den Re
 
 msgid "TranslateRocket reads your pages the way a visitor opens them. A security plugin, a firewall of your hosting or a maintenance mode can stop it. Open your home page in a new tab to check that it shows, then press «Translate my site» again. If it still finds nothing, write to us with «Help» and we will look at it."
 msgstr "TranslateRocket liest deine Seiten so, wie ein Besucher sie öffnet. Ein Sicherheits-Plugin, eine Firewall deines Hosters oder ein Wartungsmodus können das verhindern. Öffne deine Startseite in einem neuen Tab, um zu prüfen, ob sie angezeigt wird, und klicke dann erneut auf «Meine Website übersetzen». Wenn immer noch nichts gefunden wird, schreib uns über «Hilfe» und wir sehen es uns an."
+
+msgid "Double-checked translation"
+msgstr "Doppelt geprüfte Übersetzung"
+
+msgid "Two or three translators of different families on every sentence, with your own keys"
+msgstr "Zwei oder drei Übersetzer aus verschiedenen Familien für jeden Satz, mit deinen eigenen Schlüsseln"
+
+msgid "Free checks on every version: numbers, prices, opening times, links, e-mail addresses, HTML, protected names, glossary, form of address"
+msgstr "Kostenlose Prüfungen jeder Version: Zahlen, Preise, Öffnungszeiten, Links, E-Mail-Adressen, HTML, geschützte Namen, Glossar, Anrede"
+
+msgid "An AI judge only for the sentences where the translators disagree, with the reason"
+msgstr "Ein KI-Richter nur für die Sätze, bei denen die Übersetzer uneinig sind, mit Begründung"
+
+msgid "A confidence score for every sentence: the doubtful ones wait for you in a «To review» list"
+msgstr "Ein Vertrauenswert für jeden Satz: die zweifelhaften warten auf dich in der Liste «Zu prüfen»"
+
+msgid "The site translated by itself"
+msgstr "Die Website übersetzt sich selbst"
+
+msgid "A page translated in the background as soon as you publish or update it"
+msgstr "Eine Seite wird im Hintergrund übersetzt, sobald du sie veröffentlichst oder aktualisierst"
+
+msgid "The whole site kept translated, with a weekly report"
+msgstr "Die ganze Website bleibt übersetzt, mit einem Wochenbericht"
+
+msgid "The cost shown before you translate, and a recheck of what is already translated"
+msgstr "Die Kosten werden vor dem Übersetzen angezeigt, und Bereits-Übersetztes wird erneut geprüft"
+
+msgid "The AI built into Chrome, with no key"
+msgstr "Die in Chrome eingebaute KI, ohne Schlüssel"
+
+msgid "It weighs the sentences in «To review» and helps you choose"
+msgstr "Sie bewertet die Sätze in «Zu prüfen» und hilft dir bei der Wahl"
+
+msgid "It points out typos in your original texts"
+msgstr "Sie weist auf Tippfehler in deinen Originaltexten hin"
+
+msgid "It runs on your computer: the texts do not leave it"
+msgstr "Sie läuft auf deinem Computer: die Texte verlassen ihn nicht"
+
+msgid "SEO and addresses"
+msgstr "SEO und Adressen"
+
+msgid "Addresses not found, per language: a similar page proposed, and a 301 in one click"
+msgstr "Nicht gefundene Adressen, pro Sprache: eine ähnliche Seite wird vorgeschlagen, und ein 301 mit einem Klick"
+
+msgid "A domain for each language: mysite.de instead of mysite.com/de/"
+msgstr "Eine Domain für jede Sprache: meineseite.de statt meineseite.com/de/"
+
+msgid "For companies and agencies"
+msgstr "Für Unternehmen und Agenturen"
+
+msgid "A history of every change, with «Put back»"
+msgstr "Ein Verlauf jeder Änderung, mit «Zurücksetzen»"
+
+msgid "External translators with a secret link: no account, only the pages you choose"
+msgstr "Externe Übersetzer mit einem geheimen Link: kein Konto, nur die Seiten, die du wählst"
+
+msgid "A temporary access for support, with a log of every visit"
+msgstr "Ein befristeter Zugang für den Support, mit einem Protokoll jedes Besuchs"
+
+msgid "OVHcloud AI, hosted in Europe, with no key"
+msgstr "Die KI von OVHcloud, in Europa gehostet, ohne Schlüssel"
+
+msgid "What TranslateRocket Premium adds"
+msgstr "Was TranslateRocket Premium hinzufügt"
+
+msgid "Premium is a separate plugin that works next to this one, with your own keys. Nothing is taken away from the free plugin: it stays free, with everything it has today."
+msgstr "Premium ist ein eigenes Plugin, das neben diesem arbeitet, mit deinen eigenen Schlüsseln. Dem kostenlosen Plugin wird nichts weggenommen: Es bleibt kostenlos, mit allem, was es heute hat."
+
+msgid "With Premium, the translated addresses that answered «not found» are listed for each language, with a similar page proposed: one click and the address leads there with a 301."
+msgstr "Mit Premium werden die übersetzten Adressen, die mit «nicht gefunden» geantwortet haben, pro Sprache aufgelistet, mit einer vorgeschlagenen ähnlichen Seite: ein Klick, und die Adresse führt mit einem 301 dorthin."
+
+msgid "With Premium, two or three translators translate every sentence, free checks compare numbers, prices, links and names, and only the sentences in doubt wait for you in a «To review» list."
+msgstr "Mit Premium übersetzen zwei oder drei Übersetzer jeden Satz, kostenlose Prüfungen vergleichen Zahlen, Preise, Links und Namen, und nur die zweifelhaften Sätze warten auf dich in der Liste «Zu prüfen»."

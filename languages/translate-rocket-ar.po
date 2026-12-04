@@ -8531,3 +8531,78 @@ msgstr "لإنهاء الترجمة اليوم مجانًا: مفتاح ذكاء
 
 msgid "TranslateRocket reads your pages the way a visitor opens them. A security plugin, a firewall of your hosting or a maintenance mode can stop it. Open your home page in a new tab to check that it shows, then press «Translate my site» again. If it still finds nothing, write to us with «Help» and we will look at it."
 msgstr "يقرأ TranslateRocket صفحاتك كما يفتحها الزائر. قد تمنع ذلك إضافة أمان أو جدار حماية لدى الاستضافة أو وضع الصيانة. افتح صفحتك الرئيسية في تبويب جديد لتتأكد من ظهورها، ثم اضغط «ترجم موقعي» مرة أخرى. إذا لم يجد شيئًا بعد، راسلنا من «المساعدة» وسنتحقق من الأمر."
+
+msgid "Double-checked translation"
+msgstr "ترجمة بتدقيق مزدوج"
+
+msgid "Two or three translators of different families on every sentence, with your own keys"
+msgstr "مترجمان أو ثلاثة من عائلات مختلفة لكل جملة، بمفاتيحك الخاصة"
+
+msgid "Free checks on every version: numbers, prices, opening times, links, e-mail addresses, HTML, protected names, glossary, form of address"
+msgstr "فحوص مجانية لكل نسخة: الأرقام، الأسعار، مواعيد العمل، الروابط، عناوين البريد، HTML، الأسماء المحمية، المسرد، صيغة المخاطبة"
+
+msgid "An AI judge only for the sentences where the translators disagree, with the reason"
+msgstr "حَكَم ذكاء اصطناعي فقط للجمل التي يختلف عليها المترجمون، مع السبب"
+
+msgid "A confidence score for every sentence: the doubtful ones wait for you in a «To review» list"
+msgstr "درجة ثقة لكل جملة: الجمل المشكوك فيها تنتظرك في قائمة «للمراجعة»"
+
+msgid "The site translated by itself"
+msgstr "الموقع يُترجم نفسه"
+
+msgid "A page translated in the background as soon as you publish or update it"
+msgstr "صفحة تُترجم في الخلفية بمجرد نشرها أو تحديثها"
+
+msgid "The whole site kept translated, with a weekly report"
+msgstr "الموقع كله يبقى مترجمًا، مع تقرير أسبوعي"
+
+msgid "The cost shown before you translate, and a recheck of what is already translated"
+msgstr "التكلفة تظهر قبل الترجمة، مع فحص جديد لما تُرجم بالفعل"
+
+msgid "The AI built into Chrome, with no key"
+msgstr "الذكاء الاصطناعي المدمج في Chrome، بلا مفتاح"
+
+msgid "It weighs the sentences in «To review» and helps you choose"
+msgstr "يقيّم الجمل في «للمراجعة» ويساعدك على الاختيار"
+
+msgid "It points out typos in your original texts"
+msgstr "يشير إلى الأخطاء المطبعية في نصوصك الأصلية"
+
+msgid "It runs on your computer: the texts do not leave it"
+msgstr "يعمل على حاسوبك: النصوص لا تغادره"
+
+msgid "SEO and addresses"
+msgstr "SEO والعناوين"
+
+msgid "Addresses not found, per language: a similar page proposed, and a 301 in one click"
+msgstr "عناوين غير موجودة لكل لغة: صفحة مشابهة مقترحة وتحويل 301 بنقرة واحدة"
+
+msgid "A domain for each language: mysite.de instead of mysite.com/de/"
+msgstr "نطاق لكل لغة: mysite.de بدلًا من mysite.com/de/"
+
+msgid "For companies and agencies"
+msgstr "للشركات والوكالات"
+
+msgid "A history of every change, with «Put back»"
+msgstr "سجل لكل تعديل، مع «إرجاع»"
+
+msgid "External translators with a secret link: no account, only the pages you choose"
+msgstr "مترجمون خارجيون برابط سري: بلا حساب، فقط الصفحات التي تختارها"
+
+msgid "A temporary access for support, with a log of every visit"
+msgstr "وصول مؤقت للدعم، مع سجل لكل زيارة"
+
+msgid "OVHcloud AI, hosted in Europe, with no key"
+msgstr "ذكاء OVHcloud الاصطناعي، مستضاف في أوروبا، بلا مفتاح"
+
+msgid "What TranslateRocket Premium adds"
+msgstr "ما يضيفه TranslateRocket Premium"
+
+msgid "Premium is a separate plugin that works next to this one, with your own keys. Nothing is taken away from the free plugin: it stays free, with everything it has today."
+msgstr "Premium إضافة منفصلة تعمل بجانب هذه الإضافة، بمفاتيحك الخاصة. لا يُنتزع شيء من الإضافة المجانية: تبقى مجانية، بكل ما فيها اليوم."
+
+msgid "With Premium, the translated addresses that answered «not found» are listed for each language, with a similar page proposed: one click and the address leads there with a 301."
+msgstr "مع Premium تُعرض العناوين المترجمة التي ردّت «غير موجود» لكل لغة، مع صفحة مشابهة مقترحة: نقرة واحدة ويقود العنوان إليها بتحويل 301."
+
+msgid "With Premium, two or three translators translate every sentence, free checks compare numbers, prices, links and names, and only the sentences in doubt wait for you in a «To review» list."
+msgstr "مع Premium يترجم مترجمان أو ثلاثة كل جملة، وتقارن فحوص مجانية الأرقام والأسعار والروابط والأسماء، ولا تنتظرك إلا الجمل المشكوك فيها في قائمة «للمراجعة»."

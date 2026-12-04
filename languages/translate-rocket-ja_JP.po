@@ -7546,3 +7546,78 @@ msgstr "今日中に、無料で終わらせるには：AIキーが残りを数�
 
 msgid "TranslateRocket reads your pages the way a visitor opens them. A security plugin, a firewall of your hosting or a maintenance mode can stop it. Open your home page in a new tab to check that it shows, then press «Translate my site» again. If it still finds nothing, write to us with «Help» and we will look at it."
 msgstr "TranslateRocket は訪問者がページを開くのと同じ方法でページを読み取ります。セキュリティプラグイン、ホスティングのファイアウォール、メンテナンスモードがこれを妨げることがあります。新しいタブでトップページを開いて表示されることを確認し、もう一度「サイトを翻訳する」を押してください。それでも何も見つからない場合は「ヘルプ」からご連絡ください。確認します。"
+
+msgid "Double-checked translation"
+msgstr "ダブルチェック付きの翻訳"
+
+msgid "Two or three translators of different families on every sentence, with your own keys"
+msgstr "文ごとに異なる系統の翻訳エンジンを2〜3個、ご自身のキーで"
+
+msgid "Free checks on every version: numbers, prices, opening times, links, e-mail addresses, HTML, protected names, glossary, form of address"
+msgstr "各訳文の無料チェック：数字、価格、営業時間、リンク、メールアドレス、HTML、保護する名前、用語集、敬語の形"
+
+msgid "An AI judge only for the sentences where the translators disagree, with the reason"
+msgstr "翻訳エンジンの意見が割れた文だけにAI審査員、理由つき"
+
+msgid "A confidence score for every sentence: the doubtful ones wait for you in a «To review» list"
+msgstr "文ごとの信頼度スコア：疑わしい文は「要確認」リストで待っています"
+
+msgid "The site translated by itself"
+msgstr "サイトが自動で翻訳"
+
+msgid "A page translated in the background as soon as you publish or update it"
+msgstr "ページを公開・更新するとすぐにバックグラウンドで翻訳"
+
+msgid "The whole site kept translated, with a weekly report"
+msgstr "サイト全体を常に翻訳済みに、週次レポートつき"
+
+msgid "The cost shown before you translate, and a recheck of what is already translated"
+msgstr "翻訳前に費用を表示、翻訳済みの内容も再チェック"
+
+msgid "The AI built into Chrome, with no key"
+msgstr "Chrome内蔵のAI、キー不要"
+
+msgid "It weighs the sentences in «To review» and helps you choose"
+msgstr "「要確認」の文を評価し、選ぶのを手伝います"
+
+msgid "It points out typos in your original texts"
+msgstr "元のテキストの誤字を指摘します"
+
+msgid "It runs on your computer: the texts do not leave it"
+msgstr "お使いのパソコン上で動作：テキストは外に出ません"
+
+msgid "SEO and addresses"
+msgstr "SEOとアドレス"
+
+msgid "Addresses not found, per language: a similar page proposed, and a 301 in one click"
+msgstr "言語ごとの見つからないアドレス：似たページを提案し、ワンクリックで301"
+
+msgid "A domain for each language: mysite.de instead of mysite.com/de/"
+msgstr "言語ごとのドメイン：mysite.com/de/ の代わりに mysite.de"
+
+msgid "For companies and agencies"
+msgstr "企業・制作会社向け"
+
+msgid "A history of every change, with «Put back»"
+msgstr "すべての変更履歴、「元に戻す」つき"
+
+msgid "External translators with a secret link: no account, only the pages you choose"
+msgstr "秘密のリンクで外部翻訳者：アカウント不要、選んだページだけ"
+
+msgid "A temporary access for support, with a log of every visit"
+msgstr "サポート用の一時アクセス、すべての訪問を記録"
+
+msgid "OVHcloud AI, hosted in Europe, with no key"
+msgstr "ヨーロッパでホストされるOVHcloudのAI、キー不要"
+
+msgid "What TranslateRocket Premium adds"
+msgstr "TranslateRocket Premium で追加されるもの"
+
+msgid "Premium is a separate plugin that works next to this one, with your own keys. Nothing is taken away from the free plugin: it stays free, with everything it has today."
+msgstr "Premium はこのプラグインと並んで動作する別のプラグインで、ご自身のキーを使います。無料プラグインから何かがなくなることはありません。今あるすべての機能とともに無料のままです。"
+
+msgid "With Premium, the translated addresses that answered «not found» are listed for each language, with a similar page proposed: one click and the address leads there with a 301."
+msgstr "Premium では、「見つかりません」と応答した翻訳済みアドレスが言語ごとに一覧表示され、似たページが提案されます。ワンクリックでそのアドレスが301でそこへ移動します。"
+
+msgid "With Premium, two or three translators translate every sentence, free checks compare numbers, prices, links and names, and only the sentences in doubt wait for you in a «To review» list."
+msgstr "Premium では、2〜3個の翻訳エンジンがすべての文を翻訳し、無料チェックが数字・価格・リンク・名前を比較し、疑わしい文だけが「要確認」リストで待っています。"

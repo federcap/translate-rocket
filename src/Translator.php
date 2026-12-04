@@ -251,6 +251,14 @@ class Translator {
 		// provider runs out of credit (or its key is rejected) mid-job, the next
 		// one takes over — a big translation can span several accounts.
 		$providers = Registry::ordered();
+		/**
+		 * The fallback chain used for one language (1.8.67, for TranslateRocket Premium: an engine per language, and a
+		 * monthly spending cap that takes the paid engines out). Not used when the user chose one engine explicitly.
+		 *
+		 * @param \TranslateRocket\Providers\ProviderInterface[] $providers The chain, in priority order.
+		 * @param string                                         $lang      Target language.
+		 */
+		$providers = array_values( array_filter( (array) apply_filters( 'trrocket_translate_chain', $providers, $lang ), static fn( $p ) => $p instanceof \TranslateRocket\Providers\ProviderInterface ) );
 		if ( '' !== $solo ) {
 			$scelto    = Registry::get( $solo );
 			$providers = ( $scelto && $scelto->is_configured() ) ? array( $scelto ) : array();

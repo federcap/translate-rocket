@@ -7602,3 +7602,78 @@ msgstr "Чтобы закончить сегодня, бесплатно: клю
 
 msgid "TranslateRocket reads your pages the way a visitor opens them. A security plugin, a firewall of your hosting or a maintenance mode can stop it. Open your home page in a new tab to check that it shows, then press «Translate my site» again. If it still finds nothing, write to us with «Help» and we will look at it."
 msgstr "TranslateRocket читает ваши страницы так, как их открывает посетитель. Этому может помешать плагин безопасности, файрвол хостинга или режим обслуживания. Откройте главную страницу в новой вкладке и убедитесь, что она показывается, затем снова нажмите «Перевести мой сайт». Если текст всё равно не найден, напишите нам через «Помощь», и мы посмотрим."
+
+msgid "Double-checked translation"
+msgstr "Перевод с двойной проверкой"
+
+msgid "Two or three translators of different families on every sentence, with your own keys"
+msgstr "Два или три переводчика разных семейств для каждой фразы, с вашими собственными ключами"
+
+msgid "Free checks on every version: numbers, prices, opening times, links, e-mail addresses, HTML, protected names, glossary, form of address"
+msgstr "Бесплатные проверки каждой версии: числа, цены, часы работы, ссылки, адреса e-mail, HTML, защищённые названия, глоссарий, форма обращения"
+
+msgid "An AI judge only for the sentences where the translators disagree, with the reason"
+msgstr "ИИ-судья только для фраз, в которых переводчики расходятся, с объяснением"
+
+msgid "A confidence score for every sentence: the doubtful ones wait for you in a «To review» list"
+msgstr "Оценка надёжности для каждой фразы: сомнительные ждут вас в списке «На проверку»"
+
+msgid "The site translated by itself"
+msgstr "Сайт переводится сам"
+
+msgid "A page translated in the background as soon as you publish or update it"
+msgstr "Страница переводится в фоне, как только вы её публикуете или обновляете"
+
+msgid "The whole site kept translated, with a weekly report"
+msgstr "Весь сайт всегда переведён, с еженедельным отчётом"
+
+msgid "The cost shown before you translate, and a recheck of what is already translated"
+msgstr "Стоимость показывается до перевода, и уже переведённое проверяется заново"
+
+msgid "The AI built into Chrome, with no key"
+msgstr "ИИ, встроенный в Chrome, без ключа"
+
+msgid "It weighs the sentences in «To review» and helps you choose"
+msgstr "Он оценивает фразы в «На проверку» и помогает выбрать"
+
+msgid "It points out typos in your original texts"
+msgstr "Он указывает на опечатки в ваших исходных текстах"
+
+msgid "It runs on your computer: the texts do not leave it"
+msgstr "Он работает на вашем компьютере: тексты его не покидают"
+
+msgid "SEO and addresses"
+msgstr "SEO и адреса"
+
+msgid "Addresses not found, per language: a similar page proposed, and a 301 in one click"
+msgstr "Ненайденные адреса по каждому языку: похожая страница на выбор и 301 в один клик"
+
+msgid "A domain for each language: mysite.de instead of mysite.com/de/"
+msgstr "Отдельный домен для каждого языка: mysite.de вместо mysite.com/de/"
+
+msgid "For companies and agencies"
+msgstr "Для компаний и агентств"
+
+msgid "A history of every change, with «Put back»"
+msgstr "История каждого изменения, с кнопкой «Вернуть»"
+
+msgid "External translators with a secret link: no account, only the pages you choose"
+msgstr "Внешние переводчики по секретной ссылке: без учётной записи, только выбранные вами страницы"
+
+msgid "A temporary access for support, with a log of every visit"
+msgstr "Временный доступ для поддержки, с журналом каждого визита"
+
+msgid "OVHcloud AI, hosted in Europe, with no key"
+msgstr "ИИ OVHcloud, размещённый в Европе, без ключа"
+
+msgid "What TranslateRocket Premium adds"
+msgstr "Что добавляет TranslateRocket Premium"
+
+msgid "Premium is a separate plugin that works next to this one, with your own keys. Nothing is taken away from the free plugin: it stays free, with everything it has today."
+msgstr "Premium — отдельный плагин, который работает рядом с этим, с вашими собственными ключами. У бесплатного плагина ничего не отнимается: он остаётся бесплатным, со всем, что в нём есть сегодня."
+
+msgid "With Premium, the translated addresses that answered «not found» are listed for each language, with a similar page proposed: one click and the address leads there with a 301."
+msgstr "С Premium переведённые адреса, ответившие «не найдено», перечислены по каждому языку, с предложенной похожей страницей: один клик — и адрес ведёт туда с 301."
+
+msgid "With Premium, two or three translators translate every sentence, free checks compare numbers, prices, links and names, and only the sentences in doubt wait for you in a «To review» list."
+msgstr "С Premium два или три переводчика переводят каждую фразу, бесплатные проверки сравнивают числа, цены, ссылки и названия, и только сомнительные фразы ждут вас в списке «На проверку»."

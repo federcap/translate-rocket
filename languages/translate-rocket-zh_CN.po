@@ -8391,3 +8391,78 @@ msgstr "想今天就免费完成：AI 密钥几分钟内就能翻译剩下的内
 
 msgid "TranslateRocket reads your pages the way a visitor opens them. A security plugin, a firewall of your hosting or a maintenance mode can stop it. Open your home page in a new tab to check that it shows, then press «Translate my site» again. If it still finds nothing, write to us with «Help» and we will look at it."
 msgstr "TranslateRocket 会像访客打开页面那样读取您的页面。安全插件、主机的防火墙或维护模式可能会阻止它。请在新标签页中打开您的首页，确认能正常显示，然后再次点击「翻译我的网站」。如果仍然找不到任何内容，请通过「帮助」联系我们，我们会帮您查看。"
+
+msgid "Double-checked translation"
+msgstr "双重检查的翻译"
+
+msgid "Two or three translators of different families on every sentence, with your own keys"
+msgstr "每句话由两到三个不同系列的翻译引擎翻译，使用您自己的密钥"
+
+msgid "Free checks on every version: numbers, prices, opening times, links, e-mail addresses, HTML, protected names, glossary, form of address"
+msgstr "每个版本的免费检查：数字、价格、营业时间、链接、电子邮件地址、HTML、受保护的名称、术语表、称呼方式"
+
+msgid "An AI judge only for the sentences where the translators disagree, with the reason"
+msgstr "只有翻译引擎意见不一的句子才交给 AI 评审，并说明理由"
+
+msgid "A confidence score for every sentence: the doubtful ones wait for you in a «To review» list"
+msgstr "每句话都有可信度评分：有疑问的句子在「待审核」列表中等您处理"
+
+msgid "The site translated by itself"
+msgstr "网站自动翻译"
+
+msgid "A page translated in the background as soon as you publish or update it"
+msgstr "页面一发布或更新，就在后台翻译"
+
+msgid "The whole site kept translated, with a weekly report"
+msgstr "整个网站始终保持翻译，附每周报告"
+
+msgid "The cost shown before you translate, and a recheck of what is already translated"
+msgstr "翻译前显示费用，并重新检查已翻译的内容"
+
+msgid "The AI built into Chrome, with no key"
+msgstr "Chrome 内置的 AI，无需密钥"
+
+msgid "It weighs the sentences in «To review» and helps you choose"
+msgstr "它会评估「待审核」中的句子，帮您做选择"
+
+msgid "It points out typos in your original texts"
+msgstr "它会指出原文中的错别字"
+
+msgid "It runs on your computer: the texts do not leave it"
+msgstr "它在您的电脑上运行：文本不会离开电脑"
+
+msgid "SEO and addresses"
+msgstr "SEO 与网址"
+
+msgid "Addresses not found, per language: a similar page proposed, and a 301 in one click"
+msgstr "每种语言中找不到的网址：推荐相似页面，一键设置 301"
+
+msgid "A domain for each language: mysite.de instead of mysite.com/de/"
+msgstr "每种语言一个域名：用 mysite.de 代替 mysite.com/de/"
+
+msgid "For companies and agencies"
+msgstr "面向企业和代理机构"
+
+msgid "A history of every change, with «Put back»"
+msgstr "每次修改的历史记录，可「恢复」"
+
+msgid "External translators with a secret link: no account, only the pages you choose"
+msgstr "用秘密链接邀请外部译者：无需账户，只开放您选择的页面"
+
+msgid "A temporary access for support, with a log of every visit"
+msgstr "供技术支持使用的临时访问，记录每次访问"
+
+msgid "OVHcloud AI, hosted in Europe, with no key"
+msgstr "托管在欧洲的 OVHcloud AI，无需密钥"
+
+msgid "What TranslateRocket Premium adds"
+msgstr "TranslateRocket Premium 增加了什么"
+
+msgid "Premium is a separate plugin that works next to this one, with your own keys. Nothing is taken away from the free plugin: it stays free, with everything it has today."
+msgstr "Premium 是一个独立插件，与本插件并行工作，使用您自己的密钥。免费插件不会失去任何功能：它保持免费，拥有今天的一切。"
+
+msgid "With Premium, the translated addresses that answered «not found» are listed for each language, with a similar page proposed: one click and the address leads there with a 301."
+msgstr "使用 Premium，回应「找不到」的已翻译网址会按语言列出，并推荐相似页面：一键即可让该网址以 301 跳转过去。"
+
+msgid "With Premium, two or three translators translate every sentence, free checks compare numbers, prices, links and names, and only the sentences in doubt wait for you in a «To review» list."
+msgstr "使用 Premium，每句话由两到三个翻译引擎翻译，免费检查会比对数字、价格、链接和名称，只有有疑问的句子才会在「待审核」列表中等您处理。"

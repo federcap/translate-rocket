@@ -21,6 +21,18 @@ class PremiumNote {
 	const URL = 'https://translaterocket.com/premium/';
 
 	/**
+	 * The page that lists what Premium adds (1.8.67), only while Premium is not active.
+	 */
+	const SLUG = 'translate-rocket-premium-info';
+
+	/**
+	 * Whether the Premium page and its button are shown.
+	 */
+	public static function shown(): bool {
+		return ! defined( 'TRRPREM_VERSION' );
+	}
+
+	/**
 	 * Prints the card, unless Premium is already active on this site.
 	 *
 	 * @param string $where Where it is shown: «ai» or «overview» (only a CSS hook).
@@ -45,6 +57,86 @@ class PremiumNote {
 	 */
 	public function register(): void {
 		add_action( 'admin_post_trrocket_premium_hint', array( $this, 'hide_hint' ) );
+		add_action( 'admin_menu', array( $this, 'menu' ), 30 );
+	}
+
+	/**
+	 * Submenu «Premium», last (4/12/2026, Federico: «nel plugin fai sì che spuntino le caratteristiche del premium»).
+	 */
+	public function menu(): void {
+		if ( ! self::shown() ) {
+			return;
+		}
+		add_submenu_page( 'translate-rocket', 'TranslateRocket Premium', 'Premium', 'manage_options', self::SLUG, array( $this, 'page' ) );
+	}
+
+	/**
+	 * The page: what Premium adds, grouped, with the link to its page. Nothing here is locked or asks for a licence.
+	 */
+	public function page(): void {
+		$groups = array(
+			array(
+				'dashicons-yes-alt',
+				__( 'Double-checked translation', 'translate-rocket' ),
+				array(
+					__( 'Two or three translators of different families on every sentence, with your own keys', 'translate-rocket' ),
+					__( 'Free checks on every version: numbers, prices, opening times, links, e-mail addresses, HTML, protected names, glossary, form of address', 'translate-rocket' ),
+					__( 'An AI judge only for the sentences where the translators disagree, with the reason', 'translate-rocket' ),
+					__( 'A confidence score for every sentence: the doubtful ones wait for you in a «To review» list', 'translate-rocket' ),
+				),
+			),
+			array(
+				'dashicons-update',
+				__( 'The site translated by itself', 'translate-rocket' ),
+				array(
+					__( 'A page translated in the background as soon as you publish or update it', 'translate-rocket' ),
+					__( 'The whole site kept translated, with a weekly report', 'translate-rocket' ),
+					__( 'The cost shown before you translate, and a recheck of what is already translated', 'translate-rocket' ),
+				),
+			),
+			array(
+				'dashicons-google',
+				__( 'The AI built into Chrome, with no key', 'translate-rocket' ),
+				array(
+					__( 'It weighs the sentences in «To review» and helps you choose', 'translate-rocket' ),
+					__( 'It points out typos in your original texts', 'translate-rocket' ),
+					__( 'It runs on your computer: the texts do not leave it', 'translate-rocket' ),
+				),
+			),
+			array(
+				'dashicons-chart-line',
+				__( 'SEO and addresses', 'translate-rocket' ),
+				array(
+					__( 'Addresses not found, per language: a similar page proposed, and a 301 in one click', 'translate-rocket' ),
+					__( 'A domain for each language: mysite.de instead of mysite.com/de/', 'translate-rocket' ),
+				),
+			),
+			array(
+				'dashicons-groups',
+				__( 'For companies and agencies', 'translate-rocket' ),
+				array(
+					__( 'A history of every change, with «Put back»', 'translate-rocket' ),
+					__( 'External translators with a secret link: no account, only the pages you choose', 'translate-rocket' ),
+					__( 'A temporary access for support, with a log of every visit', 'translate-rocket' ),
+					__( 'OVHcloud AI, hosted in Europe, with no key', 'translate-rocket' ),
+				),
+			),
+		);
+		echo '<div class="wrap trrocket-wrap">';
+		Admin::header( self::SLUG );
+		echo '<h1 class="trr-page-title">' . esc_html__( 'What TranslateRocket Premium adds', 'translate-rocket' ) . '</h1>';
+		echo '<p class="trrocket-tagline">' . esc_html__( 'Premium is a separate plugin that works next to this one, with your own keys. Nothing is taken away from the free plugin: it stays free, with everything it has today.', 'translate-rocket' ) . '</p>';
+		echo '<div class="trr-prem-grid">';
+		foreach ( $groups as $g ) {
+			echo '<div class="trr-prem-card"><h2><span class="dashicons ' . esc_attr( $g[0] ) . '" aria-hidden="true"></span> ' . esc_html( $g[1] ) . '</h2><ul>';
+			foreach ( $g[2] as $li ) {
+				echo '<li>' . esc_html( $li ) . '</li>';
+			}
+			echo '</ul></div>';
+		}
+		echo '</div>';
+		echo '<p class="trr-prem-cta"><a class="button button-primary button-hero" href="' . esc_url( self::URL ) . '" target="_blank" rel="noopener">' . esc_html__( 'See Premium', 'translate-rocket' ) . ' ↗</a></p>';
+		echo '</div>';
 	}
 
 	/**
@@ -57,7 +149,8 @@ class PremiumNote {
 		if ( defined( 'TRRPREM_VERSION' ) || ! current_user_can( 'manage_options' ) ) {
 			return;
 		}
-		if ( 'switcher' !== $where && LabsPromo::installed() ) {
+		// Labs (installed) already has these two: no line about them.
+		if ( in_array( $where, array( 'list', 'diagnostics' ), true ) && LabsPromo::installed() ) {
 			return;
 		}
 		if ( in_array( $where, (array) get_user_meta( get_current_user_id(), 'trrocket_premium_hints', true ), true ) ) {
@@ -67,6 +160,9 @@ class PremiumNote {
 			'list'        => __( 'Working with a translator or an agency? With Premium you send them a secret link: no account, only the pages you choose, and nothing goes online before you approve it.', 'translate-rocket' ),
 			'switcher'    => __( 'With Premium each language can have its own domain: mysite.de instead of mysite.com/de/.', 'translate-rocket' ),
 			'diagnostics' => __( 'With Premium you can give support a temporary access that opens only the translation tools and keeps a log of every visit: no password to share.', 'translate-rocket' ),
+			// 1.8.67 (4/12/2026): where the free plugin does the same job by hand.
+			'addresses'   => __( 'With Premium, the translated addresses that answered «not found» are listed for each language, with a similar page proposed: one click and the address leads there with a 301.', 'translate-rocket' ),
+			'check'       => __( 'With Premium, two or three translators translate every sentence, free checks compare numbers, prices, links and names, and only the sentences in doubt wait for you in a «To review» list.', 'translate-rocket' ),
 		);
 		if ( ! isset( $lines[ $where ] ) ) {
 			return;
@@ -85,7 +181,7 @@ class PremiumNote {
 			wp_die( esc_html__( 'Sorry, you are not allowed to do that.', 'translate-rocket' ) );
 		}
 		$hint = isset( $_GET['hint'] ) ? sanitize_key( wp_unslash( $_GET['hint'] ) ) : '';
-		if ( in_array( $hint, array( 'list', 'switcher', 'diagnostics' ), true ) ) {
+		if ( in_array( $hint, array( 'list', 'switcher', 'diagnostics', 'addresses', 'check' ), true ) ) {
 			$seen   = array_filter( (array) get_user_meta( get_current_user_id(), 'trrocket_premium_hints', true ) );
 			$seen[] = $hint;
 			update_user_meta( get_current_user_id(), 'trrocket_premium_hints', array_values( array_unique( $seen ) ) );
