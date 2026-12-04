@@ -7704,3 +7704,9 @@ msgstr "Всплывающее окно, сообщение после щелч�
 
 msgid "Also collect the text that scripts show only to visitors"
 msgstr "Собирать также текст, который скрипты показывают только посетителям"
+
+msgid "Languages your site does not have, translated in the browser of the visitor who asks for them: off until you turn it on"
+msgstr "Языки, которых нет на вашем сайте, переводятся в браузере посетителя, который их просит: выключено, пока вы не включите"
+
+msgid "A one-line snippet for sites that are not WordPress (Shopify, Wix, static pages): this site translates them, with a daily cap and your spending limit"
+msgstr "Сниппет в одну строку для сайтов не на WordPress (Shopify, Wix, статические страницы): их переводит этот сайт, с дневным пределом и вашим лимитом расходов"

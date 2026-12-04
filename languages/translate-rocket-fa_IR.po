@@ -8521,3 +8521,9 @@ msgstr "یک پنجرهٔ بازشو، پیامی پس از کلیک، ابزا�
 
 msgid "Also collect the text that scripts show only to visitors"
 msgstr "متنی را هم که اسکریپت‌ها فقط به بازدیدکنندگان نشان می‌دهند جمع‌آوری کن"
+
+msgid "Languages your site does not have, translated in the browser of the visitor who asks for them: off until you turn it on"
+msgstr "زبان‌هایی که سایت شما ندارد، در مرورگر بازدیدکننده‌ای که آن‌ها را می‌خواهد ترجمه می‌شوند: تا وقتی روشنش نکنید خاموش است"
+
+msgid "A one-line snippet for sites that are not WordPress (Shopify, Wix, static pages): this site translates them, with a daily cap and your spending limit"
+msgstr "یک قطعه‌کد یک‌خطی برای سایت‌هایی که وردپرس نیستند (Shopify، Wix، صفحه‌های ایستا): این سایت آن‌ها را ترجمه می‌کند، با سقف روزانه و سقف هزینهٔ شما"

@@ -8493,3 +8493,9 @@ msgstr "Pop-up, pesan setelah klik, widget pemesanan: sebagian teks ditulis Java
 
 msgid "Also collect the text that scripts show only to visitors"
 msgstr "Kumpulkan juga teks yang hanya ditampilkan skrip kepada pengunjung"
+
+msgid "Languages your site does not have, translated in the browser of the visitor who asks for them: off until you turn it on"
+msgstr "Bahasa yang tidak dimiliki situs Anda, diterjemahkan di browser pengunjung yang memintanya: mati sampai Anda menyalakannya"
+
+msgid "A one-line snippet for sites that are not WordPress (Shopify, Wix, static pages): this site translates them, with a daily cap and your spending limit"
+msgstr "Cuplikan satu baris untuk situs yang bukan WordPress (Shopify, Wix, halaman statis): situs ini yang menerjemahkannya, dengan batas harian dan batas pengeluaran Anda"

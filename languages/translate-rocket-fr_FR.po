@@ -7674,3 +7674,9 @@ msgstr "Une fenêtre surgissante, un message après un clic, un widget de réser
 
 msgid "Also collect the text that scripts show only to visitors"
 msgstr "Recueillir aussi le texte que les scripts ne montrent qu’aux visiteurs"
+
+msgid "Languages your site does not have, translated in the browser of the visitor who asks for them: off until you turn it on"
+msgstr "Les langues que votre site n’a pas, traduites dans le navigateur du visiteur qui les demande : désactivée tant que vous ne l’activez pas"
+
+msgid "A one-line snippet for sites that are not WordPress (Shopify, Wix, static pages): this site translates them, with a daily cap and your spending limit"
+msgstr "Un extrait d’une ligne pour les sites qui ne sont pas sous WordPress (Shopify, Wix, pages statiques) : ce site les traduit, avec un plafond quotidien et votre plafond de dépenses"

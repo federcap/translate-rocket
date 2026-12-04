@@ -7648,3 +7648,9 @@ msgstr "ポップアップ、クリック後のメッセージ、予約ウィジ
 
 msgid "Also collect the text that scripts show only to visitors"
 msgstr "スクリプトが訪問者にだけ表示するテキストも収集する"
+
+msgid "Languages your site does not have, translated in the browser of the visitor who asks for them: off until you turn it on"
+msgstr "サイトにない言語を、それを求める訪問者のブラウザーで翻訳します。オンにするまではオフです"
+
+msgid "A one-line snippet for sites that are not WordPress (Shopify, Wix, static pages): this site translates them, with a daily cap and your spending limit"
+msgstr "WordPress 以外のサイト（Shopify、Wix、静的ページ）向けの 1 行のスニペット：このサイトが翻訳し、1 日の上限と支出上限が適用されます"

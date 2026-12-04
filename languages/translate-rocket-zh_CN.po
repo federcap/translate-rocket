@@ -8493,3 +8493,9 @@ msgstr "弹窗、点击后的提示、预订小工具：有些文字由 JavaScri
 
 msgid "Also collect the text that scripts show only to visitors"
 msgstr "同时收集脚本只显示给访客的文字"
+
+msgid "Languages your site does not have, translated in the browser of the visitor who asks for them: off until you turn it on"
+msgstr "您的网站没有的语言，在提出需要的访客的浏览器中翻译：在您开启之前保持关闭"
+
+msgid "A one-line snippet for sites that are not WordPress (Shopify, Wix, static pages): this site translates them, with a daily cap and your spending limit"
+msgstr "为非 WordPress 网站（Shopify、Wix、静态页面）准备的一行代码片段：由本站翻译，并受每日上限和您的支出上限约束"

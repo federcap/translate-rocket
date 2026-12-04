@@ -5,7 +5,7 @@ Tags: translate, translation, multilingual, language, woocommerce
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.8.69
+Stable tag: 1.8.70
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -235,6 +235,10 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 6. Design the language switcher — dropdown or list, flags, colours — with a live preview.
 
 == Changelog ==
+
+= 1.8.70 =
+* Improved: the «Premium» page lists the two new functions of TranslateRocket Premium 1.8.0: languages your site does not have, translated in the browser of the visitor who asks for them, and a one-line snippet that lets this site translate a site that is not WordPress. Nothing in this plugin is locked or limited.
+* Translations: the new lines of the «Premium» page in all 15 languages of the plugin.
 
 = 1.8.69 =
 * New: text that a script shows only to visitors — a message after a click, a booking widget, a pop-up for guests — is now collected too, so it gets translated like the rest of the page. Until now it was collected only when an administrator saw it. The visitor's browser reports it from the pages in the language of the site, for one page view in four, and it joins the sentences to translate once two different visitors reported the same one. Nothing with a number, an «@» or a link is taken, never from someone who is logged in, never on the cart, the checkout or the account. No translation engine is called, nothing leaves your site, and nothing is left on the visitor's device (no cookie). «Text added by scripts» in the settings turns it off.
@@ -848,6 +852,9 @@ plugin and readable at
 https://plugins.svn.wordpress.org/translate-rocket/trunk/changelog.txt
 
 == Upgrade Notice ==
+
+= 1.8.70 =
+The «Premium» page lists what TranslateRocket Premium 1.8.0 adds.
 
 = 1.8.69 =
 Text that scripts show only to visitors (pop-ups, messages after a click) is now collected and translated too.

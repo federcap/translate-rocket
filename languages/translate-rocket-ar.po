@@ -8633,3 +8633,9 @@ msgstr "نافذة منبثقة، رسالة بعد نقرة، أداة حجز: 
 
 msgid "Also collect the text that scripts show only to visitors"
 msgstr "اجمع أيضًا النص الذي تعرضه السكربتات للزوار فقط"
+
+msgid "Languages your site does not have, translated in the browser of the visitor who asks for them: off until you turn it on"
+msgstr "اللغات غير الموجودة في موقعك تُترجَم في متصفح الزائر الذي يطلبها: متوقفة إلى أن تشغّلها"
+
+msgid "A one-line snippet for sites that are not WordPress (Shopify, Wix, static pages): this site translates them, with a daily cap and your spending limit"
+msgstr "مقتطف من سطر واحد للمواقع التي لا تعمل بووردبريس (Shopify وWix والصفحات الثابتة): يترجمها هذا الموقع، مع حد يومي وحد إنفاقك"

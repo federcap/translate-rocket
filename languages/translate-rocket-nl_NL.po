@@ -7676,3 +7676,9 @@ msgstr "Een pop-up, een melding na een klik, een boekingswidget: sommige tekst w
 
 msgid "Also collect the text that scripts show only to visitors"
 msgstr "Ook de tekst verzamelen die scripts alleen aan bezoekers tonen"
+
+msgid "Languages your site does not have, translated in the browser of the visitor who asks for them: off until you turn it on"
+msgstr "Talen die je site niet heeft, vertaald in de browser van de bezoeker die erom vraagt: uit totdat je het inschakelt"
+
+msgid "A one-line snippet for sites that are not WordPress (Shopify, Wix, static pages): this site translates them, with a daily cap and your spending limit"
+msgstr "Een snippet van één regel voor sites die geen WordPress zijn (Shopify, Wix, statische pagina’s): deze site vertaalt ze, met een dagelijkse limiet en je uitgavenlimiet"
