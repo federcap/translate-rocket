@@ -8624,3 +8624,12 @@ msgstr "ملفات عمل للمترجمين المحترفين (XLIFF، لـ Tr
 
 msgid "AI assistants (WordPress abilities, MCP) can read what is missing in each language and, if you allow it, save translations"
 msgstr "مساعدو الذكاء الاصطناعي (قدرات WordPress وMCP) يقرؤون ما ينقص في كل لغة، ويحفظون الترجمات إذا سمحت بذلك"
+
+msgid "Text added by scripts"
+msgstr "نص تضيفه السكربتات"
+
+msgid "A pop-up, a message after a click, a booking widget: some text is written by JavaScript only for visitors, so you never see it and it stays untranslated. With this on, the browser of a visitor reports such text from the pages in the language of your site, and it joins the sentences to translate once two different visitors reported the same one. Nothing with a number, an «@» or a link is taken, never from someone who is logged in, never on the cart, the checkout or the account. No translation engine is called."
+msgstr "نافذة منبثقة، رسالة بعد نقرة، أداة حجز: بعض النصوص يكتبها JavaScript للزوار فقط، فلا تراها أنت أبدًا وتبقى بلا ترجمة. عند تفعيل هذا الخيار يبلّغ متصفح الزائر عن هذا النص من الصفحات التي بلغة موقعك، وينضم إلى الجمل المطلوب ترجمتها بعد أن يبلّغ زائران مختلفان عن النص نفسه. لا يؤخذ أي شيء فيه رقم أو «@» أو رابط، ولا من مستخدم مسجّل الدخول، ولا في السلة أو صفحة الدفع أو الحساب. لا يُستدعى أي محرك ترجمة."
+
+msgid "Also collect the text that scripts show only to visitors"
+msgstr "اجمع أيضًا النص الذي تعرضه السكربتات للزوار فقط"

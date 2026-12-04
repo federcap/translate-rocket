@@ -7667,3 +7667,12 @@ msgstr "Werkbestanden voor professionele vertalers (XLIFF, voor Trados, memoQ, P
 
 msgid "AI assistants (WordPress abilities, MCP) can read what is missing in each language and, if you allow it, save translations"
 msgstr "AI-assistenten (WordPress-abilities, MCP) lezen wat er in elke taal ontbreekt en slaan, als je het toestaat, vertalingen op"
+
+msgid "Text added by scripts"
+msgstr "Tekst toegevoegd door scripts"
+
+msgid "A pop-up, a message after a click, a booking widget: some text is written by JavaScript only for visitors, so you never see it and it stays untranslated. With this on, the browser of a visitor reports such text from the pages in the language of your site, and it joins the sentences to translate once two different visitors reported the same one. Nothing with a number, an «@» or a link is taken, never from someone who is logged in, never on the cart, the checkout or the account. No translation engine is called."
+msgstr "Een pop-up, een melding na een klik, een boekingswidget: sommige tekst wordt door JavaScript alleen voor bezoekers geschreven, dus jij ziet die nooit en hij blijft onvertaald. Staat dit aan, dan meldt de browser van een bezoeker zulke tekst vanaf de pagina’s in de taal van je site, en komt hij bij de te vertalen zinnen zodra twee verschillende bezoekers dezelfde hebben gemeld. Niets met een cijfer, een «@» of een link wordt meegenomen, nooit van iemand die is ingelogd, nooit in de winkelwagen, bij het afrekenen of in het account. Er wordt geen vertaalengine aangeroepen."
+
+msgid "Also collect the text that scripts show only to visitors"
+msgstr "Ook de tekst verzamelen die scripts alleen aan bezoekers tonen"

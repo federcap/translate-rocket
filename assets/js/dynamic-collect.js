@@ -1,7 +1,10 @@
 /**
  * TranslateRocket — collects text that JavaScript adds after the page has loaded.
  *
- * Loaded only for administrators, only on source-language pages. Cookie and consent
+ * Loaded for administrators, only on source-language pages — and, since 1.8.69, in a «guest»
+ * mode for one page view in four of visitors who are not logged in (cfg.guest): fewer and
+ * shorter strings, nothing with a number or an address, each string told once per visit (remembered in the tab only: nothing is left on the device).
+ * The server files a guest's string only when two different visitors reported it. Cookie and consent
  * banners, pop-ups and AJAX results are injected in the browser, so the server-side
  * engine never sees them and they never reach the translation screens. This watches
  * the page for such additions and files their text with the page, once per string.
@@ -62,7 +65,28 @@
 	}
 	var ATTRS      = [ 'alt', 'title', 'placeholder', 'aria-label' ];
 	var HAS_LETTER = /\p{L}/u;
-	var LIMIT      = 600;  // strings per page view, whatever happens on the page
+	var G          = cfg.guest || null;
+	var LIMIT      = G ? ( G.max || 40 ) : 600;  // strings per page view, whatever happens on the page
+	// Guest mode: what this tab already told the server (short hashes), so it tells it once.
+	// sessionStorage, like the translation observer: gone when the tab closes, no identifier.
+	var told       = {};
+	var toldList   = [];
+	if ( G ) {
+		try {
+			toldList = JSON.parse( window.sessionStorage.getItem( 'trr_dm' ) || '[]' ) || [];
+			toldList.forEach( function ( h ) { told[ h ] = 1; } );
+		} catch ( e ) {
+			toldList = [];
+		}
+	}
+	function hsh( s ) {
+		var h = 5381;
+		var i;
+		for ( i = 0; i < s.length; i++ ) {
+			h = ( ( h << 5 ) + h + s.charCodeAt( i ) ) | 0;
+		}
+		return ( h >>> 0 ).toString( 36 );
+	}
 	var seen       = {};
 	var pending    = {}; // queued, not sent yet
 	var queue      = [];
@@ -118,6 +142,10 @@
 			return;
 		}
 		var k = attr + '|' + t;
+		// A visitor's page: sentences only, and nothing that may be about one person or one moment.
+		if ( G && ( t.length > ( G.len || 300 ) || /\d|@|:\/\/|www\./.test( t ) || told[ hsh( k ) ] ) ) {
+			return;
+		}
 		if ( seen[ k ] ) {
 			// The same words met again while the first copy still waits hidden: the visible
 			// copy counts (7/10/2026: LatePoint has «Available Services» twice - hidden in a
@@ -196,7 +224,8 @@
 	function schedule() {
 		if ( ! timer ) {
 			// Banners often build themselves in several steps: wait for them to settle.
-			timer = window.setTimeout( flush, 1500 );
+			// For a visitor, longer: someone who leaves at once tells nothing.
+			timer = window.setTimeout( flush, G ? 4000 : 1500 );
 		}
 	}
 
@@ -237,8 +266,10 @@
 		}
 		sent += batch.length;
 		var body = new window.URLSearchParams();
-		body.append( 'action', 'trrocket_dyn_collect' );
-		body.append( 'nonce', cfg.nonce );
+		body.append( 'action', G ? 'trrocket_dyn_miss' : 'trrocket_dyn_collect' );
+		if ( ! G ) {
+			body.append( 'nonce', cfg.nonce );
+		}
 		body.append( 'page', cfg.page );
 		body.append( 'sig', cfg.sig );
 		body.append( 'title', cfg.title || '' );
@@ -248,6 +279,27 @@
 			credentials: 'same-origin',
 			headers: { 'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8' },
 			body: body.toString()
+		} ).then( function ( res ) {
+			return G ? res.json() : null;
+		} ).then( function ( res ) {
+			if ( ! G || ! res || ! res.success ) {
+				return;
+			}
+			var i;
+			for ( i = 0; i < batch.length; i++ ) {
+				var h = hsh( batch[ i ][ 1 ] + '|' + batch[ i ][ 0 ] );
+				if ( ! told[ h ] ) {
+					told[ h ] = 1;
+					toldList.push( h );
+				}
+			}
+			try {
+				window.sessionStorage.setItem( 'trr_dm', JSON.stringify( toldList.slice( -400 ) ) );
+				// Nothing the site did not know already: this tab rests until it is closed.
+				if ( res.data && res.data.quiet ) {
+					window.sessionStorage.setItem( 'trr_dq', '1' );
+				}
+			} catch ( e ) {}
 		} ).catch( function () {} );
 		if ( queue.length ) {
 			schedule();

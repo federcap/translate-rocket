@@ -24,6 +24,7 @@ if ( is_array( $trrocket_settings ) && ! empty( $trrocket_settings['delete_data_
 	$wpdb->query( "DROP TABLE IF EXISTS {$wpdb->prefix}trrocket_stats" );
 	wp_clear_scheduled_hook( 'trrocket_stats_prune' );
 	delete_option( 'trrocket_search_cursor' );
+	delete_option( 'trrocket_dyn_miss' );
 	wp_clear_scheduled_hook( 'trrocket_search_index' );
 
 	// Per-post meta: translated slugs (_trrocket_slug_*) and visibility rules (_trrocket_vis*).

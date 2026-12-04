@@ -7665,3 +7665,12 @@ msgstr "Fichiers de travail pour traducteurs professionnels (XLIFF, pour Trados,
 
 msgid "AI assistants (WordPress abilities, MCP) can read what is missing in each language and, if you allow it, save translations"
 msgstr "Les assistants IA (capacités WordPress, MCP) lisent ce qui manque dans chaque langue et, si vous le permettez, enregistrent des traductions"
+
+msgid "Text added by scripts"
+msgstr "Texte ajouté par des scripts"
+
+msgid "A pop-up, a message after a click, a booking widget: some text is written by JavaScript only for visitors, so you never see it and it stays untranslated. With this on, the browser of a visitor reports such text from the pages in the language of your site, and it joins the sentences to translate once two different visitors reported the same one. Nothing with a number, an «@» or a link is taken, never from someone who is logged in, never on the cart, the checkout or the account. No translation engine is called."
+msgstr "Une fenêtre surgissante, un message après un clic, un widget de réservation : une partie du texte est écrite par JavaScript uniquement pour les visiteurs, vous ne la voyez donc jamais et elle reste non traduite. Avec cette option, le navigateur d’un visiteur signale ce texte depuis les pages dans la langue de votre site, et il rejoint les phrases à traduire dès que deux visiteurs différents ont signalé la même. Rien de ce qui contient un chiffre, un « @ » ou un lien n’est pris, jamais d’une personne connectée, jamais sur le panier, la commande ou le compte. Aucun moteur de traduction n’est appelé."
+
+msgid "Also collect the text that scripts show only to visitors"
+msgstr "Recueillir aussi le texte que les scripts ne montrent qu’aux visiteurs"

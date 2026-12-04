@@ -1468,6 +1468,7 @@ class Admin {
 			$settings['url_bases_custom'] = $trr_ub;
 		}
 		$settings['translate_interface'] = ! empty( $_POST['translate_interface'] );
+		$settings['collect_from_visitors'] = ! empty( $_POST['collect_from_visitors'] );
 		$settings['auto_redirect']       = ! empty( $_POST['auto_redirect'] );
 		$settings['translated_search']   = ! empty( $_POST['translated_search'] );
 		$settings['iubenda_policies']    = \TranslateRocket\Integrations\ConsentBanners::clean_policies( isset( $_POST['iubenda_policies'] ) ? sanitize_textarea_field( wp_unslash( $_POST['iubenda_policies'] ) ) : '' );
@@ -7796,6 +7797,16 @@ JS;
 								<label>
 									<input type="checkbox" name="translate_interface" value="1" <?php checked( ! empty( $settings['translate_interface'] ) ); ?> />
 									<?php esc_html_e( 'Use WordPress\' own translations for the interface', 'translate-rocket' ); ?>
+								</label>
+								<?php $this->consigliato( __( 'on', 'translate-rocket' ) ); ?>
+							</td>
+						</tr>
+						<tr>
+							<th scope="row"><?php esc_html_e( 'Text added by scripts', 'translate-rocket' ); ?> <?php $this->info( __( 'A pop-up, a message after a click, a booking widget: some text is written by JavaScript only for visitors, so you never see it and it stays untranslated. With this on, the browser of a visitor reports such text from the pages in the language of your site, and it joins the sentences to translate once two different visitors reported the same one. Nothing with a number, an «@» or a link is taken, never from someone who is logged in, never on the cart, the checkout or the account. No translation engine is called.', 'translate-rocket' ) ); ?></th>
+							<td>
+								<label>
+									<input type="checkbox" name="collect_from_visitors" value="1" <?php checked( ! array_key_exists( 'collect_from_visitors', $settings ) || ! empty( $settings['collect_from_visitors'] ) ); ?> />
+									<?php esc_html_e( 'Also collect the text that scripts show only to visitors', 'translate-rocket' ); ?>
 								</label>
 								<?php $this->consigliato( __( 'on', 'translate-rocket' ) ); ?>
 							</td>

@@ -7639,3 +7639,12 @@ msgstr "プロ翻訳者向けの作業ファイル（XLIFF、Trados・memoQ・Ph
 
 msgid "AI assistants (WordPress abilities, MCP) can read what is missing in each language and, if you allow it, save translations"
 msgstr "AI アシスタント（WordPress のアビリティ、MCP）が各言語で足りない部分を読み取り、許可すれば翻訳を保存します"
+
+msgid "Text added by scripts"
+msgstr "スクリプトが追加するテキスト"
+
+msgid "A pop-up, a message after a click, a booking widget: some text is written by JavaScript only for visitors, so you never see it and it stays untranslated. With this on, the browser of a visitor reports such text from the pages in the language of your site, and it joins the sentences to translate once two different visitors reported the same one. Nothing with a number, an «@» or a link is taken, never from someone who is logged in, never on the cart, the checkout or the account. No translation engine is called."
+msgstr "ポップアップ、クリック後のメッセージ、予約ウィジェットなど、JavaScript が訪問者にだけ表示するテキストがあります。管理者は目にしないため、翻訳されないまま残ります。オンにすると、訪問者のブラウザーがサイトの言語のページからそのテキストを報告し、別々の2人の訪問者が同じものを報告した時点で翻訳対象の文に加わります。数字・«@»・リンクを含むものは取得せず、ログイン中の人からも、カート・購入手続き・アカウントのページでも取得しません。翻訳エンジンは呼び出されません。"
+
+msgid "Also collect the text that scripts show only to visitors"
+msgstr "スクリプトが訪問者にだけ表示するテキストも収集する"

@@ -8484,3 +8484,12 @@ msgstr "Berkas kerja untuk penerjemah profesional (XLIFF, untuk Trados, memoQ, P
 
 msgid "AI assistants (WordPress abilities, MCP) can read what is missing in each language and, if you allow it, save translations"
 msgstr "Asisten AI (kemampuan WordPress, MCP) membaca apa yang kurang di setiap bahasa dan, jika Anda izinkan, menyimpan terjemahan"
+
+msgid "Text added by scripts"
+msgstr "Teks yang ditambahkan skrip"
+
+msgid "A pop-up, a message after a click, a booking widget: some text is written by JavaScript only for visitors, so you never see it and it stays untranslated. With this on, the browser of a visitor reports such text from the pages in the language of your site, and it joins the sentences to translate once two different visitors reported the same one. Nothing with a number, an «@» or a link is taken, never from someone who is logged in, never on the cart, the checkout or the account. No translation engine is called."
+msgstr "Pop-up, pesan setelah klik, widget pemesanan: sebagian teks ditulis JavaScript hanya untuk pengunjung, jadi Anda tidak pernah melihatnya dan teks itu tetap tidak diterjemahkan. Jika ini aktif, browser pengunjung melaporkan teks tersebut dari halaman dalam bahasa situs Anda, dan teks itu masuk ke kalimat yang akan diterjemahkan setelah dua pengunjung berbeda melaporkan teks yang sama. Tidak ada yang berisi angka, «@», atau tautan yang diambil, tidak pernah dari orang yang sedang masuk, tidak pernah di keranjang, checkout, atau akun. Tidak ada mesin terjemahan yang dipanggil."
+
+msgid "Also collect the text that scripts show only to visitors"
+msgstr "Kumpulkan juga teks yang hanya ditampilkan skrip kepada pengunjung"

@@ -8512,3 +8512,12 @@ msgstr "Profesyonel çevirmenler için çalışma dosyaları (XLIFF; Trados, mem
 
 msgid "AI assistants (WordPress abilities, MCP) can read what is missing in each language and, if you allow it, save translations"
 msgstr "Yapay zekâ asistanları (WordPress yetenekleri, MCP) her dilde neyin eksik olduğunu okur ve izin verirseniz çevirileri kaydeder"
+
+msgid "Text added by scripts"
+msgstr "Betiklerin eklediği metin"
+
+msgid "A pop-up, a message after a click, a booking widget: some text is written by JavaScript only for visitors, so you never see it and it stays untranslated. With this on, the browser of a visitor reports such text from the pages in the language of your site, and it joins the sentences to translate once two different visitors reported the same one. Nothing with a number, an «@» or a link is taken, never from someone who is logged in, never on the cart, the checkout or the account. No translation engine is called."
+msgstr "Bir açılır pencere, tıklamadan sonra çıkan bir mesaj, bir rezervasyon bileşeni: bazı metinleri JavaScript yalnızca ziyaretçiler için yazar, bu yüzden siz onları hiç görmezsiniz ve çevrilmeden kalırlar. Bu açıkken ziyaretçinin tarayıcısı bu metni sitenizin dilindeki sayfalardan bildirir ve iki farklı ziyaretçi aynı metni bildirdiğinde çevrilecek cümlelere eklenir. Rakam, «@» veya bağlantı içeren hiçbir şey alınmaz; oturum açmış birinden, sepette, ödeme sayfasında veya hesapta asla alınmaz. Hiçbir çeviri motoru çağrılmaz."
+
+msgid "Also collect the text that scripts show only to visitors"
+msgstr "Betiklerin yalnızca ziyaretçilere gösterdiği metni de topla"

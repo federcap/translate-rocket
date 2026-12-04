@@ -105,6 +105,7 @@ class Settings {
 			'translate_term_slugs'     => true,
 			'cache_warmup'             => true,
 			'translate_interface'      => true,
+			'collect_from_visitors'    => true, // 1.8.69: text a script writes for visitors only is filed too
 			'translate_slugs'          => false,
 			'translate_url_bases'      => false, // 1.8.37: /it/prodotto/… instead of /it/product/…
 			'url_bases_custom'         => array(), // 1.8.37: language => original base => word typed by the owner

@@ -5,7 +5,7 @@ Tags: translate, translation, multilingual, language, woocommerce
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.8.68
+Stable tag: 1.8.69
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -235,6 +235,10 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 6. Design the language switcher — dropdown or list, flags, colours — with a live preview.
 
 == Changelog ==
+
+= 1.8.69 =
+* New: text that a script shows only to visitors — a message after a click, a booking widget, a pop-up for guests — is now collected too, so it gets translated like the rest of the page. Until now it was collected only when an administrator saw it. The visitor's browser reports it from the pages in the language of the site, for one page view in four, and it joins the sentences to translate once two different visitors reported the same one. Nothing with a number, an «@» or a link is taken, never from someone who is logged in, never on the cart, the checkout or the account. No translation engine is called, nothing leaves your site, and nothing is left on the visitor's device (no cookie). «Text added by scripts» in the settings turns it off.
+* Developers: filters trrocket_visitor_collect (on or off), trrocket_visitor_collect_rate (page views in a hundred, 25) and trrocket_visitor_collect_daily (texts filed in a day, 100).
 
 = 1.8.68 =
 * Improved: the «Premium» page lists the new functions of TranslateRocket Premium 1.7.0: a monthly spending limit, the engine each language starts with, work files for professional translators (XLIFF), AI assistants through the WordPress abilities (MCP), the Smart choice that can apply the best version by itself, and SEO titles and descriptions shortened by the AI built into Chrome. Nothing in this plugin is locked or limited.
@@ -844,6 +848,9 @@ plugin and readable at
 https://plugins.svn.wordpress.org/translate-rocket/trunk/changelog.txt
 
 == Upgrade Notice ==
+
+= 1.8.69 =
+Text that scripts show only to visitors (pop-ups, messages after a click) is now collected and translated too.
 
 = 1.8.68 =
 The «Premium» page lists what TranslateRocket Premium 1.7.0 adds.

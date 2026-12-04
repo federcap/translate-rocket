@@ -8484,3 +8484,12 @@ msgstr "给专业译者的工作文件（XLIFF，适用于 Trados、memoQ、Phra
 
 msgid "AI assistants (WordPress abilities, MCP) can read what is missing in each language and, if you allow it, save translations"
 msgstr "AI 助手（WordPress 能力、MCP）可读取每种语言缺少的内容，并在你允许时保存翻译"
+
+msgid "Text added by scripts"
+msgstr "脚本添加的文字"
+
+msgid "A pop-up, a message after a click, a booking widget: some text is written by JavaScript only for visitors, so you never see it and it stays untranslated. With this on, the browser of a visitor reports such text from the pages in the language of your site, and it joins the sentences to translate once two different visitors reported the same one. Nothing with a number, an «@» or a link is taken, never from someone who is logged in, never on the cart, the checkout or the account. No translation engine is called."
+msgstr "弹窗、点击后的提示、预订小工具：有些文字由 JavaScript 只写给访客看，所以你从来看不到，也一直没有翻译。开启后，访客的浏览器会从你网站语言的页面报告这类文字，当两位不同的访客报告了同一句时，它就加入待翻译的句子。含有数字、«@» 或链接的内容一律不取，已登录的人不取，购物车、结账和账户页面也不取。不会调用任何翻译引擎。"
+
+msgid "Also collect the text that scripts show only to visitors"
+msgstr "同时收集脚本只显示给访客的文字"

@@ -7695,3 +7695,12 @@ msgstr "Рабочие файлы для профессиональных пер
 
 msgid "AI assistants (WordPress abilities, MCP) can read what is missing in each language and, if you allow it, save translations"
 msgstr "ИИ-ассистенты (способности WordPress, MCP) видят, чего не хватает в каждом языке, и, если вы разрешите, сохраняют переводы"
+
+msgid "Text added by scripts"
+msgstr "Текст, добавленный скриптами"
+
+msgid "A pop-up, a message after a click, a booking widget: some text is written by JavaScript only for visitors, so you never see it and it stays untranslated. With this on, the browser of a visitor reports such text from the pages in the language of your site, and it joins the sentences to translate once two different visitors reported the same one. Nothing with a number, an «@» or a link is taken, never from someone who is logged in, never on the cart, the checkout or the account. No translation engine is called."
+msgstr "Всплывающее окно, сообщение после щелчка, виджет бронирования: часть текста JavaScript пишет только для посетителей, поэтому вы его никогда не видите и он остаётся без перевода. Если это включено, браузер посетителя сообщает о таком тексте со страниц на языке вашего сайта, и он попадает в фразы для перевода, когда два разных посетителя сообщили об одном и том же. Ничего с цифрой, знаком «@» или ссылкой не берётся, никогда от вошедшего пользователя, никогда в корзине, при оформлении заказа или в личном кабинете. Движок перевода не вызывается."
+
+msgid "Also collect the text that scripts show only to visitors"
+msgstr "Собирать также текст, который скрипты показывают только посетителям"

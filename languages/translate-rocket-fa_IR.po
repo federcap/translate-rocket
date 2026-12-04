@@ -8512,3 +8512,12 @@ msgstr "فایل‌های کاری برای مترجمان حرفه‌ای (XLIF
 
 msgid "AI assistants (WordPress abilities, MCP) can read what is missing in each language and, if you allow it, save translations"
 msgstr "دستیارهای هوش مصنوعی (قابلیت‌های وردپرس، MCP) کمبودهای هر زبان را می‌خوانند و اگر اجازه دهید، ترجمه‌ها را ذخیره می‌کنند"
+
+msgid "Text added by scripts"
+msgstr "متنی که اسکریپت‌ها اضافه می‌کنند"
+
+msgid "A pop-up, a message after a click, a booking widget: some text is written by JavaScript only for visitors, so you never see it and it stays untranslated. With this on, the browser of a visitor reports such text from the pages in the language of your site, and it joins the sentences to translate once two different visitors reported the same one. Nothing with a number, an «@» or a link is taken, never from someone who is logged in, never on the cart, the checkout or the account. No translation engine is called."
+msgstr "یک پنجرهٔ بازشو، پیامی پس از کلیک، ابزارک رزرو: بخشی از متن را JavaScript فقط برای بازدیدکنندگان می‌نویسد، پس شما هرگز آن را نمی‌بینید و ترجمه‌نشده می‌ماند. با روشن بودن این گزینه، مرورگر بازدیدکننده این متن را از صفحه‌هایی که به زبان سایت شما هستند گزارش می‌کند و وقتی دو بازدیدکنندهٔ متفاوت همان متن را گزارش کنند، به جمله‌های قابل ترجمه افزوده می‌شود. هیچ چیزی که عدد، «@» یا پیوند داشته باشد برداشته نمی‌شود؛ هرگز از کاربر واردشده و هرگز در سبد خرید، تسویه‌حساب یا حساب کاربری. هیچ موتور ترجمه‌ای فراخوانی نمی‌شود."
+
+msgid "Also collect the text that scripts show only to visitors"
+msgstr "متنی را هم که اسکریپت‌ها فقط به بازدیدکنندگان نشان می‌دهند جمع‌آوری کن"
