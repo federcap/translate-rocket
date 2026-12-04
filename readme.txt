@@ -5,7 +5,7 @@ Tags: translate, translation, multilingual, language, woocommerce
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.8.67
+Stable tag: 1.8.68
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -235,6 +235,10 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 6. Design the language switcher — dropdown or list, flags, colours — with a live preview.
 
 == Changelog ==
+
+= 1.8.68 =
+* Improved: the «Premium» page lists the new functions of TranslateRocket Premium 1.7.0: a monthly spending limit, the engine each language starts with, work files for professional translators (XLIFF), AI assistants through the WordPress abilities (MCP), the Smart choice that can apply the best version by itself, and SEO titles and descriptions shortened by the AI built into Chrome. Nothing in this plugin is locked or limited.
+* Translations: the new lines of the «Premium» page in all 15 languages of the plugin.
 
 = 1.8.67 =
 * New: a «Premium» page in the TranslateRocket menu lists what the separate TranslateRocket Premium plugin adds. Nothing in this plugin is locked or limited, and the page disappears when Premium is active. Two short lines, closed with the ×, mention the matching Premium function next to «Page addresses» and in the page editor.
@@ -840,6 +844,9 @@ plugin and readable at
 https://plugins.svn.wordpress.org/translate-rocket/trunk/changelog.txt
 
 == Upgrade Notice ==
+
+= 1.8.68 =
+The «Premium» page lists what TranslateRocket Premium 1.7.0 adds.
 
 = 1.8.67 =
 Every screen fits a phone, and a page lists what TranslateRocket Premium adds.

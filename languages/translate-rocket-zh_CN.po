@@ -8466,3 +8466,21 @@ msgstr "使用 Premium，回应「找不到」的已翻译网址会按语言列�
 
 msgid "With Premium, two or three translators translate every sentence, free checks compare numbers, prices, links and names, and only the sentences in doubt wait for you in a «To review» list."
 msgstr "使用 Premium，每句话由两到三个翻译引擎翻译，免费检查会比对数字、价格、链接和名称，只有有疑问的句子才会在「待审核」列表中等您处理。"
+
+msgid "The engine each language starts with: DeepL for German, an AI for Japanese, your choice"
+msgstr "每种语言首先使用的引擎：德语用 DeepL，日语用 AI，由你决定"
+
+msgid "A monthly spending limit: when it is reached the paid engines stop until the 1st, the free ones go on"
+msgstr "每月支出上限：达到后付费引擎停用到下月 1 日，免费引擎继续工作"
+
+msgid "If you turn it on, it puts the best version on the site by itself, and every change can be undone with one click"
+msgstr "开启后，它会自动把最佳版本放到网站上，每次更改都可一键撤销"
+
+msgid "It shortens SEO titles and descriptions that are too long for Google; nothing is saved until you click"
+msgstr "缩短对 Google 来说过长的 SEO 标题和描述；在你点击之前不会保存任何内容"
+
+msgid "Work files for professional translators (XLIFF, for Trados, memoQ, Phrase, OmegaT): download a language, upload it back"
+msgstr "给专业译者的工作文件（XLIFF，适用于 Trados、memoQ、Phrase、OmegaT）：下载一种语言，再上传回来"
+
+msgid "AI assistants (WordPress abilities, MCP) can read what is missing in each language and, if you allow it, save translations"
+msgstr "AI 助手（WordPress 能力、MCP）可读取每种语言缺少的内容，并在你允许时保存翻译"

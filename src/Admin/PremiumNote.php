@@ -83,6 +83,7 @@ class PremiumNote {
 					__( 'Free checks on every version: numbers, prices, opening times, links, e-mail addresses, HTML, protected names, glossary, form of address', 'translate-rocket' ),
 					__( 'An AI judge only for the sentences where the translators disagree, with the reason', 'translate-rocket' ),
 					__( 'A confidence score for every sentence: the doubtful ones wait for you in a «To review» list', 'translate-rocket' ),
+					__( 'The engine each language starts with: DeepL for German, an AI for Japanese, your choice', 'translate-rocket' ),
 				),
 			),
 			array(
@@ -92,6 +93,7 @@ class PremiumNote {
 					__( 'A page translated in the background as soon as you publish or update it', 'translate-rocket' ),
 					__( 'The whole site kept translated, with a weekly report', 'translate-rocket' ),
 					__( 'The cost shown before you translate, and a recheck of what is already translated', 'translate-rocket' ),
+					__( 'A monthly spending limit: when it is reached the paid engines stop until the 1st, the free ones go on', 'translate-rocket' ),
 				),
 			),
 			array(
@@ -99,7 +101,9 @@ class PremiumNote {
 				__( 'The AI built into Chrome, with no key', 'translate-rocket' ),
 				array(
 					__( 'It weighs the sentences in «To review» and helps you choose', 'translate-rocket' ),
+					__( 'If you turn it on, it puts the best version on the site by itself, and every change can be undone with one click', 'translate-rocket' ),
 					__( 'It points out typos in your original texts', 'translate-rocket' ),
+					__( 'It shortens SEO titles and descriptions that are too long for Google; nothing is saved until you click', 'translate-rocket' ),
 					__( 'It runs on your computer: the texts do not leave it', 'translate-rocket' ),
 				),
 			),
@@ -118,6 +122,8 @@ class PremiumNote {
 					__( 'A history of every change, with «Put back»', 'translate-rocket' ),
 					__( 'External translators with a secret link: no account, only the pages you choose', 'translate-rocket' ),
 					__( 'A temporary access for support, with a log of every visit', 'translate-rocket' ),
+					__( 'Work files for professional translators (XLIFF, for Trados, memoQ, Phrase, OmegaT): download a language, upload it back', 'translate-rocket' ),
+					__( 'AI assistants (WordPress abilities, MCP) can read what is missing in each language and, if you allow it, save translations', 'translate-rocket' ),
 					__( 'OVHcloud AI, hosted in Europe, with no key', 'translate-rocket' ),
 				),
 			),

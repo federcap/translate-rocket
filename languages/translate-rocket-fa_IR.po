@@ -8494,3 +8494,21 @@ msgstr "با Premium نشانی‌های ترجمه‌شده‌ای که «یا�
 
 msgid "With Premium, two or three translators translate every sentence, free checks compare numbers, prices, links and names, and only the sentences in doubt wait for you in a «To review» list."
 msgstr "با Premium دو یا سه مترجم هر جمله را ترجمه می‌کنند، بررسی‌های رایگان عددها، قیمت‌ها، پیوندها و نام‌ها را مقایسه می‌کنند، و فقط جمله‌های مشکوک در فهرست «برای بازبینی» منتظر شما هستند."
+
+msgid "The engine each language starts with: DeepL for German, an AI for Japanese, your choice"
+msgstr "موتوری که هر زبان با آن شروع می‌شود: DeepL برای آلمانی، یک هوش مصنوعی برای ژاپنی، انتخاب با شما"
+
+msgid "A monthly spending limit: when it is reached the paid engines stop until the 1st, the free ones go on"
+msgstr "سقف هزینهٔ ماهانه: وقتی به آن برسید موتورهای پولی تا روز اول ماه متوقف می‌شوند و رایگان‌ها ادامه می‌دهند"
+
+msgid "If you turn it on, it puts the best version on the site by itself, and every change can be undone with one click"
+msgstr "اگر روشنش کنید، خودش بهترین نسخه را روی سایت می‌گذارد و هر تغییر با یک کلیک برمی‌گردد"
+
+msgid "It shortens SEO titles and descriptions that are too long for Google; nothing is saved until you click"
+msgstr "عنوان‌ها و توضیحات SEO را که برای Google بیش از حد بلندند کوتاه می‌کند؛ تا کلیک نکنید چیزی ذخیره نمی‌شود"
+
+msgid "Work files for professional translators (XLIFF, for Trados, memoQ, Phrase, OmegaT): download a language, upload it back"
+msgstr "فایل‌های کاری برای مترجمان حرفه‌ای (XLIFF، برای Trados، memoQ، Phrase، OmegaT): یک زبان را دانلود کنید و دوباره بارگذاری کنید"
+
+msgid "AI assistants (WordPress abilities, MCP) can read what is missing in each language and, if you allow it, save translations"
+msgstr "دستیارهای هوش مصنوعی (قابلیت‌های وردپرس، MCP) کمبودهای هر زبان را می‌خوانند و اگر اجازه دهید، ترجمه‌ها را ذخیره می‌کنند"

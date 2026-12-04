@@ -8466,3 +8466,21 @@ msgstr "Premium에서는 «찾을 수 없음»으로 응답한 번역된 주소�
 
 msgid "With Premium, two or three translators translate every sentence, free checks compare numbers, prices, links and names, and only the sentences in doubt wait for you in a «To review» list."
 msgstr "Premium에서는 번역기 2~3개가 모든 문장을 번역하고, 무료 점검이 숫자·가격·링크·이름을 비교하며, 의심스러운 문장만 «검토 필요» 목록에서 기다립니다."
+
+msgid "The engine each language starts with: DeepL for German, an AI for Japanese, your choice"
+msgstr "각 언어가 처음 사용하는 엔진: 독일어는 DeepL, 일본어는 AI 등 직접 선택"
+
+msgid "A monthly spending limit: when it is reached the paid engines stop until the 1st, the free ones go on"
+msgstr "월 지출 한도: 한도에 도달하면 유료 엔진은 다음 달 1일까지 멈추고 무료 엔진은 계속 작동합니다"
+
+msgid "If you turn it on, it puts the best version on the site by itself, and every change can be undone with one click"
+msgstr "켜 두면 가장 좋은 버전을 스스로 사이트에 반영하며, 모든 변경은 클릭 한 번으로 되돌릴 수 있습니다"
+
+msgid "It shortens SEO titles and descriptions that are too long for Google; nothing is saved until you click"
+msgstr "Google에 너무 긴 SEO 제목과 설명을 줄여 줍니다. 클릭하기 전에는 아무것도 저장되지 않습니다"
+
+msgid "Work files for professional translators (XLIFF, for Trados, memoQ, Phrase, OmegaT): download a language, upload it back"
+msgstr "전문 번역가용 작업 파일(XLIFF, Trados·memoQ·Phrase·OmegaT용): 언어별로 내려받고 다시 업로드"
+
+msgid "AI assistants (WordPress abilities, MCP) can read what is missing in each language and, if you allow it, save translations"
+msgstr "AI 어시스턴트(WordPress 기능, MCP)가 언어별로 빠진 부분을 읽고, 허용하면 번역을 저장합니다"

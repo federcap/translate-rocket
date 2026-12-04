@@ -7621,3 +7621,21 @@ msgstr "Premium では、「見つかりません」と応答した翻訳済み�
 
 msgid "With Premium, two or three translators translate every sentence, free checks compare numbers, prices, links and names, and only the sentences in doubt wait for you in a «To review» list."
 msgstr "Premium では、2〜3個の翻訳エンジンがすべての文を翻訳し、無料チェックが数字・価格・リンク・名前を比較し、疑わしい文だけが「要確認」リストで待っています。"
+
+msgid "The engine each language starts with: DeepL for German, an AI for Japanese, your choice"
+msgstr "各言語で最初に使うエンジン：ドイツ語には DeepL、日本語には AI など、自由に選べます"
+
+msgid "A monthly spending limit: when it is reached the paid engines stop until the 1st, the free ones go on"
+msgstr "月ごとの支出上限：上限に達すると有料エンジンは翌月1日まで停止し、無料エンジンは続けて動きます"
+
+msgid "If you turn it on, it puts the best version on the site by itself, and every change can be undone with one click"
+msgstr "オンにすると最良の訳を自動でサイトに反映し、どの変更もワンクリックで元に戻せます"
+
+msgid "It shortens SEO titles and descriptions that are too long for Google; nothing is saved until you click"
+msgstr "Google には長すぎる SEO タイトルと説明文を短くします。クリックするまで何も保存されません"
+
+msgid "Work files for professional translators (XLIFF, for Trados, memoQ, Phrase, OmegaT): download a language, upload it back"
+msgstr "プロ翻訳者向けの作業ファイル（XLIFF、Trados・memoQ・Phrase・OmegaT 用）：言語ごとにダウンロードして、戻してアップロード"
+
+msgid "AI assistants (WordPress abilities, MCP) can read what is missing in each language and, if you allow it, save translations"
+msgstr "AI アシスタント（WordPress のアビリティ、MCP）が各言語で足りない部分を読み取り、許可すれば翻訳を保存します"

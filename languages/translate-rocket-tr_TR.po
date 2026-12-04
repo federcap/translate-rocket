@@ -8494,3 +8494,21 @@ msgstr "Premium ile «bulunamadı» yanıtı veren çevrilmiş adresler her dil 
 
 msgid "With Premium, two or three translators translate every sentence, free checks compare numbers, prices, links and names, and only the sentences in doubt wait for you in a «To review» list."
 msgstr "Premium ile her cümleyi iki ya da üç çevirmen çevirir, ücretsiz kontroller sayıları, fiyatları, bağlantıları ve adları karşılaştırır ve yalnızca şüpheli cümleler «İncelenecek» listesinde sizi bekler."
+
+msgid "The engine each language starts with: DeepL for German, an AI for Japanese, your choice"
+msgstr "Her dilin başladığı motor: Almanca için DeepL, Japonca için bir yapay zekâ, seçim sizin"
+
+msgid "A monthly spending limit: when it is reached the paid engines stop until the 1st, the free ones go on"
+msgstr "Aylık harcama sınırı: sınıra ulaşıldığında ücretli motorlar ayın 1’ine kadar durur, ücretsizler devam eder"
+
+msgid "If you turn it on, it puts the best version on the site by itself, and every change can be undone with one click"
+msgstr "Açarsanız en iyi sürümü siteye kendisi koyar ve her değişiklik tek tıkla geri alınır"
+
+msgid "It shortens SEO titles and descriptions that are too long for Google; nothing is saved until you click"
+msgstr "Google için fazla uzun SEO başlıklarını ve açıklamalarını kısaltır; siz tıklamadan hiçbir şey kaydedilmez"
+
+msgid "Work files for professional translators (XLIFF, for Trados, memoQ, Phrase, OmegaT): download a language, upload it back"
+msgstr "Profesyonel çevirmenler için çalışma dosyaları (XLIFF; Trados, memoQ, Phrase, OmegaT için): bir dili indirin, geri yükleyin"
+
+msgid "AI assistants (WordPress abilities, MCP) can read what is missing in each language and, if you allow it, save translations"
+msgstr "Yapay zekâ asistanları (WordPress yetenekleri, MCP) her dilde neyin eksik olduğunu okur ve izin verirseniz çevirileri kaydeder"

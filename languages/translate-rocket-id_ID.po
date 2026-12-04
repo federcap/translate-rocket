@@ -8466,3 +8466,21 @@ msgstr "Dengan Premium, alamat terjemahan yang menjawab «tidak ditemukan» dica
 
 msgid "With Premium, two or three translators translate every sentence, free checks compare numbers, prices, links and names, and only the sentences in doubt wait for you in a «To review» list."
 msgstr "Dengan Premium, dua atau tiga penerjemah menerjemahkan setiap kalimat, pemeriksaan gratis membandingkan angka, harga, tautan, dan nama, dan hanya kalimat yang meragukan yang menunggu Anda di daftar «Perlu ditinjau»."
+
+msgid "The engine each language starts with: DeepL for German, an AI for Japanese, your choice"
+msgstr "Mesin awal untuk setiap bahasa: DeepL untuk bahasa Jerman, AI untuk bahasa Jepang, Anda yang memilih"
+
+msgid "A monthly spending limit: when it is reached the paid engines stop until the 1st, the free ones go on"
+msgstr "Batas pengeluaran bulanan: saat tercapai, mesin berbayar berhenti sampai tanggal 1, yang gratis tetap jalan"
+
+msgid "If you turn it on, it puts the best version on the site by itself, and every change can be undone with one click"
+msgstr "Jika Anda menyalakannya, ia memasang versi terbaik di situs dengan sendirinya, dan setiap perubahan bisa dibatalkan dengan satu klik"
+
+msgid "It shortens SEO titles and descriptions that are too long for Google; nothing is saved until you click"
+msgstr "Ia memendekkan judul dan deskripsi SEO yang terlalu panjang untuk Google; tidak ada yang disimpan sebelum Anda mengklik"
+
+msgid "Work files for professional translators (XLIFF, for Trados, memoQ, Phrase, OmegaT): download a language, upload it back"
+msgstr "Berkas kerja untuk penerjemah profesional (XLIFF, untuk Trados, memoQ, Phrase, OmegaT): unduh satu bahasa, unggah kembali"
+
+msgid "AI assistants (WordPress abilities, MCP) can read what is missing in each language and, if you allow it, save translations"
+msgstr "Asisten AI (kemampuan WordPress, MCP) membaca apa yang kurang di setiap bahasa dan, jika Anda izinkan, menyimpan terjemahan"

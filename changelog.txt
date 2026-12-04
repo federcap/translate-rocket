@@ -1,3 +1,7 @@
+= 1.8.68 =
+* Improved: the «Premium» page lists the new functions of TranslateRocket Premium 1.7.0: a monthly spending limit, the engine each language starts with, work files for professional translators (XLIFF), AI assistants through the WordPress abilities (MCP), the Smart choice that can apply the best version by itself, and SEO titles and descriptions shortened by the AI built into Chrome. Nothing in this plugin is locked or limited.
+* Translations: the new lines of the «Premium» page in all 15 languages of the plugin.
+
 = 1.8.67 =
 * New: a «Premium» page in the TranslateRocket menu lists what the separate TranslateRocket Premium plugin adds. Nothing in this plugin is locked or limited, and the page disappears when Premium is active. Two short lines, closed with the ×, mention the matching Premium function next to «Page addresses» and in the page editor.
 * Improved: on a phone every button of TranslateRocket fits the screen. A long label now goes on two lines: the page editor's «Translate again» button and the MyMemory e-mail offer at the end of «Translate my site» made the page scroll sideways. The bulk bar of «Independent copies» wraps too.

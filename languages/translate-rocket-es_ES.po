@@ -7647,3 +7647,21 @@ msgstr "Con Premium, las direcciones traducidas que respondieron «no encontrada
 
 msgid "With Premium, two or three translators translate every sentence, free checks compare numbers, prices, links and names, and only the sentences in doubt wait for you in a «To review» list."
 msgstr "Con Premium, dos o tres traductores traducen cada frase, controles gratuitos comparan números, precios, enlaces y nombres, y solo las frases dudosas te esperan en la lista «Por revisar»."
+
+msgid "The engine each language starts with: DeepL for German, an AI for Japanese, your choice"
+msgstr "El motor con el que empieza cada idioma: DeepL para el alemán, una IA para el japonés, tú eliges"
+
+msgid "A monthly spending limit: when it is reached the paid engines stop until the 1st, the free ones go on"
+msgstr "Un límite de gasto mensual: al alcanzarlo los motores de pago se detienen hasta el día 1, los gratuitos siguen"
+
+msgid "If you turn it on, it puts the best version on the site by itself, and every change can be undone with one click"
+msgstr "Si lo activas, pone por sí solo en el sitio la mejor versión, y cada cambio se deshace con un clic"
+
+msgid "It shortens SEO titles and descriptions that are too long for Google; nothing is saved until you click"
+msgstr "Acorta los títulos y descripciones SEO demasiado largos para Google; no se guarda nada hasta que haces clic"
+
+msgid "Work files for professional translators (XLIFF, for Trados, memoQ, Phrase, OmegaT): download a language, upload it back"
+msgstr "Archivos de trabajo para traductores profesionales (XLIFF, para Trados, memoQ, Phrase, OmegaT): descargas un idioma y lo vuelves a subir"
+
+msgid "AI assistants (WordPress abilities, MCP) can read what is missing in each language and, if you allow it, save translations"
+msgstr "Los asistentes de IA (habilidades de WordPress, MCP) leen lo que falta en cada idioma y, si lo permites, guardan traducciones"
