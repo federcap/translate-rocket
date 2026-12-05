@@ -220,6 +220,11 @@ class DynamicContent {
 		$page = isset( $_POST['page'] ) ? sanitize_text_field( wp_unslash( $_POST['page'] ) ) : '';
 		$sig  = isset( $_POST['sig'] ) ? sanitize_text_field( wp_unslash( $_POST['sig'] ) ) : '';
 		$name = isset( $_POST['title'] ) ? sanitize_text_field( wp_unslash( $_POST['title'] ) ) : '';
+		// A page key or a title longer than any real one is not kept: the title is copied on every candidate.
+		if ( strlen( $page ) > 2000 ) {
+			wp_send_json_error( null, 400 );
+		}
+		$name = mb_substr( $name, 0, 191 );
 		$raw  = isset( $_POST['items'] ) ? json_decode( (string) wp_unslash( $_POST['items'] ), true ) : null; // phpcs:ignore WordPress.Security.ValidatedSanitizedInput -- decoded and checked item by item below.
 		// phpcs:enable WordPress.Security.NonceVerification.Missing
 
@@ -247,7 +252,7 @@ class DynamicContent {
 			$items[ md5( $attr . '|' . $text ) ] = array( $text, $attr );
 		}
 		// What is already among the sentences is not news (and this browser may rest for a day).
-		$items = self::miss_unknown( $items );
+		$items = empty( $items ) ? array() : self::miss_unknown( $items );
 		if ( empty( $items ) ) {
 			wp_send_json_success(
 				array(
@@ -277,6 +282,12 @@ class DynamicContent {
 		$max  = max( 0, (int) apply_filters( 'trrocket_visitor_collect_daily', 100 ) );
 		$mark = self::visitor_mark();
 		$go   = array();
+		$mine = 0;
+		foreach ( $cands as $c ) {
+			if ( in_array( $mark, (array) ( $c['v'] ?? array() ), true ) ) {
+				++$mine;
+			}
+		}
 		foreach ( $items as $k => $it ) {
 			if ( isset( $cands[ $k ] ) ) {
 				$marks = (array) ( $cands[ $k ]['v'] ?? array() );
@@ -296,9 +307,11 @@ class DynamicContent {
 				++$filed;
 				continue;
 			}
-			if ( count( $cands ) >= self::MISS_CANDIDATES ) {
-				array_shift( $cands );
+			// One visitor cannot fill the waiting list, and a full list does not push out what waits in it.
+			if ( $mine >= self::MISS_ITEMS || count( $cands ) >= self::MISS_CANDIDATES ) {
+				continue;
 			}
+			++$mine;
 			$cands[ $k ] = array(
 				'v' => array( $mark ),
 				'p' => $page,

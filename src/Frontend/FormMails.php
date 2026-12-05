@@ -168,7 +168,7 @@ class FormMails {
 		if ( '' === trim( $message ) ) {
 			return $args;
 		}
-		self::remember( self::VISITOR_URL, array_merge( array( $subject ), self::lines( $message ) ) );
+		self::remember( self::VISITOR_URL, self::without_typed( array_merge( array( $subject ), self::lines( $message ) ) ) );
 		if ( ! Strings::has_translations( $lang ) ) {
 			return $args;
 		}
@@ -748,6 +748,38 @@ class FormMails {
 			return $line; // A tag lost or renamed by the translation: the original line is safer.
 		}
 		return str_replace( $t, $map[ $t ], $line );
+	}
+
+	/**
+	 * The lines of an e-mail already filled in that are safe to keep as sentences: the ones a plugin
+	 * we do not know sends are read after the visitor's answers went in, so what the visitor typed,
+	 * and anything with a number, an address or a link (a reset link, an order), is left out.
+	 *
+	 * @param string[] $texts Lines.
+	 * @return string[]
+	 */
+	private static function without_typed( array $texts ): array {
+		$typed = array();
+		// phpcs:ignore WordPress.Security.NonceVerification.Missing -- read only, to leave the visitor's own words out.
+		array_walk_recursive( $_POST, static function ( $v ) use ( &$typed ) { $v = is_scalar( $v ) ? trim( wp_strip_all_tags( wp_unslash( (string) $v ) ) ) : ''; if ( mb_strlen( $v ) >= 3 ) { $typed[] = mb_strtolower( $v ); } } );
+		$out = array();
+		foreach ( $texts as $t ) {
+			$t = trim( (string) $t );
+			if ( '' === $t || mb_strlen( $t ) > 300 || preg_match( '/\d|@|:\/\/|www\./u', $t ) ) {
+				continue;
+			}
+			$low = mb_strtolower( wp_strip_all_tags( $t ) );
+			foreach ( $typed as $v ) {
+				if ( false !== mb_strpos( $low, $v ) ) {
+					continue 2;
+				}
+			}
+			$out[] = $t;
+			if ( count( $out ) >= 40 ) {
+				break;
+			}
+		}
+		return $out;
 	}
 
 	/**

@@ -5,7 +5,7 @@ Tags: translate, translation, multilingual, language, woocommerce
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.8.70
+Stable tag: 1.8.71
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -235,6 +235,10 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 6. Design the language switcher — dropdown or list, flags, colours — with a live preview.
 
 == Changelog ==
+
+= 1.8.71 =
+* Security: text reported by visitors' browsers (the function added in 1.8.69) is held to stricter limits. A page title longer than any real one is cut and one visitor cannot fill the waiting list or push out what waits in it. Found in our own review; no site was affected that we know of.
+* Security: when a plugin we do not know sends an e-mail to a visitor from a translated page, the lines that hold what the visitor typed, a number, an address or a link (a password reset link, for example) are no longer kept among the sentences to translate.
 
 = 1.8.70 =
 * Improved: the «Premium» page lists the two new functions of TranslateRocket Premium 1.8.0: languages your site does not have, translated in the browser of the visitor who asks for them, and a one-line snippet that lets this site translate a site that is not WordPress. Nothing in this plugin is locked or limited.
@@ -852,6 +856,9 @@ plugin and readable at
 https://plugins.svn.wordpress.org/translate-rocket/trunk/changelog.txt
 
 == Upgrade Notice ==
+
+= 1.8.71 =
+Security hardening for the text collected from visitors and from e-mails sent by other plugins. Update recommended.
 
 = 1.8.70 =
 The «Premium» page lists what TranslateRocket Premium 1.8.0 adds.
