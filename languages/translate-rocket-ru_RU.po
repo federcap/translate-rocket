@@ -7750,3 +7750,14 @@ msgstr "Как это работает для агентств ↗"
 
 msgid "The translation server is busy: nothing is lost, the translation goes on by itself. You can close this page: it continues in the background."
 msgstr "Сервер перевода занят: ничего не потеряно, перевод продолжится сам. Эту страницу можно закрыть: работа идёт в фоне."
+
+msgid "No language could be translated yet: your server could not reach the free translation service."
+msgstr "Пока не удалось перевести ни один язык: ваш сервер не смог связаться с бесплатным сервисом перевода."
+
+#, php-format
+msgid "The answer was: «%s». It is not a daily limit, so waiting until tomorrow will not change it: usually the hosting, a firewall or the country of the server blocks the connection. Two free ways do not need it: this page in Chrome or Edge on a computer, where the browser translates, or a free AI key."
+msgstr "Ответ был: «%s». Это не дневной лимит, поэтому ждать до завтра бесполезно: обычно соединение блокирует хостинг, файрвол или страна, где находится сервер. Есть два бесплатных способа, которым оно не нужно: эта страница в Chrome или Edge на компьютере, где переводит браузер, или бесплатный ключ ИИ."
+
+#, php-format
+msgid "%s sentences are still waiting."
+msgstr "Ещё ждут перевода предложений: %s."

@@ -8539,3 +8539,14 @@ msgstr "代理机构如何使用 ↗"
 
 msgid "The translation server is busy: nothing is lost, the translation goes on by itself. You can close this page: it continues in the background."
 msgstr "翻译服务器正忙：不会丢失任何内容，翻译会自动继续。您可以关闭此页面：它会在后台继续进行。"
+
+msgid "No language could be translated yet: your server could not reach the free translation service."
+msgstr "尚未翻译任何语言：您的服务器无法连接免费翻译服务。"
+
+#, php-format
+msgid "The answer was: «%s». It is not a daily limit, so waiting until tomorrow will not change it: usually the hosting, a firewall or the country of the server blocks the connection. Two free ways do not need it: this page in Chrome or Edge on a computer, where the browser translates, or a free AI key."
+msgstr "返回的信息是：“%s”。这不是每日限额，所以等到明天也不会改变：通常是主机、防火墙或服务器所在国家/地区阻止了连接。有两种免费方式不需要这个连接：在电脑上用 Chrome 或 Edge 打开此页面，由浏览器翻译；或者使用免费的 AI 密钥。"
+
+#, php-format
+msgid "%s sentences are still waiting."
+msgstr "仍有 %s 个句子在等待。"

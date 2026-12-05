@@ -8539,3 +8539,14 @@ msgstr "Cara kerjanya untuk agensi ↗"
 
 msgid "The translation server is busy: nothing is lost, the translation goes on by itself. You can close this page: it continues in the background."
 msgstr "Server terjemahan sedang sibuk: tidak ada yang hilang, penerjemahan berlanjut dengan sendirinya. Anda dapat menutup halaman ini: proses berlanjut di latar belakang."
+
+msgid "No language could be translated yet: your server could not reach the free translation service."
+msgstr "Belum ada bahasa yang bisa diterjemahkan: server Anda tidak dapat menjangkau layanan terjemahan gratis."
+
+#, php-format
+msgid "The answer was: «%s». It is not a daily limit, so waiting until tomorrow will not change it: usually the hosting, a firewall or the country of the server blocks the connection. Two free ways do not need it: this page in Chrome or Edge on a computer, where the browser translates, or a free AI key."
+msgstr "Jawabannya: «%s». Ini bukan batas harian, jadi menunggu sampai besok tidak akan mengubahnya: biasanya hosting, firewall, atau negara tempat server berada memblokir koneksi. Ada dua cara gratis yang tidak memerlukannya: membuka halaman ini di Chrome atau Edge di komputer, tempat browser yang menerjemahkan, atau memakai kunci AI gratis."
+
+#, php-format
+msgid "%s sentences are still waiting."
+msgstr "%s kalimat masih menunggu."

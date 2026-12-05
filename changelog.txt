@@ -1,3 +1,6 @@
+= 1.8.73 =
+* Fixed: when your server cannot reach the free translation service (MyMemory) — a firewall, the hosting or the country of the server blocks it — «Translate my site» said «the free daily limit was already reached» and to press the button again tomorrow. Now it says what happened, shows the answer it got, and points to the two free ways that do not need that connection: Chrome or Edge on a computer, or a free AI key.
+
 = 1.8.72 =
 * New: «TranslateRocket server» engine, for sites looked after by a web agency. The agency runs TranslateRocket Premium on its own WordPress site and gives you a connection code; paste it in AI Translation and your site asks the agency's site for its translations, made with the agency's engines and checks. The translated pages stay on your site, each with its own address, and nothing is sent to translaterocket.com.
 * If the agency's server is busy, your site does not stop with an error: the sentences wait, and the translation goes on by itself when the server is free again, also with the page closed.

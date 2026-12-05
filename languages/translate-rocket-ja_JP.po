@@ -7694,3 +7694,14 @@ msgstr "代理店向けの仕組み ↗"
 
 msgid "The translation server is busy: nothing is lost, the translation goes on by itself. You can close this page: it continues in the background."
 msgstr "翻訳サーバーが混み合っています。何も失われず、翻訳は自動的に再開されます。このページを閉じても、バックグラウンドで続行されます。"
+
+msgid "No language could be translated yet: your server could not reach the free translation service."
+msgstr "まだどの言語も翻訳できていません。サーバーが無料の翻訳サービスに接続できませんでした。"
+
+#, php-format
+msgid "The answer was: «%s». It is not a daily limit, so waiting until tomorrow will not change it: usually the hosting, a firewall or the country of the server blocks the connection. Two free ways do not need it: this page in Chrome or Edge on a computer, where the browser translates, or a free AI key."
+msgstr "応答は「%s」でした。1日の上限ではないため、明日まで待っても変わりません。多くの場合、ホスティング、ファイアウォール、またはサーバーの所在国が接続を遮断しています。接続を必要としない無料の方法が2つあります。パソコンの Chrome または Edge でこのページを開く（ブラウザーが翻訳します）か、無料の AI キーを使う方法です。"
+
+#, php-format
+msgid "%s sentences are still waiting."
+msgstr "%s 件の文がまだ待機中です。"

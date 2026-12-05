@@ -7720,3 +7720,14 @@ msgstr "Como funciona para agências ↗"
 
 msgid "The translation server is busy: nothing is lost, the translation goes on by itself. You can close this page: it continues in the background."
 msgstr "O servidor de tradução está ocupado: nada se perde, a tradução continua sozinha. Você pode fechar esta página: ela continua em segundo plano."
+
+msgid "No language could be translated yet: your server could not reach the free translation service."
+msgstr "Nenhum idioma pôde ser traduzido ainda: seu servidor não conseguiu acessar o serviço de tradução gratuito."
+
+#, php-format
+msgid "The answer was: «%s». It is not a daily limit, so waiting until tomorrow will not change it: usually the hosting, a firewall or the country of the server blocks the connection. Two free ways do not need it: this page in Chrome or Edge on a computer, where the browser translates, or a free AI key."
+msgstr "A resposta foi: «%s». Não é um limite diário, então esperar até amanhã não vai mudar nada: normalmente a hospedagem, um firewall ou o país do servidor bloqueia a conexão. Dois caminhos gratuitos não precisam dela: esta página no Chrome ou no Edge em um computador, onde o navegador traduz, ou uma chave de IA gratuita."
+
+#, php-format
+msgid "%s sentences are still waiting."
+msgstr "%s frases ainda estão aguardando."

@@ -8679,3 +8679,14 @@ msgstr "كيف يعمل للوكالات ↗"
 
 msgid "The translation server is busy: nothing is lost, the translation goes on by itself. You can close this page: it continues in the background."
 msgstr "خادم الترجمة مشغول: لن يضيع شيء، وستستمر الترجمة من تلقاء نفسها. يمكنك إغلاق هذه الصفحة: تستمر في الخلفية."
+
+msgid "No language could be translated yet: your server could not reach the free translation service."
+msgstr "لم تُترجم أي لغة بعد: لم يتمكن خادمك من الوصول إلى خدمة الترجمة المجانية."
+
+#, php-format
+msgid "The answer was: «%s». It is not a daily limit, so waiting until tomorrow will not change it: usually the hosting, a firewall or the country of the server blocks the connection. Two free ways do not need it: this page in Chrome or Edge on a computer, where the browser translates, or a free AI key."
+msgstr "كان الرد: «%s». هذا ليس حدًّا يوميًّا، لذا لن يغيّر الانتظار حتى الغد شيئًا: غالبًا تحجب الاستضافة أو جدار حماية أو بلد الخادم الاتصال. هناك طريقتان مجانيتان لا تحتاجان إليه: فتح هذه الصفحة في Chrome أو Edge على حاسوب حيث يترجم المتصفح، أو استخدام مفتاح ذكاء اصطناعي مجاني."
+
+#, php-format
+msgid "%s sentences are still waiting."
+msgstr "ما زالت %s جملة في الانتظار."

@@ -8567,3 +8567,14 @@ msgstr "Ajanslar için nasıl çalışır ↗"
 
 msgid "The translation server is busy: nothing is lost, the translation goes on by itself. You can close this page: it continues in the background."
 msgstr "Çeviri sunucusu meşgul: hiçbir şey kaybolmaz, çeviri kendiliğinden devam eder. Bu sayfayı kapatabilirsiniz: arka planda sürer."
+
+msgid "No language could be translated yet: your server could not reach the free translation service."
+msgstr "Henüz hiçbir dil çevrilemedi: sunucunuz ücretsiz çeviri hizmetine ulaşamadı."
+
+#, php-format
+msgid "The answer was: «%s». It is not a daily limit, so waiting until tomorrow will not change it: usually the hosting, a firewall or the country of the server blocks the connection. Two free ways do not need it: this page in Chrome or Edge on a computer, where the browser translates, or a free AI key."
+msgstr "Gelen yanıt: «%s». Bu bir günlük sınır değil, bu yüzden yarını beklemek bir şeyi değiştirmez: genellikle barındırma hizmeti, bir güvenlik duvarı veya sunucunun bulunduğu ülke bağlantıyı engeller. Buna ihtiyaç duymayan iki ücretsiz yol var: bu sayfayı bir bilgisayarda Chrome veya Edge ile açmak (çeviriyi tarayıcı yapar) ya da ücretsiz bir yapay zekâ anahtarı."
+
+#, php-format
+msgid "%s sentences are still waiting."
+msgstr "%s cümle hâlâ bekliyor."

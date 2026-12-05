@@ -8567,3 +8567,14 @@ msgstr "نحوهٔ کار برای آژانس‌ها ↗"
 
 msgid "The translation server is busy: nothing is lost, the translation goes on by itself. You can close this page: it continues in the background."
 msgstr "سرور ترجمه مشغول است: چیزی از دست نمی‌رود و ترجمه خودش ادامه پیدا می‌کند. می‌توانید این صفحه را ببندید: در پس‌زمینه ادامه می‌یابد."
+
+msgid "No language could be translated yet: your server could not reach the free translation service."
+msgstr "هنوز هیچ زبانی ترجمه نشده است: سرور شما نتوانست به سرویس ترجمهٔ رایگان وصل شود."
+
+#, php-format
+msgid "The answer was: «%s». It is not a daily limit, so waiting until tomorrow will not change it: usually the hosting, a firewall or the country of the server blocks the connection. Two free ways do not need it: this page in Chrome or Edge on a computer, where the browser translates, or a free AI key."
+msgstr "پاسخ این بود: «%s». این محدودیت روزانه نیست، پس صبر کردن تا فردا چیزی را عوض نمی‌کند: معمولاً هاست، یک فایروال یا کشور محل سرور اتصال را مسدود می‌کند. دو راه رایگان به آن نیازی ندارند: باز کردن همین صفحه در Chrome یا Edge روی رایانه، که مرورگر خودش ترجمه می‌کند، یا یک کلید رایگان هوش مصنوعی."
+
+#, php-format
+msgid "%s sentences are still waiting."
+msgstr "%s جمله هنوز در انتظار است."

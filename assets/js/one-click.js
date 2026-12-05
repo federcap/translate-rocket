@@ -250,7 +250,7 @@
 				if ( x.wait && laps < 2000 ) { return wait( x.wait ).then( lap ); }
 				if ( x.error && ! x.count ) {
 					// MyMemory's day is over (or the engine stopped): what is done stays, the rest waits.
-					return { left: left, error: x.error };
+					return { left: left, error: x.error, rest: !! x.rest };
 				}
 				if ( x.more && x.count > 0 && laps < 400 ) { return lap(); }
 				return { left: left };
@@ -336,7 +336,7 @@
 		} ).catch( function () {} );
 	}
 
-	function finish( left, limited ) {
+	function finish( left, limited, unreach ) {
 		say( T.finishing );
 		return post( { action: 'trrocket_oneclick_done', nonce: C.nonce } ).then( function ( j ) {
 			var d = ( j && j.data ) || {};
@@ -353,9 +353,13 @@
 			// 3/12/2026 (disattivazione «Passo a TranslatePress»: Safari, nessuna chiave, 55% dopo 33 minuti): con il
 			// limite del giorno finito la scheda diceva «Done!» con 68 frasi ancora da fare, e solo «riprova domani».
 			// 3/12/2026: no sentence at all (the reading found no text) is not «the free daily limit» — say what it is.
-			var empty = ! limited && 0 === missing && ! live.length;
+			// 5/12/2026 (deactivation fa_IR: Firefox, no key, 0 of 174 after 6 minutes, back to TranslatePress): a server that
+			// cannot reach MyMemory (a firewall, a blocked country) was told «the free daily limit was already reached…
+			// press the button again tomorrow». Tomorrow is the same: say what happened, and the two free ways around it.
+			unreach = ! limited && unreach ? String( unreach ) : '';
+			var empty = ! limited && ! unreach && 0 === missing && ! live.length;
 			h.textContent = live.length === langs.length ? fmt( missing > 0 && T.doneSome ? T.doneSome : T.done, names )
-				: ( live.length ? fmt( T.donePart, names, langs.length - live.length ) : ( empty ? ( T.nothing || '' ) : ( T.noneYet || '' ) ) );
+				: ( live.length ? fmt( T.donePart, names, langs.length - live.length ) : ( empty ? ( T.nothing || '' ) : ( unreach && T.noneReach ? T.noneReach : ( T.noneYet || '' ) ) ) );
 			if ( missing > 0 ) { h.className = 'trr-oneclick-part'; }
 			end.appendChild( h );
 			if ( empty && T.nothingWhy ) {
@@ -363,6 +367,12 @@
 				nw.className = 'description trr-oneclick-nothing';
 				nw.textContent = T.nothingWhy;
 				end.appendChild( nw );
+			}
+			if ( unreach && T.reachWhy ) {
+				var rw = document.createElement( 'p' );
+				rw.className = 'description trr-oneclick-unreach';
+				rw.textContent = fmt( T.reachWhy, unreach );
+				end.appendChild( rw );
 			}
 			var p = document.createElement( 'p' );
 			langs.forEach( function ( x ) {
@@ -380,7 +390,7 @@
 			if ( missing > 0 ) {
 				var w = document.createElement( 'p' );
 				w.className = 'description';
-				w.textContent = ( limited ? T.limit + ' ' : '' ) + fmt( T.partial, missing );
+				w.textContent = unreach && T.partialReach ? fmt( T.partialReach, missing ) : ( limited ? T.limit + ' ' : '' ) + fmt( T.partial, missing );
 				end.appendChild( w );
 				// the free way to finish today: an AI key, offered only to who has none
 				if ( ! C.hasKey && C.aiUrl && T.keyToday ) {
@@ -546,7 +556,7 @@
 		say( T.preparing );
 		// Inside the click: Chrome downloads a language model only after a real gesture of the user.
 		C.langs.forEach( function ( l ) { translators[ l.code ] = prepare( l ); } );
-		var limited = false, left = 0;
+		var limited = false, left = 0, unreach = '';
 		var nL = C.langs.length;
 		perLang = 0;
 		if ( live ) { live.innerHTML = ''; live.hidden = true; }
@@ -575,11 +585,11 @@
 						eng.textContent = C.mmEmail && T.withFreeMail ? T.withFreeMail : T.withFree;
 						// d998 (26/11/2026): MyMemory's day is over — the other languages are not asked one by one
 						// («Español: 0 of 69», «Français: 0 of 69»… for 74 languages, five minutes of a bar that moved for nothing).
-						if ( limited ) { return { left: l.missing || 0 }; }
+						if ( limited || unreach ) { return { left: l.missing || 0 }; }
 						return onServer( l, C.free, share, after );
 					} ).then( function ( r ) {
 						left += ( r && r.left ) || 0;
-						if ( r && r.error ) { limited = true; }
+						if ( r && r.error ) { if ( r.rest || C.hasKey ) { limited = true; } else { unreach = r.error; } }
 						// 1.8.63 (28/11/2026): a language that is finished goes online now, not after the last one — the
 						// 88,695-sentence shop had nothing public after 10 hours. Half-done languages still wait for the end.
 						if ( r && ! r.left && ! r.error && after > 0 ) { return langDone( l ); }
@@ -590,7 +600,7 @@
 			if ( pauseBtn ) { pauseBtn.disabled = true; }
 			if ( stopBtn ) { stopBtn.disabled = true; }
 			now();
-			return finish( left, limited );
+			return finish( left, limited, unreach );
 		} ).catch( function ( e ) {
 			now();
 			if ( e && STOP === e.message ) {

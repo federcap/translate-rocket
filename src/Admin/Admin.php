@@ -4652,6 +4652,8 @@ JS;
 				'wait'  => $pausa > 0 ? $pausa : ( $ridotto ? 1 : ( ! empty( $r['busy'] ) ? 8 : 0 ) ), // 1.8.14: another process is translating — come back in 8 s
 				'left'  => $resta,
 				'error' => '' !== (string) $r['error'] ? self::shown_error( (string) $r['error'] ) : '',
+				// 5/12/2026: a limit (the engine rests until a given time) is not the same as an engine that cannot be reached.
+				'rest'  => ! empty( $r['resting_until'] ),
 				// Sentences the engine gave nothing back for (often not in the site's language): where to see them.
 				'stuck' => empty( $r['more'] ) && 0 === (int) $r['count'] && 0 === $tenute && $resta > 0 ? admin_url( 'admin.php?page=translate-rocket-memory&lang=' . rawurlencode( $lang ) . '&onlymiss=1' ) : '',
 			)

@@ -309,6 +309,11 @@ class OneClick {
 					/* translators: %s: number of sentences. */
 					'partial'    => __( '%s sentences are still waiting. Press the button again tomorrow to finish them — or open this page in Chrome or Edge on a computer, which translates without a daily limit.', 'translate-rocket' ),
 					'limit'      => __( 'The free daily limit is reached for today.', 'translate-rocket' ),
+					'noneReach'  => __( 'No language could be translated yet: your server could not reach the free translation service.', 'translate-rocket' ),
+					/* translators: %s: the error, e.g. "MyMemory: cURL error 28: Connection timed out". */
+					'reachWhy'   => __( 'The answer was: «%s». It is not a daily limit, so waiting until tomorrow will not change it: usually the hosting, a firewall or the country of the server blocks the connection. Two free ways do not need it: this page in Chrome or Edge on a computer, where the browser translates, or a free AI key.', 'translate-rocket' ),
+					/* translators: %s: number of sentences. */
+					'partialReach' => __( '%s sentences are still waiting.', 'translate-rocket' ),
 					/* translators: %s: list of languages. */
 					'doneSome'   => __( 'Your site is now in %s, but not all of it yet.', 'translate-rocket' ),
 					'keyToday'   => __( 'To finish today, for free: an AI key translates the rest in a few minutes.', 'translate-rocket' ),

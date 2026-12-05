@@ -7722,3 +7722,14 @@ msgstr "Hoe het werkt voor bureaus ↗"
 
 msgid "The translation server is busy: nothing is lost, the translation goes on by itself. You can close this page: it continues in the background."
 msgstr "De vertaalserver is bezet: er gaat niets verloren, de vertaling gaat vanzelf verder. Je kunt deze pagina sluiten: het gaat op de achtergrond door."
+
+msgid "No language could be translated yet: your server could not reach the free translation service."
+msgstr "Er kon nog geen taal worden vertaald: je server kon de gratis vertaaldienst niet bereiken."
+
+#, php-format
+msgid "The answer was: «%s». It is not a daily limit, so waiting until tomorrow will not change it: usually the hosting, a firewall or the country of the server blocks the connection. Two free ways do not need it: this page in Chrome or Edge on a computer, where the browser translates, or a free AI key."
+msgstr "Het antwoord was: «%s». Het is geen daglimiet, dus wachten tot morgen verandert niets: meestal blokkeert de hosting, een firewall of het land van de server de verbinding. Twee gratis manieren hebben die niet nodig: deze pagina in Chrome of Edge op een computer, waar de browser vertaalt, of een gratis AI-sleutel."
+
+#, php-format
+msgid "%s sentences are still waiting."
+msgstr "%s zinnen wachten nog."

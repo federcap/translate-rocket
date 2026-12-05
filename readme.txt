@@ -5,7 +5,7 @@ Tags: translate, translation, multilingual, language, woocommerce
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.8.72
+Stable tag: 1.8.73
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -236,6 +236,9 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 6. Design the language switcher — dropdown or list, flags, colours — with a live preview.
 
 == Changelog ==
+
+= 1.8.73 =
+* Fixed: when your server cannot reach the free translation service (MyMemory) — a firewall, the hosting or the country of the server blocks it — «Translate my site» said «the free daily limit was already reached» and to press the button again tomorrow. Now it says what happened, shows the answer it got, and points to the two free ways that do not need that connection: Chrome or Edge on a computer, or a free AI key.
 
 = 1.8.72 =
 * New: «TranslateRocket server» engine, for sites looked after by a web agency. The agency runs TranslateRocket Premium on its own WordPress site and gives you a connection code; paste it in AI Translation and your site asks the agency's site for its translations, made with the agency's engines and checks. The translated pages stay on your site, each with its own address, and nothing is sent to translaterocket.com.
@@ -861,6 +864,9 @@ plugin and readable at
 https://plugins.svn.wordpress.org/translate-rocket/trunk/changelog.txt
 
 == Upgrade Notice ==
+
+= 1.8.73 =
+Fix: «Translate my site» no longer blames the daily limit when the server cannot reach the free translation service.
 
 = 1.8.72 =
 New «TranslateRocket server» engine: a web agency can translate your site from its own WordPress site with TranslateRocket Premium.
