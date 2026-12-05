@@ -78,7 +78,7 @@ class Overview {
 				'doc'  => '/features/free-ai-accounts/',
 				'info' => __( 'Paste a free key from Groq, Cloudflare or OpenRouter (or a paid one: DeepL, OpenAI, Google, Anthropic) on AI Translation, then press «Translate all missing». When one provider reaches its daily limit, the next in your order takes over. On Translations you can also pick a single engine.', 'translate-rocket' ),
 				/* translators: %s: name of the AI provider */
-				'stat' => '' !== $chiave ? sprintf( __( 'On, with %s', 'translate-rocket' ), ucfirst( $chiave ) ) : __( 'Get a free Groq key: 2 minutes, no card', 'translate-rocket' ),
+				'stat' => '' !== $chiave ? sprintf( __( 'On, with %s', 'translate-rocket' ), Admin::engine_name( $chiave ) ) : __( 'Get a free Groq key: 2 minutes, no card', 'translate-rocket' ),
 				'url'  => $page( 'translate-rocket-ai' ),
 			),
 			array(

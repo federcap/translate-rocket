@@ -7710,3 +7710,43 @@ msgstr "Języki, których Twoja witryna nie ma, tłumaczone w przeglądarce odwi
 
 msgid "A one-line snippet for sites that are not WordPress (Shopify, Wix, static pages): this site translates them, with a daily cap and your spending limit"
 msgstr "Jednowierszowy fragment kodu dla witryn bez WordPressa (Shopify, Wix, strony statyczne): tłumaczy je ta witryna, z dziennym limitem i Twoim limitem wydatków"
+
+msgid "Connection code"
+msgstr "Kod połączenia"
+
+msgid "The code your agency gave you for this site. Stored on your site only: it signs each request, and its secret part is never sent."
+msgstr "Kod, który Twoja agencja dała Ci dla tej witryny. Przechowywany tylko w Twojej witrynie: podpisuje każde żądanie, a jego tajna część nigdy nie jest wysyłana."
+
+msgid "For a site looked after by a web agency. The agency runs TranslateRocket Premium on its own WordPress site and gives you a connection code: paste it here. Your sentences go to the agency's site, which translates them with its own engines and checks, and come back here. The translated pages stay on your site, each with its own address. Nothing is sent to translaterocket.com."
+msgstr "Dla witryny, którą opiekuje się agencja internetowa. Agencja używa TranslateRocket Premium we własnej witrynie WordPress i daje Ci kod połączenia: wklej go tutaj. Twoje zdania trafiają do witryny agencji, która tłumaczy je własnymi silnikami i sprawdza, po czym wracają tutaj. Przetłumaczone strony zostają w Twojej witrynie, każda pod własnym adresem. Nic nie jest wysyłane do translaterocket.com."
+
+msgid "What your agency set for this site"
+msgstr "To, co Twoja agencja ustawiła dla tej witryny"
+
+msgid "A connection code from your agency"
+msgstr "Kod połączenia od Twojej agencji"
+
+msgid "The WordPress site of your agency, and the engines it uses"
+msgstr "Witryna WordPress Twojej agencji i silniki, których używa"
+
+#, php-format
+msgid "Server: %s."
+msgstr "Serwer: %s."
+
+#, php-format
+msgid "Characters left this month: %s."
+msgstr "Znaki pozostałe w tym miesiącu: %s."
+
+#, php-format
+msgid "The server translates from %1$s, but this site is written in %2$s: it cannot translate it."
+msgstr "Serwer tłumaczy z języka %1$s, a ta witryna jest napisana w języku %2$s: nie może jej przetłumaczyć."
+
+#, php-format
+msgid "The server does not offer these languages of your site: %s. Ask your agency to add them, or they go to your next engine."
+msgstr "Serwer nie oferuje tych języków Twojej witryny: %s. Poproś agencję o ich dodanie, w przeciwnym razie trafią do Twojego następnego silnika."
+
+msgid "How it works for agencies ↗"
+msgstr "Jak to działa dla agencji ↗"
+
+msgid "The translation server is busy: nothing is lost, the translation goes on by itself. You can close this page: it continues in the background."
+msgstr "Serwer tłumaczeń jest zajęty: nic nie przepada, tłumaczenie samo ruszy dalej. Możesz zamknąć tę stronę: praca trwa w tle."

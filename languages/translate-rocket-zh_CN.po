@@ -8499,3 +8499,43 @@ msgstr "您的网站没有的语言，在提出需要的访客的浏览器中翻
 
 msgid "A one-line snippet for sites that are not WordPress (Shopify, Wix, static pages): this site translates them, with a daily cap and your spending limit"
 msgstr "为非 WordPress 网站（Shopify、Wix、静态页面）准备的一行代码片段：由本站翻译，并受每日上限和您的支出上限约束"
+
+msgid "Connection code"
+msgstr "连接代码"
+
+msgid "The code your agency gave you for this site. Stored on your site only: it signs each request, and its secret part is never sent."
+msgstr "代理机构为此站点提供给您的代码。仅保存在您的站点上：它用于为每个请求签名，其中的密钥部分绝不会被发送。"
+
+msgid "For a site looked after by a web agency. The agency runs TranslateRocket Premium on its own WordPress site and gives you a connection code: paste it here. Your sentences go to the agency's site, which translates them with its own engines and checks, and come back here. The translated pages stay on your site, each with its own address. Nothing is sent to translaterocket.com."
+msgstr "适用于由网络代理机构维护的站点。代理机构在自己的 WordPress 站点上运行 TranslateRocket Premium，并给您一个连接代码：请将其粘贴到此处。您的句子会发送到代理机构的站点，由其使用自己的引擎和检查进行翻译，然后返回到这里。翻译后的页面保留在您的站点上，每个页面都有自己的地址。不会向 translaterocket.com 发送任何内容。"
+
+msgid "What your agency set for this site"
+msgstr "代理机构为此站点设置的限额"
+
+msgid "A connection code from your agency"
+msgstr "来自代理机构的连接代码"
+
+msgid "The WordPress site of your agency, and the engines it uses"
+msgstr "代理机构的 WordPress 站点及其使用的引擎"
+
+#, php-format
+msgid "Server: %s."
+msgstr "服务器：%s。"
+
+#, php-format
+msgid "Characters left this month: %s."
+msgstr "本月剩余字符数：%s。"
+
+#, php-format
+msgid "The server translates from %1$s, but this site is written in %2$s: it cannot translate it."
+msgstr "服务器从 %1$s 翻译，但此站点使用 %2$s 编写：无法翻译。"
+
+#, php-format
+msgid "The server does not offer these languages of your site: %s. Ask your agency to add them, or they go to your next engine."
+msgstr "服务器不提供您站点的以下语言：%s。请让代理机构添加，否则这些语言将交给您的下一个引擎。"
+
+msgid "How it works for agencies ↗"
+msgstr "代理机构如何使用 ↗"
+
+msgid "The translation server is busy: nothing is lost, the translation goes on by itself. You can close this page: it continues in the background."
+msgstr "翻译服务器正忙：不会丢失任何内容，翻译会自动继续。您可以关闭此页面：它会在后台继续进行。"

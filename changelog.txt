@@ -1,3 +1,7 @@
+= 1.8.72 =
+* New: «TranslateRocket server» engine, for sites looked after by a web agency. The agency runs TranslateRocket Premium on its own WordPress site and gives you a connection code; paste it in AI Translation and your site asks the agency's site for its translations, made with the agency's engines and checks. The translated pages stay on your site, each with its own address, and nothing is sent to translaterocket.com.
+* If the agency's server is busy, your site does not stop with an error: the sentences wait, and the translation goes on by itself when the server is free again, also with the page closed.
+
 = 1.8.71 =
 * Security: text reported by visitors' browsers (the function added in 1.8.69) is held to stricter limits. A page title longer than any real one is cut and one visitor cannot fill the waiting list or push out what waits in it. Found in our own review; no site was affected that we know of.
 * Security: when a plugin we do not know sends an e-mail to a visitor from a translated page, the lines that hold what the visitor typed, a number, an address or a link (a password reset link, for example) are no longer kept among the sentences to translate.

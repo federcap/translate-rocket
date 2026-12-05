@@ -5,7 +5,7 @@ Tags: translate, translation, multilingual, language, woocommerce
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.8.71
+Stable tag: 1.8.72
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -116,6 +116,7 @@ This plugin can connect to third-party services, but only with your involvement:
   * OpenRouter (and the provider of the model you pick there) — service: https://openrouter.ai , privacy: https://openrouter.ai/privacy
   * DeepSeek — service: https://platform.deepseek.com , terms: https://cdn.deepseek.com/policies/en-US/deepseek-open-platform-terms-of-service.html , privacy: https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html
   * Qwen, on Alibaba Cloud Model Studio (in the region of your key: Singapore, United States or China) — service: https://www.alibabacloud.com/product/modelstudio , privacy: https://www.alibabacloud.com/help/en/legal/latest/alibaba-cloud-international-website-privacy-policy
+* **TranslateRocket server (optional, only if you paste a connection code).** For sites looked after by a web agency. The agency runs TranslateRocket Premium on its own WordPress site and gives you a connection code. If you paste it in the «TranslateRocket server» engine and ask to translate, the sentences to translate, your site's address, the two language codes and the names you protect in «Words & phrases» that appear in those sentences are sent to the WordPress site named in the code, which returns the translations. Each request is signed with the code; its secret part is never sent. That site is chosen by you and run by your agency, not by us: its terms and privacy policy are the agency's. Nothing is sent to translaterocket.com. No request is made until you paste a code.
 * **MyMemory (only when you press «Translate my site» and no other engine can do it).** In the Simple view, «Translate my site» uses your own AI key if you set one, otherwise the translator built into Chrome or Edge, which works on your computer and sends nothing. Only when neither is available (Firefox, Safari, a phone, a plain-http admin) are the site's texts sent, one sentence at a time, to the free public MyMemory API by Translated (about 5,000 characters a day, no account). No personal data is sent, unless you tick the box under «Translate my site» (never ticked for you), or press the button shown when the daily limit runs out, that lets MyMemory know your e-mail address: it then allows about 50,000 characters a day. You can remove the address at any time from the same card. Service: https://mymemory.translated.net , terms and privacy: https://mymemory.translated.net/terms-and-conditions
 * **Google Translate (manual, always available).** Every editor offers a per-phrase link and a copy-paste box that open Google Translate (translate.google.com) prefilled, so you translate on Google's own site and paste the result back. This is just a convenience link — your browser, not the plugin, contacts Google. Service: https://translate.google.com , terms: https://policies.google.com/terms , privacy: https://policies.google.com/privacy
 * **Optional one-click Google auto-fill (off by default).** A site owner can opt in (the `TRROCKET_AUTO_GOOGLE` constant / the `trrocket_auto_google` filter) to let the server fetch a translation from Google's free endpoint with one click. This uses an undocumented endpoint and is best-effort, so it is disabled out of the box and the plugin never calls it on its own. For dependable automatic translation use the official AI providers below.
@@ -235,6 +236,10 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 6. Design the language switcher — dropdown or list, flags, colours — with a live preview.
 
 == Changelog ==
+
+= 1.8.72 =
+* New: «TranslateRocket server» engine, for sites looked after by a web agency. The agency runs TranslateRocket Premium on its own WordPress site and gives you a connection code; paste it in AI Translation and your site asks the agency's site for its translations, made with the agency's engines and checks. The translated pages stay on your site, each with its own address, and nothing is sent to translaterocket.com.
+* If the agency's server is busy, your site does not stop with an error: the sentences wait, and the translation goes on by itself when the server is free again, also with the page closed.
 
 = 1.8.71 =
 * Security: text reported by visitors' browsers (the function added in 1.8.69) is held to stricter limits. A page title longer than any real one is cut and one visitor cannot fill the waiting list or push out what waits in it. Found in our own review; no site was affected that we know of.
@@ -856,6 +861,9 @@ plugin and readable at
 https://plugins.svn.wordpress.org/translate-rocket/trunk/changelog.txt
 
 == Upgrade Notice ==
+
+= 1.8.72 =
+New «TranslateRocket server» engine: a web agency can translate your site from its own WordPress site with TranslateRocket Premium.
 
 = 1.8.71 =
 Security hardening for the text collected from visitors and from e-mails sent by other plugins. Update recommended.

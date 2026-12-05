@@ -1157,6 +1157,29 @@ class Admin {
 	 */
 	private static function usage_line( string $id ): string {
 		$p = \TranslateRocket\Providers\Registry::get( $id );
+		if ( $p instanceof \TranslateRocket\Providers\ServerProvider ) {
+			$chi = $p->ping();
+			if ( ! $chi['ok'] ) {
+				return '';
+			}
+			/* translators: %s: name of the agency's site. */
+			$riga = sprintf( __( 'Server: %s.', 'translate-rocket' ), '' !== $chi['name'] ? $chi['name'] : '—' );
+			if ( $chi['left'] >= 0 ) {
+				/* translators: %s: a number of characters. */
+				$riga .= ' ' . sprintf( __( 'Characters left this month: %s.', 'translate-rocket' ), Formati::number( $chi['left'] ) );
+			}
+			// 5/12/2026: the server translates only from its own source language into the languages it has.
+			$mia   = (string) \TranslateRocket\Plugin::instance()->router()->default_language();
+			$manca = array_values( array_diff( array_map( 'strval', (array) Settings::get()['target_languages'] ), array_merge( $chi['langs'], array( $mia ) ) ) );
+			if ( ! empty( $chi['source'] ) && ! in_array( $mia, $chi['source'], true ) ) {
+				/* translators: 1: language codes of the server, 2: language code of this site. */
+				$riga .= ' ⚠ ' . sprintf( __( 'The server translates from %1$s, but this site is written in %2$s: it cannot translate it.', 'translate-rocket' ), implode( ', ', $chi['source'] ), $mia );
+			} elseif ( ! empty( $chi['langs'] ) && ! empty( $manca ) ) {
+				/* translators: %s: language codes. */
+				$riga .= ' ⚠ ' . sprintf( __( 'The server does not offer these languages of your site: %s. Ask your agency to add them, or they go to your next engine.', 'translate-rocket' ), implode( ', ', $manca ) );
+			}
+			return $riga;
+		}
 		return ( $p && in_array( $id, array( 'groq', 'openrouter', 'cloudflare' ), true ) ) ? \TranslateRocket\Providers\FreeUsage::line( $id ) : '';
 	}
 
@@ -3900,6 +3923,17 @@ JS;
 					),
 				),
 			),
+			// 5/12/2026 (Federico: «nel plugin normale spiegare esattamente questa funzione»): the agency's own WordPress translates.
+			'trrserver' => array(
+				'label'     => 'TranslateRocket server',
+				'model'     => false,
+				'key_label' => __( 'Connection code', 'translate-rocket' ),
+				'key_info'  => __( 'The code your agency gave you for this site. Stored on your site only: it signs each request, and its secret part is never sent.', 'translate-rocket' ),
+				'help'      => __( 'For a site looked after by a web agency. The agency runs TranslateRocket Premium on its own WordPress site and gives you a connection code: paste it here. Your sentences go to the agency\'s site, which translates them with its own engines and checks, and come back here. The translated pages stay on your site, each with its own address. Nothing is sent to translaterocket.com.', 'translate-rocket' ),
+				'signup'    => 'https://translaterocket.com/agencies/',
+				'signup_label' => __( 'How it works for agencies ↗', 'translate-rocket' ),
+				'no_terms'  => true,
+			),
 		);
 		/**
 		 * Extra providers for the AI Translation screen.
@@ -4393,6 +4427,7 @@ JS;
 			'anthropic'     => array( 'paid', 'excellent', __( 'Paid per use', 'translate-rocket' ), __( 'An Anthropic key with credit', 'translate-rocket' ), $srv, __( 'Anthropic', 'translate-rocket' ) ),
 			'deepseek'      => array( 'paid', 'very-good', __( 'Paid per use', 'translate-rocket' ), __( 'A DeepSeek key with credit', 'translate-rocket' ), $srv, __( 'DeepSeek (China)', 'translate-rocket' ) ),
 			'qwen'          => array( 'paid', 'very-good', __( 'Paid per use', 'translate-rocket' ), __( 'An Alibaba Cloud Model Studio key', 'translate-rocket' ), $srv, __( 'Alibaba Cloud, in the region of your key (Singapore, United States or China)', 'translate-rocket' ) ),
+			'trrserver'     => array( 'paid', '', __( 'What your agency set for this site', 'translate-rocket' ), __( 'A connection code from your agency', 'translate-rocket' ), $srv, __( 'The WordPress site of your agency, and the engines it uses', 'translate-rocket' ) ),
 			'gemini'        => array( 'paid', 'excellent', __( 'Free tier with limits (not for sites aimed at the EU, Switzerland or the UK), then paid per use', 'translate-rocket' ), __( 'A Gemini key', 'translate-rocket' ), $srv, __( 'Google', 'translate-rocket' ) ),
 			'google'        => array( 'paid', 'very-good', __( 'About 500,000 characters a month free, then paid per use', 'translate-rocket' ), __( 'A Google Cloud key', 'translate-rocket' ), $srv, __( 'Google Cloud', 'translate-rocket' ) ),
 		);
@@ -4589,6 +4624,13 @@ JS;
 		// in it, nothing broken. Before, «nothing translated» stopped the run with the timeout as an error; now the next
 		// step starts at once, with a sentence that says why the bar waited.
 		$ridotto = empty( $pausa ) && ! empty( $r['shrunk'] ) && 0 !== $resta;
+		// 5/12/2026 (Federico: a busy «TranslateRocket server» is not an error): the bar waits as long as the server asked
+		// (up to ten minutes) and says so; the cron goes on anyway if this page is closed.
+		$server_occupato = \TranslateRocket\Providers\ServerProvider::$busy_until > time() && 0 !== $resta && ( ! empty( $r['resting_until'] ) || 0 === (int) $r['count'] );
+		if ( $server_occupato ) {
+			$pausa      = max( 5, min( 600, \TranslateRocket\Providers\ServerProvider::$busy_until - time() + 2 ) );
+			$r['error'] = '';
+		}
 		if ( $ridotto ) {
 			$r['error'] = '';
 		}
@@ -4599,14 +4641,14 @@ JS;
 				'kept'  => $tenute,
 				'more'  => ! empty( $r['more'] ) || $pausa > 0 || $ridotto,
 				// 26/11/2026 (ticket #39): an AI with the owner's key (OpenAI) is not «the free engine».
-				'waitmsg' => $pausa > 0 ? sprintf(
+				'waitmsg' => $server_occupato ? __( 'The translation server is busy: nothing is lost, the translation goes on by itself. You can close this page: it continues in the background.', 'translate-rocket' ) : ( $pausa > 0 ? sprintf(
 					! empty( $r['rate_rest'] )
 						/* translators: %d: seconds. */
 						? __( 'The engine asked for a short pause (its limit of requests per minute): the translation goes on by itself in %d seconds. Keep this page open.', 'translate-rocket' )
 						/* translators: %d: seconds. */
 						: __( 'The free engine asked for a short pause (its limit per minute): the translation goes on by itself in %d seconds. Keep this page open.', 'translate-rocket' ),
 					$pausa
-				) : ( $ridotto ? __( 'The AI took too long to answer a large request: the translation goes on by itself with smaller requests. Keep this page open.', 'translate-rocket' ) : '' ),
+				) : ( $ridotto ? __( 'The AI took too long to answer a large request: the translation goes on by itself with smaller requests. Keep this page open.', 'translate-rocket' ) : '' ) ),
 				'wait'  => $pausa > 0 ? $pausa : ( $ridotto ? 1 : ( ! empty( $r['busy'] ) ? 8 : 0 ) ), // 1.8.14: another process is translating — come back in 8 s
 				'left'  => $resta,
 				'error' => '' !== (string) $r['error'] ? self::shown_error( (string) $r['error'] ) : '',
@@ -5281,7 +5323,7 @@ JS
 							</tr>
 							<?php else : ?>
 							<tr>
-								<th scope="row"><?php esc_html_e( 'API key', 'translate-rocket' ); ?> <?php $this->info( __( 'Your secret key from this provider. Stored on your site only, and sent to the provider when translating.', 'translate-rocket' ) ); ?></th>
+								<th scope="row"><?php echo esc_html( ! empty( $def['key_label'] ) ? (string) $def['key_label'] : __( 'API key', 'translate-rocket' ) ); ?> <?php $this->info( ! empty( $def['key_info'] ) ? (string) $def['key_info'] : __( 'Your secret key from this provider. Stored on your site only, and sent to the provider when translating.', 'translate-rocket' ) ); ?></th>
 								<td>
 									<input type="password" class="regular-text" autocomplete="off"
 										name="providers[<?php echo esc_attr( $pid ); ?>][api_key]"
@@ -5290,7 +5332,9 @@ JS
 										<p class="description"><?php echo esc_html( $def['help'] ); ?></p>
 									<?php endif; ?>
 									<?php // 15/11/2026 (Federico: the engine's terms are the user's, who picks the engine): DeepL §8.3.3, Google Cloud Translation Service Terms §25. ?>
+									<?php if ( empty( $def['no_terms'] ) ) : ?>
 									<p class="description trr-engine-terms"><?php esc_html_e( 'Some engines ask you to show visitors that a page was machine-translated or to credit them. Check your engine\'s terms.', 'translate-rocket' ); ?></p>
+									<?php endif; ?>
 									<?php if ( isset( \TranslateRocket\Providers\Reach::urls()[ $pid ] ) ) : ?>
 										<p class="description trr-reach is-<?php echo esc_attr( $trr_reach ? (string) $trr_reach['state'] : 'pending' ); ?>" data-provider="<?php echo esc_attr( $pid ); ?>" role="status"><span class="trr-reach-text"><?php echo esc_html( $trr_reach ? ( 'ok' === $trr_reach['state'] ? '✓ ' : '⚠ ' ) . \TranslateRocket\Providers\Reach::sentence( $trr_reach, (string) $def['label'] ) : __( 'Checking whether your server reaches this engine…', 'translate-rocket' ) ); ?></span></p>
 									<?php endif; ?>
@@ -5357,8 +5401,12 @@ JS
 											<a class="button button-small" href="<?php echo esc_url( $def['signup'] ); ?>" target="_blank" rel="noopener">
 												&#128273;
 												<?php
-												/* translators: %s: provider name (e.g. OpenAI). */
-												printf( esc_html__( 'Get your %s API key ↗', 'translate-rocket' ), esc_html( $def['label'] ) );
+												if ( ! empty( $def['signup_label'] ) ) {
+													echo esc_html( (string) $def['signup_label'] );
+												} else {
+													/* translators: %s: provider name (e.g. OpenAI). */
+													printf( esc_html__( 'Get your %s API key ↗', 'translate-rocket' ), esc_html( $def['label'] ) );
+												}
 												?>
 											</a>
 										</p>

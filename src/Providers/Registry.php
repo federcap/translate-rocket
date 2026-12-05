@@ -35,8 +35,9 @@ class Registry {
 			new OpenRouterProvider( (array) ( $cfg['openrouter'] ?? array() ) ),
 			new DeepSeekProvider( (array) ( $cfg['deepseek'] ?? array() ) ),
 			new QwenProvider( (array) ( $cfg['qwen'] ?? array() ) ),
+			new ServerProvider( (array) ( $cfg['trrserver'] ?? array() ) ),
 		);
-		$ids = array( 'deepl' => true, 'openai' => true, 'google' => true, 'gemini' => true, 'anthropic' => true, 'cloudflare' => true, 'groq' => true, 'openrouter' => true, 'deepseek' => true, 'qwen' => true );
+		$ids = array( 'deepl' => true, 'openai' => true, 'google' => true, 'gemini' => true, 'anthropic' => true, 'cloudflare' => true, 'groq' => true, 'openrouter' => true, 'deepseek' => true, 'qwen' => true, 'trrserver' => true );
 
 		/**
 		 * Extra translation providers from another plugin. Each one must implement
@@ -91,6 +92,7 @@ class Registry {
 			'openrouter' => OpenRouterProvider::class,
 			'deepseek'   => DeepSeekProvider::class,
 			'qwen'       => QwenProvider::class,
+			'trrserver'  => ServerProvider::class,
 		);
 		if ( ! isset( $map[ $id ] ) ) {
 			// A provider added by another plugin: the one it registered.

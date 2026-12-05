@@ -136,6 +136,7 @@ final class Plugin {
 		( new \TranslateRocket\Stats() )->register();
 		( new \TranslateRocket\CacheWarmup() )->register(); // 1.8.18: pages ready again a minute after a flush
 		( new \TranslateRocket\AutoSlugs() )->register(); // 1.8.21: page addresses from their translated titles
+		( new \TranslateRocket\ServerQueue() )->register(); // 1.8.72: «TranslateRocket server» busy → the work waits and goes on by itself
 		( new \TranslateRocket\UrlBases() )->register(); // 1.8.37: translated URL bases (/it/prodotto/…)
 		if ( ! $coexist && ! is_admin() ) {
 			( new \TranslateRocket\NotFound() )->register(); // 1.8.59: a 404 with another language's slug, or an old one, moves to its page

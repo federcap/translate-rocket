@@ -8527,3 +8527,43 @@ msgstr "زبان‌هایی که سایت شما ندارد، در مرورگر 
 
 msgid "A one-line snippet for sites that are not WordPress (Shopify, Wix, static pages): this site translates them, with a daily cap and your spending limit"
 msgstr "یک قطعه‌کد یک‌خطی برای سایت‌هایی که وردپرس نیستند (Shopify، Wix، صفحه‌های ایستا): این سایت آن‌ها را ترجمه می‌کند، با سقف روزانه و سقف هزینهٔ شما"
+
+msgid "Connection code"
+msgstr "کد اتصال"
+
+msgid "The code your agency gave you for this site. Stored on your site only: it signs each request, and its secret part is never sent."
+msgstr "کدی که آژانس شما برای این سایت به شما داده است. فقط در سایت شما ذخیره می‌شود: هر درخواست را امضا می‌کند و بخش محرمانهٔ آن هرگز ارسال نمی‌شود."
+
+msgid "For a site looked after by a web agency. The agency runs TranslateRocket Premium on its own WordPress site and gives you a connection code: paste it here. Your sentences go to the agency's site, which translates them with its own engines and checks, and come back here. The translated pages stay on your site, each with its own address. Nothing is sent to translaterocket.com."
+msgstr "برای سایتی که یک آژانس وب از آن نگهداری می‌کند. آژانس، TranslateRocket Premium را روی سایت وردپرس خودش اجرا می‌کند و یک کد اتصال به شما می‌دهد: آن را اینجا جای‌گذاری کنید. جمله‌های شما به سایت آژانس می‌رود، آن سایت با موتورها و بررسی‌های خودش ترجمه‌شان می‌کند و به اینجا برمی‌گردند. صفحه‌های ترجمه‌شده در سایت شما می‌مانند، هر کدام با نشانی خودش. چیزی به translaterocket.com فرستاده نمی‌شود."
+
+msgid "What your agency set for this site"
+msgstr "آنچه آژانس شما برای این سایت تعیین کرده است"
+
+msgid "A connection code from your agency"
+msgstr "یک کد اتصال از آژانس شما"
+
+msgid "The WordPress site of your agency, and the engines it uses"
+msgstr "سایت وردپرس آژانس شما و موتورهایی که استفاده می‌کند"
+
+#, php-format
+msgid "Server: %s."
+msgstr "سرور: %s."
+
+#, php-format
+msgid "Characters left this month: %s."
+msgstr "نویسه‌های باقی‌مانده در این ماه: %s."
+
+#, php-format
+msgid "The server translates from %1$s, but this site is written in %2$s: it cannot translate it."
+msgstr "سرور از %1$s ترجمه می‌کند، اما این سایت به %2$s نوشته شده است: نمی‌تواند آن را ترجمه کند."
+
+#, php-format
+msgid "The server does not offer these languages of your site: %s. Ask your agency to add them, or they go to your next engine."
+msgstr "سرور این زبان‌های سایت شما را ارائه نمی‌دهد: %s. از آژانس خود بخواهید آن‌ها را اضافه کند، وگرنه به موتور بعدی شما می‌روند."
+
+msgid "How it works for agencies ↗"
+msgstr "نحوهٔ کار برای آژانس‌ها ↗"
+
+msgid "The translation server is busy: nothing is lost, the translation goes on by itself. You can close this page: it continues in the background."
+msgstr "سرور ترجمه مشغول است: چیزی از دست نمی‌رود و ترجمه خودش ادامه پیدا می‌کند. می‌توانید این صفحه را ببندید: در پس‌زمینه ادامه می‌یابد."

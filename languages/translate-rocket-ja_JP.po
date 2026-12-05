@@ -7654,3 +7654,43 @@ msgstr "サイトにない言語を、それを求める訪問者のブラウザ
 
 msgid "A one-line snippet for sites that are not WordPress (Shopify, Wix, static pages): this site translates them, with a daily cap and your spending limit"
 msgstr "WordPress 以外のサイト（Shopify、Wix、静的ページ）向けの 1 行のスニペット：このサイトが翻訳し、1 日の上限と支出上限が適用されます"
+
+msgid "Connection code"
+msgstr "接続コード"
+
+msgid "The code your agency gave you for this site. Stored on your site only: it signs each request, and its secret part is never sent."
+msgstr "代理店がこのサイト用に発行したコードです。あなたのサイトにのみ保存されます。各リクエストの署名に使われ、秘密の部分が送信されることはありません。"
+
+msgid "For a site looked after by a web agency. The agency runs TranslateRocket Premium on its own WordPress site and gives you a connection code: paste it here. Your sentences go to the agency's site, which translates them with its own engines and checks, and come back here. The translated pages stay on your site, each with its own address. Nothing is sent to translaterocket.com."
+msgstr "ウェブ制作会社（代理店）が管理するサイト向けです。代理店は自社の WordPress サイトで TranslateRocket Premium を使い、接続コードを発行します。それをここに貼り付けてください。文章は代理店のサイトに送られ、代理店のエンジンとチェックで翻訳されて、ここに戻ってきます。翻訳されたページはあなたのサイトに残り、それぞれ独自のアドレスを持ちます。translaterocket.com には何も送信されません。"
+
+msgid "What your agency set for this site"
+msgstr "代理店がこのサイトに設定した上限"
+
+msgid "A connection code from your agency"
+msgstr "代理店から受け取った接続コード"
+
+msgid "The WordPress site of your agency, and the engines it uses"
+msgstr "代理店の WordPress サイトと、そこで使われるエンジン"
+
+#, php-format
+msgid "Server: %s."
+msgstr "サーバー: %s。"
+
+#, php-format
+msgid "Characters left this month: %s."
+msgstr "今月の残り文字数: %s。"
+
+#, php-format
+msgid "The server translates from %1$s, but this site is written in %2$s: it cannot translate it."
+msgstr "サーバーは %1$s から翻訳しますが、このサイトは %2$s で書かれているため、翻訳できません。"
+
+#, php-format
+msgid "The server does not offer these languages of your site: %s. Ask your agency to add them, or they go to your next engine."
+msgstr "サーバーはあなたのサイトの次の言語に対応していません: %s。代理店に追加を依頼してください。追加されない場合は、次のエンジンに回されます。"
+
+msgid "How it works for agencies ↗"
+msgstr "代理店向けの仕組み ↗"
+
+msgid "The translation server is busy: nothing is lost, the translation goes on by itself. You can close this page: it continues in the background."
+msgstr "翻訳サーバーが混み合っています。何も失われず、翻訳は自動的に再開されます。このページを閉じても、バックグラウンドで続行されます。"

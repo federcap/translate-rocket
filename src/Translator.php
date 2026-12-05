@@ -113,8 +113,11 @@ class Translator {
 		// The maps are flushed once at the end of the step, not after every sentence saved.
 		Strings::defer_start();
 		try {
+			// 5/12/2026: what is running, for «TranslateRocket server» when it has to wait and come back (ServerQueue).
+			ServerQueue::$scope = $migliora ? null : array( $lang, $url_hash, $solo );
 			return self::translate_missing_now( $lang, $url_hash, $batch, $migliora, $solo, $deadline );
 		} finally {
+			ServerQueue::$scope = null;
 			Strings::defer_end();
 			self::unlock();
 		}
