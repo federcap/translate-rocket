@@ -8550,3 +8550,25 @@ msgstr "응답: «%s». 일일 한도가 아니므로 내일까지 기다려도 
 #, php-format
 msgid "%s sentences are still waiting."
 msgstr "문장 %s개가 아직 대기 중입니다."
+
+#, php-format
+msgid "Before you start: your server cannot reach the free translation service right now («%s»). Waiting will not help: usually the hosting, a firewall or the country of the server blocks the connection."
+msgstr "시작하기 전에: 지금 서버가 무료 번역 서비스에 연결할 수 없습니다(«%s»). 기다려도 해결되지 않습니다. 보통 호스팅, 방화벽 또는 서버가 있는 국가에서 연결을 차단합니다."
+
+msgid "Two free ways work without it: open this page in Chrome or Edge on a computer, where the browser translates, or use a free AI key."
+msgstr "이 연결이 필요 없는 무료 방법이 두 가지 있습니다. 컴퓨터의 Chrome 또는 Edge에서 이 페이지를 열어 브라우저가 번역하게 하거나, 무료 AI 키를 사용하세요."
+
+msgid "Help us fix it: send this error to the TranslateRocket developer."
+msgstr "해결을 도와주세요: 이 오류를 TranslateRocket 개발자에게 보내 주세요."
+
+msgid "Only the error, the plugin, WordPress and PHP versions, the theme and the names of the other active plugins are sent. No site address, no content, no e-mail."
+msgstr "오류, 플러그인·WordPress·PHP 버전, 테마, 다른 활성 플러그인의 이름만 전송됩니다. 사이트 주소, 콘텐츠, 이메일은 전송되지 않습니다."
+
+msgid "Send the error"
+msgstr "오류 보내기"
+
+msgid "Sent, thank you. We read every report."
+msgstr "전송했습니다. 감사합니다. 모든 보고를 읽습니다."
+
+msgid "It could not be sent. You can write to us with «Help»."
+msgstr "보내지 못했습니다. «도움말»로 문의해 주세요."

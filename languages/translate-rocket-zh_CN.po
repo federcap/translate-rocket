@@ -8550,3 +8550,25 @@ msgstr "返回的信息是：“%s”。这不是每日限额，所以等到明�
 #, php-format
 msgid "%s sentences are still waiting."
 msgstr "仍有 %s 个句子在等待。"
+
+#, php-format
+msgid "Before you start: your server cannot reach the free translation service right now («%s»). Waiting will not help: usually the hosting, a firewall or the country of the server blocks the connection."
+msgstr "开始之前：您的服务器目前无法连接免费翻译服务（“%s”）。等待也没有用：通常是主机、防火墙或服务器所在国家/地区阻止了连接。"
+
+msgid "Two free ways work without it: open this page in Chrome or Edge on a computer, where the browser translates, or use a free AI key."
+msgstr "有两种免费方式不需要这个连接：在电脑上用 Chrome 或 Edge 打开此页面，由浏览器翻译；或者使用免费的 AI 密钥。"
+
+msgid "Help us fix it: send this error to the TranslateRocket developer."
+msgstr "帮助我们修复：将此错误发送给 TranslateRocket 的开发者。"
+
+msgid "Only the error, the plugin, WordPress and PHP versions, the theme and the names of the other active plugins are sent. No site address, no content, no e-mail."
+msgstr "只发送错误、插件、WordPress 和 PHP 的版本、主题以及其他已启用插件的名称。不发送网站地址、内容或电子邮件。"
+
+msgid "Send the error"
+msgstr "发送错误"
+
+msgid "Sent, thank you. We read every report."
+msgstr "已发送，谢谢。我们会阅读每一份报告。"
+
+msgid "It could not be sent. You can write to us with «Help»."
+msgstr "发送失败。您可以通过“帮助”联系我们。"

@@ -7705,3 +7705,25 @@ msgstr "応答は「%s」でした。1日の上限ではないため、明日ま
 #, php-format
 msgid "%s sentences are still waiting."
 msgstr "%s 件の文がまだ待機中です。"
+
+#, php-format
+msgid "Before you start: your server cannot reach the free translation service right now («%s»). Waiting will not help: usually the hosting, a firewall or the country of the server blocks the connection."
+msgstr "始める前に：現在、サーバーが無料の翻訳サービスに接続できません（「%s」）。待っても解決しません。多くの場合、ホスティング、ファイアウォール、またはサーバーの所在国が接続を遮断しています。"
+
+msgid "Two free ways work without it: open this page in Chrome or Edge on a computer, where the browser translates, or use a free AI key."
+msgstr "接続を必要としない無料の方法が2つあります。パソコンの Chrome または Edge でこのページを開く（ブラウザーが翻訳します）か、無料の AI キーを使う方法です。"
+
+msgid "Help us fix it: send this error to the TranslateRocket developer."
+msgstr "修正にご協力ください：このエラーを TranslateRocket の開発者に送信してください。"
+
+msgid "Only the error, the plugin, WordPress and PHP versions, the theme and the names of the other active plugins are sent. No site address, no content, no e-mail."
+msgstr "送信されるのは、エラー、プラグイン・WordPress・PHP のバージョン、テーマ、ほかの有効なプラグインの名前だけです。サイトのアドレス、コンテンツ、メールアドレスは送信されません。"
+
+msgid "Send the error"
+msgstr "エラーを送信"
+
+msgid "Sent, thank you. We read every report."
+msgstr "送信しました。ありがとうございます。すべての報告に目を通しています。"
+
+msgid "It could not be sent. You can write to us with «Help»."
+msgstr "送信できませんでした。「ヘルプ」からご連絡ください。"

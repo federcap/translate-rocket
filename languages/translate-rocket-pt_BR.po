@@ -7731,3 +7731,25 @@ msgstr "A resposta foi: «%s». Não é um limite diário, então esperar até a
 #, php-format
 msgid "%s sentences are still waiting."
 msgstr "%s frases ainda estão aguardando."
+
+#, php-format
+msgid "Before you start: your server cannot reach the free translation service right now («%s»). Waiting will not help: usually the hosting, a firewall or the country of the server blocks the connection."
+msgstr "Antes de começar: seu servidor não consegue acessar o serviço de tradução gratuito agora («%s»). Esperar não vai ajudar: normalmente a hospedagem, um firewall ou o país do servidor bloqueia a conexão."
+
+msgid "Two free ways work without it: open this page in Chrome or Edge on a computer, where the browser translates, or use a free AI key."
+msgstr "Dois caminhos gratuitos funcionam sem ela: abra esta página no Chrome ou no Edge em um computador, onde o navegador traduz, ou use uma chave de IA gratuita."
+
+msgid "Help us fix it: send this error to the TranslateRocket developer."
+msgstr "Ajude-nos a corrigir: envie este erro ao desenvolvedor do TranslateRocket."
+
+msgid "Only the error, the plugin, WordPress and PHP versions, the theme and the names of the other active plugins are sent. No site address, no content, no e-mail."
+msgstr "São enviados apenas o erro, as versões do plugin, do WordPress e do PHP, o tema e os nomes dos outros plugins ativos. Nenhum endereço do site, nenhum conteúdo, nenhum e-mail."
+
+msgid "Send the error"
+msgstr "Enviar o erro"
+
+msgid "Sent, thank you. We read every report."
+msgstr "Enviado, obrigado. Lemos cada relato."
+
+msgid "It could not be sent. You can write to us with «Help»."
+msgstr "Não foi possível enviar. Você pode nos escrever pela «Ajuda»."

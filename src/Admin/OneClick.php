@@ -44,6 +44,87 @@ class OneClick {
 		add_action( 'wp_ajax_trrocket_oneclick_done', array( $this, 'ajax_done' ) );
 		add_action( 'wp_ajax_trrocket_oneclick_mm', array( $this, 'ajax_mm' ) );
 		add_action( 'wp_ajax_trrocket_oneclick_read', array( $this, 'ajax_read' ) );
+		add_action( 'wp_ajax_trrocket_oneclick_reach', array( $this, 'ajax_reach' ) );
+		add_action( 'wp_ajax_trrocket_oneclick_report', array( $this, 'ajax_report' ) );
+	}
+
+	/** Where a report of a failed run goes, only when the owner presses «Send» (1.8.74). */
+	const REPORT = 'https://translaterocket.com/wp-json/translaterocket/v1/report';
+
+	/**
+	 * 1.8.74 (6/12/2026, Federico: «why do we wait for customers to deactivate before we find a solution?»): before the
+	 * click, does this server reach the free engine? The fa_IR owner of 5/12 waited 6 minutes to learn that it did not.
+	 * One small request, no text, kept 12 hours (Reach).
+	 */
+	public function ajax_reach(): void {
+		check_ajax_referer( self::NONCE, 'nonce' );
+		if ( ! current_user_can( 'manage_options' ) ) {
+			wp_send_json_error( array(), 403 );
+		}
+		$id = MyMemoryProvider::ID;
+		$r  = \TranslateRocket\Providers\Reach::known( $id );
+		if ( null === $r || ! empty( $_POST['fresh'] ) ) {
+			$r = \TranslateRocket\Providers\Reach::check( $id );
+		}
+		$r = is_array( $r ) ? $r : array( 'state' => 'ok', 'detail' => '' );
+		wp_send_json_success(
+			array(
+				'ok'     => 'ok' === (string) $r['state'],
+				'state'  => (string) $r['state'],
+				'detail' => 'MyMemory: ' . ( '' !== (string) $r['detail'] ? (string) $r['detail'] : (string) $r['state'] ),
+			)
+		);
+	}
+
+	/**
+	 * 1.8.74: the owner pressed «Send this error to the developer» under a run that failed. Sent once, only then, to
+	 * translaterocket.com: what went wrong and the same plugin numbers as the deactivation box (no site address, no
+	 * name, no e-mail, no page or translation content). Nothing is kept on the site.
+	 */
+	public function ajax_report(): void {
+		check_ajax_referer( self::NONCE, 'nonce' );
+		if ( ! current_user_can( 'manage_options' ) ) {
+			wp_send_json_error( array(), 403 );
+		}
+		$kind = isset( $_POST['kind'] ) ? sanitize_key( wp_unslash( $_POST['kind'] ) ) : '';
+		if ( ! in_array( $kind, array( 'unreach', 'nothing', 'error', 'limit-first' ), true ) ) {
+			wp_send_json_error( array(), 400 );
+		}
+		/**
+		 * Whether a failed run may be reported to translaterocket.com when the owner presses «Send».
+		 *
+		 * @param bool $send Default true.
+		 */
+		if ( ! apply_filters( 'trrocket_report_send', true ) ) {
+			wp_send_json_error( array( 'off' => 1 ) );
+		}
+		$detail = isset( $_POST['detail'] ) ? sanitize_text_field( wp_unslash( $_POST['detail'] ) ) : '';
+		// the error text may carry this site's own address (a page that could not be read): never sent
+		$host = (string) wp_parse_url( home_url(), PHP_URL_HOST );
+		if ( '' !== $host ) {
+			$detail = str_ireplace( $host, '[site]', $detail );
+		}
+		$detail = preg_replace( '/[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i', '[e-mail]', $detail );
+		$ua     = isset( $_SERVER['HTTP_USER_AGENT'] ) ? (string) $_SERVER['HTTP_USER_AGENT'] : ''; // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized
+		$reach  = \TranslateRocket\Providers\Reach::known( MyMemoryProvider::ID );
+		$r      = wp_remote_post(
+			self::REPORT,
+			array(
+				'timeout' => 8,
+				'headers' => array( 'Content-Type' => 'application/json' ),
+				'body'    => wp_json_encode(
+					array(
+						'kind'    => $kind,
+						'detail'  => mb_substr( (string) $detail, 0, 500 ),
+						'reach'   => is_array( $reach ) ? (string) $reach['state'] : '',
+						'context' => Farewell::context(),
+						'browser' => Farewell::browser( $ua ),
+					)
+				),
+			)
+		);
+		$ok = ! is_wp_error( $r ) && 200 === (int) wp_remote_retrieve_response_code( $r );
+		$ok ? wp_send_json_success() : wp_send_json_error( array() );
 	}
 
 	/**
@@ -192,6 +273,8 @@ class OneClick {
 					<?php endforeach; ?>
 					<li class="trr-oneclick-langchange"><a href="#trr-languages">✏️ <?php esc_html_e( 'change', 'translate-rocket' ); ?></a></li>
 				</ul>
+				<?php // 1.8.74: said before the click when this server cannot reach the free engine (one-click.js fills it). ?>
+				<div class="trr-oneclick-big trr-oneclick-warn" id="trr-oneclick-warn" data-trrocket="unreach-before" role="status" hidden></div>
 				<p class="trr-oneclick-btnrow">
 					<button type="button" class="button button-primary button-hero" id="trr-oneclick-go" disabled><span class="trr-go-rocket" aria-hidden="true">🚀<span class="trr-go-fire"></span><span class="trr-go-smoke"></span><span class="trr-go-smoke"></span><span class="trr-go-smoke"></span></span><span class="trr-go-label"><?php esc_html_e( 'Translate my site', 'translate-rocket' ); ?></span></button>
 				</p>
@@ -314,6 +397,15 @@ class OneClick {
 					'reachWhy'   => __( 'The answer was: «%s». It is not a daily limit, so waiting until tomorrow will not change it: usually the hosting, a firewall or the country of the server blocks the connection. Two free ways do not need it: this page in Chrome or Edge on a computer, where the browser translates, or a free AI key.', 'translate-rocket' ),
 					/* translators: %s: number of sentences. */
 					'partialReach' => __( '%s sentences are still waiting.', 'translate-rocket' ),
+					// 1.8.74 (6/12/2026): before the click, and a report the owner may send when a run fails.
+					/* translators: %s: the error, e.g. "MyMemory: cURL error 28: Connection timed out". */
+					'warnReach'  => __( 'Before you start: your server cannot reach the free translation service right now («%s»). Waiting will not help: usually the hosting, a firewall or the country of the server blocks the connection.', 'translate-rocket' ),
+					'warnWays'   => __( 'Two free ways work without it: open this page in Chrome or Edge on a computer, where the browser translates, or use a free AI key.', 'translate-rocket' ),
+					'reportAsk'  => __( 'Help us fix it: send this error to the TranslateRocket developer.', 'translate-rocket' ),
+					'reportWhat' => __( 'Only the error, the plugin, WordPress and PHP versions, the theme and the names of the other active plugins are sent. No site address, no content, no e-mail.', 'translate-rocket' ),
+					'reportBtn'  => __( 'Send the error', 'translate-rocket' ),
+					'reportOk'   => __( 'Sent, thank you. We read every report.', 'translate-rocket' ),
+					'reportNo'   => __( 'It could not be sent. You can write to us with «Help».', 'translate-rocket' ),
 					/* translators: %s: list of languages. */
 					'doneSome'   => __( 'Your site is now in %s, but not all of it yet.', 'translate-rocket' ),
 					'keyToday'   => __( 'To finish today, for free: an AI key translates the rest in a few minutes.', 'translate-rocket' ),

@@ -124,6 +124,66 @@
 	var browserOk = ! C.hasKey && ! onAPhone() && window.isSecureContext && typeof window.Translator !== 'undefined' && !! window.Translator.create;
 	var translators = {}; // language code → Promise of a translator (null when this language cannot be done here)
 
+	// 1.8.74 (6/12/2026, the fa_IR deactivation: 6 minutes before the card said the server could not reach MyMemory, then
+	// back to TranslatePress): when MyMemory is the engine that will work, ask before the click whether this server reaches
+	// it, and say it at once with the two free ways around it. The run then does not wait for it either.
+	var warn = document.getElementById( 'trr-oneclick-warn' ), preUnreach = '';
+	function keyButton( box, primary ) {
+		if ( C.hasKey || ! C.aiUrl || ! T.keyBtn ) { return; }
+		var a = document.createElement( 'a' );
+		a.className = primary ? 'button button-primary' : 'button';
+		a.href = C.aiUrl;
+		a.textContent = T.keyBtn;
+		box.appendChild( a );
+	}
+	if ( warn && ! C.hasKey && ! browserOk && T.warnReach ) {
+		post( { action: 'trrocket_oneclick_reach', nonce: C.nonce } ).then( function ( j ) {
+			var d = j && j.success && j.data;
+			if ( ! d || d.ok ) { return; }
+			preUnreach = String( d.detail || d.state || '?' );
+			warn.innerHTML = '';
+			var a = document.createElement( 'p' );
+			var s = document.createElement( 'strong' );
+			s.textContent = fmt( T.warnReach, preUnreach );
+			a.appendChild( s );
+			warn.appendChild( a );
+			var b = document.createElement( 'p' );
+			b.textContent = ( T.warnWays || '' ) + ' ';
+			keyButton( b, true );
+			warn.appendChild( b );
+			warn.hidden = false;
+		} ).catch( function () {} );
+	}
+
+	// 1.8.74: under a run that failed, one button sends the error to the developer — only when the owner presses it.
+	function reportBox( kind, detail ) {
+		if ( ! T.reportBtn ) { return null; }
+		var box = document.createElement( 'div' );
+		box.className = 'trr-oneclick-report';
+		box.setAttribute( 'data-trrocket', 'report' );
+		var q = document.createElement( 'p' );
+		q.textContent = T.reportAsk + ' ';
+		var btn = document.createElement( 'button' );
+		btn.type = 'button';
+		btn.className = 'button';
+		btn.textContent = T.reportBtn;
+		q.appendChild( btn );
+		var w = document.createElement( 'p' );
+		w.className = 'description';
+		w.textContent = T.reportWhat || '';
+		btn.addEventListener( 'click', function () {
+			btn.disabled = true;
+			post( { action: 'trrocket_oneclick_report', nonce: C.nonce, kind: kind, detail: String( detail || '' ).slice( 0, 500 ) } ).then( function ( j ) {
+				w.textContent = j && j.success ? T.reportOk : T.reportNo;
+				box.setAttribute( 'data-sent', j && j.success ? '1' : '0' );
+				if ( ! ( j && j.success ) ) { btn.disabled = false; }
+			} ).catch( function () { w.textContent = T.reportNo; btn.disabled = false; box.setAttribute( 'data-sent', '0' ); } );
+		} );
+		box.appendChild( q );
+		box.appendChild( w );
+		return box;
+	}
+
 	function prepare( l ) {
 		if ( ! browserOk ) {
 			return Promise.resolve( null );
@@ -374,6 +434,14 @@
 				rw.textContent = fmt( T.reachWhy, unreach );
 				end.appendChild( rw );
 			}
+			// 1.8.74: what happened, for tests and for the report — the words of the card change with the admin language.
+			// 6/12/2026: the night check read «daily limit» in English and took three sites in es/id/fa for broken ones.
+			var outcome = empty ? 'nothing' : ( unreach && ! live.length ? 'unreach' : ( limited && ! live.length ? 'limit' : ( live.length === langs.length ? ( missing > 0 ? 'done-some' : 'done' ) : ( live.length ? 'part' : 'none' ) ) ) );
+			end.setAttribute( 'data-trr-outcome', outcome );
+			if ( 'nothing' === outcome || 'unreach' === outcome ) {
+				var rb = reportBox( outcome, 'unreach' === outcome ? unreach : 'reading found no text, ' + ( C.scan && C.scan.urls ? C.scan.urls.length : 0 ) + ' pages listed' );
+				if ( rb ) { end.appendChild( rb ); }
+			}
 			var p = document.createElement( 'p' );
 			langs.forEach( function ( x ) {
 				if ( false === x.online ) { return; }
@@ -556,7 +624,11 @@
 		say( T.preparing );
 		// Inside the click: Chrome downloads a language model only after a real gesture of the user.
 		C.langs.forEach( function ( l ) { translators[ l.code ] = prepare( l ); } );
-		var limited = false, left = 0, unreach = '';
+		// 1.8.74: the check before the click already said the free engine cannot be reached — no minutes spent waiting for it.
+		var limited = false, left = 0, unreach = preUnreach;
+		run.removeAttribute( 'data-trr-outcome' );
+		var oldRep = run.querySelector( '.trr-oneclick-report' );
+		if ( oldRep ) { oldRep.parentNode.removeChild( oldRep ); }
 		var nL = C.langs.length;
 		perLang = 0;
 		if ( live ) { live.innerHTML = ''; live.hidden = true; }
@@ -612,6 +684,11 @@
 				return;
 			}
 			say( fmt( T.error, e && e.message ? e.message : '?' ) );
+			run.setAttribute( 'data-trr-outcome', 'error' );
+			var old = run.querySelector( '.trr-oneclick-report' );
+			if ( old ) { old.parentNode.removeChild( old ); }
+			var rb = reportBox( 'error', e && e.message ? e.message : '?' );
+			if ( rb ) { run.appendChild( rb ); }
 		} ).then( function () {
 			busy = false;
 			stopped = false;

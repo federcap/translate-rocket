@@ -1,3 +1,9 @@
+= 1.8.74 =
+* New: «Translate my site» checks before the click whether your server can reach the free translation service. If it cannot (a firewall, the hosting or the country of the server blocks it), the card says so at once, with the two free ways that do not need it, instead of after minutes of waiting.
+* New: when «Translate my site» fails (the free service out of reach, no text found on your pages, an error), a button lets you send the error to the developer. Nothing is sent unless you press it: see «External services».
+* Improved: the card records what happened in a way that does not depend on the admin language, so the nightly tests we run on new WordPress sites in many languages catch problems before you meet them.
+* Fixed: the support report wrote the times of the recent log in UTC, while the messages inside use the site's time zone, so a pause could look already over. Both now use the site's time.
+
 = 1.8.73 =
 * Fixed: when your server cannot reach the free translation service (MyMemory) — a firewall, the hosting or the country of the server blocks it — «Translate my site» said «the free daily limit was already reached» and to press the button again tomorrow. Now it says what happened, shows the answer it got, and points to the two free ways that do not need that connection: Chrome or Edge on a computer, or a free AI key.
 

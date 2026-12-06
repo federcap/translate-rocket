@@ -8578,3 +8578,25 @@ msgstr "Gelen yanıt: «%s». Bu bir günlük sınır değil, bu yüzden yarın�
 #, php-format
 msgid "%s sentences are still waiting."
 msgstr "%s cümle hâlâ bekliyor."
+
+#, php-format
+msgid "Before you start: your server cannot reach the free translation service right now («%s»). Waiting will not help: usually the hosting, a firewall or the country of the server blocks the connection."
+msgstr "Başlamadan önce: sunucunuz şu anda ücretsiz çeviri hizmetine ulaşamıyor («%s»). Beklemek işe yaramaz: genellikle barındırma hizmeti, bir güvenlik duvarı veya sunucunun bulunduğu ülke bağlantıyı engeller."
+
+msgid "Two free ways work without it: open this page in Chrome or Edge on a computer, where the browser translates, or use a free AI key."
+msgstr "Buna ihtiyaç duymayan iki ücretsiz yol var: bu sayfayı bir bilgisayarda Chrome veya Edge ile açın (çeviriyi tarayıcı yapar) ya da ücretsiz bir yapay zekâ anahtarı kullanın."
+
+msgid "Help us fix it: send this error to the TranslateRocket developer."
+msgstr "Düzeltmemize yardım edin: bu hatayı TranslateRocket geliştiricisine gönderin."
+
+msgid "Only the error, the plugin, WordPress and PHP versions, the theme and the names of the other active plugins are sent. No site address, no content, no e-mail."
+msgstr "Yalnızca hata, eklentinin, WordPress'in ve PHP'nin sürümleri, tema ve diğer etkin eklentilerin adları gönderilir. Site adresi, içerik veya e-posta gönderilmez."
+
+msgid "Send the error"
+msgstr "Hatayı gönder"
+
+msgid "Sent, thank you. We read every report."
+msgstr "Gönderildi, teşekkürler. Her bildirimi okuyoruz."
+
+msgid "It could not be sent. You can write to us with «Help»."
+msgstr "Gönderilemedi. Bize «Yardım» üzerinden yazabilirsiniz."

@@ -8550,3 +8550,25 @@ msgstr "Jawabannya: «%s». Ini bukan batas harian, jadi menunggu sampai besok t
 #, php-format
 msgid "%s sentences are still waiting."
 msgstr "%s kalimat masih menunggu."
+
+#, php-format
+msgid "Before you start: your server cannot reach the free translation service right now («%s»). Waiting will not help: usually the hosting, a firewall or the country of the server blocks the connection."
+msgstr "Sebelum mulai: server Anda saat ini tidak dapat menjangkau layanan terjemahan gratis («%s»). Menunggu tidak akan membantu: biasanya hosting, firewall, atau negara tempat server berada memblokir koneksi."
+
+msgid "Two free ways work without it: open this page in Chrome or Edge on a computer, where the browser translates, or use a free AI key."
+msgstr "Ada dua cara gratis yang berfungsi tanpanya: buka halaman ini di Chrome atau Edge di komputer, tempat browser yang menerjemahkan, atau gunakan kunci AI gratis."
+
+msgid "Help us fix it: send this error to the TranslateRocket developer."
+msgstr "Bantu kami memperbaikinya: kirim galat ini ke pengembang TranslateRocket."
+
+msgid "Only the error, the plugin, WordPress and PHP versions, the theme and the names of the other active plugins are sent. No site address, no content, no e-mail."
+msgstr "Yang dikirim hanya galat, versi plugin, WordPress, dan PHP, tema, serta nama plugin aktif lainnya. Tanpa alamat situs, tanpa konten, tanpa e-mail."
+
+msgid "Send the error"
+msgstr "Kirim galat"
+
+msgid "Sent, thank you. We read every report."
+msgstr "Terkirim, terima kasih. Kami membaca setiap laporan."
+
+msgid "It could not be sent. You can write to us with «Help»."
+msgstr "Tidak dapat dikirim. Anda dapat menulis kepada kami lewat «Bantuan»."

@@ -6552,7 +6552,7 @@ JS
 				}
 				$r[] = sprintf(
 					'  %s [%s/%s] %s',
-					gmdate( 'Y-m-d H:i', (int) ( $l['t'] ?? 0 ) ),
+					wp_date( 'Y-m-d H:i', (int) ( $l['t'] ?? 0 ) ), // 1.8.74 (ticket #41): the site's time, as in the messages themselves
 					(string) ( $l['level'] ?? '?' ),
 					(string) ( $l['ctx'] ?? '' ),
 					(string) ( $l['msg'] ?? '' )
