@@ -5,7 +5,7 @@ Tags: translate, translation, multilingual, language, woocommerce
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.8.74
+Stable tag: 1.8.75
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -113,7 +113,7 @@ This plugin can connect to third-party services, but only with your involvement:
   * Anthropic (Claude) — service: https://www.anthropic.com , privacy: https://www.anthropic.com/legal/privacy
   * Cloudflare Workers AI — service: https://developers.cloudflare.com/workers-ai/ , privacy: https://www.cloudflare.com/privacypolicy/
   * Groq — service: https://console.groq.com , privacy: https://groq.com/privacy-policy/
-  * OpenRouter (and the provider of the model you pick there) — service: https://openrouter.ai , privacy: https://openrouter.ai/privacy
+  * OpenRouter (and the provider of the model you pick there) — service: https://openrouter.ai , privacy: https://openrouter.ai/privacy . With an OpenRouter key saved, the dashboard also asks https://openrouter.ai/api/v1/key, at most twice a day, how many free-model requests a day your account has (50, or 1,000 after you bought credit); only the key is sent, no text.
   * DeepSeek — service: https://platform.deepseek.com , terms: https://cdn.deepseek.com/policies/en-US/deepseek-open-platform-terms-of-service.html , privacy: https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html
   * Qwen, on Alibaba Cloud Model Studio (in the region of your key: Singapore, United States or China) — service: https://www.alibabacloud.com/product/modelstudio , privacy: https://www.alibabacloud.com/help/en/legal/latest/alibaba-cloud-international-website-privacy-policy
 * **TranslateRocket server (optional, only if you paste a connection code).** For sites looked after by a web agency. The agency runs TranslateRocket Premium on its own WordPress site and gives you a connection code. If you paste it in the «TranslateRocket server» engine and ask to translate, the sentences to translate, your site's address, the two language codes and the names you protect in «Words & phrases» that appear in those sentences are sent to the WordPress site named in the code, which returns the translations. Each request is signed with the code; its secret part is never sent. That site is chosen by you and run by your agency, not by us: its terms and privacy policy are the agency's. Nothing is sent to translaterocket.com. No request is made until you paste a code.
@@ -237,6 +237,9 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 6. Design the language switcher — dropdown or list, flags, colours — with a live preview.
 
 == Changelog ==
+
+= 1.8.75 =
+* Fixed: OpenRouter accounts that bought credit get 1,000 free-model requests a day, but TranslateRocket stopped at 50 and passed the work to the next engine. It now asks OpenRouter the real daily limit of your key (at most twice a day) and uses it. Without credit, or if OpenRouter does not answer, the limit stays 50.
 
 = 1.8.74 =
 * New: «Translate my site» checks before the click whether your server can reach the free translation service. If it cannot (a firewall, the hosting or the country of the server blocks it), the card says so at once, with the two free ways that do not need it, instead of after minutes of waiting.
@@ -871,6 +874,9 @@ plugin and readable at
 https://plugins.svn.wordpress.org/translate-rocket/trunk/changelog.txt
 
 == Upgrade Notice ==
+
+= 1.8.75 =
+OpenRouter with bought credit: 1,000 free-model requests a day are used, not 50.
 
 = 1.8.74 =
 «Translate my site» tells you before the click when your server cannot reach the free translation service.

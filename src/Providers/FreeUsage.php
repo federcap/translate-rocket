@@ -62,7 +62,13 @@ final class FreeUsage {
 	}
 
 	public static function limit( string $id ): int {
-		return (int) apply_filters( 'trrocket_free_daily_limit', (int) ( self::LIMITS[ $id ][0] ?? 0 ), $id );
+		$base = (int) ( self::LIMITS[ $id ][0] ?? 0 );
+		// 1.8.75 (ticket #42, «paid plan api but showing issue 50/day limit»): an account that bought credit gets
+		// 1,000 free-model requests a day, not 50. OpenRouter says which, for the key itself.
+		if ( 'openrouter' === $id ) {
+			$base = OpenRouterProvider::daily_limit( $base );
+		}
+		return (int) apply_filters( 'trrocket_free_daily_limit', $base, $id );
 	}
 
 	public static function used( string $id ): float {

@@ -53,6 +53,44 @@ class OpenRouterProvider extends OpenAiCompatProvider {
 	}
 
 	/**
+	 * Today's ceiling of free-model requests for the saved key (1.8.75, ticket #42). OpenRouter gives 50 a day to an
+	 * account that never bought 10 credits and 1,000 to one that did; GET /api/v1/key tells which, in
+	 * free_model_daily_requests.limit. Asked at most every 12 hours (every hour after a failure), only from the
+	 * dashboard, cron, AJAX or the command line — never while a visitor's page is built. Anything unexpected keeps $base.
+	 *
+	 * @param int $base The ceiling to use when OpenRouter does not say.
+	 */
+	public static function daily_limit( int $base ): int {
+		$key = trim( (string) ( \TranslateRocket\Settings::get()['providers']['openrouter']['api_key'] ?? '' ) );
+		if ( '' === $key ) {
+			return $base;
+		}
+		$segno = substr( hash( 'sha256', $key ), 0, 12 ); // a new key is asked again; the key itself is never stored here
+		$c     = get_transient( 'trrocket_or_limit' );
+		if ( is_array( $c ) && ( $c['k'] ?? '' ) === $segno ) {
+			return (int) ( $c['n'] ?? 0 ) > 0 ? (int) $c['n'] : $base;
+		}
+		if ( ! ( is_admin() || wp_doing_cron() || wp_doing_ajax() || 'cli' === PHP_SAPI ) ) {
+			return $base;
+		}
+		$r = wp_remote_get(
+			'https://openrouter.ai/api/v1/key',
+			array(
+				'timeout'    => 6,
+				'headers'    => array( 'Authorization' => 'Bearer ' . $key ),
+				'user-agent' => 'TranslateRocket (+https://translaterocket.com)',
+			)
+		);
+		$n = 0;
+		if ( ! is_wp_error( $r ) && 200 === (int) wp_remote_retrieve_response_code( $r ) ) {
+			$j = json_decode( (string) wp_remote_retrieve_body( $r ), true );
+			$n = (int) ( $j['data']['free_model_daily_requests']['limit'] ?? 0 );
+		}
+		set_transient( 'trrocket_or_limit', array( 'k' => $segno, 'n' => $n ), $n > 0 ? 12 * HOUR_IN_SECONDS : HOUR_IN_SECONDS );
+		return $n > 0 ? $n : $base;
+	}
+
+	/**
 	 * The free models OpenRouter lists today (public catalogue, no key), kept for a day; [] when it cannot be read.
 	 *
 	 * @return string[]
