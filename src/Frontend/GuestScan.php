@@ -77,6 +77,46 @@ class GuestScan {
 	}
 
 	/**
+	 * The pages «Translate my site» reads, ready for the administrator's browser.
+	 *
+	 * 1.8.77 (7/12/2026, «Send the error»: «reading found no text, 54 pages listed», Really Simple SSL on the site;
+	 * reproduced with the site address on another origin than the dashboard): the browser opens every page, and the
+	 * page collects because the reader is logged in. When the site address is on another origin than this dashboard
+	 * (http and https, with or without www, another host), the browser sends no login cookie and nothing is collected.
+	 * Then each address carries the signed guest token of its page, so that one visit collects without the login,
+	 * and an http address is asked over https when the dashboard is on https (the browser would block it).
+	 *
+	 * @param string[] $urls Addresses on the site.
+	 * @return string[]
+	 */
+	public static function for_reader( array $urls ): array {
+		$home  = (string) get_option( 'home' );
+		$hp    = wp_parse_url( $home );
+		$host  = isset( $_SERVER['HTTP_HOST'] ) ? strtolower( sanitize_text_field( wp_unslash( $_SERVER['HTTP_HOST'] ) ) ) : '';
+		$here  = ( is_ssl() ? 'https' : 'http' ) . '://' . $host;
+		$there = strtolower( ( $hp['scheme'] ?? 'http' ) . '://' . ( $hp['host'] ?? '' ) . ( isset( $hp['port'] ) ? ':' . $hp['port'] : '' ) );
+		if ( '' === $host || $here === $there ) {
+			return $urls;
+		}
+		$base = isset( $hp['path'] ) ? rtrim( (string) $hp['path'], '/' ) : '';
+		$out  = array();
+		foreach ( $urls as $u ) {
+			$u    = (string) $u;
+			$path = (string) wp_parse_url( $u, PHP_URL_PATH );
+			$path = '' === $path ? '/' : $path;
+			if ( '' !== $base && 0 === strpos( $path, $base ) ) {
+				$path = substr( $path, strlen( $base ) );
+			}
+			$path = '/' . ltrim( $path, '/' );
+			if ( is_ssl() && 0 === strpos( $u, 'http://' ) ) {
+				$u = 'https://' . substr( $u, 7 );
+			}
+			$out[] = add_query_arg( self::PARAM, self::token( $path ), $u );
+		}
+		return $out;
+	}
+
+	/**
 	 * Book the guest read of a page an administrator has just read.
 	 *
 	 * @param string $path Clean path of the page.

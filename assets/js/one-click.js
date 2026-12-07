@@ -369,7 +369,8 @@
 			now( T.nowPage, pagePath( urls[ i ] ) );
 			share( i / total );
 			// The visit itself collects the page's sentences; the answer is thrown away.
-			return fetch( urls[ i ], { credentials: 'same-origin', cache: 'no-store' } ).catch( function () {} ).then( function () {
+			// 1.8.77: a site address on another origin than the dashboard carries the guest token (GuestScan::for_reader): no login cookie goes there, so it is asked without one (an opaque answer is enough: the visit collects).
+			return fetch( urls[ i ], ( function ( u ) { var x = false; try { x = new URL( u, location.href ).origin !== location.origin; } catch ( e ) {} return x ? { mode: 'no-cors', credentials: 'omit', cache: 'no-store' } : { credentials: 'same-origin', cache: 'no-store' }; } )( urls[ i ] ) ).catch( function () {} ).then( function () {
 				i++;
 				return wait( 0.12 ).then( next );
 			} );

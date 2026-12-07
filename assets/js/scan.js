@@ -89,7 +89,8 @@
 				fill.style.width = Math.round( ( i / total ) * 100 ) + '%';
 			}
 			// The fetch itself triggers string collection; we discard the HTML.
-			fetch( urls[ i ], { credentials: 'same-origin', cache: 'no-store' } )
+			// 1.8.77: a site address on another origin than the dashboard carries the guest token (GuestScan::for_reader): no login cookie goes there, so it is asked without one (an opaque answer is enough: the visit collects).
+			fetch( urls[ i ], ( function ( u ) { var x = false; try { x = new URL( u, location.href ).origin !== location.origin; } catch ( e ) {} return x ? { mode: 'no-cors', credentials: 'omit', cache: 'no-store' } : { credentials: 'same-origin', cache: 'no-store' }; } )( urls[ i ] ) )
 				.catch( function () {} )
 				.then( function () {
 					i++;

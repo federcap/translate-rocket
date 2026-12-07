@@ -5,7 +5,7 @@ Tags: translate, translation, multilingual, language, woocommerce
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.8.76
+Stable tag: 1.8.77
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -237,6 +237,10 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 6. Design the language switcher — dropdown or list, flags, colours — with a live preview.
 
 == Changelog ==
+
+= 1.8.77 =
+* Fixed: «Translate my site» found no text on any page when the site address and the dashboard are on different origins (http and https, with or without www). Your browser opens each page to read it, and it was sending no login there. Now each page is read with a short-lived signed token instead, and an http address is asked over https when the dashboard is on https.
+* Fixed: when MyMemory's free day was used up and another engine of the chain failed in the same step, the card said «It is not a daily limit… the hosting blocks the connection» right under «MyMemory's free daily limit is reached». It now says it is the daily limit, and offers the e-mail for MyMemory.
 
 = 1.8.76 =
 * Improved: when «Translate my site» could not translate anything because the free daily share of your server was already used (often by other sites on the same hosting), the first button now says it works right away: with your e-mail MyMemory gives you a share of your own. After the click the translation starts again by itself. Nothing is sent unless you press it.
@@ -877,6 +881,9 @@ plugin and readable at
 https://plugins.svn.wordpress.org/translate-rocket/trunk/changelog.txt
 
 == Upgrade Notice ==
+
+= 1.8.77 =
+«Translate my site» reads your pages again when the site address and the dashboard differ (http/https, www).
 
 = 1.8.76 =
 Free daily share of the server used up: translate now with your e-mail for MyMemory, in one click.

@@ -714,7 +714,7 @@ class Admin {
 				array(
 					// 14/10/2026 (a customer with 5,600 pages saw 1,001): the first block comes with the page,
 					// the rest is asked for block by block while the scan runs (ajax_scan_urls).
-					'urls'  => array_merge( array( home_url( '/' ) ), self::scannable_urls( 0 ) ),
+					'urls'  => \TranslateRocket\Frontend\GuestScan::for_reader( array_merge( array( home_url( '/' ) ), self::scannable_urls( 0 ) ) ),
 					'total' => self::scannable_total(),
 					'block' => self::SCAN_BLOCK,
 					'ajax'  => admin_url( 'admin-ajax.php' ),
@@ -753,7 +753,7 @@ class Admin {
 	 */
 	public static function scan_data(): array {
 		return array(
-			'urls'  => array_merge( array( home_url( '/' ) ), self::scannable_urls( 0 ) ),
+			'urls'  => \TranslateRocket\Frontend\GuestScan::for_reader( array_merge( array( home_url( '/' ) ), self::scannable_urls( 0 ) ) ),
 			'total' => self::scannable_total(),
 			'block' => self::SCAN_BLOCK,
 			'nonce' => wp_create_nonce( 'trrocket_scan_urls' ),
@@ -917,7 +917,7 @@ class Admin {
 			wp_send_json_error( array( 'error' => 'forbidden' ) );
 		}
 		$offset = isset( $_POST['offset'] ) ? max( 0, (int) $_POST['offset'] ) : 0;
-		wp_send_json_success( array( 'urls' => self::scannable_urls( $offset ) ) );
+		wp_send_json_success( array( 'urls' => \TranslateRocket\Frontend\GuestScan::for_reader( self::scannable_urls( $offset ) ) ) );
 	}
 
 	/**
@@ -4653,7 +4653,10 @@ JS;
 				'left'  => $resta,
 				'error' => '' !== (string) $r['error'] ? self::shown_error( (string) $r['error'] ) : '',
 				// 5/12/2026: a limit (the engine rests until a given time) is not the same as an engine that cannot be reached.
-				'rest'  => ! empty( $r['resting_until'] ),
+				// 1.8.77 (7/12/2026, seen on the bench with MyMemory's day used up): when another engine of the chain failed in the
+				// same step, «every engine resting» was false and the card said «It is not a daily limit… the hosting blocks the
+				// connection» right under «MyMemory's free daily limit is reached». MyMemory's own day counts as a rest.
+				'rest'  => ! empty( $r['resting_until'] ) || ( 0 === (int) $r['count'] && \TranslateRocket\Providers\MyMemoryProvider::used_up() ),
 				// Sentences the engine gave nothing back for (often not in the site's language): where to see them.
 				'stuck' => empty( $r['more'] ) && 0 === (int) $r['count'] && 0 === $tenute && $resta > 0 ? admin_url( 'admin.php?page=translate-rocket-memory&lang=' . rawurlencode( $lang ) . '&onlymiss=1' ) : '',
 			)
