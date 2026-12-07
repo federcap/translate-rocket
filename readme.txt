@@ -5,7 +5,7 @@ Tags: translate, translation, multilingual, language, woocommerce
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.8.75
+Stable tag: 1.8.76
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -237,6 +237,9 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 6. Design the language switcher — dropdown or list, flags, colours — with a live preview.
 
 == Changelog ==
+
+= 1.8.76 =
+* Improved: when «Translate my site» could not translate anything because the free daily share of your server was already used (often by other sites on the same hosting), the first button now says it works right away: with your e-mail MyMemory gives you a share of your own. After the click the translation starts again by itself. Nothing is sent unless you press it.
 
 = 1.8.75 =
 * Fixed: OpenRouter accounts that bought credit get 1,000 free-model requests a day, but TranslateRocket stopped at 50 and passed the work to the next engine. It now asks OpenRouter the real daily limit of your key (at most twice a day) and uses it. Without credit, or if OpenRouter does not answer, the limit stays 50.
@@ -874,6 +877,9 @@ plugin and readable at
 https://plugins.svn.wordpress.org/translate-rocket/trunk/changelog.txt
 
 == Upgrade Notice ==
+
+= 1.8.76 =
+Free daily share of the server used up: translate now with your e-mail for MyMemory, in one click.
 
 = 1.8.75 =
 OpenRouter with bought credit: 1,000 free-model requests a day are used, not 50.

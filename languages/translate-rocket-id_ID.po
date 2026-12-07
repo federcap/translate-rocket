@@ -8572,3 +8572,13 @@ msgstr "Terkirim, terima kasih. Kami membaca setiap laporan."
 
 msgid "It could not be sent. You can write to us with «Help»."
 msgstr "Tidak dapat dikirim. Anda dapat menulis kepada kami lewat «Bantuan»."
+
+#, php-format
+msgid "Translate now, for free: let MyMemory know my e-mail (%s)"
+msgstr "Terjemahkan sekarang, gratis: beri tahu MyMemory e-mail saya (%s)"
+
+msgid "The free share of your server is used up for today, often by other sites on the same hosting. With your e-mail MyMemory gives you a share of your own, about 50,000 characters a day, starting now. Only the address is sent, with each sentence; you can remove it from this card at any time."
+msgstr "Kuota gratis server Anda sudah habis untuk hari ini, sering kali karena situs lain di hosting yang sama. Dengan e-mail Anda, MyMemory memberi Anda kuota sendiri, sekitar 50.000 karakter per hari, mulai sekarang. Hanya alamatnya yang dikirim, bersama setiap kalimat; Anda dapat menghapusnya dari kartu ini kapan saja."
+
+msgid "Saved. Translating again now…"
+msgstr "Tersimpan. Menerjemahkan lagi…"

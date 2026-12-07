@@ -460,6 +460,50 @@
 				w.className = 'description';
 				w.textContent = unreach && T.partialReach ? fmt( T.partialReach, missing ) : ( limited ? T.limit + ' ' : '' ) + fmt( T.partial, missing );
 				end.appendChild( w );
+				// MyMemory's free day ran out: ten times more with the owner's e-mail, only if they say so.
+				// 1.8.76 (7/12/2026, deactivation fr_FR: Firefox, no key, 2706 sentences read, 0 translated in 11 minutes): the
+				// day is counted per server address, and on a shared hosting other sites often used it up already. With the
+				// e-mail MyMemory counts a share of its own at once (tried from an address with the day used up). So it comes
+				// first, says it works now, and starts the run again by itself after the click.
+				if ( limited && ! C.mmEmail && C.myEmail ) {
+					var mm = document.createElement( 'p' );
+					var mb = document.createElement( 'button' );
+					mb.type = 'button';
+					mb.className = 'button button-primary';
+					mb.id = 'trr-oneclick-mm';
+					var nowMm = ! live.length && T.mmNow;
+					mb.textContent = fmt( nowMm ? T.mmNow : T.mmAsk, C.myEmail );
+					var why = document.createElement( 'span' );
+					why.className = 'description';
+					why.style.display = 'block';
+					why.textContent = nowMm && T.mmNowWhy ? T.mmNowWhy : T.mmWhy;
+					// the pencil next to the button: another address instead of the WordPress one
+					var pen = document.createElement( 'button' );
+					pen.type = 'button';
+					pen.className = 'button-link trr-mm-edit';
+					pen.title = T.mmEdit || '';
+					pen.setAttribute( 'aria-label', T.mmEdit || '' );
+					pen.innerHTML = '<span class="dashicons dashicons-edit" aria-hidden="true"></span>';
+					pencil( pen, null, function ( v ) { C.myEmail = v; mb.textContent = fmt( nowMm ? T.mmNow : T.mmAsk, v ); return true; } );
+					mb.addEventListener( 'click', function () {
+						mb.disabled = true;
+						post( { action: 'trrocket_oneclick_mm', nonce: C.nonce, email: C.myEmail || '' } ).then( function ( j ) {
+							if ( j && j.success ) {
+								C.mmEmail = true;
+								why.textContent = T.mmGo || T.mmOk;
+								if ( consent ) { consent.hidden = true; }
+								setTimeout( function () { if ( ! busy ) { go.click(); } }, 1200 );
+							} else {
+								mb.disabled = false;
+							}
+						} ).catch( function () { mb.disabled = false; } );
+					} );
+					mm.appendChild( mb );
+					mm.appendChild( document.createTextNode( ' ' ) );
+					mm.appendChild( pen );
+					mm.appendChild( why );
+					end.appendChild( mm );
+				}
 				// the free way to finish today: an AI key, offered only to who has none
 				if ( ! C.hasKey && C.aiUrl && T.keyToday ) {
 					var g = document.createElement( 'p' );
@@ -471,43 +515,6 @@
 					ga.textContent = T.keyBtn;
 					g.appendChild( ga );
 					end.appendChild( g );
-				}
-				// MyMemory's free day ran out: ten times more with the owner's e-mail, only if they say so.
-				if ( limited && ! C.mmEmail && C.myEmail ) {
-					var mm = document.createElement( 'p' );
-					var mb = document.createElement( 'button' );
-					mb.type = 'button';
-					mb.className = 'button button-primary';
-					mb.id = 'trr-oneclick-mm';
-					mb.textContent = fmt( T.mmAsk, C.myEmail );
-					var why = document.createElement( 'span' );
-					why.className = 'description';
-					why.style.display = 'block';
-					why.textContent = T.mmWhy;
-					// the pencil next to the button: another address instead of the WordPress one
-					var pen = document.createElement( 'button' );
-					pen.type = 'button';
-					pen.className = 'button-link trr-mm-edit';
-					pen.title = T.mmEdit || '';
-					pen.setAttribute( 'aria-label', T.mmEdit || '' );
-					pen.innerHTML = '<span class="dashicons dashicons-edit" aria-hidden="true"></span>';
-					pencil( pen, null, function ( v ) { C.myEmail = v; mb.textContent = fmt( T.mmAsk, v ); return true; } );
-					mb.addEventListener( 'click', function () {
-						mb.disabled = true;
-						post( { action: 'trrocket_oneclick_mm', nonce: C.nonce, email: C.myEmail || '' } ).then( function ( j ) {
-							if ( j && j.success ) {
-								C.mmEmail = true;
-								why.textContent = T.mmOk;
-							} else {
-								mb.disabled = false;
-							}
-						} ).catch( function () { mb.disabled = false; } );
-					} );
-					mm.appendChild( mb );
-					mm.appendChild( document.createTextNode( ' ' ) );
-					mm.appendChild( pen );
-					mm.appendChild( why );
-					end.appendChild( mm );
 				}
 			}
 			end.hidden = false;

@@ -8712,3 +8712,13 @@ msgstr "تم الإرسال، شكرًا لك. نقرأ كل بلاغ."
 
 msgid "It could not be sent. You can write to us with «Help»."
 msgstr "تعذّر الإرسال. يمكنك مراسلتنا عبر «المساعدة»."
+
+#, php-format
+msgid "Translate now, for free: let MyMemory know my e-mail (%s)"
+msgstr "ترجم الآن مجانًا: أخبر MyMemory ببريدي الإلكتروني (%s)"
+
+msgid "The free share of your server is used up for today, often by other sites on the same hosting. With your e-mail MyMemory gives you a share of your own, about 50,000 characters a day, starting now. Only the address is sent, with each sentence; you can remove it from this card at any time."
+msgstr "انتهت الحصة المجانية لخادمك لهذا اليوم، وغالبًا بسبب مواقع أخرى على الاستضافة نفسها. مع بريدك الإلكتروني يمنحك MyMemory حصة خاصة بك، نحو 50,000 حرف يوميًا، بدءًا من الآن. يُرسل العنوان فقط مع كل جملة، ويمكنك إزالته من هذه البطاقة في أي وقت."
+
+msgid "Saved. Translating again now…"
+msgstr "تم الحفظ. تُستأنف الترجمة الآن…"

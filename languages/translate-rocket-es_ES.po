@@ -7753,3 +7753,13 @@ msgstr "Enviado, gracias. Leemos cada aviso."
 
 msgid "It could not be sent. You can write to us with «Help»."
 msgstr "No se ha podido enviar. Puedes escribirnos con «Ayuda»."
+
+#, php-format
+msgid "Translate now, for free: let MyMemory know my e-mail (%s)"
+msgstr "Traducir ahora, gratis: dar a conocer mi e-mail a MyMemory (%s)"
+
+msgid "The free share of your server is used up for today, often by other sites on the same hosting. With your e-mail MyMemory gives you a share of your own, about 50,000 characters a day, starting now. Only the address is sent, with each sentence; you can remove it from this card at any time."
+msgstr "La cuota gratuita de tu servidor se ha agotado por hoy, a menudo por otros sitios del mismo hosting. Con tu e-mail, MyMemory te da una cuota propia, unos 50.000 caracteres al día, desde ahora. Solo se envía la dirección, con cada frase; puedes quitarla de esta tarjeta en cualquier momento."
+
+msgid "Saved. Translating again now…"
+msgstr "Guardado. Traduciendo de nuevo…"

@@ -8572,3 +8572,13 @@ msgstr "已发送，谢谢。我们会阅读每一份报告。"
 
 msgid "It could not be sent. You can write to us with «Help»."
 msgstr "发送失败。您可以通过“帮助”联系我们。"
+
+#, php-format
+msgid "Translate now, for free: let MyMemory know my e-mail (%s)"
+msgstr "立即免费翻译：把我的邮箱告诉 MyMemory（%s）"
+
+msgid "The free share of your server is used up for today, often by other sites on the same hosting. With your e-mail MyMemory gives you a share of your own, about 50,000 characters a day, starting now. Only the address is sent, with each sentence; you can remove it from this card at any time."
+msgstr "你的服务器今天的免费额度已用完，常常是同一主机上的其他网站用掉的。提供邮箱后，MyMemory 会立即给你一份自己的额度，每天约 50,000 个字符。只发送邮箱地址，随每个句子一起发送；你可以随时在此卡片中移除它。"
+
+msgid "Saved. Translating again now…"
+msgstr "已保存。正在重新翻译…"

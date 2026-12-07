@@ -7783,3 +7783,13 @@ msgstr "Wysłano, dziękujemy. Czytamy każde zgłoszenie."
 
 msgid "It could not be sent. You can write to us with «Help»."
 msgstr "Nie udało się wysłać. Możesz napisać do nas przez «Pomoc»."
+
+#, php-format
+msgid "Translate now, for free: let MyMemory know my e-mail (%s)"
+msgstr "Przetłumacz teraz za darmo: podaj MyMemory mój e-mail (%s)"
+
+msgid "The free share of your server is used up for today, often by other sites on the same hosting. With your e-mail MyMemory gives you a share of your own, about 50,000 characters a day, starting now. Only the address is sent, with each sentence; you can remove it from this card at any time."
+msgstr "Darmowy limit Twojego serwera na dziś się wyczerpał, często przez inne strony na tym samym hostingu. Z Twoim e-mailem MyMemory daje Ci własny limit, około 50 000 znaków dziennie, od teraz. Wysyłany jest tylko adres, z każdym zdaniem; możesz go usunąć z tej karty w dowolnej chwili."
+
+msgid "Saved. Translating again now…"
+msgstr "Zapisano. Tłumaczenie rusza ponownie…"

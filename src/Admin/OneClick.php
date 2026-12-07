@@ -417,6 +417,11 @@ class OneClick {
 					/* translators: %s: e-mail address. */
 					'mmAsk'      => __( 'Get ten times more for free: let MyMemory know my e-mail (%s)', 'translate-rocket' ),
 					'mmWhy'      => __( 'MyMemory allows about 50,000 characters a day instead of 5,000 when it knows who is asking. Only the address is sent, with each sentence; you can remove it from this card at any time.', 'translate-rocket' ),
+					// 1.8.76 (7/12/2026): when nothing could be translated, the e-mail is the way to go on today, not «ten times more».
+					/* translators: %s: e-mail address. */
+					'mmNow'      => __( 'Translate now, for free: let MyMemory know my e-mail (%s)', 'translate-rocket' ),
+					'mmNowWhy'   => __( 'The free share of your server is used up for today, often by other sites on the same hosting. With your e-mail MyMemory gives you a share of your own, about 50,000 characters a day, starting now. Only the address is sent, with each sentence; you can remove it from this card at any time.', 'translate-rocket' ),
+					'mmGo'       => __( 'Saved. Translating again now…', 'translate-rocket' ),
 					'mmOff'      => __( 'Removed: MyMemory no longer receives your e-mail.', 'translate-rocket' ),
 					'mmSave'     => __( 'Save', 'translate-rocket' ),
 					'mmEdit'     => __( 'E-mail for MyMemory', 'translate-rocket' ),

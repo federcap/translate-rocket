@@ -7727,3 +7727,13 @@ msgstr "送信しました。ありがとうございます。すべての報告
 
 msgid "It could not be sent. You can write to us with «Help»."
 msgstr "送信できませんでした。「ヘルプ」からご連絡ください。"
+
+#, php-format
+msgid "Translate now, for free: let MyMemory know my e-mail (%s)"
+msgstr "今すぐ無料で翻訳：MyMemory にメールアドレスを伝える（%s）"
+
+msgid "The free share of your server is used up for today, often by other sites on the same hosting. With your e-mail MyMemory gives you a share of your own, about 50,000 characters a day, starting now. Only the address is sent, with each sentence; you can remove it from this card at any time."
+msgstr "サーバーの無料枠は今日はもう使い切られています。同じホスティングの別のサイトが使っていることがよくあります。メールアドレスを伝えると、MyMemory があなた専用の枠（1日約50,000文字）を今すぐ用意します。送られるのはアドレスだけで、各文と一緒に送られます。このカードからいつでも削除できます。"
+
+msgid "Saved. Translating again now…"
+msgstr "保存しました。翻訳を再開しています…"

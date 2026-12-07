@@ -7755,3 +7755,13 @@ msgstr "Verstuurd, bedankt. We lezen elke melding."
 
 msgid "It could not be sent. You can write to us with «Help»."
 msgstr "Versturen is niet gelukt. Je kunt ons schrijven via «Help»."
+
+#, php-format
+msgid "Translate now, for free: let MyMemory know my e-mail (%s)"
+msgstr "Nu gratis vertalen: laat MyMemory mijn e-mailadres weten (%s)"
+
+msgid "The free share of your server is used up for today, often by other sites on the same hosting. With your e-mail MyMemory gives you a share of your own, about 50,000 characters a day, starting now. Only the address is sent, with each sentence; you can remove it from this card at any time."
+msgstr "Het gratis tegoed van je server is voor vandaag op, vaak door andere sites op dezelfde hosting. Met je e-mailadres geeft MyMemory je een eigen tegoed, ongeveer 50.000 tekens per dag, vanaf nu. Alleen het adres wordt meegestuurd, met elke zin; je kunt het op elk moment van deze kaart verwijderen."
+
+msgid "Saved. Translating again now…"
+msgstr "Opgeslagen. Er wordt weer vertaald…"

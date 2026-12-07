@@ -8600,3 +8600,13 @@ msgstr "فرستاده شد، سپاس. همهٔ گزارش‌ها را می‌�
 
 msgid "It could not be sent. You can write to us with «Help»."
 msgstr "فرستاده نشد. می‌توانید از «راهنما» برای ما بنویسید."
+
+#, php-format
+msgid "Translate now, for free: let MyMemory know my e-mail (%s)"
+msgstr "همین حالا رایگان ترجمه کن: ایمیلم را به MyMemory اعلام کن (%s)"
+
+msgid "The free share of your server is used up for today, often by other sites on the same hosting. With your e-mail MyMemory gives you a share of your own, about 50,000 characters a day, starting now. Only the address is sent, with each sentence; you can remove it from this card at any time."
+msgstr "سهمیهٔ رایگان سرور شما برای امروز تمام شده است، اغلب به‌خاطر سایت‌های دیگری روی همان هاست. با ایمیل شما، MyMemory از همین حالا سهمیه‌ای مخصوص شما می‌دهد، حدود ۵۰٬۰۰۰ نویسه در روز. فقط نشانی ایمیل همراه هر جمله فرستاده می‌شود؛ هر وقت بخواهید می‌توانید آن را از این کارت حذف کنید."
+
+msgid "Saved. Translating again now…"
+msgstr "ذخیره شد. ترجمه دوباره شروع شد…"

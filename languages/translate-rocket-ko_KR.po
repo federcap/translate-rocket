@@ -8572,3 +8572,13 @@ msgstr "전송했습니다. 감사합니다. 모든 보고를 읽습니다."
 
 msgid "It could not be sent. You can write to us with «Help»."
 msgstr "보내지 못했습니다. «도움말»로 문의해 주세요."
+
+#, php-format
+msgid "Translate now, for free: let MyMemory know my e-mail (%s)"
+msgstr "지금 무료로 번역: MyMemory에 내 이메일 알리기 (%s)"
+
+msgid "The free share of your server is used up for today, often by other sites on the same hosting. With your e-mail MyMemory gives you a share of your own, about 50,000 characters a day, starting now. Only the address is sent, with each sentence; you can remove it from this card at any time."
+msgstr "서버의 무료 할당량이 오늘은 모두 사용되었습니다. 같은 호스팅의 다른 사이트가 사용한 경우가 많습니다. 이메일을 알리면 MyMemory가 하루 약 50,000자의 개인 할당량을 지금 바로 제공합니다. 주소만 각 문장과 함께 전송되며, 이 카드에서 언제든지 삭제할 수 있습니다."
+
+msgid "Saved. Translating again now…"
+msgstr "저장했습니다. 다시 번역하는 중…"

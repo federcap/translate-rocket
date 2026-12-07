@@ -8600,3 +8600,13 @@ msgstr "Gönderildi, teşekkürler. Her bildirimi okuyoruz."
 
 msgid "It could not be sent. You can write to us with «Help»."
 msgstr "Gönderilemedi. Bize «Yardım» üzerinden yazabilirsiniz."
+
+#, php-format
+msgid "Translate now, for free: let MyMemory know my e-mail (%s)"
+msgstr "Şimdi ücretsiz çevir: e-postamı MyMemory'ye bildir (%s)"
+
+msgid "The free share of your server is used up for today, often by other sites on the same hosting. With your e-mail MyMemory gives you a share of your own, about 50,000 characters a day, starting now. Only the address is sent, with each sentence; you can remove it from this card at any time."
+msgstr "Sunucunuzun ücretsiz kotası bugün için doldu; çoğu zaman aynı hostingdeki başka siteler yüzünden. E-postanızla MyMemory size kendinize ait bir kota verir, günde yaklaşık 50.000 karakter, hemen şimdi. Yalnızca adres, her cümleyle birlikte gönderilir; bu karttan istediğiniz zaman kaldırabilirsiniz."
+
+msgid "Saved. Translating again now…"
+msgstr "Kaydedildi. Çeviri yeniden başlıyor…"
