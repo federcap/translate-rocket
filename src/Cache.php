@@ -345,6 +345,9 @@ class Cache {
 
 		// 1.8.6 (cache research 14/10): the caches that were never cleared when a translation changed.
 		do_action( 'wphb_clear_page_cache' ); // Hummingbird.
+		// 8/12/2026 (LATW Multilingual 2.12.0 «with Jetpack Boost, translated pages kept showing their old text»; read in
+		// Jetpack Boost 4.10.0): its page cache was never emptied when a translation changed. Its own «everything» action.
+		do_action( 'jetpack_boost_clear_page_cache_all' );
 		if ( class_exists( '\FlyingPress\Purge' ) && method_exists( '\FlyingPress\Purge', 'purge_everything' ) ) {
 			\FlyingPress\Purge::purge_everything();
 		}

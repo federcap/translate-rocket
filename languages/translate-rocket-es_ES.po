@@ -7763,3 +7763,15 @@ msgstr "La cuota gratuita de tu servidor se ha agotado por hoy, a menudo por otr
 
 msgid "Saved. Translating again now…"
 msgstr "Guardado. Traduciendo de nuevo…"
+
+msgid "Priority support"
+msgstr "Soporte prioritario"
+
+msgid "Premium customers are answered first, by the developer who builds TranslateRocket"
+msgstr "Los clientes de Premium reciben respuesta primero, del desarrollador que crea TranslateRocket"
+
+msgid "Priority support: TranslateRocket Premium customers are answered first, by the developer who builds TranslateRocket."
+msgstr "Soporte prioritario: los clientes de TranslateRocket Premium reciben respuesta primero, del desarrollador que crea TranslateRocket."
+
+msgid "Need an answer sooner? TranslateRocket Premium includes priority support."
+msgstr "¿Necesitas una respuesta antes? TranslateRocket Premium incluye soporte prioritario."

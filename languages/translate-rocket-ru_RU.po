@@ -7793,3 +7793,15 @@ msgstr "Бесплатная квота вашего сервера на сег�
 
 msgid "Saved. Translating again now…"
 msgstr "Сохранено. Перевод снова идёт…"
+
+msgid "Priority support"
+msgstr "Приоритетная поддержка"
+
+msgid "Premium customers are answered first, by the developer who builds TranslateRocket"
+msgstr "Клиентам Premium отвечают в первую очередь, и отвечает разработчик, который создаёт TranslateRocket"
+
+msgid "Priority support: TranslateRocket Premium customers are answered first, by the developer who builds TranslateRocket."
+msgstr "Приоритетная поддержка: клиентам TranslateRocket Premium отвечают в первую очередь, и отвечает разработчик, который создаёт TranslateRocket."
+
+msgid "Need an answer sooner? TranslateRocket Premium includes priority support."
+msgstr "Нужен ответ быстрее? В TranslateRocket Premium входит приоритетная поддержка."

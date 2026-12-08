@@ -6495,6 +6495,10 @@ JS
 						<?php esc_html_e( 'Or open the support site', 'translate-rocket' ); ?> &#8599;
 					</a>
 				</p>
+				<?php if ( \TranslateRocket\Admin\PremiumNote::shown() ) : ?>
+					<p class="description" style="margin:10px 0 0"><?php esc_html_e( 'Need an answer sooner? TranslateRocket Premium includes priority support.', 'translate-rocket' ); ?>
+						<a href="<?php echo esc_url( \TranslateRocket\Admin\PremiumNote::URL ); ?>" target="_blank" rel="noopener"><?php esc_html_e( 'See Premium', 'translate-rocket' ); ?> &#8599;</a></p>
+				<?php endif; ?>
 				<hr style="margin:20px 0;border:0;border-top:1px solid #e0e0e6">
 				<?php \TranslateRocket\Admin\Ticket::render_form( self::rapporto_supporto( $checks ) ); ?>
 			</div>

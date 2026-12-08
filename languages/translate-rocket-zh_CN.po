@@ -8582,3 +8582,15 @@ msgstr "你的服务器今天的免费额度已用完，常常是同一主机上
 
 msgid "Saved. Translating again now…"
 msgstr "已保存。正在重新翻译…"
+
+msgid "Priority support"
+msgstr "优先支持"
+
+msgid "Premium customers are answered first, by the developer who builds TranslateRocket"
+msgstr "Premium 客户优先获得回复，由开发 TranslateRocket 的开发者亲自回答"
+
+msgid "Priority support: TranslateRocket Premium customers are answered first, by the developer who builds TranslateRocket."
+msgstr "优先支持：TranslateRocket Premium 客户优先获得回复，由开发 TranslateRocket 的开发者亲自回答。"
+
+msgid "Need an answer sooner? TranslateRocket Premium includes priority support."
+msgstr "需要更快的回复？TranslateRocket Premium 包含优先支持。"

@@ -7737,3 +7737,15 @@ msgstr "サーバーの無料枠は今日はもう使い切られています。
 
 msgid "Saved. Translating again now…"
 msgstr "保存しました。翻訳を再開しています…"
+
+msgid "Priority support"
+msgstr "優先サポート"
+
+msgid "Premium customers are answered first, by the developer who builds TranslateRocket"
+msgstr "Premium のお客様には優先して、TranslateRocket を開発している本人が回答します"
+
+msgid "Priority support: TranslateRocket Premium customers are answered first, by the developer who builds TranslateRocket."
+msgstr "優先サポート：TranslateRocket Premium のお客様には優先して、TranslateRocket を開発している本人が回答します。"
+
+msgid "Need an answer sooner? TranslateRocket Premium includes priority support."
+msgstr "もっと早く回答が必要ですか？TranslateRocket Premium には優先サポートが含まれます。"

@@ -8722,3 +8722,15 @@ msgstr "انتهت الحصة المجانية لخادمك لهذا اليوم�
 
 msgid "Saved. Translating again now…"
 msgstr "تم الحفظ. تُستأنف الترجمة الآن…"
+
+msgid "Priority support"
+msgstr "دعم ذو أولوية"
+
+msgid "Premium customers are answered first, by the developer who builds TranslateRocket"
+msgstr "يُجاب على عملاء Premium أولًا، ويجيب المطوّر الذي يبني TranslateRocket"
+
+msgid "Priority support: TranslateRocket Premium customers are answered first, by the developer who builds TranslateRocket."
+msgstr "دعم ذو أولوية: يُجاب على عملاء TranslateRocket Premium أولًا، ويجيب المطوّر الذي يبني TranslateRocket."
+
+msgid "Need an answer sooner? TranslateRocket Premium includes priority support."
+msgstr "تحتاج إلى إجابة أسرع؟ يتضمّن TranslateRocket Premium دعمًا ذا أولوية."

@@ -8582,3 +8582,15 @@ msgstr "서버의 무료 할당량이 오늘은 모두 사용되었습니다. �
 
 msgid "Saved. Translating again now…"
 msgstr "저장했습니다. 다시 번역하는 중…"
+
+msgid "Priority support"
+msgstr "우선 지원"
+
+msgid "Premium customers are answered first, by the developer who builds TranslateRocket"
+msgstr "Premium 고객에게 먼저 답변하며, TranslateRocket을 만드는 개발자가 직접 답변합니다"
+
+msgid "Priority support: TranslateRocket Premium customers are answered first, by the developer who builds TranslateRocket."
+msgstr "우선 지원: TranslateRocket Premium 고객에게 먼저 답변하며, TranslateRocket을 만드는 개발자가 직접 답변합니다."
+
+msgid "Need an answer sooner? TranslateRocket Premium includes priority support."
+msgstr "더 빨리 답변이 필요하신가요? TranslateRocket Premium에는 우선 지원이 포함됩니다."

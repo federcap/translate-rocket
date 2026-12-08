@@ -3,7 +3,7 @@
  * Plugin Name:       TranslateRocket – Free Multilingual Translation, Unlimited Languages
  * Plugin URI:        https://translaterocket.com
  * Description:       Free multilingual translation for WordPress, no API key needed. Translate your whole site — pages, menus, WooCommerce, SEO titles and addresses — with a free AI, your browser's own translator, or your keys for DeepL, OpenAI, Gemini or Claude.
- * Version:           1.8.77
+ * Version:           1.8.78
  * Requires at least: 5.6
  * Requires PHP:      7.4
  * Author:            federico_dev
@@ -36,7 +36,7 @@ defined( 'ABSPATH' ) || exit;
  * Constants
  * ---------------------------------------------------------------------------
  */
-define( 'TRROCKET_VERSION', '1.8.77' );
+define( 'TRROCKET_VERSION', '1.8.78' );
 define( 'TRROCKET_FILE', __FILE__ );
 define( 'TRROCKET_PATH', plugin_dir_path( __FILE__ ) );
 define( 'TRROCKET_URL', plugin_dir_url( __FILE__ ) );
@@ -62,6 +62,13 @@ spl_autoload_register(
 		}
 	}
 );
+
+// 8/12/2026 (Labs on translaterocket.com: «Class not found» once, in the very second its update was copying the files):
+// a request that arrives while an update is half copied finds this file without src/. Then the plugin sits that request
+// out instead of stopping the site with a fatal error.
+if ( ! is_readable( TRROCKET_PATH . 'src/functions.php' ) || ! is_readable( TRROCKET_PATH . 'src/Plugin.php' ) ) {
+	return;
+}
 
 // Public functions for theme and plugin developers: trrocket_current_language(), trrocket_default_language().
 require_once TRROCKET_PATH . 'src/functions.php';

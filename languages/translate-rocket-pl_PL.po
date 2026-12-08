@@ -7793,3 +7793,15 @@ msgstr "Darmowy limit Twojego serwera na dziś się wyczerpał, często przez in
 
 msgid "Saved. Translating again now…"
 msgstr "Zapisano. Tłumaczenie rusza ponownie…"
+
+msgid "Priority support"
+msgstr "Priorytetowe wsparcie"
+
+msgid "Premium customers are answered first, by the developer who builds TranslateRocket"
+msgstr "Klienci Premium dostają odpowiedź jako pierwsi, od programisty, który tworzy TranslateRocket"
+
+msgid "Priority support: TranslateRocket Premium customers are answered first, by the developer who builds TranslateRocket."
+msgstr "Priorytetowe wsparcie: klienci TranslateRocket Premium dostają odpowiedź jako pierwsi, od programisty, który tworzy TranslateRocket."
+
+msgid "Need an answer sooner? TranslateRocket Premium includes priority support."
+msgstr "Potrzebujesz odpowiedzi szybciej? TranslateRocket Premium obejmuje priorytetowe wsparcie."

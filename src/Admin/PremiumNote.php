@@ -46,6 +46,7 @@ class PremiumNote {
 			<p class="trr-premium-note-tit"><span class="dashicons dashicons-yes-alt" aria-hidden="true"></span> <?php esc_html_e( 'New: TranslateRocket Premium — double-checked translation', 'translate-rocket' ); ?></p>
 			<p><?php esc_html_e( 'Two or three engines translate every sentence, automatic checks compare numbers, prices, links and names, an AI judge settles only the sentences in doubt, and you have the last word. It also translates a page by itself when you publish it, with the double check. It is a separate plugin that works with your own keys.', 'translate-rocket' ); ?></p>
 			<p><?php esc_html_e( 'For companies and agencies: a history of every change with the way back, external collaborators without an account, a temporary support access with a log, a domain for each language, and OVHcloud AI, hosted in Europe, with no key.', 'translate-rocket' ); ?></p>
+			<p><strong><?php esc_html_e( 'Priority support: TranslateRocket Premium customers are answered first, by the developer who builds TranslateRocket.', 'translate-rocket' ); ?></strong></p>
 			<p class="trr-premium-note-free"><?php esc_html_e( 'Nothing is taken away from this plugin: it stays free, with everything it has today.', 'translate-rocket' ); ?></p>
 			<p><a class="button" href="<?php echo esc_url( self::URL ); ?>" target="_blank" rel="noopener"><?php esc_html_e( 'See Premium', 'translate-rocket' ); ?> ↗</a></p>
 		</div>
@@ -75,6 +76,14 @@ class PremiumNote {
 	 */
 	public function page(): void {
 		$groups = array(
+			// 8/12/2026, Federico: «assistenza prioritaria», per l'azienda è importante.
+			array(
+				'dashicons-sos',
+				__( 'Priority support', 'translate-rocket' ),
+				array(
+					__( 'Premium customers are answered first, by the developer who builds TranslateRocket', 'translate-rocket' ),
+				),
+			),
 			array(
 				'dashicons-yes-alt',
 				__( 'Double-checked translation', 'translate-rocket' ),

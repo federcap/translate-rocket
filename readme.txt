@@ -5,7 +5,7 @@ Tags: translate, translation, multilingual, language, woocommerce
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.8.77
+Stable tag: 1.8.78
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -93,6 +93,7 @@ A translation engine alone is right most of the time, and nobody tells you which
 * **An AI judge** reads the versions only where the engines disagree, and says why it chose.
 * **You have the last word**: every sentence has a confidence score, and the doubtful ones wait for you in a review list.
 * It can also translate a page by itself when you publish it, with the same double check.
+* **Priority support**: Premium customers are answered first, by the developer who builds TranslateRocket.
 
 It is machine translation checked by machines, not a sworn or certified translation. Premium is sold separately at https://translaterocket.com/premium/ and is not hosted on WordPress.org. **Nothing in this plugin is locked, limited or waiting for a licence**: TranslateRocket stays free, with everything it has today.
 
@@ -237,6 +238,12 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 6. Design the language switcher — dropdown or list, flags, colours — with a live preview.
 
 == Changelog ==
+
+= 1.8.78 =
+* Fixed: with SiteGround Speed Optimizer's file-based cache switched on, the original page could be served in a translated language to every visitor, once somebody had opened its translation. Each language is now stored under its own address.
+* Fixed: with Jetpack Boost's page cache, visitors kept seeing the old text of a translated page after a translation was corrected. Its cache is now emptied whenever a translation changes.
+* Fixed: a visit arriving in the instant an update is replacing the plugin's files no longer ends in a PHP fatal error; that one request is served without the plugin.
+* New: the «Premium» page, the Premium card and the support box say that TranslateRocket Premium customers get priority support.
 
 = 1.8.77 =
 * Fixed: «Translate my site» found no text on any page when the site address and the dashboard are on different origins (http and https, with or without www). Your browser opens each page to read it, and it was sending no login there. Now each page is read with a short-lived signed token instead, and an http address is asked over https when the dashboard is on https.
@@ -881,6 +888,9 @@ plugin and readable at
 https://plugins.svn.wordpress.org/translate-rocket/trunk/changelog.txt
 
 == Upgrade Notice ==
+
+= 1.8.78 =
+Recommended with SiteGround Speed Optimizer's file cache or Jetpack Boost's page cache: each language keeps its own cached page.
 
 = 1.8.77 =
 «Translate my site» reads your pages again when the site address and the dashboard differ (http/https, www).

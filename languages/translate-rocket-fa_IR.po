@@ -8610,3 +8610,15 @@ msgstr "سهمیهٔ رایگان سرور شما برای امروز تمام �
 
 msgid "Saved. Translating again now…"
 msgstr "ذخیره شد. ترجمه دوباره شروع شد…"
+
+msgid "Priority support"
+msgstr "پشتیبانی با اولویت"
+
+msgid "Premium customers are answered first, by the developer who builds TranslateRocket"
+msgstr "به مشتریان Premium زودتر پاسخ داده می‌شود، و پاسخ را توسعه‌دهنده‌ای می‌دهد که TranslateRocket را می‌سازد"
+
+msgid "Priority support: TranslateRocket Premium customers are answered first, by the developer who builds TranslateRocket."
+msgstr "پشتیبانی با اولویت: به مشتریان TranslateRocket Premium زودتر پاسخ داده می‌شود، و پاسخ را توسعه‌دهنده‌ای می‌دهد که TranslateRocket را می‌سازد."
+
+msgid "Need an answer sooner? TranslateRocket Premium includes priority support."
+msgstr "پاسخ را زودتر می‌خواهید؟ TranslateRocket Premium پشتیبانی با اولویت دارد."

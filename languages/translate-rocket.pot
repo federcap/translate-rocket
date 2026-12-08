@@ -8274,3 +8274,15 @@ msgstr ""
 #: src/Admin/AutoPage.php
 msgid "Labs, the free add-on, can also translate the whole site in the background, without the double check; its functions other than the engines with no key are no longer developed."
 msgstr ""
+
+msgid "Priority support"
+msgstr ""
+
+msgid "Premium customers are answered first, by the developer who builds TranslateRocket"
+msgstr ""
+
+msgid "Priority support: TranslateRocket Premium customers are answered first, by the developer who builds TranslateRocket."
+msgstr ""
+
+msgid "Need an answer sooner? TranslateRocket Premium includes priority support."
+msgstr ""

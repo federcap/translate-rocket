@@ -8610,3 +8610,15 @@ msgstr "Sunucunuzun ücretsiz kotası bugün için doldu; çoğu zaman aynı hos
 
 msgid "Saved. Translating again now…"
 msgstr "Kaydedildi. Çeviri yeniden başlıyor…"
+
+msgid "Priority support"
+msgstr "Öncelikli destek"
+
+msgid "Premium customers are answered first, by the developer who builds TranslateRocket"
+msgstr "Premium müşterilerine önce yanıt verilir; yanıtı TranslateRocket’ı geliştiren kişi verir"
+
+msgid "Priority support: TranslateRocket Premium customers are answered first, by the developer who builds TranslateRocket."
+msgstr "Öncelikli destek: TranslateRocket Premium müşterilerine önce yanıt verilir; yanıtı TranslateRocket’ı geliştiren kişi verir."
+
+msgid "Need an answer sooner? TranslateRocket Premium includes priority support."
+msgstr "Daha hızlı bir yanıt mı gerekiyor? TranslateRocket Premium öncelikli destek içerir."
