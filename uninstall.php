@@ -26,6 +26,8 @@ if ( is_array( $trrocket_settings ) && ! empty( $trrocket_settings['delete_data_
 	delete_option( 'trrocket_search_cursor' );
 	delete_option( 'trrocket_dyn_miss' );
 	wp_clear_scheduled_hook( 'trrocket_search_index' );
+	wp_clear_scheduled_hook( 'trrocket_model_watch' );
+	delete_option( 'trrocket_model_watch' ); // 9/12/2026: what the model watch remembered
 
 	// Per-post meta: translated slugs (_trrocket_slug_*) and visibility rules (_trrocket_vis*).
 	$wpdb->query( $wpdb->prepare( "DELETE FROM {$wpdb->postmeta} WHERE meta_key LIKE %s", $wpdb->esc_like( '_trrocket_' ) . '%' ) );

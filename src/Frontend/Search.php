@@ -89,7 +89,19 @@ class Search {
 			foreach ( $tipi as $t => $label ) {
 				$tradotto = $label;
 				foreach ( array_merge( array( 'default' ), array_keys( (array) ( $GLOBALS['l10n'] ?? array() ) ) ) as $dominio ) {
-					$x = translate( $label, (string) $dominio ); // phpcs:ignore WordPress.WP.I18n -- the label's own domain is unknown
+					// 9/12/2026 (screenshots for the search article: «Product» in English on /de/ with WooCommerce): plugins
+					// register the name with a context — _x( 'Product', 'post type singular name', 'woocommerce' ) — and
+					// a lookup without it finds nothing. The usual contexts first, then the plain word.
+					$x = $label;
+					foreach ( array( 'post type singular name', 'Post type singular name', 'post type general name' ) as $ctx ) {
+						$x = translate_with_gettext_context( $label, $ctx, (string) $dominio ); // phpcs:ignore WordPress.WP.I18n -- the label's own domain is unknown
+						if ( $x !== $label ) {
+							break;
+						}
+					}
+					if ( $x === $label ) {
+						$x = translate( $label, (string) $dominio ); // phpcs:ignore WordPress.WP.I18n -- the label's own domain is unknown
+					}
 					if ( $x !== $label ) {
 						$tradotto = (string) $x;
 						break;

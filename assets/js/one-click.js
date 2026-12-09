@@ -114,6 +114,14 @@
 		if ( rest < 5400 ) { return ' · ' + fmt( reading ? T.readMin : T.etaMin, String( Math.round( rest / 60 ) ) ); }
 		return ' · ' + fmt( reading ? T.readHours : T.etaHours, String( Math.round( rest / 3600 ) ) );
 	}
+	// 9/12/2026 (uninstall: 7 languages × 1,561 sentences, no key, 35 sentences in 5 days): with MyMemory the speed of
+	// this run says nothing — its free day ends after about 5,000 characters. The time for what is left at that daily
+	// pace (estimate.js does the sum, the same as before the click); '' when it is a day or two: then eta() speaks.
+	var EST = window.TRRocketEstimate;
+	function pace( sentences ) {
+		var t = EST && EST.pace && T.paceFree ? EST.pace( sentences, !! C.mmEmail ) : '';
+		return t ? ' · ' + fmt( T.paceFree, t ) : '';
+	}
 
 	/* ---- the browser's own translator ---- */
 	function onAPhone() {
@@ -305,7 +313,7 @@
 				var left = x.left >= 0 ? x.left : 0;
 				if ( first < 0 ) { first = done; }
 				perLang = Math.max( perLang, done + left );
-				say( fmt( T.translating, l.label, done, done + left ) + eta( left + ( after || 0 ) * perLang, done - first, since ) );
+				say( fmt( T.translating, l.label, done, done + left ) + ( ( engine === C.free && pace( left + ( after || 0 ) * perLang ) ) || eta( left + ( after || 0 ) * perLang, done - first, since ) ) );
 				share( done / Math.max( 1, done + left ) );
 				if ( x.wait && laps < 2000 ) { return wait( x.wait ).then( lap ); }
 				if ( x.error && ! x.count ) {
@@ -345,7 +353,11 @@
 			var d = { action: 'trrocket_oneclick_read', nonce: C.nonce, i: String( i ), total: String( planned ) };
 			if ( last ) { d.done = '1'; }
 			C.read = last ? { fresh: true } : { from: i }; // a second click without reloading the page
-			return post( d ).catch( function () {} );
+			// 9/12/2026: at the end of the reading the server says how long a sentence of this site is (for pace())
+			return post( d ).then( function ( j ) {
+				var a = j && j.success && j.data ? parseFloat( j.data.avg ) : 0;
+				if ( a > 0 && EST ) { EST.avg = a; EST.read = true; }
+			} ).catch( function () {} );
 		}
 		function more() {
 			if ( given >= total - 1 ) { return Promise.resolve( false ); }
@@ -461,6 +473,16 @@
 				w.className = 'description';
 				w.textContent = unreach && T.partialReach ? fmt( T.partialReach, missing ) : ( limited ? T.limit + ' ' : '' ) + fmt( T.partial, missing );
 				end.appendChild( w );
+				// 9/12/2026: «press the button again tomorrow» did not say for how many tomorrows — 7 languages × 1,561
+				// sentences is months of free days. Said here, right above the two free ways to finish sooner.
+				var pl = limited && ! C.hasKey && EST && EST.pace && T.paceLeft ? EST.pace( missing, !! C.mmEmail ) : '';
+				if ( pl ) {
+					var pw = document.createElement( 'p' );
+					pw.className = 'description trr-oneclick-pace';
+					pw.id = 'trr-oneclick-pace';
+					pw.textContent = fmt( T.paceLeft, pl );
+					end.appendChild( pw );
+				}
 				// MyMemory's free day ran out: ten times more with the owner's e-mail, only if they say so.
 				// 1.8.76 (7/12/2026, deactivation fr_FR: Firefox, no key, 2706 sentences read, 0 translated in 11 minutes): the
 				// day is counted per server address, and on a shared hosting other sites often used it up already. With the

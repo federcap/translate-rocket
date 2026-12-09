@@ -2861,3 +2861,21 @@ textarea.trr-etr { width: 100%; box-sizing: border-box; resize: vertical; overfl
 /* 1.8.67 (4/12/2026, layout check of every screen at 360 px): on a phone no button of ours is wider than the
    screen — a long label goes on two lines (the «Translate again: remove this page's translations…» button was 597 px) */
 @media (max-width:782px){.trrocket-wrap .button{white-space:normal;height:auto;min-height:40px;max-width:100%;line-height:1.4;padding-top:6px;padding-bottom:6px;text-align:center}}
+
+/* 9/12/2026 (uninstall: 7 languages × 1,561 sentences, no key — 35 sentences in 5 days): how long the free engine alone
+   takes, said where the languages are chosen (src/Estimate.php, estimate.js). Calm on purpose: blue, not red, nothing
+   blocked. Simple view: one line and one button; Advanced: the ways one by one. Holds at 360 px: the buttons wrap. */
+.trr-estimate { box-sizing: border-box; max-width: 640px; margin: 14px 0 6px; padding: 12px 16px; border-left: 4px solid #2271b1; background: #f0f6fc; border-radius: 6px; text-align: left; font-size: 14px; line-height: 1.55; color: #1d2327; overflow-wrap: anywhere; }
+.trr-estimate[hidden], .trr-estimate [hidden] { display: none !important; }
+.trr-oneclick-hero .trr-estimate { margin-left: auto; margin-right: auto; }
+.trr-wiz .trr-estimate { margin-top: 22px; max-width: none; }
+.trr-estimate p { margin: 0 0 8px; }
+.trr-estimate > :last-child, .trr-estimate-ways > :last-child { margin-bottom: 0; }
+.trr-estimate-ways ol { margin: 0 0 0 20px; padding: 0; }
+.trr-estimate-ways li { margin: 0 0 6px; }
+.trr-estimate .button { box-sizing: border-box; max-width: 100%; white-space: normal; height: auto; min-height: 30px; line-height: 1.4; padding-top: 4px; padding-bottom: 4px; text-align: center; vertical-align: baseline; }
+.trr-advanced .trr-estimate-simple { display: none; }
+@media ( max-width: 600px ) {
+	.trr-estimate { padding: 12px 14px; }
+	.trr-estimate .button { display: block; width: 100%; margin-top: 8px; }
+}

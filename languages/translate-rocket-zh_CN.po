@@ -8594,3 +8594,174 @@ msgstr "优先支持：TranslateRocket Premium 客户优先获得回复，由开
 
 msgid "Need an answer sooner? TranslateRocket Premium includes priority support."
 msgstr "需要更快的回复？TranslateRocket Premium 包含优先支持。"
+
+msgid "Check what would change"
+msgstr "查看会有哪些变化"
+
+msgid "Convert this page"
+msgstr "转换此页面"
+
+msgid "Convert to another language"
+msgstr "转换为另一种语言"
+
+#, php-format
+msgid "Converted to %1$s on %2$s."
+msgstr "已于 %2$s 转换为%1$s。"
+
+msgid "For a site that must be in ONE language: the translation is written into the page itself, in place of the original text."
+msgstr "适用于只能使用一种语言的网站：翻译会直接写入页面本身，取代原文。"
+
+msgid "Language to write"
+msgstr "要写入的语言"
+
+msgid "Nothing to replace yet: this page has no saved translation in this language. Translate it first, then come back."
+msgstr "暂无可替换的内容：此页面在该语言下没有已保存的翻译。请先翻译，然后再回来。"
+
+msgid "One page at a time here. The whole site in one go — products, categories, menus, widgets — is in TranslateRocket Premium."
+msgstr "这里一次处理一个页面。一次性处理整个网站——产品、分类、菜单、小工具——请使用 TranslateRocket Premium。"
+
+msgid "Put the original back"
+msgstr "恢复原文"
+
+msgid "Put the original text back? What was written by the conversion is removed."
+msgstr "要恢复原文吗？转换写入的内容将被删除。"
+
+msgid "Replace the original text of this page? A copy of the original is kept."
+msgstr "要替换此页面的原文吗？原文的副本会被保留。"
+
+msgid "Save or discard your changes first: the editor would write the old text back."
+msgstr "请先保存或放弃您的更改：否则编辑器会把旧文本写回去。"
+
+msgid "The content has markup this function cannot rewrite safely: it will stay as it is."
+msgstr "内容中有此功能无法安全改写的标记：将保持原样。"
+
+msgid "The original is back. Reloading the editor…"
+msgstr "原文已恢复。正在重新加载编辑器…"
+
+msgid "Tip: translate the page first, so nothing is left behind."
+msgstr "提示：先翻译页面，这样就不会有遗漏。"
+
+msgid "Useful when you imported a template or products in another language and want this page to be in yours — not a second version of it. Only translations already saved are used (nothing is sent to a translation service now), your tags, links and images stay as they are, and a copy of the original is kept on the page: «Put the original back» restores it exactly. Texts that come from the theme, the menus or the widgets are not part of the page and are not changed here."
+msgstr "当您导入了另一种语言的模板或产品，并希望此页面使用您的语言（而不是它的第二个版本）时很有用。只使用已保存的翻译（此时不会向任何翻译服务发送内容），您的标签、链接和图片保持不变，原文的副本会保存在页面中：“恢复原文”可将其原样还原。来自主题、菜单或小工具的文本不属于页面，这里不会更改。"
+
+msgid "Yes, put the original back"
+msgstr "是，恢复原文"
+
+msgid "Yes, replace the text"
+msgstr "是，替换文本"
+
+#, php-format
+msgid "At the pace of the free engine, what is left takes %s."
+msgstr "按免费引擎的速度，剩余部分需要%s。"
+
+#, php-format
+msgid "at the pace of the free engine: %s"
+msgstr "按免费引擎的速度：%s"
+
+msgid "Choose one of the languages of your site."
+msgstr "请选择您网站的一种语言。"
+
+msgid "The copy of the original could not be saved: nothing was changed."
+msgstr "无法保存原文的副本：没有做任何更改。"
+
+msgid "There is no copy of the original for this page."
+msgstr "此页面没有原文的副本。"
+
+msgid "This is an independent copy in one language already: edit it directly."
+msgstr "这已经是单一语言的独立副本：请直接编辑。"
+
+msgid "This page cannot be converted."
+msgstr "此页面无法转换。"
+
+msgid "Your server lacks the PHP «dom» extension, which this function needs."
+msgstr "您的服务器缺少此功能所需的 PHP “dom” 扩展。"
+
+#, php-format
+msgid "%1$s language × %2$s sentences with the free engine alone: %3$s."
+msgstr "%1$s 种语言 × %2$s 个句子，仅用免费引擎：%3$s。"
+
+#, php-format
+msgid "%1$s languages with the free engine alone: about %2$s characters a day, for all the languages together. Your pages have not been read yet, so the time is not known — each language makes it longer."
+msgstr "%1$s 种语言，仅用免费引擎：所有语言合计每天约 %2$s 个字符。您的页面尚未读取，因此无法得知所需时间——每增加一种语言都会更久。"
+
+#, php-format
+msgid "%1$s languages × %2$s sentences with the free engine alone: %3$s."
+msgstr "%1$s 种语言 × %2$s 个句子，仅用免费引擎：%3$s。"
+
+msgid "Add a free AI key (Groq, DeepL API Free or Google): it translates many sentences at once."
+msgstr "添加免费的 AI 密钥（Groq、DeepL API Free 或 Google）：它能一次翻译许多句子。"
+
+msgid "Faster, still free:"
+msgstr "更快，依然免费："
+
+msgid "Open this page in Chrome or Edge on a computer: the browser translates there, free, with no daily limit."
+msgstr "在电脑上用 Chrome 或 Edge 打开此页面：由浏览器免费翻译，没有每日限额。"
+
+msgid "Start with 1–2 languages and add the others later."
+msgstr "先从 1–2 种语言开始，其他的以后再添加。"
+
+#, php-format
+msgid "Without a key the free engine (MyMemory) translates about %s characters a day for the whole site, all languages together: many languages or many pages take long. Faster and still free: start with 1–2 languages, or add a free AI key (Groq, DeepL API Free or Google) in AI Translation. The time is an estimate from the sentences read on your pages so far, for what is still to translate — not a promise."
+msgstr "没有密钥时，免费引擎（MyMemory）每天为整个网站、所有语言合计翻译约 %s 个字符：语言或页面多时会很久。更快且依然免费：先从 1–2 种语言开始，或在“AI 翻译”中添加免费的 AI 密钥（Groq、DeepL API Free 或 Google）。所需时间是根据目前在您页面上读取的句子，对剩余待翻译内容的估算——不是承诺。"
+
+#, php-format
+msgid "about %s day"
+msgid_plural "about %s days"
+msgstr[0] "约 %s 天"
+
+#, php-format
+msgid "about %s week"
+msgid_plural "about %s weeks"
+msgstr[0] "约 %s 周"
+
+#, php-format
+msgid "more than %s month"
+msgid_plural "more than %s months"
+msgstr[0] "超过 %s 个月"
+
+msgid "more than a year"
+msgstr "超过一年"
+
+msgid "Model watch: once a day, and whenever a translation fails because of the model, TranslateRocket asks each AI engine you use which models your key can still use. If the model you chose was retired, it moves to the recommended one, so translations do not stop, and tells you here. A model that still exists is never replaced. «Send the error» sends only the engine, the model and the engine's answer: never your API key."
+msgstr "模型监测：每天一次，以及每当翻译因模型而失败时，TranslateRocket 会询问您使用的每个 AI 引擎，您的密钥还能使用哪些模型。如果您选择的模型已下线，它会切换到推荐的模型，让翻译不中断，并在这里告诉您。仍然存在的模型绝不会被替换。“发送错误”只发送引擎、模型和引擎的回复：绝不发送您的 API 密钥。"
+
+#, php-format
+msgid "%1$s retired the model %2$s. TranslateRocket could not find a replacement by itself."
+msgstr "%1$s 已下线模型 %2$s。TranslateRocket 无法自行找到替代模型。"
+
+#, php-format
+msgid "%1$s retired the model %2$s: TranslateRocket now uses %3$s."
+msgstr "%1$s 已下线模型 %2$s：TranslateRocket 现在使用 %3$s。"
+
+#, php-format
+msgid "%1$s: a newer model is available, %2$s (you use %3$s)."
+msgstr "%1$s：有更新的模型可用，%2$s（您正在使用 %3$s）。"
+
+msgid "Choose a model"
+msgstr "选择模型"
+
+msgid "Choose another"
+msgstr "选择其他"
+
+#, php-format
+msgid "Model watch: %1$s no longer offers %2$s and no replacement was found."
+msgstr "模型监测：%1$s 不再提供 %2$s，且未找到替代模型。"
+
+#, php-format
+msgid "Model watch: %1$s no longer offers %2$s, now using %3$s."
+msgstr "模型监测：%1$s 不再提供 %2$s，现改用 %3$s。"
+
+#, php-format
+msgid "%d text has no translation yet and will stay as it is:"
+msgid_plural "%d texts have no translation yet and will stay as they are:"
+msgstr[0] "%d 条文本还没有翻译，将保持原样："
+
+#, php-format
+msgid "%d text of this page has a translation and will be replaced."
+msgid_plural "%d texts of this page have a translation and will be replaced."
+msgstr[0] "此页面有 %d 条文本已有翻译，将被替换。"
+
+#, php-format
+msgid "Done: %d text replaced. Reloading the editor…"
+msgid_plural "Done: %d texts replaced. Reloading the editor…"
+msgstr[0] "完成：已替换 %d 条文本。正在重新加载编辑器…"

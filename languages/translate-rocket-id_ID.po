@@ -8594,3 +8594,174 @@ msgstr "Dukungan prioritas: pelanggan TranslateRocket Premium dijawab lebih dulu
 
 msgid "Need an answer sooner? TranslateRocket Premium includes priority support."
 msgstr "Butuh jawaban lebih cepat? TranslateRocket Premium sudah termasuk dukungan prioritas."
+
+msgid "Check what would change"
+msgstr "Periksa apa yang akan berubah"
+
+msgid "Convert this page"
+msgstr "Konversi halaman ini"
+
+msgid "Convert to another language"
+msgstr "Konversi ke bahasa lain"
+
+#, php-format
+msgid "Converted to %1$s on %2$s."
+msgstr "Dikonversi ke %1$s pada %2$s."
+
+msgid "For a site that must be in ONE language: the translation is written into the page itself, in place of the original text."
+msgstr "Untuk situs yang harus dalam SATU bahasa: terjemahan ditulis langsung ke dalam halaman, menggantikan teks asli."
+
+msgid "Language to write"
+msgstr "Bahasa yang ditulis"
+
+msgid "Nothing to replace yet: this page has no saved translation in this language. Translate it first, then come back."
+msgstr "Belum ada yang bisa diganti: halaman ini belum punya terjemahan tersimpan dalam bahasa ini. Terjemahkan dulu, lalu kembali ke sini."
+
+msgid "One page at a time here. The whole site in one go — products, categories, menus, widgets — is in TranslateRocket Premium."
+msgstr "Di sini satu halaman setiap kali. Seluruh situs sekaligus — produk, kategori, menu, widget — ada di TranslateRocket Premium."
+
+msgid "Put the original back"
+msgstr "Kembalikan yang asli"
+
+msgid "Put the original text back? What was written by the conversion is removed."
+msgstr "Kembalikan teks asli? Apa yang ditulis oleh konversi akan dihapus."
+
+msgid "Replace the original text of this page? A copy of the original is kept."
+msgstr "Ganti teks asli halaman ini? Salinan teks asli tetap disimpan."
+
+msgid "Save or discard your changes first: the editor would write the old text back."
+msgstr "Simpan atau buang perubahan Anda dulu: jika tidak, editor akan menulis kembali teks lama."
+
+msgid "The content has markup this function cannot rewrite safely: it will stay as it is."
+msgstr "Konten memiliki markup yang tidak dapat ditulis ulang dengan aman oleh fungsi ini: konten akan tetap seperti adanya."
+
+msgid "The original is back. Reloading the editor…"
+msgstr "Teks asli sudah kembali. Memuat ulang editor…"
+
+msgid "Tip: translate the page first, so nothing is left behind."
+msgstr "Tips: terjemahkan halaman ini dulu, agar tidak ada yang tertinggal."
+
+msgid "Useful when you imported a template or products in another language and want this page to be in yours — not a second version of it. Only translations already saved are used (nothing is sent to a translation service now), your tags, links and images stay as they are, and a copy of the original is kept on the page: «Put the original back» restores it exactly. Texts that come from the theme, the menus or the widgets are not part of the page and are not changed here."
+msgstr "Berguna saat Anda mengimpor templat atau produk dalam bahasa lain dan ingin halaman ini dalam bahasa Anda — bukan versi keduanya. Hanya terjemahan yang sudah tersimpan yang dipakai (tidak ada yang dikirim ke layanan terjemahan sekarang), tag, tautan, dan gambar Anda tetap seperti adanya, dan salinan teks asli disimpan di halaman: «Kembalikan yang asli» memulihkannya persis. Teks dari tema, menu, atau widget bukan bagian dari halaman dan tidak diubah di sini."
+
+msgid "Yes, put the original back"
+msgstr "Ya, kembalikan yang asli"
+
+msgid "Yes, replace the text"
+msgstr "Ya, ganti teksnya"
+
+#, php-format
+msgid "At the pace of the free engine, what is left takes %s."
+msgstr "Dengan kecepatan mesin gratis, sisanya butuh %s."
+
+#, php-format
+msgid "at the pace of the free engine: %s"
+msgstr "dengan kecepatan mesin gratis: %s"
+
+msgid "Choose one of the languages of your site."
+msgstr "Pilih salah satu bahasa situs Anda."
+
+msgid "The copy of the original could not be saved: nothing was changed."
+msgstr "Salinan teks asli tidak dapat disimpan: tidak ada yang diubah."
+
+msgid "There is no copy of the original for this page."
+msgstr "Tidak ada salinan teks asli untuk halaman ini."
+
+msgid "This is an independent copy in one language already: edit it directly."
+msgstr "Ini sudah salinan mandiri dalam satu bahasa: sunting langsung."
+
+msgid "This page cannot be converted."
+msgstr "Halaman ini tidak dapat dikonversi."
+
+msgid "Your server lacks the PHP «dom» extension, which this function needs."
+msgstr "Server Anda tidak memiliki ekstensi PHP «dom» yang dibutuhkan fungsi ini."
+
+#, php-format
+msgid "%1$s language × %2$s sentences with the free engine alone: %3$s."
+msgstr "%1$s bahasa × %2$s kalimat dengan mesin gratis saja: %3$s."
+
+#, php-format
+msgid "%1$s languages with the free engine alone: about %2$s characters a day, for all the languages together. Your pages have not been read yet, so the time is not known — each language makes it longer."
+msgstr "%1$s bahasa dengan mesin gratis saja: sekitar %2$s karakter sehari, untuk semua bahasa bersama-sama. Halaman Anda belum dibaca, jadi waktunya belum diketahui — setiap bahasa membuatnya lebih lama."
+
+#, php-format
+msgid "%1$s languages × %2$s sentences with the free engine alone: %3$s."
+msgstr "%1$s bahasa × %2$s kalimat dengan mesin gratis saja: %3$s."
+
+msgid "Add a free AI key (Groq, DeepL API Free or Google): it translates many sentences at once."
+msgstr "Tambahkan kunci AI gratis (Groq, DeepL API Free, atau Google): kunci ini menerjemahkan banyak kalimat sekaligus."
+
+msgid "Faster, still free:"
+msgstr "Lebih cepat, tetap gratis:"
+
+msgid "Open this page in Chrome or Edge on a computer: the browser translates there, free, with no daily limit."
+msgstr "Buka halaman ini di Chrome atau Edge di komputer: di sana browser yang menerjemahkan, gratis, tanpa batas harian."
+
+msgid "Start with 1–2 languages and add the others later."
+msgstr "Mulai dengan 1–2 bahasa dan tambahkan yang lain nanti."
+
+#, php-format
+msgid "Without a key the free engine (MyMemory) translates about %s characters a day for the whole site, all languages together: many languages or many pages take long. Faster and still free: start with 1–2 languages, or add a free AI key (Groq, DeepL API Free or Google) in AI Translation. The time is an estimate from the sentences read on your pages so far, for what is still to translate — not a promise."
+msgstr "Tanpa kunci, mesin gratis (MyMemory) menerjemahkan sekitar %s karakter sehari untuk seluruh situs, semua bahasa bersama-sama: banyak bahasa atau banyak halaman butuh waktu lama. Lebih cepat dan tetap gratis: mulai dengan 1–2 bahasa, atau tambahkan kunci AI gratis (Groq, DeepL API Free, atau Google) di Terjemahan AI. Waktunya adalah perkiraan dari kalimat yang sudah dibaca di halaman Anda sejauh ini, untuk yang masih harus diterjemahkan — bukan janji."
+
+#, php-format
+msgid "about %s day"
+msgid_plural "about %s days"
+msgstr[0] "sekitar %s hari"
+
+#, php-format
+msgid "about %s week"
+msgid_plural "about %s weeks"
+msgstr[0] "sekitar %s minggu"
+
+#, php-format
+msgid "more than %s month"
+msgid_plural "more than %s months"
+msgstr[0] "lebih dari %s bulan"
+
+msgid "more than a year"
+msgstr "lebih dari setahun"
+
+msgid "Model watch: once a day, and whenever a translation fails because of the model, TranslateRocket asks each AI engine you use which models your key can still use. If the model you chose was retired, it moves to the recommended one, so translations do not stop, and tells you here. A model that still exists is never replaced. «Send the error» sends only the engine, the model and the engine's answer: never your API key."
+msgstr "Pemantau model: sekali sehari, dan setiap kali terjemahan gagal karena modelnya, TranslateRocket bertanya ke setiap mesin AI yang Anda pakai model mana yang masih bisa dipakai kunci Anda. Jika model pilihan Anda sudah dihentikan, TranslateRocket pindah ke model yang disarankan agar terjemahan tidak berhenti, dan memberi tahu Anda di sini. Model yang masih ada tidak pernah diganti. «Kirim galat» hanya mengirim mesin, model, dan jawaban mesin: tidak pernah kunci API Anda."
+
+#, php-format
+msgid "%1$s retired the model %2$s. TranslateRocket could not find a replacement by itself."
+msgstr "%1$s menghentikan model %2$s. TranslateRocket tidak dapat menemukan penggantinya sendiri."
+
+#, php-format
+msgid "%1$s retired the model %2$s: TranslateRocket now uses %3$s."
+msgstr "%1$s menghentikan model %2$s: TranslateRocket sekarang memakai %3$s."
+
+#, php-format
+msgid "%1$s: a newer model is available, %2$s (you use %3$s)."
+msgstr "%1$s: ada model yang lebih baru, %2$s (Anda memakai %3$s)."
+
+msgid "Choose a model"
+msgstr "Pilih model"
+
+msgid "Choose another"
+msgstr "Pilih yang lain"
+
+#, php-format
+msgid "Model watch: %1$s no longer offers %2$s and no replacement was found."
+msgstr "Pemantau model: %1$s tidak lagi menyediakan %2$s dan tidak ditemukan pengganti."
+
+#, php-format
+msgid "Model watch: %1$s no longer offers %2$s, now using %3$s."
+msgstr "Pemantau model: %1$s tidak lagi menyediakan %2$s, sekarang memakai %3$s."
+
+#, php-format
+msgid "%d text has no translation yet and will stay as it is:"
+msgid_plural "%d texts have no translation yet and will stay as they are:"
+msgstr[0] "%d teks belum punya terjemahan dan akan tetap seperti adanya:"
+
+#, php-format
+msgid "%d text of this page has a translation and will be replaced."
+msgid_plural "%d texts of this page have a translation and will be replaced."
+msgstr[0] "%d teks di halaman ini punya terjemahan dan akan diganti."
+
+#, php-format
+msgid "Done: %d text replaced. Reloading the editor…"
+msgid_plural "Done: %d texts replaced. Reloading the editor…"
+msgstr[0] "Selesai: %d teks diganti. Memuat ulang editor…"

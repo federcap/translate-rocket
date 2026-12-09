@@ -8734,3 +8734,204 @@ msgstr "دعم ذو أولوية: يُجاب على عملاء TranslateRocket P
 
 msgid "Need an answer sooner? TranslateRocket Premium includes priority support."
 msgstr "تحتاج إلى إجابة أسرع؟ يتضمّن TranslateRocket Premium دعمًا ذا أولوية."
+
+msgid "Check what would change"
+msgstr "تحقّق مما سيتغيّر"
+
+msgid "Convert this page"
+msgstr "حوّل هذه الصفحة"
+
+msgid "Convert to another language"
+msgstr "التحويل إلى لغة أخرى"
+
+#, php-format
+msgid "Converted to %1$s on %2$s."
+msgstr "حُوِّلت إلى %1$s في %2$s."
+
+msgid "For a site that must be in ONE language: the translation is written into the page itself, in place of the original text."
+msgstr "لموقع يجب أن يكون بلغة واحدة فقط: تُكتب الترجمة في الصفحة نفسها، مكان النص الأصلي."
+
+msgid "Language to write"
+msgstr "اللغة المراد كتابتها"
+
+msgid "Nothing to replace yet: this page has no saved translation in this language. Translate it first, then come back."
+msgstr "لا شيء لاستبداله بعد: لا توجد لهذه الصفحة ترجمة محفوظة بهذه اللغة. ترجمها أولًا، ثم عُد."
+
+msgid "One page at a time here. The whole site in one go — products, categories, menus, widgets — is in TranslateRocket Premium."
+msgstr "هنا صفحة واحدة في كل مرة. الموقع كله دفعة واحدة — المنتجات والتصنيفات والقوائم والودجات — متاح في TranslateRocket Premium."
+
+msgid "Put the original back"
+msgstr "استعادة الأصل"
+
+msgid "Put the original text back? What was written by the conversion is removed."
+msgstr "استعادة النص الأصلي؟ سيُحذف ما كتبه التحويل."
+
+msgid "Replace the original text of this page? A copy of the original is kept."
+msgstr "استبدال النص الأصلي لهذه الصفحة؟ ستُحفظ نسخة من الأصل."
+
+msgid "Save or discard your changes first: the editor would write the old text back."
+msgstr "احفظ تغييراتك أو تجاهلها أولًا: وإلا سيعيد المحرر كتابة النص القديم."
+
+msgid "The content has markup this function cannot rewrite safely: it will stay as it is."
+msgstr "في المحتوى ترميز لا تستطيع هذه الوظيفة إعادة كتابته بأمان: سيبقى كما هو."
+
+msgid "The original is back. Reloading the editor…"
+msgstr "عاد الأصل. جارٍ إعادة تحميل المحرر…"
+
+msgid "Tip: translate the page first, so nothing is left behind."
+msgstr "نصيحة: ترجم الصفحة أولًا حتى لا يبقى شيء دون ترجمة."
+
+msgid "Useful when you imported a template or products in another language and want this page to be in yours — not a second version of it. Only translations already saved are used (nothing is sent to a translation service now), your tags, links and images stay as they are, and a copy of the original is kept on the page: «Put the original back» restores it exactly. Texts that come from the theme, the menus or the widgets are not part of the page and are not changed here."
+msgstr "مفيد عندما تستورد قالبًا أو منتجات بلغة أخرى وتريد أن تكون هذه الصفحة بلغتك — لا نسخة ثانية منها. تُستخدم الترجمات المحفوظة فقط (لا يُرسَل شيء إلى أي خدمة ترجمة الآن)، وتبقى الوسوم والروابط والصور كما هي، وتُحفظ نسخة من الأصل مع الصفحة: «استعادة الأصل» يعيدها كما كانت تمامًا. النصوص الآتية من القالب أو القوائم أو الودجات ليست جزءًا من الصفحة ولا تتغير هنا."
+
+msgid "Yes, put the original back"
+msgstr "نعم، استعد الأصل"
+
+msgid "Yes, replace the text"
+msgstr "نعم، استبدل النص"
+
+#, php-format
+msgid "At the pace of the free engine, what is left takes %s."
+msgstr "بوتيرة المحرك المجاني، يستغرق المتبقي %s."
+
+#, php-format
+msgid "at the pace of the free engine: %s"
+msgstr "بوتيرة المحرك المجاني: %s"
+
+msgid "Choose one of the languages of your site."
+msgstr "اختر إحدى لغات موقعك."
+
+msgid "The copy of the original could not be saved: nothing was changed."
+msgstr "تعذّر حفظ نسخة الأصل: لم يتغير شيء."
+
+msgid "There is no copy of the original for this page."
+msgstr "لا توجد نسخة من الأصل لهذه الصفحة."
+
+msgid "This is an independent copy in one language already: edit it directly."
+msgstr "هذه نسخة مستقلة بلغة واحدة أصلًا: عدّلها مباشرة."
+
+msgid "This page cannot be converted."
+msgstr "لا يمكن تحويل هذه الصفحة."
+
+msgid "Your server lacks the PHP «dom» extension, which this function needs."
+msgstr "ينقص خادمك امتداد PHP «dom» الذي تحتاجه هذه الوظيفة."
+
+#, php-format
+msgid "%1$s language × %2$s sentences with the free engine alone: %3$s."
+msgstr "عدد اللغات: %1$s × عدد الجمل: %2$s بالمحرك المجاني وحده: %3$s."
+
+#, php-format
+msgid "%1$s languages with the free engine alone: about %2$s characters a day, for all the languages together. Your pages have not been read yet, so the time is not known — each language makes it longer."
+msgstr "عدد اللغات: %1$s بالمحرك المجاني وحده: نحو %2$s حرف يوميًا لكل اللغات معًا. لم تُقرأ صفحاتك بعد، لذا المدة غير معروفة — كل لغة تزيدها طولًا."
+
+#, php-format
+msgid "%1$s languages × %2$s sentences with the free engine alone: %3$s."
+msgstr "عدد اللغات: %1$s × عدد الجمل: %2$s بالمحرك المجاني وحده: %3$s."
+
+msgid "Add a free AI key (Groq, DeepL API Free or Google): it translates many sentences at once."
+msgstr "أضف مفتاح ذكاء اصطناعي مجانيًا (Groq أو DeepL API Free أو Google): يترجم جملًا كثيرة دفعة واحدة."
+
+msgid "Faster, still free:"
+msgstr "أسرع، وما زال مجانيًا:"
+
+msgid "Open this page in Chrome or Edge on a computer: the browser translates there, free, with no daily limit."
+msgstr "افتح هذه الصفحة في Chrome أو Edge على حاسوب: هناك يترجم المتصفح مجانًا ومن دون حد يومي."
+
+msgid "Start with 1–2 languages and add the others later."
+msgstr "ابدأ بلغة أو لغتين وأضف الباقي لاحقًا."
+
+#, php-format
+msgid "Without a key the free engine (MyMemory) translates about %s characters a day for the whole site, all languages together: many languages or many pages take long. Faster and still free: start with 1–2 languages, or add a free AI key (Groq, DeepL API Free or Google) in AI Translation. The time is an estimate from the sentences read on your pages so far, for what is still to translate — not a promise."
+msgstr "من دون مفتاح يترجم المحرك المجاني (MyMemory) نحو %s حرف يوميًا للموقع كله، لكل اللغات معًا: اللغات الكثيرة أو الصفحات الكثيرة تستغرق وقتًا طويلًا. أسرع وما زال مجانيًا: ابدأ بلغة أو لغتين، أو أضف مفتاح ذكاء اصطناعي مجانيًا (Groq أو DeepL API Free أو Google) في الترجمة بالذكاء الاصطناعي. المدة تقدير مبني على الجمل التي قُرئت من صفحاتك حتى الآن، لما بقي للترجمة — وليست وعدًا."
+
+#, php-format
+msgid "about %s day"
+msgid_plural "about %s days"
+msgstr[0] "نحو %s يوم"
+msgstr[1] "نحو %s يوم"
+msgstr[2] "نحو %s يومين"
+msgstr[3] "نحو %s أيام"
+msgstr[4] "نحو %s يومًا"
+msgstr[5] "نحو %s يوم"
+
+#, php-format
+msgid "about %s week"
+msgid_plural "about %s weeks"
+msgstr[0] "نحو %s أسبوع"
+msgstr[1] "نحو %s أسبوع"
+msgstr[2] "نحو %s أسبوعين"
+msgstr[3] "نحو %s أسابيع"
+msgstr[4] "نحو %s أسبوعًا"
+msgstr[5] "نحو %s أسبوع"
+
+#, php-format
+msgid "more than %s month"
+msgid_plural "more than %s months"
+msgstr[0] "أكثر من %s شهر"
+msgstr[1] "أكثر من %s شهر"
+msgstr[2] "أكثر من %s شهرين"
+msgstr[3] "أكثر من %s أشهر"
+msgstr[4] "أكثر من %s شهرًا"
+msgstr[5] "أكثر من %s شهر"
+
+msgid "more than a year"
+msgstr "أكثر من سنة"
+
+msgid "Model watch: once a day, and whenever a translation fails because of the model, TranslateRocket asks each AI engine you use which models your key can still use. If the model you chose was retired, it moves to the recommended one, so translations do not stop, and tells you here. A model that still exists is never replaced. «Send the error» sends only the engine, the model and the engine's answer: never your API key."
+msgstr "مراقبة النماذج: مرة يوميًا، وكلما فشلت ترجمة بسبب النموذج، يسأل TranslateRocket كل محرك ذكاء اصطناعي تستخدمه عن النماذج التي لا يزال مفتاحك يستطيع استخدامها. إذا أُوقف النموذج الذي اخترته، ينتقل إلى النموذج الموصى به حتى لا تتوقف الترجمات، ويخبرك بذلك هنا. النموذج الذي لا يزال موجودًا لا يُستبدل أبدًا. «إرسال الخطأ» يرسل المحرك والنموذج وردّ المحرك فقط، ولا يرسل مفتاح API الخاص بك أبدًا."
+
+#, php-format
+msgid "%1$s retired the model %2$s. TranslateRocket could not find a replacement by itself."
+msgstr "أوقف %1$s النموذج %2$s. لم يتمكن TranslateRocket من إيجاد بديل بنفسه."
+
+#, php-format
+msgid "%1$s retired the model %2$s: TranslateRocket now uses %3$s."
+msgstr "أوقف %1$s النموذج %2$s: يستخدم TranslateRocket الآن %3$s."
+
+#, php-format
+msgid "%1$s: a newer model is available, %2$s (you use %3$s)."
+msgstr "%1$s: يتوفر نموذج أحدث، %2$s (تستخدم %3$s)."
+
+msgid "Choose a model"
+msgstr "اختر نموذجًا"
+
+msgid "Choose another"
+msgstr "اختر غيره"
+
+#, php-format
+msgid "Model watch: %1$s no longer offers %2$s and no replacement was found."
+msgstr "مراقبة النماذج: لم يعد %1$s يوفّر %2$s ولم يُعثر على بديل."
+
+#, php-format
+msgid "Model watch: %1$s no longer offers %2$s, now using %3$s."
+msgstr "مراقبة النماذج: لم يعد %1$s يوفّر %2$s، ويُستخدم الآن %3$s."
+
+#, php-format
+msgid "%d text has no translation yet and will stay as it is:"
+msgid_plural "%d texts have no translation yet and will stay as they are:"
+msgstr[0] "%d نص لا ترجمة له بعد وسيبقى كما هو:"
+msgstr[1] "%d نص لا ترجمة له بعد وسيبقى كما هو:"
+msgstr[2] "%d نصّان لا ترجمة لهما بعد وسيبقيان كما هما:"
+msgstr[3] "%d نصوص لا ترجمة لها بعد وستبقى كما هي:"
+msgstr[4] "%d نصًا لا ترجمة لها بعد وستبقى كما هي:"
+msgstr[5] "%d نص لا ترجمة لها بعد وستبقى كما هي:"
+
+#, php-format
+msgid "%d text of this page has a translation and will be replaced."
+msgid_plural "%d texts of this page have a translation and will be replaced."
+msgstr[0] "%d نص في هذه الصفحة له ترجمة وسيُستبدل."
+msgstr[1] "%d نص في هذه الصفحة له ترجمة وسيُستبدل."
+msgstr[2] "%d نصّان في هذه الصفحة لهما ترجمة وسيُستبدلان."
+msgstr[3] "%d نصوص في هذه الصفحة لها ترجمة وستُستبدل."
+msgstr[4] "%d نصًا في هذه الصفحة لها ترجمة وستُستبدل."
+msgstr[5] "%d نص في هذه الصفحة لها ترجمة وستُستبدل."
+
+#, php-format
+msgid "Done: %d text replaced. Reloading the editor…"
+msgid_plural "Done: %d texts replaced. Reloading the editor…"
+msgstr[0] "تم: استُبدل %d نص. جارٍ إعادة تحميل المحرر…"
+msgstr[1] "تم: استُبدل %d نص. جارٍ إعادة تحميل المحرر…"
+msgstr[2] "تم: استُبدل %d نصّان. جارٍ إعادة تحميل المحرر…"
+msgstr[3] "تم: استُبدلت %d نصوص. جارٍ إعادة تحميل المحرر…"
+msgstr[4] "تم: استُبدل %d نصًا. جارٍ إعادة تحميل المحرر…"
+msgstr[5] "تم: استُبدل %d نص. جارٍ إعادة تحميل المحرر…"

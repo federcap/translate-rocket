@@ -654,6 +654,17 @@ class Translator {
 				continue;
 			}
 			$result = $provider->translate( $texts, $source, $target );
+			// 9/12/2026 (owner's request after two uninstall surveys): the provider retired the saved model. The model
+			// watch moves to one that exists and asks again here, so the job goes on instead of failing on every batch.
+			if ( ! $result->success && empty( $result->resting ) ) {
+				$result = ModelWatch::rescue(
+					$provider,
+					$result,
+					static function () use ( $provider, $texts, $source, $target ) {
+						return $provider->translate( $texts, $source, $target );
+					}
+				);
+			}
 			if ( $result->success && count( $result->translations ) === count( $texts ) ) {
 				$error = '';
 				return array(

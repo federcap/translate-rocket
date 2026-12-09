@@ -25,5 +25,6 @@ class Deactivator {
 		wp_clear_scheduled_hook( 'trrocket_stats_prune' );
 		wp_clear_scheduled_hook( 'trrocket_auto_slugs' );
 		wp_clear_scheduled_hook( 'trrocket_server_resume' );
+		wp_clear_scheduled_hook( 'trrocket_model_watch' );
 	}
 }

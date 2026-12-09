@@ -7777,3 +7777,180 @@ msgstr "Voorrangssupport: klanten van TranslateRocket Premium krijgen als eerste
 
 msgid "Need an answer sooner? TranslateRocket Premium includes priority support."
 msgstr "Sneller een antwoord nodig? TranslateRocket Premium bevat voorrangssupport."
+
+msgid "Check what would change"
+msgstr "Bekijk wat er zou veranderen"
+
+msgid "Convert this page"
+msgstr "Deze pagina omzetten"
+
+msgid "Convert to another language"
+msgstr "Omzetten naar een andere taal"
+
+#, php-format
+msgid "Converted to %1$s on %2$s."
+msgstr "Omgezet naar %1$s op %2$s."
+
+msgid "For a site that must be in ONE language: the translation is written into the page itself, in place of the original text."
+msgstr "Voor een site die in ÉÉN taal moet zijn: de vertaling wordt in de pagina zelf geschreven, in plaats van de originele tekst."
+
+msgid "Language to write"
+msgstr "Taal om te schrijven"
+
+msgid "Nothing to replace yet: this page has no saved translation in this language. Translate it first, then come back."
+msgstr "Nog niets te vervangen: deze pagina heeft geen opgeslagen vertaling in deze taal. Vertaal haar eerst en kom dan terug."
+
+msgid "One page at a time here. The whole site in one go — products, categories, menus, widgets — is in TranslateRocket Premium."
+msgstr "Hier één pagina tegelijk. De hele site in één keer — producten, categorieën, menu's, widgets — zit in TranslateRocket Premium."
+
+msgid "Put the original back"
+msgstr "Het origineel terugzetten"
+
+msgid "Put the original text back? What was written by the conversion is removed."
+msgstr "De originele tekst terugzetten? Wat de omzetting heeft geschreven, wordt verwijderd."
+
+msgid "Replace the original text of this page? A copy of the original is kept."
+msgstr "De originele tekst van deze pagina vervangen? Er wordt een kopie van het origineel bewaard."
+
+msgid "Save or discard your changes first: the editor would write the old text back."
+msgstr "Sla je wijzigingen eerst op of verwerp ze: anders schrijft de editor de oude tekst terug."
+
+msgid "The content has markup this function cannot rewrite safely: it will stay as it is."
+msgstr "De inhoud bevat opmaak die deze functie niet veilig kan herschrijven: die blijft zoals hij is."
+
+msgid "The original is back. Reloading the editor…"
+msgstr "Het origineel is terug. De editor wordt opnieuw geladen…"
+
+msgid "Tip: translate the page first, so nothing is left behind."
+msgstr "Tip: vertaal eerst de pagina, zodat er niets achterblijft."
+
+msgid "Useful when you imported a template or products in another language and want this page to be in yours — not a second version of it. Only translations already saved are used (nothing is sent to a translation service now), your tags, links and images stay as they are, and a copy of the original is kept on the page: «Put the original back» restores it exactly. Texts that come from the theme, the menus or the widgets are not part of the page and are not changed here."
+msgstr "Handig als je een sjabloon of producten in een andere taal hebt geïmporteerd en deze pagina in jouw taal wilt hebben — niet als tweede versie ervan. Alleen al opgeslagen vertalingen worden gebruikt (er wordt nu niets naar een vertaaldienst gestuurd), je tags, links en afbeeldingen blijven zoals ze zijn, en er blijft een kopie van het origineel bij de pagina: «Het origineel terugzetten» zet die precies terug. Teksten uit het thema, de menu's of de widgets horen niet bij de pagina en worden hier niet gewijzigd."
+
+msgid "Yes, put the original back"
+msgstr "Ja, zet het origineel terug"
+
+msgid "Yes, replace the text"
+msgstr "Ja, vervang de tekst"
+
+#, php-format
+msgid "At the pace of the free engine, what is left takes %s."
+msgstr "In het tempo van de gratis vertaalmachine duurt de rest %s."
+
+#, php-format
+msgid "at the pace of the free engine: %s"
+msgstr "in het tempo van de gratis vertaalmachine: %s"
+
+msgid "Choose one of the languages of your site."
+msgstr "Kies een van de talen van je site."
+
+msgid "The copy of the original could not be saved: nothing was changed."
+msgstr "De kopie van het origineel kon niet worden opgeslagen: er is niets gewijzigd."
+
+msgid "There is no copy of the original for this page."
+msgstr "Er is geen kopie van het origineel voor deze pagina."
+
+msgid "This is an independent copy in one language already: edit it directly."
+msgstr "Dit is al een zelfstandige kopie in één taal: bewerk die direct."
+
+msgid "This page cannot be converted."
+msgstr "Deze pagina kan niet worden omgezet."
+
+msgid "Your server lacks the PHP «dom» extension, which this function needs."
+msgstr "Je server mist de PHP-extensie «dom», die deze functie nodig heeft."
+
+#, php-format
+msgid "%1$s language × %2$s sentences with the free engine alone: %3$s."
+msgstr "%1$s taal × %2$s zinnen met alleen de gratis vertaalmachine: %3$s."
+
+#, php-format
+msgid "%1$s languages with the free engine alone: about %2$s characters a day, for all the languages together. Your pages have not been read yet, so the time is not known — each language makes it longer."
+msgstr "%1$s talen met alleen de gratis vertaalmachine: ongeveer %2$s tekens per dag, voor alle talen samen. Je pagina's zijn nog niet gelezen, dus de tijd is niet bekend — elke taal maakt het langer."
+
+#, php-format
+msgid "%1$s languages × %2$s sentences with the free engine alone: %3$s."
+msgstr "%1$s talen × %2$s zinnen met alleen de gratis vertaalmachine: %3$s."
+
+msgid "Add a free AI key (Groq, DeepL API Free or Google): it translates many sentences at once."
+msgstr "Voeg een gratis AI-sleutel toe (Groq, DeepL API Free of Google): die vertaalt veel zinnen tegelijk."
+
+msgid "Faster, still free:"
+msgstr "Sneller, nog steeds gratis:"
+
+msgid "Open this page in Chrome or Edge on a computer: the browser translates there, free, with no daily limit."
+msgstr "Open deze pagina in Chrome of Edge op een computer: daar vertaalt de browser, gratis en zonder daglimiet."
+
+msgid "Start with 1–2 languages and add the others later."
+msgstr "Begin met 1–2 talen en voeg de andere later toe."
+
+#, php-format
+msgid "Without a key the free engine (MyMemory) translates about %s characters a day for the whole site, all languages together: many languages or many pages take long. Faster and still free: start with 1–2 languages, or add a free AI key (Groq, DeepL API Free or Google) in AI Translation. The time is an estimate from the sentences read on your pages so far, for what is still to translate — not a promise."
+msgstr "Zonder sleutel vertaalt de gratis vertaalmachine (MyMemory) ongeveer %s tekens per dag voor de hele site, alle talen samen: veel talen of veel pagina's duren lang. Sneller en nog steeds gratis: begin met 1–2 talen, of voeg een gratis AI-sleutel toe (Groq, DeepL API Free of Google) in AI-vertaling. De tijd is een schatting op basis van de zinnen die tot nu toe op je pagina's zijn gelezen, voor wat nog vertaald moet worden — geen belofte."
+
+#, php-format
+msgid "about %s day"
+msgid_plural "about %s days"
+msgstr[0] "ongeveer %s dag"
+msgstr[1] "ongeveer %s dagen"
+
+#, php-format
+msgid "about %s week"
+msgid_plural "about %s weeks"
+msgstr[0] "ongeveer %s week"
+msgstr[1] "ongeveer %s weken"
+
+#, php-format
+msgid "more than %s month"
+msgid_plural "more than %s months"
+msgstr[0] "meer dan %s maand"
+msgstr[1] "meer dan %s maanden"
+
+msgid "more than a year"
+msgstr "meer dan een jaar"
+
+msgid "Model watch: once a day, and whenever a translation fails because of the model, TranslateRocket asks each AI engine you use which models your key can still use. If the model you chose was retired, it moves to the recommended one, so translations do not stop, and tells you here. A model that still exists is never replaced. «Send the error» sends only the engine, the model and the engine's answer: never your API key."
+msgstr "Modelbewaking: eenmaal per dag, en telkens als een vertaling mislukt door het model, vraagt TranslateRocket aan elke AI-vertaalmachine die je gebruikt welke modellen je sleutel nog kan gebruiken. Is het gekozen model uit de roulatie genomen, dan stapt TranslateRocket over op het aanbevolen model, zodat de vertalingen niet stoppen, en meldt dat hier. Een model dat nog bestaat, wordt nooit vervangen. «Fout versturen» stuurt alleen de vertaalmachine, het model en het antwoord van de vertaalmachine: nooit je API-sleutel."
+
+#, php-format
+msgid "%1$s retired the model %2$s. TranslateRocket could not find a replacement by itself."
+msgstr "%1$s heeft het model %2$s uit de roulatie genomen. TranslateRocket kon zelf geen vervanger vinden."
+
+#, php-format
+msgid "%1$s retired the model %2$s: TranslateRocket now uses %3$s."
+msgstr "%1$s heeft het model %2$s uit de roulatie genomen: TranslateRocket gebruikt nu %3$s."
+
+#, php-format
+msgid "%1$s: a newer model is available, %2$s (you use %3$s)."
+msgstr "%1$s: er is een nieuwer model beschikbaar, %2$s (je gebruikt %3$s)."
+
+msgid "Choose a model"
+msgstr "Kies een model"
+
+msgid "Choose another"
+msgstr "Kies een ander"
+
+#, php-format
+msgid "Model watch: %1$s no longer offers %2$s and no replacement was found."
+msgstr "Modelbewaking: %1$s biedt %2$s niet meer aan en er is geen vervanger gevonden."
+
+#, php-format
+msgid "Model watch: %1$s no longer offers %2$s, now using %3$s."
+msgstr "Modelbewaking: %1$s biedt %2$s niet meer aan, nu wordt %3$s gebruikt."
+
+#, php-format
+msgid "%d text has no translation yet and will stay as it is:"
+msgid_plural "%d texts have no translation yet and will stay as they are:"
+msgstr[0] "%d tekst heeft nog geen vertaling en blijft zoals hij is:"
+msgstr[1] "%d teksten hebben nog geen vertaling en blijven zoals ze zijn:"
+
+#, php-format
+msgid "%d text of this page has a translation and will be replaced."
+msgid_plural "%d texts of this page have a translation and will be replaced."
+msgstr[0] "%d tekst van deze pagina heeft een vertaling en wordt vervangen."
+msgstr[1] "%d teksten van deze pagina hebben een vertaling en worden vervangen."
+
+#, php-format
+msgid "Done: %d text replaced. Reloading the editor…"
+msgid_plural "Done: %d texts replaced. Reloading the editor…"
+msgstr[0] "Klaar: %d tekst vervangen. De editor wordt opnieuw geladen…"
+msgstr[1] "Klaar: %d teksten vervangen. De editor wordt opnieuw geladen…"

@@ -1221,16 +1221,8 @@ class Admin {
 	 * @param string $id Provider id.
 	 */
 	private static function recommended_model( string $id ): string {
-		$tutti = array(
-			'groq'       => 'openai/gpt-oss-120b',
-			'openrouter' => \TranslateRocket\Providers\OpenRouterProvider::FREE_MODELS[0],
-			'openai'     => 'gpt-4o-mini',
-			'gemini'     => 'gemini-flash-lite-latest',
-			'anthropic'  => 'claude-haiku-4-5',
-			'deepseek'   => \TranslateRocket\Providers\DeepSeekProvider::MODELS[0],
-			'qwen'       => \TranslateRocket\Providers\QwenProvider::MODELS[0],
-		);
-		return $tutti[ $id ] ?? '';
+		// 9/12/2026: the list lives in the model watch, which compares it with what each provider still offers.
+		return \TranslateRocket\ModelWatch::recommended( $id );
 	}
 
 	/**
@@ -7044,6 +7036,11 @@ JS;
 					<?php if ( ! \TranslateRocket\Coexistence::on() ) : // d1054: side by side the homepage is not translated in front of you (see the box above). ?>
 					<p class="trr-wiz-quick" id="trr-wiz-quick" style="margin:22px 0 0;padding:12px 16px;border-left:4px solid #00a32a;background:#edfaef;border-radius:6px;font-size:14px;line-height:1.55" hidden><strong><?php esc_html_e( 'Nothing else to set up: this browser translates your site for free, with no key.', 'translate-rocket' ); ?></strong> <?php esc_html_e( 'Press «Finish & start translating» and your homepage is translated in front of you. The switcher goes in your menu (or floats in a corner).', 'translate-rocket' ); ?><?php echo self::wiz_big_note(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped inside ?></p>
 					<?php endif; ?>
+					<?php
+					// 9/12/2026 (uninstall: 7 languages ticked here, 1,561 sentences, no key — 35 sentences in 5 days): how long
+					// the free engine alone takes for the languages ticked, said while they are ticked (estimate.js, live).
+					\TranslateRocket\Estimate::box( 'wizard' );
+					?>
 				</section>
 
 				<!-- Step 2: translation method -->
@@ -7566,6 +7563,12 @@ JS;
 					<div class="notice notice-warning inline trr-online-warn" hidden
 						data-line="<?php echo esc_attr( sprintf( /* translators: 1: language name, 2: sentences still untranslated, 3: all sentences, 4: the site language. */ __( '%1$s: %2$s of %3$s sentences are not translated yet. If you save now, visitors will read them in %4$s.', 'translate-rocket' ), '%1$s', '%2$s', '%3$s', Languages::label( (string) $source ) ) ); ?>"
 						data-button="<?php esc_attr_e( 'Translate them first', 'translate-rocket' ); ?>"></div>
+					<?php
+					// 9/12/2026 (uninstall: 7 languages × 1,561 sentences, no key — 35 sentences in 5 days): under the list, how
+					// long the free engine alone takes for the languages ticked right now (estimate.js; it stays quiet while
+					// the ticks are the saved ones and the card above already says it).
+					\TranslateRocket\Estimate::box( 'languages' );
+					?>
 
 					<?php
 					// Quali fra le lingue scelte sono ancora in lavorazione.

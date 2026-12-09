@@ -196,7 +196,9 @@ class OneClick {
 			),
 			false
 		);
-		wp_send_json_success();
+		// 9/12/2026: the reading has just finished — the average length of a sentence is known now, and the run needs
+		// it for its «at the free engine's pace» line (the page was printed before there was anything to measure).
+		wp_send_json_success( $done ? array( 'avg' => \TranslateRocket\Estimate::avg_chars() ) : array() );
 	}
 
 	/**
@@ -275,6 +277,11 @@ class OneClick {
 				</ul>
 				<?php // 1.8.74: said before the click when this server cannot reach the free engine (one-click.js fills it). ?>
 				<div class="trr-oneclick-big trr-oneclick-warn" id="trr-oneclick-warn" data-trrocket="unreach-before" role="status" hidden></div>
+				<?php
+				// 9/12/2026 (uninstall: 7 languages × 1,561 sentences, no key, 35 sentences in 5 days): before the click, how
+				// long the free engine alone takes for these languages, with the free ways out (estimate.js fills it).
+				\TranslateRocket\Estimate::box( 'oneclick' );
+				?>
 				<p class="trr-oneclick-btnrow">
 					<button type="button" class="button button-primary button-hero" id="trr-oneclick-go" disabled><span class="trr-go-rocket" aria-hidden="true">🚀<span class="trr-go-fire"></span><span class="trr-go-smoke"></span><span class="trr-go-smoke"></span><span class="trr-go-smoke"></span></span><span class="trr-go-label"><?php esc_html_e( 'Translate my site', 'translate-rocket' ); ?></span></button>
 				</p>
@@ -346,7 +353,9 @@ class OneClick {
 			<div class="trr-oneclick-end" id="trr-oneclick-end" hidden></div>
 		</div>
 		<?php
-		wp_enqueue_script( 'trrocket-oneclick', TRROCKET_URL . 'assets/js/one-click.js', array(), \TranslateRocket\Plugin::asset_ver( 'assets/js/one-click.js' ), true );
+		// 9/12/2026: estimate.js (enqueued by Estimate::box() when no engine with a key works) gives the run its «at the
+		// free engine's pace» line; with a key it is not loaded and the run does not ask for it.
+		wp_enqueue_script( 'trrocket-oneclick', TRROCKET_URL . 'assets/js/one-click.js', wp_script_is( 'trrocket-estimate', 'enqueued' ) ? array( 'trrocket-estimate' ) : array(), \TranslateRocket\Plugin::asset_ver( 'assets/js/one-click.js' ), true );
 		wp_localize_script(
 			'trrocket-oneclick',
 			'TRRocketOneClick',
@@ -443,6 +452,12 @@ class OneClick {
 					'readMin'    => __( 'about %s minutes to read the other pages', 'translate-rocket' ),
 					/* translators: %s: number of hours. */
 					'readHours'  => __( 'about %s hours to read the other pages, then the translation starts', 'translate-rocket' ),
+					// 9/12/2026 (7 languages × 1,561 sentences, no key: 35 sentences in 5 days and not a word on the time): with
+					// MyMemory the time left is a matter of its daily allowance, not of the speed of this run.
+					/* translators: %s: a time, e.g. "about 3 weeks" or "more than 4 months". */
+					'paceFree'   => __( 'at the pace of the free engine: %s', 'translate-rocket' ),
+					/* translators: %s: a time, e.g. "about 3 weeks" or "more than 4 months". */
+					'paceLeft'   => __( 'At the pace of the free engine, what is left takes %s.', 'translate-rocket' ),
 					/* translators: %s: language name. */
 					'langOnline' => '' !== $coex ? __( '%s is translated: see it with Preview.', 'translate-rocket' ) : __( '%s is online: your visitors can see it now.', 'translate-rocket' ),
 				),

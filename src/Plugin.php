@@ -137,6 +137,7 @@ final class Plugin {
 		( new \TranslateRocket\CacheWarmup() )->register(); // 1.8.18: pages ready again a minute after a flush
 		( new \TranslateRocket\AutoSlugs() )->register(); // 1.8.21: page addresses from their translated titles
 		( new \TranslateRocket\ServerQueue() )->register(); // 1.8.72: «TranslateRocket server» busy → the work waits and goes on by itself
+		( new \TranslateRocket\ModelWatch() )->register(); // 9/12/2026: a retired AI model is replaced, daily and at the first refusal
 		( new \TranslateRocket\UrlBases() )->register(); // 1.8.37: translated URL bases (/it/prodotto/…)
 		if ( ! $coexist && ! is_admin() ) {
 			( new \TranslateRocket\NotFound() )->register(); // 1.8.59: a 404 with another language's slug, or an old one, moves to its page
@@ -233,6 +234,8 @@ final class Plugin {
 			( new \TranslateRocket\Admin\CopyAdmin() )->register();
 			( new \TranslateRocket\Admin\CopyCleanupAdmin() )->register();
 			( new \TranslateRocket\Admin\EditorButton() )->register();
+			// 1.8.79 (9/12/2026): «Convert to another language» — the translation written into the page itself.
+			( new \TranslateRocket\Admin\ConvertBox() )->register();
 			( new \TranslateRocket\Admin\Growth() )->register();
 			// On the plugin's screens: one notice of ours at a time, other plugins' folded (5/10/2026).
 			( new \TranslateRocket\Admin\NoticeTidy() )->register();

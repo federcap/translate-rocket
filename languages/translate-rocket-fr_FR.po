@@ -7775,3 +7775,180 @@ msgstr "Assistance prioritaire : les clients de TranslateRocket Premium reçoive
 
 msgid "Need an answer sooner? TranslateRocket Premium includes priority support."
 msgstr "Besoin d’une réponse plus rapide ? TranslateRocket Premium inclut l’assistance prioritaire."
+
+msgid "Check what would change"
+msgstr "Voir ce qui changerait"
+
+msgid "Convert this page"
+msgstr "Convertir cette page"
+
+msgid "Convert to another language"
+msgstr "Convertir dans une autre langue"
+
+#, php-format
+msgid "Converted to %1$s on %2$s."
+msgstr "Convertie en %1$s le %2$s."
+
+msgid "For a site that must be in ONE language: the translation is written into the page itself, in place of the original text."
+msgstr "Pour un site qui doit être dans UNE seule langue : la traduction est écrite dans la page elle-même, à la place du texte original."
+
+msgid "Language to write"
+msgstr "Langue à écrire"
+
+msgid "Nothing to replace yet: this page has no saved translation in this language. Translate it first, then come back."
+msgstr "Rien à remplacer pour l’instant : cette page n’a aucune traduction enregistrée dans cette langue. Traduisez-la d’abord, puis revenez."
+
+msgid "One page at a time here. The whole site in one go — products, categories, menus, widgets — is in TranslateRocket Premium."
+msgstr "Ici, une page à la fois. Tout le site d’un coup — produits, catégories, menus, widgets — c’est dans TranslateRocket Premium."
+
+msgid "Put the original back"
+msgstr "Remettre l’original"
+
+msgid "Put the original text back? What was written by the conversion is removed."
+msgstr "Remettre le texte original ? Ce qu’a écrit la conversion est supprimé."
+
+msgid "Replace the original text of this page? A copy of the original is kept."
+msgstr "Remplacer le texte original de cette page ? Une copie de l’original est conservée."
+
+msgid "Save or discard your changes first: the editor would write the old text back."
+msgstr "Enregistrez ou abandonnez d’abord vos modifications : l’éditeur réécrirait l’ancien texte."
+
+msgid "The content has markup this function cannot rewrite safely: it will stay as it is."
+msgstr "Le contenu contient un balisage que cette fonction ne peut pas réécrire sans risque : il restera tel quel."
+
+msgid "The original is back. Reloading the editor…"
+msgstr "L’original est revenu. Rechargement de l’éditeur…"
+
+msgid "Tip: translate the page first, so nothing is left behind."
+msgstr "Conseil : traduisez d’abord la page, pour que rien ne soit oublié."
+
+msgid "Useful when you imported a template or products in another language and want this page to be in yours — not a second version of it. Only translations already saved are used (nothing is sent to a translation service now), your tags, links and images stay as they are, and a copy of the original is kept on the page: «Put the original back» restores it exactly. Texts that come from the theme, the menus or the widgets are not part of the page and are not changed here."
+msgstr "Utile quand vous avez importé un modèle ou des produits dans une autre langue et que vous voulez cette page dans la vôtre — pas une deuxième version. Seules les traductions déjà enregistrées sont utilisées (rien n’est envoyé à un service de traduction maintenant), vos balises, liens et images restent tels quels, et une copie de l’original est gardée sur la page : « Remettre l’original » la restaure à l’identique. Les textes qui viennent du thème, des menus ou des widgets ne font pas partie de la page et ne sont pas modifiés ici."
+
+msgid "Yes, put the original back"
+msgstr "Oui, remettre l’original"
+
+msgid "Yes, replace the text"
+msgstr "Oui, remplacer le texte"
+
+#, php-format
+msgid "At the pace of the free engine, what is left takes %s."
+msgstr "Au rythme du moteur gratuit, ce qui reste prendra %s."
+
+#, php-format
+msgid "at the pace of the free engine: %s"
+msgstr "au rythme du moteur gratuit : %s"
+
+msgid "Choose one of the languages of your site."
+msgstr "Choisissez une des langues de votre site."
+
+msgid "The copy of the original could not be saved: nothing was changed."
+msgstr "La copie de l’original n’a pas pu être enregistrée : rien n’a été modifié."
+
+msgid "There is no copy of the original for this page."
+msgstr "Il n’y a pas de copie de l’original pour cette page."
+
+msgid "This is an independent copy in one language already: edit it directly."
+msgstr "C’est déjà une copie indépendante dans une seule langue : modifiez-la directement."
+
+msgid "This page cannot be converted."
+msgstr "Cette page ne peut pas être convertie."
+
+msgid "Your server lacks the PHP «dom» extension, which this function needs."
+msgstr "Il manque à votre serveur l’extension PHP « dom », nécessaire à cette fonction."
+
+#, php-format
+msgid "%1$s language × %2$s sentences with the free engine alone: %3$s."
+msgstr "%1$s langue × %2$s phrases avec le seul moteur gratuit : %3$s."
+
+#, php-format
+msgid "%1$s languages with the free engine alone: about %2$s characters a day, for all the languages together. Your pages have not been read yet, so the time is not known — each language makes it longer."
+msgstr "%1$s langues avec le seul moteur gratuit : environ %2$s caractères par jour, pour toutes les langues ensemble. Vos pages n’ont pas encore été lues, donc la durée n’est pas connue — chaque langue l’allonge."
+
+#, php-format
+msgid "%1$s languages × %2$s sentences with the free engine alone: %3$s."
+msgstr "%1$s langues × %2$s phrases avec le seul moteur gratuit : %3$s."
+
+msgid "Add a free AI key (Groq, DeepL API Free or Google): it translates many sentences at once."
+msgstr "Ajoutez une clé IA gratuite (Groq, DeepL API Free ou Google) : elle traduit beaucoup de phrases à la fois."
+
+msgid "Faster, still free:"
+msgstr "Plus rapide, toujours gratuit :"
+
+msgid "Open this page in Chrome or Edge on a computer: the browser translates there, free, with no daily limit."
+msgstr "Ouvrez cette page dans Chrome ou Edge sur un ordinateur : c’est le navigateur qui traduit, gratuitement, sans limite quotidienne."
+
+msgid "Start with 1–2 languages and add the others later."
+msgstr "Commencez avec 1–2 langues et ajoutez les autres plus tard."
+
+#, php-format
+msgid "Without a key the free engine (MyMemory) translates about %s characters a day for the whole site, all languages together: many languages or many pages take long. Faster and still free: start with 1–2 languages, or add a free AI key (Groq, DeepL API Free or Google) in AI Translation. The time is an estimate from the sentences read on your pages so far, for what is still to translate — not a promise."
+msgstr "Sans clé, le moteur gratuit (MyMemory) traduit environ %s caractères par jour pour tout le site, toutes les langues ensemble : beaucoup de langues ou de pages prennent du temps. Plus rapide et toujours gratuit : commencez avec 1–2 langues, ou ajoutez une clé IA gratuite (Groq, DeepL API Free ou Google) dans Traduction par IA. La durée est une estimation à partir des phrases lues jusqu’ici sur vos pages, pour ce qui reste à traduire — pas une promesse."
+
+#, php-format
+msgid "about %s day"
+msgid_plural "about %s days"
+msgstr[0] "environ %s jour"
+msgstr[1] "environ %s jours"
+
+#, php-format
+msgid "about %s week"
+msgid_plural "about %s weeks"
+msgstr[0] "environ %s semaine"
+msgstr[1] "environ %s semaines"
+
+#, php-format
+msgid "more than %s month"
+msgid_plural "more than %s months"
+msgstr[0] "plus de %s mois"
+msgstr[1] "plus de %s mois"
+
+msgid "more than a year"
+msgstr "plus d’un an"
+
+msgid "Model watch: once a day, and whenever a translation fails because of the model, TranslateRocket asks each AI engine you use which models your key can still use. If the model you chose was retired, it moves to the recommended one, so translations do not stop, and tells you here. A model that still exists is never replaced. «Send the error» sends only the engine, the model and the engine's answer: never your API key."
+msgstr "Veille des modèles : une fois par jour, et chaque fois qu’une traduction échoue à cause du modèle, TranslateRocket demande à chaque moteur IA que vous utilisez quels modèles votre clé peut encore utiliser. Si le modèle choisi a été retiré, il passe au modèle recommandé, pour que les traductions ne s’arrêtent pas, et vous le signale ici. Un modèle qui existe encore n’est jamais remplacé. « Envoyer l’erreur » n’envoie que le moteur, le modèle et la réponse du moteur : jamais votre clé API."
+
+#, php-format
+msgid "%1$s retired the model %2$s. TranslateRocket could not find a replacement by itself."
+msgstr "%1$s a retiré le modèle %2$s. TranslateRocket n’a pas pu trouver de remplaçant tout seul."
+
+#, php-format
+msgid "%1$s retired the model %2$s: TranslateRocket now uses %3$s."
+msgstr "%1$s a retiré le modèle %2$s : TranslateRocket utilise maintenant %3$s."
+
+#, php-format
+msgid "%1$s: a newer model is available, %2$s (you use %3$s)."
+msgstr "%1$s : un modèle plus récent est disponible, %2$s (vous utilisez %3$s)."
+
+msgid "Choose a model"
+msgstr "Choisir un modèle"
+
+msgid "Choose another"
+msgstr "En choisir un autre"
+
+#, php-format
+msgid "Model watch: %1$s no longer offers %2$s and no replacement was found."
+msgstr "Veille des modèles : %1$s ne propose plus %2$s et aucun remplaçant n’a été trouvé."
+
+#, php-format
+msgid "Model watch: %1$s no longer offers %2$s, now using %3$s."
+msgstr "Veille des modèles : %1$s ne propose plus %2$s, %3$s est utilisé à la place."
+
+#, php-format
+msgid "%d text has no translation yet and will stay as it is:"
+msgid_plural "%d texts have no translation yet and will stay as they are:"
+msgstr[0] "%d texte n’a pas encore de traduction et restera tel quel :"
+msgstr[1] "%d textes n’ont pas encore de traduction et resteront tels quels :"
+
+#, php-format
+msgid "%d text of this page has a translation and will be replaced."
+msgid_plural "%d texts of this page have a translation and will be replaced."
+msgstr[0] "%d texte de cette page a une traduction et sera remplacé."
+msgstr[1] "%d textes de cette page ont une traduction et seront remplacés."
+
+#, php-format
+msgid "Done: %d text replaced. Reloading the editor…"
+msgid_plural "Done: %d texts replaced. Reloading the editor…"
+msgstr[0] "Terminé : %d texte remplacé. Rechargement de l’éditeur…"
+msgstr[1] "Terminé : %d textes remplacés. Rechargement de l’éditeur…"

@@ -8622,3 +8622,180 @@ msgstr "Öncelikli destek: TranslateRocket Premium müşterilerine önce yanıt 
 
 msgid "Need an answer sooner? TranslateRocket Premium includes priority support."
 msgstr "Daha hızlı bir yanıt mı gerekiyor? TranslateRocket Premium öncelikli destek içerir."
+
+msgid "Check what would change"
+msgstr "Neyin değişeceğine bakın"
+
+msgid "Convert this page"
+msgstr "Bu sayfayı dönüştür"
+
+msgid "Convert to another language"
+msgstr "Başka bir dile dönüştür"
+
+#, php-format
+msgid "Converted to %1$s on %2$s."
+msgstr "%2$s tarihinde %1$s diline dönüştürüldü."
+
+msgid "For a site that must be in ONE language: the translation is written into the page itself, in place of the original text."
+msgstr "TEK bir dilde olması gereken bir site için: çeviri, orijinal metnin yerine doğrudan sayfanın içine yazılır."
+
+msgid "Language to write"
+msgstr "Yazılacak dil"
+
+msgid "Nothing to replace yet: this page has no saved translation in this language. Translate it first, then come back."
+msgstr "Henüz değiştirilecek bir şey yok: bu sayfanın bu dilde kayıtlı bir çevirisi yok. Önce sayfayı çevirin, sonra geri gelin."
+
+msgid "One page at a time here. The whole site in one go — products, categories, menus, widgets — is in TranslateRocket Premium."
+msgstr "Burada her seferinde bir sayfa. Sitenin tamamı tek seferde — ürünler, kategoriler, menüler, bileşenler — TranslateRocket Premium'da."
+
+msgid "Put the original back"
+msgstr "Orijinali geri getir"
+
+msgid "Put the original text back? What was written by the conversion is removed."
+msgstr "Orijinal metin geri getirilsin mi? Dönüştürmenin yazdıkları kaldırılır."
+
+msgid "Replace the original text of this page? A copy of the original is kept."
+msgstr "Bu sayfanın orijinal metni değiştirilsin mi? Orijinalin bir kopyası saklanır."
+
+msgid "Save or discard your changes first: the editor would write the old text back."
+msgstr "Önce değişikliklerinizi kaydedin ya da atın: aksi halde düzenleyici eski metni geri yazar."
+
+msgid "The content has markup this function cannot rewrite safely: it will stay as it is."
+msgstr "İçerikte bu işlevin güvenle yeniden yazamayacağı bir işaretleme var: olduğu gibi kalacak."
+
+msgid "The original is back. Reloading the editor…"
+msgstr "Orijinal geri geldi. Düzenleyici yeniden yükleniyor…"
+
+msgid "Tip: translate the page first, so nothing is left behind."
+msgstr "İpucu: hiçbir şey eksik kalmasın diye önce sayfayı çevirin."
+
+msgid "Useful when you imported a template or products in another language and want this page to be in yours — not a second version of it. Only translations already saved are used (nothing is sent to a translation service now), your tags, links and images stay as they are, and a copy of the original is kept on the page: «Put the original back» restores it exactly. Texts that come from the theme, the menus or the widgets are not part of the page and are not changed here."
+msgstr "Başka bir dilde bir şablon ya da ürünler içe aktardığınızda ve bu sayfanın kendi dilinizde olmasını istediğinizde — ikinci bir sürümünü değil — işe yarar. Yalnızca önceden kaydedilmiş çeviriler kullanılır (şimdi hiçbir çeviri hizmetine bir şey gönderilmez), etiketleriniz, bağlantılarınız ve görselleriniz olduğu gibi kalır ve orijinalin bir kopyası sayfada saklanır: «Orijinali geri getir» onu birebir geri yükler. Temadan, menülerden ya da bileşenlerden gelen metinler sayfanın parçası değildir ve burada değiştirilmez."
+
+msgid "Yes, put the original back"
+msgstr "Evet, orijinali geri getir"
+
+msgid "Yes, replace the text"
+msgstr "Evet, metni değiştir"
+
+#, php-format
+msgid "At the pace of the free engine, what is left takes %s."
+msgstr "Ücretsiz motorun hızıyla kalan kısım %s sürer."
+
+#, php-format
+msgid "at the pace of the free engine: %s"
+msgstr "ücretsiz motorun hızıyla: %s"
+
+msgid "Choose one of the languages of your site."
+msgstr "Sitenizin dillerinden birini seçin."
+
+msgid "The copy of the original could not be saved: nothing was changed."
+msgstr "Orijinalin kopyası kaydedilemedi: hiçbir şey değiştirilmedi."
+
+msgid "There is no copy of the original for this page."
+msgstr "Bu sayfa için orijinalin bir kopyası yok."
+
+msgid "This is an independent copy in one language already: edit it directly."
+msgstr "Bu zaten tek dilde bağımsız bir kopya: doğrudan düzenleyin."
+
+msgid "This page cannot be converted."
+msgstr "Bu sayfa dönüştürülemez."
+
+msgid "Your server lacks the PHP «dom» extension, which this function needs."
+msgstr "Sunucunuzda bu işlevin ihtiyaç duyduğu PHP «dom» eklentisi eksik."
+
+#, php-format
+msgid "%1$s language × %2$s sentences with the free engine alone: %3$s."
+msgstr "%1$s dil × %2$s cümle, yalnızca ücretsiz motorla: %3$s."
+
+#, php-format
+msgid "%1$s languages with the free engine alone: about %2$s characters a day, for all the languages together. Your pages have not been read yet, so the time is not known — each language makes it longer."
+msgstr "Yalnızca ücretsiz motorla %1$s dil: tüm diller için toplam günde yaklaşık %2$s karakter. Sayfalarınız henüz okunmadı, bu yüzden süre bilinmiyor — her dil süreyi uzatır."
+
+#, php-format
+msgid "%1$s languages × %2$s sentences with the free engine alone: %3$s."
+msgstr "%1$s dil × %2$s cümle, yalnızca ücretsiz motorla: %3$s."
+
+msgid "Add a free AI key (Groq, DeepL API Free or Google): it translates many sentences at once."
+msgstr "Ücretsiz bir yapay zekâ anahtarı ekleyin (Groq, DeepL API Free veya Google): birçok cümleyi aynı anda çevirir."
+
+msgid "Faster, still free:"
+msgstr "Daha hızlı, yine ücretsiz:"
+
+msgid "Open this page in Chrome or Edge on a computer: the browser translates there, free, with no daily limit."
+msgstr "Bu sayfayı bir bilgisayarda Chrome veya Edge ile açın: orada çeviriyi tarayıcı yapar, ücretsiz ve günlük sınır olmadan."
+
+msgid "Start with 1–2 languages and add the others later."
+msgstr "1–2 dille başlayın, diğerlerini sonra ekleyin."
+
+#, php-format
+msgid "Without a key the free engine (MyMemory) translates about %s characters a day for the whole site, all languages together: many languages or many pages take long. Faster and still free: start with 1–2 languages, or add a free AI key (Groq, DeepL API Free or Google) in AI Translation. The time is an estimate from the sentences read on your pages so far, for what is still to translate — not a promise."
+msgstr "Anahtar olmadan ücretsiz motor (MyMemory) tüm site için, tüm diller toplamda, günde yaklaşık %s karakter çevirir: çok sayıda dil ya da sayfa uzun sürer. Daha hızlı ve yine ücretsiz: 1–2 dille başlayın ya da Yapay Zekâ Çevirisi bölümünde ücretsiz bir yapay zekâ anahtarı (Groq, DeepL API Free veya Google) ekleyin. Süre, şimdiye kadar sayfalarınızda okunan cümlelere dayanan, çevrilecek kısım için bir tahmindir — bir söz değil."
+
+#, php-format
+msgid "about %s day"
+msgid_plural "about %s days"
+msgstr[0] "yaklaşık %s gün"
+msgstr[1] "yaklaşık %s gün"
+
+#, php-format
+msgid "about %s week"
+msgid_plural "about %s weeks"
+msgstr[0] "yaklaşık %s hafta"
+msgstr[1] "yaklaşık %s hafta"
+
+#, php-format
+msgid "more than %s month"
+msgid_plural "more than %s months"
+msgstr[0] "%s aydan fazla"
+msgstr[1] "%s aydan fazla"
+
+msgid "more than a year"
+msgstr "bir yıldan fazla"
+
+msgid "Model watch: once a day, and whenever a translation fails because of the model, TranslateRocket asks each AI engine you use which models your key can still use. If the model you chose was retired, it moves to the recommended one, so translations do not stop, and tells you here. A model that still exists is never replaced. «Send the error» sends only the engine, the model and the engine's answer: never your API key."
+msgstr "Model takibi: günde bir kez ve bir çeviri model yüzünden her başarısız olduğunda TranslateRocket, kullandığınız her yapay zekâ motoruna anahtarınızın hâlâ hangi modelleri kullanabildiğini sorar. Seçtiğiniz model kullanımdan kaldırıldıysa, çeviriler durmasın diye önerilen modele geçer ve bunu size burada söyler. Hâlâ var olan bir model asla değiştirilmez. «Hatayı gönder» yalnızca motoru, modeli ve motorun yanıtını gönderir: API anahtarınızı asla."
+
+#, php-format
+msgid "%1$s retired the model %2$s. TranslateRocket could not find a replacement by itself."
+msgstr "%1$s, %2$s modelini kullanımdan kaldırdı. TranslateRocket kendi başına bir yedek bulamadı."
+
+#, php-format
+msgid "%1$s retired the model %2$s: TranslateRocket now uses %3$s."
+msgstr "%1$s, %2$s modelini kullanımdan kaldırdı: TranslateRocket artık %3$s kullanıyor."
+
+#, php-format
+msgid "%1$s: a newer model is available, %2$s (you use %3$s)."
+msgstr "%1$s: daha yeni bir model var, %2$s (siz %3$s kullanıyorsunuz)."
+
+msgid "Choose a model"
+msgstr "Bir model seçin"
+
+msgid "Choose another"
+msgstr "Başka birini seçin"
+
+#, php-format
+msgid "Model watch: %1$s no longer offers %2$s and no replacement was found."
+msgstr "Model takibi: %1$s artık %2$s sunmuyor ve yerine geçecek bir model bulunamadı."
+
+#, php-format
+msgid "Model watch: %1$s no longer offers %2$s, now using %3$s."
+msgstr "Model takibi: %1$s artık %2$s sunmuyor, şimdi %3$s kullanılıyor."
+
+#, php-format
+msgid "%d text has no translation yet and will stay as it is:"
+msgid_plural "%d texts have no translation yet and will stay as they are:"
+msgstr[0] "%d metnin henüz çevirisi yok ve olduğu gibi kalacak:"
+msgstr[1] "%d metnin henüz çevirisi yok ve olduğu gibi kalacak:"
+
+#, php-format
+msgid "%d text of this page has a translation and will be replaced."
+msgid_plural "%d texts of this page have a translation and will be replaced."
+msgstr[0] "Bu sayfadaki %d metnin çevirisi var ve değiştirilecek."
+msgstr[1] "Bu sayfadaki %d metnin çevirisi var ve değiştirilecek."
+
+#, php-format
+msgid "Done: %d text replaced. Reloading the editor…"
+msgid_plural "Done: %d texts replaced. Reloading the editor…"
+msgstr[0] "Tamam: %d metin değiştirildi. Düzenleyici yeniden yükleniyor…"
+msgstr[1] "Tamam: %d metin değiştirildi. Düzenleyici yeniden yükleniyor…"

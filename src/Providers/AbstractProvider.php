@@ -40,6 +40,14 @@ abstract class AbstractProvider implements ProviderInterface {
 	protected $models_raw = '';
 
 	/**
+	 * The whole body of the last model list, as the provider sent it: list_models() keeps only the models worth
+	 * offering, and the model watch has to tell «retired» from «hidden by our own filter» (9/12/2026).
+	 *
+	 * @var string
+	 */
+	protected $models_body = '';
+
+	/**
 	 * One attempt and a short wait: a test the owner is waiting for, not a background job (14/10/2026:
 	 * three attempts of 45 s could keep «Test this text» busy past the 100 s of Cloudflare).
 	 *
@@ -110,6 +118,7 @@ abstract class AbstractProvider implements ProviderInterface {
 	protected function get( string $url, array $headers = array(), int $timeout = 20 ): array {
 		$this->models_error = '';
 		$this->models_raw   = '';
+		$this->models_body  = '';
 		$response           = wp_remote_get( $url, array( 'headers' => $headers, 'timeout' => $timeout ) );
 		if ( is_wp_error( $response ) ) {
 			$this->models_error = 'net';
@@ -124,7 +133,47 @@ abstract class AbstractProvider implements ProviderInterface {
 			$this->models_error = ( 400 === $code && false !== stripos( $raw, 'API_KEY_INVALID' ) ) ? 'http-401' : 'http-' . $code;
 			return array( 'error' => 'HTTP ' . $code );
 		}
+		$this->models_body = $raw;
 		return array( 'body' => $raw );
+	}
+
+	/**
+	 * Every model id in the last list the provider sent, before any filter of ours ([] when it was not asked or
+	 * could not be read). 9/12/2026, model watch: a model the owner typed (a paid one on OpenRouter, a fine-tuned
+	 * one on OpenAI) is not in list_models() and still exists.
+	 *
+	 * @return string[]
+	 */
+	public function listed_ids(): array {
+		$data = json_decode( $this->models_body, true );
+		$out  = array();
+		if ( ! is_array( $data ) ) {
+			return $out;
+		}
+		foreach ( (array) ( $data['data'] ?? ( $data['models'] ?? array() ) ) as $m ) {
+			// OpenAI format: «id»; Gemini: «name», as «models/…».
+			$id = is_array( $m ) ? (string) ( $m['id'] ?? ( $m['name'] ?? '' ) ) : '';
+			$id = (string) preg_replace( '#^models/#', '', $id );
+			if ( '' !== $id ) {
+				$out[] = $id;
+			}
+		}
+		return $out;
+	}
+
+	/**
+	 * The model saved for this provider ('' = its default).
+	 */
+	public function chosen_model(): string {
+		return $this->model();
+	}
+
+	/**
+	 * Go on with another model from the next request (9/12/2026, model watch: the chosen one was retired while
+	 * a job was running, and the job must not stop).
+	 */
+	public function use_model( string $model ): void {
+		$this->config['model'] = $model;
 	}
 
 	protected function api_key(): string {

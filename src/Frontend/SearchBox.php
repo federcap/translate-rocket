@@ -586,7 +586,7 @@ class SearchBox {
 			. '.trrocket-search-suggest{position:absolute;top:100%;left:0;right:0;z-index:100000;margin:4px 0 0;padding:4px 0;list-style:none;background:var(--trrs-bg,#fff);color:var(--trrs-text,#1d2327);border:1px solid var(--trrs-border,rgba(127,127,127,.3));border-radius:6px;box-shadow:0 8px 24px rgba(0,0,0,.15);max-height:60vh;overflow:auto;min-width:16em}'
 			. '.trrocket-search-suggest[hidden]{display:none}'
 			. '.trrocket-search-suggest li{margin:0;padding:0}'
-			. '.trrocket-search-suggest a{display:flex;justify-content:space-between;gap:12px;padding:.5em .8em;color:inherit;text-decoration:none;line-height:1.3}'
+			. '.trrocket-search-suggest a{display:flex;justify-content:space-between;gap:12px;padding:.5em .8em;color:inherit;text-decoration:none;line-height:1.3;text-align:start}'
 			. '.trrocket-search-suggest li.is-active a,.trrocket-search-suggest a:hover{background:var(--trrs-btn-bg,#f0f0f1);color:var(--trrs-btn-text,inherit)}'
 			. '.trrocket-search-kind{font-size:.8em;opacity:.65;white-space:nowrap}'
 			. '.trrocket-search-filters{margin-top:6px;font-size:.9em}'

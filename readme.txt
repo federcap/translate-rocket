@@ -5,7 +5,7 @@ Tags: translate, translation, multilingual, language, woocommerce
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.8.78
+Stable tag: 1.8.79
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -115,6 +115,7 @@ This plugin can connect to third-party services, but only with your involvement:
   * Cloudflare Workers AI — service: https://developers.cloudflare.com/workers-ai/ , privacy: https://www.cloudflare.com/privacypolicy/
   * Groq — service: https://console.groq.com , privacy: https://groq.com/privacy-policy/
   * OpenRouter (and the provider of the model you pick there) — service: https://openrouter.ai , privacy: https://openrouter.ai/privacy . With an OpenRouter key saved, the dashboard also asks https://openrouter.ai/api/v1/key, at most twice a day, how many free-model requests a day your account has (50, or 1,000 after you bought credit); only the key is sent, no text.
+  * Model watch: for each AI engine you use with your own key, once a day (and when a translation is refused because of the model) your server asks the provider for its list of models, with your key and no text, to know whether the model you chose still exists. The list is kept on your site for a day.
   * DeepSeek — service: https://platform.deepseek.com , terms: https://cdn.deepseek.com/policies/en-US/deepseek-open-platform-terms-of-service.html , privacy: https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html
   * Qwen, on Alibaba Cloud Model Studio (in the region of your key: Singapore, United States or China) — service: https://www.alibabacloud.com/product/modelstudio , privacy: https://www.alibabacloud.com/help/en/legal/latest/alibaba-cloud-international-website-privacy-policy
 * **TranslateRocket server (optional, only if you paste a connection code).** For sites looked after by a web agency. The agency runs TranslateRocket Premium on its own WordPress site and gives you a connection code. If you paste it in the «TranslateRocket server» engine and ask to translate, the sentences to translate, your site's address, the two language codes and the names you protect in «Words & phrases» that appear in those sentences are sent to the WordPress site named in the code, which returns the translations. Each request is signed with the code; its secret part is never sent. That site is chosen by you and run by your agency, not by us: its terms and privacy policy are the agency's. Nothing is sent to translaterocket.com. No request is made until you paste a code.
@@ -238,6 +239,12 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 6. Design the language switcher — dropdown or list, flags, colours — with a live preview.
 
 == Changelog ==
+
+= 1.8.79 =
+* New: «Convert to another language» (Advanced view, on the screen of a page or post). For a site that must be in ONE language — a template or products imported in English, a site that sells in one country: the translation already saved is written into the page itself, in place of the original text. «Check what would change» first, nothing written; your tags, links, images, blocks and Elementor layout stay as they are; a copy of the original is kept and «Put the original back» restores it exactly.
+* New: model watch for the AI engines on your own key. When a provider retires the model you use, TranslateRocket notices it — at the first refused request and in a quiet daily check — moves to the recommended model so translations do not stop, and tells you in one line, with «Keep», «Undo» or «Choose another». A model that still exists is never replaced. If no replacement fits, «Send the error» sends us only the engine, the model and the provider's answer, never your key.
+* New: an honest estimate before you choose many languages without a key. The wizard, the Languages screen and the «Translate my site» card say how long the free engine needs for your site («7 languages × 1,561 sentences with the free engine alone: more than 4 months») and the free ways to go faster: start with 1–2 languages, add a free AI key, or use Chrome or Edge on a computer.
+* Improved: while «Translate my site» works with the free engine, the progress line says how long the rest takes at that pace.
 
 = 1.8.78 =
 * Fixed: with SiteGround Speed Optimizer's file-based cache switched on, the original page could be served in a translated language to every visitor, once somebody had opened its translation. Each language is now stored under its own address.
@@ -888,6 +895,9 @@ plugin and readable at
 https://plugins.svn.wordpress.org/translate-rocket/trunk/changelog.txt
 
 == Upgrade Notice ==
+
+= 1.8.79 =
+New: convert a page into another language (the translation written in place of the original, with «Put the original back»); AI models retired by a provider are replaced by themselves.
 
 = 1.8.78 =
 Recommended with SiteGround Speed Optimizer's file cache or Jetpack Boost's page cache: each language keeps its own cached page.
