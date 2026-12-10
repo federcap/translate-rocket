@@ -13,7 +13,12 @@
 		var token = agent ? cfg.token : '';
 		if (!agent) {
 			var m = /[?&]trrf=([A-Za-z0-9]{32})/.exec(location.search);
-			try { if (m) { localStorage.setItem(KEY, m[1]); } token = localStorage.getItem(KEY) || ''; } catch (e) { token = m ? m[1] : ''; }
+			var kept = false;
+			try { if (m) { localStorage.setItem(KEY, m[1]); kept = true; } token = localStorage.getItem(KEY) || ''; } catch (e) { token = m ? m[1] : ''; }
+			// 1.8.83: once kept by the browser, the key leaves the address bar (it is not copied, shared or read by other scripts).
+			if (kept && window.history && history.replaceState) {
+				try { var u = new URL(location.href); u.searchParams.delete('trrf'); history.replaceState(history.state, '', u.pathname + u.search + u.hash); } catch (e3) {}
+			}
 		}
 		function say(k) { note.textContent = k ? (words[k] || k) : ''; }
 		function call(what, data) {

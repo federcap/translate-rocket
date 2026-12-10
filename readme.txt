@@ -5,7 +5,7 @@ Tags: translate, translation, multilingual, language, woocommerce
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.8.82
+Stable tag: 1.8.83
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -240,6 +240,11 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 6. Design the language switcher — dropdown or list, flags, colours — with a live preview.
 
 == Changelog ==
+
+= 1.8.83 =
+* Security hardening of the chat with visitors: what the chat translates now counts in the daily character limit of the AI screen and has a daily limit of its own, so nobody can use the chat to spend a paid translation key. Past the limit, messages still arrive, as they were written.
+* Chat: a visitor can send fewer messages in a short time (the owner's answers are not slowed down).
+* Chat: pages opened with a private link (the owner's «answer from the phone» link, the visitor's link in the e-mail) are not cached, not indexed and do not pass their address on to other sites; the visitor's link leaves the address bar once the browser has kept it.
 
 = 1.8.82 =
 * Fixed: in the setup wizard, when the translator built into your browser does not know one of your languages (Catalan, Estonian, Latvian and others), a yellow line suggested asking for Labs or adding a key, as if the site could not be translated. It can: one button translates it for free, with no key, as the line next to it already said. The yellow line is gone.
@@ -909,6 +914,9 @@ plugin and readable at
 https://plugins.svn.wordpress.org/translate-rocket/trunk/changelog.txt
 
 == Upgrade Notice ==
+
+= 1.8.83 =
+Security hardening of the chat with visitors: translation limits, fewer messages in a short time, private links not cached or passed on.
 
 = 1.8.82 =
 Fixed: a misleading line in the setup wizard for languages the browser translator does not know (Catalan and others).

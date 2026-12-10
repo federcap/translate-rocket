@@ -32,6 +32,7 @@ final class Chat {
 	const DB_OPT = 'trrocket_chat_db';
 	const DB_VER = 1;
 	const CRON   = 'trrocket_chat_daily';
+	const USED   = 'trrocket_chat_used_today';
 	const DEL    = 'trrocket_chat_delete';
 	const STATE  = 'trrocket_chat_state';
 	const SAVE   = 'trrocket_chat_save';
@@ -62,6 +63,7 @@ final class Chat {
 		add_filter( 'wp_privacy_personal_data_erasers', array( self::class, 'erasers' ) );
 		add_shortcode( 'translaterocket_chat', array( self::class, 'shortcode' ) );
 		add_action( 'wp_footer', array( self::class, 'bubble' ), 5 ); // before the footer scripts are printed
+		add_action( 'send_headers', array( self::class, 'private_headers' ) );
 		// What visitors and the owner write is never taken as text of the site to translate.
 		add_filter(
 			'trrocket_factory_exclude_selectors',
@@ -193,6 +195,21 @@ final class Chat {
 		if ( $from === $to || '' === trim( $text ) ) {
 			return '';
 		}
+		// 1.8.83 (10/12/2026, security review): anyone can write in the chat, so what it translates counts in the
+		// daily cap of the AI screen and has a cap of its own. Past either, messages arrive as they were written.
+		$n = mb_strlen( $text );
+		if ( AiUsage::over_limit() || ! Registry::ordered() || ! self::lock( 'trrocket_chat_used' ) ) {
+			return '';
+		}
+		// Reserved before the engine is called (and kept if it fails): two messages at the same moment cannot both fit in what is left.
+		$fits = self::used_today() + $n <= self::day_cap();
+		if ( $fits ) {
+			update_option( self::USED, array( 'day' => gmdate( 'Ymd' ), 'chars' => self::used_today() + $n ), false );
+		}
+		self::unlock( 'trrocket_chat_used' );
+		if ( ! $fits ) {
+			return '';
+		}
 		foreach ( Registry::ordered() as $p ) {
 			try {
 				$r = $p->translate( array( esc_html( $text ) ), $from, $to );
@@ -200,10 +217,21 @@ final class Chat {
 				continue;
 			}
 			if ( $r->success && isset( $r->translations[0] ) && '' !== trim( (string) $r->translations[0] ) ) {
+				AiUsage::add( $n );
 				return html_entity_decode( wp_strip_all_tags( (string) $r->translations[0] ), ENT_QUOTES, 'UTF-8' );
 			}
 		}
 		return '';
+	}
+
+	/** Letters the chat may have translated in one day (UTC). An option, not a transient: a cache purge must not reset it. */
+	private static function day_cap(): int {
+		return max( 0, (int) apply_filters( 'trrocket_chat_daily_chars', 60000 ) );
+	}
+
+	private static function used_today(): int {
+		$v = get_option( self::USED, array() );
+		return ( is_array( $v ) && ( $v['day'] ?? '' ) === gmdate( 'Ymd' ) ) ? (int) ( $v['chars'] ?? 0 ) : 0;
 	}
 
 	/* ------------------------------------------------------------- settings */
@@ -292,6 +320,22 @@ final class Chat {
 	private static function agent_param(): string {
 		$a = isset( $_GET['trrf_a'] ) ? preg_replace( '/[^A-Za-z0-9]/', '', (string) wp_unslash( $_GET['trrf_a'] ) ) : ''; // phpcs:ignore WordPress.Security.NonceVerification.Recommended
 		return 32 === strlen( (string) $a ) ? (string) $a : '';
+	}
+
+	/**
+	 * 1.8.83 (security review): a page opened with a private link (the owner's, or the visitor's from the e-mail)
+	 * is not kept by caches, not indexed, and its address is not sent to other sites as the referrer.
+	 */
+	public static function private_headers(): void {
+		if ( '' === self::agent_param() && ! ( isset( $_GET['trrf'] ) && is_string( $_GET['trrf'] ) && 32 === strlen( $_GET['trrf'] ) && ctype_alnum( $_GET['trrf'] ) ) ) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended, WordPress.Security.ValidatedSanitizedInput -- only its shape is looked at
+			return;
+		}
+		if ( ! defined( 'DONOTCACHEPAGE' ) ) {
+			define( 'DONOTCACHEPAGE', true );
+		}
+		nocache_headers();
+		header( 'Referrer-Policy: no-referrer' );
+		header( 'X-Robots-Tag: noindex, nofollow' );
 	}
 
 	/** The bubble at the bottom of every page. */
@@ -418,12 +462,36 @@ final class Chat {
 	/** So many times in so many seconds, and no more. */
 	private static function limited( string $key, int $max, int $window ): bool {
 		$key = 'trrocket_chat_' . md5( $key );
-		$n   = (int) get_transient( $key );
-		if ( $n >= $max ) {
+		// 1.8.83 (security review): read and written under a lock, or requests sent at the same moment all read the
+		// same count and pass together. Without the lock (a busy database) the answer is «wait».
+		if ( ! self::lock( $key ) ) {
 			return true;
 		}
-		set_transient( $key, $n + 1, $window );
-		return false;
+		$n    = (int) get_transient( $key );
+		$full = $n >= $max;
+		if ( ! $full ) {
+			set_transient( $key, $n + 1, $window );
+		}
+		self::unlock( $key );
+		return $full;
+	}
+
+	/** A lock of the database with this name, waited for at most three seconds. */
+	private static function lock( string $name ): bool {
+		global $wpdb;
+		$quiet = $wpdb->suppress_errors( true );
+		$got   = $wpdb->get_var( $wpdb->prepare( 'SELECT GET_LOCK(%s, 3)', substr( $wpdb->prefix . $name, 0, 64 ) ) ); // phpcs:ignore WordPress.DB.DirectDatabaseQuery
+		$wpdb->suppress_errors( $quiet );
+		// «0» is a lock someone else still holds. A database without locks (SQLite) answers nothing or something of its
+		// own: there the count goes on as before.
+		return '0' !== (string) $got;
+	}
+
+	private static function unlock( string $name ): void {
+		global $wpdb;
+		$quiet = $wpdb->suppress_errors( true );
+		$wpdb->query( $wpdb->prepare( 'SELECT RELEASE_LOCK(%s)', substr( $wpdb->prefix . $name, 0, 64 ) ) ); // phpcs:ignore WordPress.DB.DirectDatabaseQuery
+		$wpdb->suppress_errors( $quiet );
 	}
 
 	private static function fail( string $code, int $status ): \WP_Error {
@@ -545,10 +613,17 @@ final class Chat {
 		if ( self::by_premium() ) {
 			return self::fail( 'off', 403 );
 		}
+		// 1.8.83: turned off, the chat takes no more messages from visitors; the owner can still answer the open conversations.
+		if ( 'visitor' === $role && ! self::settings()['on'] ) {
+			return self::fail( 'off', 403 );
+		}
 		if ( 0 !== (int) $chat->status ) {
 			return self::fail( 'closed', 410 );
 		}
-		if ( self::limited( 'msg-' . $chat->id . '-' . $role, 30, 10 * MINUTE_IN_SECONDS ) ) {
+		// 1.8.83: a visitor writes less often than the owner may answer, and one address cannot spread over many conversations.
+		$ip = isset( $_SERVER['REMOTE_ADDR'] ) ? sanitize_text_field( wp_unslash( $_SERVER['REMOTE_ADDR'] ) ) : '';
+		if ( self::limited( 'msg-' . $chat->id . '-' . $role, 'visitor' === $role ? 15 : 30, 10 * MINUTE_IN_SECONDS )
+			|| ( 'visitor' === $role && self::limited( 'msg-ip-' . $ip, 30, 10 * MINUTE_IN_SECONDS ) ) ) {
 			return self::fail( 'slow', 429 );
 		}
 		$text = mb_substr( trim( sanitize_textarea_field( (string) $r->get_param( 'text' ) ) ), 0, self::MAX );
@@ -817,6 +892,7 @@ final class Chat {
 		delete_option( self::OPT );
 		delete_option( self::DB_OPT );
 		delete_option( self::PHRASE );
+		delete_option( self::USED );
 		wp_clear_scheduled_hook( self::CRON );
 	}
 
