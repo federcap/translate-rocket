@@ -2879,3 +2879,9 @@ textarea.trr-etr { width: 100%; box-sizing: border-box; resize: vertical; overfl
 	.trr-estimate { padding: 12px 14px; }
 	.trr-estimate .button { display: block; width: 100%; margin-top: 8px; }
 }
+/* 1.8.81: the 14-day trial of Premium — the line that explains it goes under the button; buttons wrap on a phone */
+.trr-premium-trial-note{display:block;margin-top:8px;max-width:640px}
+.trr-prem-cta .button-hero{margin:0 8px 8px 0}
+.trr-premium-note .button,.trr-estimate-prem .button{white-space:normal;height:auto;max-width:100%;margin-bottom:6px}
+/* 1.8.81: on a phone the «Show» button of an engine card went 13 px past the screen (long engine names) */
+@media (max-width:600px){.trrocket-wrap .trr-ai-phead{flex-wrap:wrap}}

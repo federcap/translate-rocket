@@ -8445,3 +8445,12 @@ msgstr "Cancella le conversazioni dopo tanti giorni senza messaggi"
 
 msgid "See all results"
 msgstr "Vedi tutti i risultati"
+
+msgid "Try Premium free for 14 days"
+msgstr "Prova la Premium gratis per 14 giorni"
+
+msgid "Everything in Premium, for 14 days. A card is asked at the start; cancel before the end and you pay nothing. Your translations stay on your site either way."
+msgstr "Tutta la Premium, per 14 giorni. All'inizio viene chiesta una carta; se disdici prima della fine non paghi niente. Le tue traduzioni restano comunque sul sito."
+
+msgid "Want it done for you? TranslateRocket Premium has an AI hosted in Europe with no key, double-checked translation, and keeps the site translated by itself."
+msgstr "Vuoi che se ne occupi lui? TranslateRocket Premium ha un'AI ospitata in Europa senza chiave, la traduzione con doppio controllo, e tiene il sito tradotto da solo."

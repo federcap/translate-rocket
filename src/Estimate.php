@@ -262,6 +262,9 @@ class Estimate {
 					<li class="trr-estimate-way-browser" hidden><?php esc_html_e( 'Open this page in Chrome or Edge on a computer: the browser translates there, free, with no daily limit.', 'translate-rocket' ); ?></li>
 				</ol>
 			</div>
+			<?php if ( \TranslateRocket\Admin\PremiumNote::shown() ) : ?>
+				<p class="trr-estimate-prem"><?php esc_html_e( 'Want it done for you? TranslateRocket Premium has an AI hosted in Europe with no key, double-checked translation, and keeps the site translated by itself.', 'translate-rocket' ); ?> <?php echo \TranslateRocket\Admin\PremiumNote::trial( 'button button-small', false ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in trial() ?></p>
+			<?php endif; ?>
 		</div>
 		<?php
 		self::script( $d );

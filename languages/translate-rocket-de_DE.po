@@ -8142,3 +8142,12 @@ msgstr "Unterhaltungen nach so vielen Tagen ohne Nachrichten löschen"
 
 msgid "See all results"
 msgstr "Alle Ergebnisse anzeigen"
+
+msgid "Try Premium free for 14 days"
+msgstr "Premium 14 Tage kostenlos testen"
+
+msgid "Everything in Premium, for 14 days. A card is asked at the start; cancel before the end and you pay nothing. Your translations stay on your site either way."
+msgstr "Alles aus Premium, 14 Tage lang. Zu Beginn wird eine Karte abgefragt; wenn du vor dem Ende kündigst, zahlst du nichts. Deine Übersetzungen bleiben in jedem Fall auf deiner Website."
+
+msgid "Want it done for you? TranslateRocket Premium has an AI hosted in Europe with no key, double-checked translation, and keeps the site translated by itself."
+msgstr "Soll es das für dich erledigen? TranslateRocket Premium hat eine in Europa gehostete KI ohne Schlüssel, doppelt geprüfte Übersetzung und hält die Website von selbst übersetzt."

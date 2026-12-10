@@ -948,7 +948,7 @@ final class Chat {
 					echo ' · <a href="' . esc_url( (string) $c->page ) . '" target="_blank" rel="noopener">' . esc_html__( 'the page they wrote from', 'translate-rocket' ) . '</a></p>';
 					if ( ! self::translated_pair( (string) $c->lang, (string) $c->agent_lang ) && (string) $c->lang !== (string) $c->agent_lang ) {
 						/* translators: %s: the foreign language chosen for the chat */
-						echo '<p class="description">' . esc_html( sprintf( __( 'This visitor writes in a language the chat does not translate (it translates %s): their messages and your answers go as they are written. TranslateRocket Premium translates every language.', 'translate-rocket' ), self::language_name( $s['foreign'] ) ) ) . '</p>';
+						echo '<p class="description">' . esc_html( sprintf( __( 'This visitor writes in a language the chat does not translate (it translates %s): their messages and your answers go as they are written. TranslateRocket Premium translates every language.', 'translate-rocket' ), self::language_name( $s['foreign'] ) ) ) . ' ' . \TranslateRocket\Admin\PremiumNote::trial( '', false ) . '</p>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in trial()
 					}
 					echo self::markup( true, 'agent', (string) $c->agent_token, (int) $c->id ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built and escaped in markup()
 					echo '<div class="trrocket-chat-acts"><form method="post" action="' . esc_url( admin_url( 'admin-post.php' ) ) . '"><input type="hidden" name="action" value="' . esc_attr( self::STATE ) . '"><input type="hidden" name="chat" value="' . (int) $c->id . '">';

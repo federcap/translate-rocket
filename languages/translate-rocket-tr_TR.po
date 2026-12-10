@@ -8989,3 +8989,12 @@ msgstr "Bu kadar gün mesaj gelmeyen sohbetleri sil"
 
 msgid "See all results"
 msgstr "Tüm sonuçları gör"
+
+msgid "Try Premium free for 14 days"
+msgstr "Premium'u 14 gün ücretsiz deneyin"
+
+msgid "Everything in Premium, for 14 days. A card is asked at the start; cancel before the end and you pay nothing. Your translations stay on your site either way."
+msgstr "Premium'un tamamı, 14 gün boyunca. Başlangıçta bir kart istenir; süre bitmeden iptal ederseniz hiçbir şey ödemezsiniz. Çevirileriniz her durumda sitenizde kalır."
+
+msgid "Want it done for you? TranslateRocket Premium has an AI hosted in Europe with no key, double-checked translation, and keeps the site translated by itself."
+msgstr "Sizin yerinize yapılsın ister misiniz? TranslateRocket Premium'da anahtar gerektirmeyen, Avrupa'da barındırılan bir yapay zekâ ve çift kontrollü çeviri vardır; siteyi kendiliğinden çevrilmiş tutar."

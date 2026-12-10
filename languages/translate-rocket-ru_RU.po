@@ -8178,3 +8178,12 @@ msgstr "Удалять разговоры после стольких дней �
 
 msgid "See all results"
 msgstr "Все результаты"
+
+msgid "Try Premium free for 14 days"
+msgstr "Попробовать Premium бесплатно 14 дней"
+
+msgid "Everything in Premium, for 14 days. A card is asked at the start; cancel before the end and you pay nothing. Your translations stay on your site either way."
+msgstr "Весь Premium на 14 дней. В начале запрашивается карта; если отменить до конца срока, вы ничего не платите. Ваши переводы в любом случае остаются на сайте."
+
+msgid "Want it done for you? TranslateRocket Premium has an AI hosted in Europe with no key, double-checked translation, and keeps the site translated by itself."
+msgstr "Хотите, чтобы всё делалось само? В TranslateRocket Premium есть ИИ на серверах в Европе без ключа, перевод с двойной проверкой, и он сам поддерживает сайт переведённым."

@@ -539,6 +539,20 @@
 					g.appendChild( ga );
 					end.appendChild( g );
 				}
+				// 1.8.81: the 14-day trial of Premium, after the free ways (a link to the checkout, nothing installed from here)
+				if ( C.trialUrl && T.premTry && T.premBtn ) {
+					var pt = document.createElement( 'p' );
+					pt.className = 'trr-oneclick-prem description';
+					pt.appendChild( document.createTextNode( T.premTry + ' ' ) );
+					var pa = document.createElement( 'a' );
+					pa.className = 'trr-premium-trial';
+					pa.href = C.trialUrl;
+					pa.target = '_blank';
+					pa.rel = 'noopener';
+					pa.textContent = T.premBtn + ' ↗';
+					pt.appendChild( pa );
+					end.appendChild( pt );
+				}
 			}
 			end.hidden = false;
 			run.hidden = true;

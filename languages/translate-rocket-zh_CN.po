@@ -8955,3 +8955,12 @@ msgstr "无新消息超过这么多天后删除对话"
 
 msgid "See all results"
 msgstr "查看全部结果"
+
+msgid "Try Premium free for 14 days"
+msgstr "免费试用 Premium 14 天"
+
+msgid "Everything in Premium, for 14 days. A card is asked at the start; cancel before the end and you pay nothing. Your translations stay on your site either way."
+msgstr "Premium 的全部功能，试用 14 天。开始时需要填写银行卡；在结束前取消则不收取任何费用。无论如何，您的译文都会保留在网站上。"
+
+msgid "Want it done for you? TranslateRocket Premium has an AI hosted in Europe with no key, double-checked translation, and keeps the site translated by itself."
+msgstr "想让它替您完成？TranslateRocket Premium 提供无需密钥、托管在欧洲的 AI 和双重检查翻译，并自动保持网站处于已翻译状态。"

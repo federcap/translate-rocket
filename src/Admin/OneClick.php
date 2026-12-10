@@ -373,6 +373,7 @@ class OneClick {
 				// The owner's own key (or Labs engines in the chain): it stays the engine, nothing changes for them.
 				'hasKey'    => ! empty( Registry::ordered() ),
 				'aiUrl'     => admin_url( 'admin.php?page=translate-rocket-ai' ),
+				'trialUrl'  => PremiumNote::shown() ? PremiumNote::TRIAL : '',
 				'free'      => MyMemoryProvider::ID,
 				'freeLeft'  => ! MyMemoryProvider::used_up(),
 				// 5/11/2026: when MyMemory's free day runs out, one click lets it use the owner's e-mail (ten times more).
@@ -418,6 +419,8 @@ class OneClick {
 					/* translators: %s: list of languages. */
 					'doneSome'   => __( 'Your site is now in %s, but not all of it yet.', 'translate-rocket' ),
 					'keyToday'   => __( 'To finish today, for free: an AI key translates the rest in a few minutes.', 'translate-rocket' ),
+					'premTry'    => __( 'Want it done for you? TranslateRocket Premium has an AI hosted in Europe with no key, double-checked translation, and keeps the site translated by itself.', 'translate-rocket' ),
+					'premBtn'    => __( 'Try Premium free for 14 days', 'translate-rocket' ),
 					'keyBtn'     => __( 'Get a free Groq key: 2 minutes, no card', 'translate-rocket' ),
 					'nothing'    => __( 'Nothing to translate yet: no text found on your pages.', 'translate-rocket' ),
 					'nothingWhy' => __( 'TranslateRocket reads your pages the way a visitor opens them. A security plugin, a firewall of your hosting or a maintenance mode can stop it. Open your home page in a new tab to check that it shows, then press «Translate my site» again. If it still finds nothing, write to us with «Help» and we will look at it.', 'translate-rocket' ),

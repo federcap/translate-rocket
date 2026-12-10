@@ -8110,3 +8110,12 @@ msgstr "メッセージのない日数がこれを超えた会話を削除"
 
 msgid "See all results"
 msgstr "すべての結果を表示"
+
+msgid "Try Premium free for 14 days"
+msgstr "Premium を14日間無料で試す"
+
+msgid "Everything in Premium, for 14 days. A card is asked at the start; cancel before the end and you pay nothing. Your translations stay on your site either way."
+msgstr "Premium のすべての機能を14日間お試しいただけます。開始時にカード情報が必要です。終了前に解約すれば料金はかかりません。どちらの場合も翻訳はサイトに残ります。"
+
+msgid "Want it done for you? TranslateRocket Premium has an AI hosted in Europe with no key, double-checked translation, and keeps the site translated by itself."
+msgstr "おまかせにしたいですか？TranslateRocket Premium には、キー不要でヨーロッパでホストされる AI とダブルチェック翻訳があり、サイトを自動で翻訳済みに保ちます。"

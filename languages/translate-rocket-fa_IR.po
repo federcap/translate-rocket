@@ -8989,3 +8989,12 @@ msgstr "حذف گفتگوها پس از این تعداد روز بدون پیا
 
 msgid "See all results"
 msgstr "دیدن همه نتایج"
+
+msgid "Try Premium free for 14 days"
+msgstr "Premium را ۱۴ روز رایگان امتحان کنید"
+
+msgid "Everything in Premium, for 14 days. A card is asked at the start; cancel before the end and you pay nothing. Your translations stay on your site either way."
+msgstr "همه امکانات Premium، به مدت ۱۴ روز. در شروع یک کارت خواسته می‌شود؛ اگر پیش از پایان لغو کنید چیزی پرداخت نمی‌کنید. ترجمه‌های شما در هر حال روی سایت می‌مانند."
+
+msgid "Want it done for you? TranslateRocket Premium has an AI hosted in Europe with no key, double-checked translation, and keeps the site translated by itself."
+msgstr "می‌خواهید خودش انجام شود؟ TranslateRocket Premium یک هوش مصنوعی میزبانی‌شده در اروپا بدون کلید و ترجمه با بازبینی دوگانه دارد و سایت را خودش ترجمه‌شده نگه می‌دارد."

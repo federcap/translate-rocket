@@ -8955,3 +8955,12 @@ msgstr "Hapus percakapan setelah sekian hari tanpa pesan"
 
 msgid "See all results"
 msgstr "Lihat semua hasil"
+
+msgid "Try Premium free for 14 days"
+msgstr "Coba Premium gratis selama 14 hari"
+
+msgid "Everything in Premium, for 14 days. A card is asked at the start; cancel before the end and you pay nothing. Your translations stay on your site either way."
+msgstr "Semua fitur Premium, selama 14 hari. Kartu diminta di awal; batalkan sebelum berakhir dan Anda tidak membayar apa pun. Terjemahan Anda tetap ada di situs Anda."
+
+msgid "Want it done for you? TranslateRocket Premium has an AI hosted in Europe with no key, double-checked translation, and keeps the site translated by itself."
+msgstr "Ingin dikerjakan untuk Anda? TranslateRocket Premium memiliki AI yang di-hosting di Eropa tanpa kunci, terjemahan dengan pemeriksaan ganda, dan menjaga situs tetap diterjemahkan dengan sendirinya."

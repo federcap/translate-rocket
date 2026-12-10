@@ -21,6 +21,29 @@ class PremiumNote {
 	const URL = 'https://translaterocket.com/premium/';
 
 	/**
+	 * The 14-day trial of Premium (1.8.81, 10/12/2026): Freemius's checkout, where the visitor starts the trial and
+	 * gets Premium from Freemius. Nothing is downloaded or installed from this plugin.
+	 */
+	const TRIAL = 'https://checkout.freemius.com/plugin/44363/plan/78184/?trial=paid&licenses=1&billing_cycle=annual&currency=eur';
+
+	/**
+	 * The «Try Premium free for 14 days» button, already escaped; empty where Premium is active.
+	 *
+	 * @param string $class CSS classes of the link.
+	 * @param bool   $note  Whether the line that says how the trial works follows.
+	 */
+	public static function trial( string $class = 'button button-primary', bool $note = true ): string {
+		if ( ! self::shown() ) {
+			return '';
+		}
+		$out = '<a class="' . esc_attr( $class ) . ' trr-premium-trial" href="' . esc_url( self::TRIAL ) . '" target="_blank" rel="noopener">' . esc_html__( 'Try Premium free for 14 days', 'translate-rocket' ) . ' ↗</a>';
+		if ( $note ) {
+			$out .= ' <span class="description trr-premium-trial-note">' . esc_html__( 'Everything in Premium, for 14 days. A card is asked at the start; cancel before the end and you pay nothing. Your translations stay on your site either way.', 'translate-rocket' ) . '</span>';
+		}
+		return $out;
+	}
+
+	/**
 	 * The page that lists what Premium adds (1.8.67), only while Premium is not active.
 	 */
 	const SLUG = 'translate-rocket-premium-info';
@@ -48,7 +71,7 @@ class PremiumNote {
 			<p><?php esc_html_e( 'For companies and agencies: a history of every change with the way back, external collaborators without an account, a temporary support access with a log, a domain for each language, and OVHcloud AI, hosted in Europe, with no key.', 'translate-rocket' ); ?></p>
 			<p><strong><?php esc_html_e( 'Priority support: TranslateRocket Premium customers are answered first, by the developer who builds TranslateRocket.', 'translate-rocket' ); ?></strong></p>
 			<p class="trr-premium-note-free"><?php esc_html_e( 'Nothing is taken away from this plugin: it stays free, with everything it has today.', 'translate-rocket' ); ?></p>
-			<p><a class="button" href="<?php echo esc_url( self::URL ); ?>" target="_blank" rel="noopener"><?php esc_html_e( 'See Premium', 'translate-rocket' ); ?> ↗</a></p>
+			<p><?php echo self::trial( 'button button-primary', false ) . ' <a class="button" href="' . esc_url( self::URL ) . '" target="_blank" rel="noopener">' . esc_html__( 'See Premium', 'translate-rocket' ) . ' ↗</a>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in trial() ?></p>
 		</div>
 		<?php
 	}
@@ -143,6 +166,7 @@ class PremiumNote {
 		Admin::header( self::SLUG );
 		echo '<h1 class="trr-page-title">' . esc_html__( 'What TranslateRocket Premium adds', 'translate-rocket' ) . '</h1>';
 		echo '<p class="trrocket-tagline">' . esc_html__( 'Premium is a separate plugin that works next to this one, with your own keys. Nothing is taken away from the free plugin: it stays free, with everything it has today.', 'translate-rocket' ) . '</p>';
+		echo '<p class="trr-prem-cta trr-prem-cta-top">' . self::trial( 'button button-primary button-hero' ) . '</p>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in trial()
 		echo '<div class="trr-prem-grid">';
 		foreach ( $groups as $g ) {
 			echo '<div class="trr-prem-card"><h2><span class="dashicons ' . esc_attr( $g[0] ) . '" aria-hidden="true"></span> ' . esc_html( $g[1] ) . '</h2><ul>';
@@ -152,7 +176,7 @@ class PremiumNote {
 			echo '</ul></div>';
 		}
 		echo '</div>';
-		echo '<p class="trr-prem-cta"><a class="button button-primary button-hero" href="' . esc_url( self::URL ) . '" target="_blank" rel="noopener">' . esc_html__( 'See Premium', 'translate-rocket' ) . ' ↗</a></p>';
+		echo '<p class="trr-prem-cta">' . self::trial( 'button button-primary button-hero', false ) . ' <a class="button button-hero" href="' . esc_url( self::URL ) . '" target="_blank" rel="noopener">' . esc_html__( 'See Premium', 'translate-rocket' ) . ' ↗</a></p>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in trial()
 		echo '</div>';
 	}
 
@@ -185,7 +209,7 @@ class PremiumNote {
 			return;
 		}
 		$hide = wp_nonce_url( admin_url( 'admin-post.php?action=trrocket_premium_hint&hint=' . $where ), 'trrocket_premium_hint' );
-		echo '<p class="trr-premium-hint"><span>' . esc_html( $lines[ $where ] ) . ' <a href="' . esc_url( self::URL ) . '" target="_blank" rel="noopener">' . esc_html__( 'See Premium', 'translate-rocket' ) . ' ↗</a></span>';
+		echo '<p class="trr-premium-hint"><span>' . esc_html( $lines[ $where ] ) . ' <a href="' . esc_url( self::URL ) . '" target="_blank" rel="noopener">' . esc_html__( 'See Premium', 'translate-rocket' ) . ' ↗</a> · ' . self::trial( '', false ) . '</span>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in trial()
 		echo '<a class="trr-premium-hint-x" href="' . esc_url( $hide ) . '" aria-label="' . esc_attr__( 'Hide', 'translate-rocket' ) . '" title="' . esc_attr__( 'Hide', 'translate-rocket' ) . '">×</a></p>';
 	}
 

@@ -9125,3 +9125,12 @@ msgstr "حذف المحادثات بعد هذا العدد من الأيام د�
 
 msgid "See all results"
 msgstr "عرض كل النتائج"
+
+msgid "Try Premium free for 14 days"
+msgstr "جرّب Premium مجانًا لمدة 14 يومًا"
+
+msgid "Everything in Premium, for 14 days. A card is asked at the start; cancel before the end and you pay nothing. Your translations stay on your site either way."
+msgstr "كل ما في Premium لمدة 14 يومًا. تُطلب بطاقة في البداية؛ إذا ألغيت قبل النهاية فلن تدفع شيئًا. تبقى ترجماتك على موقعك في كل الأحوال."
+
+msgid "Want it done for you? TranslateRocket Premium has an AI hosted in Europe with no key, double-checked translation, and keeps the site translated by itself."
+msgstr "هل تريد أن يتولى الأمر عنك؟ في TranslateRocket Premium ذكاء اصطناعي مستضاف في أوروبا دون مفتاح، وترجمة بتحقق مزدوج، ويُبقي الموقع مترجمًا من تلقاء نفسه."
