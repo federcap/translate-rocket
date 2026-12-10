@@ -8935,3 +8935,193 @@ msgstr[2] "تم: استُبدل %d نصّان. جارٍ إعادة تحميل ا
 msgstr[3] "تم: استُبدلت %d نصوص. جارٍ إعادة تحميل المحرر…"
 msgstr[4] "تم: استُبدل %d نصًا. جارٍ إعادة تحميل المحرر…"
 msgstr[5] "تم: استُبدل %d نص. جارٍ إعادة تحميل المحرر…"
+
+msgid "Chat"
+msgstr "الدردشة"
+
+msgid "Chat with us"
+msgstr "راسلنا"
+
+msgid "Close the chat"
+msgstr "إغلاق الدردشة"
+
+msgid "Your e-mail (optional: to be told when we answer)"
+msgstr "بريدك الإلكتروني (اختياري: لنخبرك عندما نرد)"
+
+msgid "You write in"
+msgstr "تكتب بـ"
+
+msgid "Your message"
+msgstr "رسالتك"
+
+msgid "Your message may be translated automatically and is kept so that we can answer you."
+msgstr "قد تُترجم رسالتك تلقائيًا، وتُحفظ لكي نتمكن من الرد عليك."
+
+msgid "Privacy"
+msgstr "الخصوصية"
+
+msgid "Send"
+msgstr "إرسال"
+
+msgid "Write here…"
+msgstr "اكتب هنا…"
+
+msgid "Start a new conversation"
+msgstr "بدء محادثة جديدة"
+
+msgid "The message did not go through. Try again."
+msgstr "لم تُرسل الرسالة. حاول مرة أخرى."
+
+msgid "Too many messages in a short time: wait a moment."
+msgstr "رسائل كثيرة في وقت قصير: انتظر لحظة."
+
+msgid "Write your name and your message."
+msgstr "اكتب اسمك ورسالتك."
+
+msgid "Sent. We answer here as soon as we can: you can come back to this page later."
+msgstr "تم الإرسال. نرد هنا في أقرب وقت ممكن: يمكنك العودة إلى هذه الصفحة لاحقًا."
+
+msgid "This conversation is closed."
+msgstr "هذه المحادثة مغلقة."
+
+msgid "Show the original"
+msgstr "عرض النص الأصلي"
+
+msgid "Show the translation"
+msgstr "عرض الترجمة"
+
+msgid "not translated"
+msgstr "غير مترجم"
+
+msgid "This conversation is no longer here."
+msgstr "هذه المحادثة لم تعد موجودة."
+
+#, php-format
+msgid "[%1$s] Chat: %2$s wrote to you (%3$s)"
+msgstr "[%1$s] دردشة: كتب إليك %2$s (%3$s)"
+
+#, php-format
+msgid "As written, in %s:"
+msgstr "كما كُتبت، بـ%s:"
+
+msgid "Answer here:"
+msgstr "رد هنا:"
+
+msgid "From the phone, without logging in (a private link: do not forward it):"
+msgstr "من الهاتف، دون تسجيل الدخول (رابط خاص: لا تُعِد توجيهه):"
+
+msgid "Their e-mail:"
+msgstr "بريده الإلكتروني:"
+
+msgid "TranslateRocket: chat"
+msgstr "TranslateRocket: الدردشة"
+
+msgid "Messages"
+msgstr "الرسائل"
+
+msgid "Chat with visitors"
+msgstr "الدردشة مع الزوار"
+
+msgid "A small chat at the bottom of your pages. Choose one foreign language: whoever writes in it, you read in yours, and your answers reach them in theirs. Messages in other languages arrive as they were written."
+msgstr "دردشة صغيرة أسفل صفحاتك. اختر لغة أجنبية واحدة: من يكتب بها تقرؤه بلغتك، وتصله ردودك بلغته. الرسائل باللغات الأخرى تصل كما كُتبت."
+
+msgid "TranslateRocket Premium is active: its chat, in every language, is the one your visitors see. This one is off."
+msgstr "TranslateRocket Premium مفعّل: يرى زوارك دردشته بكل اللغات. هذه الدردشة متوقفة."
+
+msgid "Conversation deleted."
+msgstr "تم حذف المحادثة."
+
+#, php-format
+msgid "No translation engine is set up yet: messages arrive as they were written. Add one on %s (several are free)."
+msgstr "لم يُضبط أي محرك ترجمة بعد: تصل الرسائل كما كُتبت. أضف محركًا في %s (بعضها مجاني)."
+
+msgid "Conversations"
+msgstr "المحادثات"
+
+msgid "No conversation yet. When a visitor writes, it appears here and you are told by e-mail."
+msgstr "لا توجد محادثات بعد. عندما يكتب زائر، تظهر هنا وتصلك رسالة بالبريد الإلكتروني."
+
+msgid "closed"
+msgstr "مغلقة"
+
+msgid "You"
+msgstr "أنت"
+
+msgid "the page they wrote from"
+msgstr "الصفحة التي كتب منها"
+
+#, php-format
+msgid "This visitor writes in a language the chat does not translate (it translates %s): their messages and your answers go as they are written. TranslateRocket Premium translates every language."
+msgstr "يكتب هذا الزائر بلغة لا تترجمها الدردشة (تترجم %s): تذهب رسائله وردودك كما كُتبت. TranslateRocket Premium يترجم كل اللغات."
+
+msgid "Open it again"
+msgstr "إعادة فتحها"
+
+msgid "Close the conversation"
+msgstr "إغلاق المحادثة"
+
+msgid "Delete this conversation and all its messages? It cannot be undone."
+msgstr "حذف هذه المحادثة وكل رسائلها؟ لا يمكن التراجع عن ذلك."
+
+msgid "Delete"
+msgstr "حذف"
+
+msgid "Answer from the phone"
+msgstr "الرد من الهاتف"
+
+msgid "A private link to this conversation, without logging in. Do not forward it: whoever has it can answer as you."
+msgstr "رابط خاص إلى هذه المحادثة دون تسجيل الدخول. لا تُعِد توجيهه: من يملكه يستطيع الرد باسمك."
+
+msgid "Private link"
+msgstr "رابط خاص"
+
+msgid "Choose a conversation to read it and answer."
+msgstr "اختر محادثة لقراءتها والرد عليها."
+
+msgid "Turn the chat on"
+msgstr "تشغيل الدردشة"
+
+msgid "Where visitors see it"
+msgstr "أين يراها الزوار"
+
+msgid "A button at the bottom of every page"
+msgstr "زر أسفل كل صفحة"
+
+msgid "Only where I put the shortcode [translaterocket_chat]"
+msgstr "فقط حيث أضع الرمز القصير [translaterocket_chat]"
+
+msgid "The language you read and answer in"
+msgstr "اللغة التي تقرأ وترد بها"
+
+msgid "The foreign language the chat translates"
+msgstr "اللغة الأجنبية التي تترجمها الدردشة"
+
+msgid "Add a language to your site first"
+msgstr "أضف لغة إلى موقعك أولًا"
+
+msgid "The language most of your foreign visitors speak. Messages in it are translated both ways; the others arrive as written. TranslateRocket Premium translates every language."
+msgstr "اللغة التي يتحدثها معظم زوارك الأجانب. تُترجم الرسائل بها في الاتجاهين؛ وتصل الأخرى كما كُتبت. TranslateRocket Premium يترجم كل اللغات."
+
+msgid "The line of welcome (write it in the language of your site: it is translated with the pages)"
+msgstr "سطر الترحيب (اكتبه بلغة موقعك: يُترجم مع الصفحات)"
+
+msgid "Colour"
+msgstr "اللون"
+
+msgid "Side of the screen"
+msgstr "جهة الشاشة"
+
+msgid "Tell me by e-mail when a visitor writes"
+msgstr "أخبرني بالبريد الإلكتروني عندما يكتب زائر"
+
+msgid "E-mail address"
+msgstr "عنوان البريد الإلكتروني"
+
+msgid "Ask the visitor for an e-mail (optional for them), to tell them when you answer"
+msgstr "اطلب من الزائر بريدًا إلكترونيًا (اختياري له)، لإخباره عندما ترد"
+
+msgid "Delete conversations after so many days without messages"
+msgstr "حذف المحادثات بعد هذا العدد من الأيام دون رسائل"
+
+msgid "See all results"
+msgstr "عرض كل النتائج"

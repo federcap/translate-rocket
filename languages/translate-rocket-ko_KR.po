@@ -8765,3 +8765,193 @@ msgstr[0] "이 페이지의 텍스트 %d개에 번역이 있어 교체됩니다.
 msgid "Done: %d text replaced. Reloading the editor…"
 msgid_plural "Done: %d texts replaced. Reloading the editor…"
 msgstr[0] "완료: 텍스트 %d개를 교체했습니다. 편집기를 다시 불러오는 중…"
+
+msgid "Chat"
+msgstr "채팅"
+
+msgid "Chat with us"
+msgstr "문의하기"
+
+msgid "Close the chat"
+msgstr "채팅 닫기"
+
+msgid "Your e-mail (optional: to be told when we answer)"
+msgstr "이메일 (선택 사항: 답변 시 알려 드립니다)"
+
+msgid "You write in"
+msgstr "작성 언어"
+
+msgid "Your message"
+msgstr "메시지"
+
+msgid "Your message may be translated automatically and is kept so that we can answer you."
+msgstr "메시지는 자동으로 번역될 수 있으며 답변을 위해 보관됩니다."
+
+msgid "Privacy"
+msgstr "개인정보"
+
+msgid "Send"
+msgstr "보내기"
+
+msgid "Write here…"
+msgstr "여기에 입력…"
+
+msgid "Start a new conversation"
+msgstr "새 대화 시작"
+
+msgid "The message did not go through. Try again."
+msgstr "메시지가 전송되지 않았습니다. 다시 시도하세요."
+
+msgid "Too many messages in a short time: wait a moment."
+msgstr "짧은 시간에 메시지가 너무 많습니다. 잠시 기다려 주세요."
+
+msgid "Write your name and your message."
+msgstr "이름과 메시지를 입력하세요."
+
+msgid "Sent. We answer here as soon as we can: you can come back to this page later."
+msgstr "전송했습니다. 가능한 한 빨리 여기에서 답변합니다. 나중에 이 페이지로 다시 오셔도 됩니다."
+
+msgid "This conversation is closed."
+msgstr "이 대화는 종료되었습니다."
+
+msgid "Show the original"
+msgstr "원문 보기"
+
+msgid "Show the translation"
+msgstr "번역 보기"
+
+msgid "not translated"
+msgstr "번역 안 됨"
+
+msgid "This conversation is no longer here."
+msgstr "이 대화는 더 이상 없습니다."
+
+#, php-format
+msgid "[%1$s] Chat: %2$s wrote to you (%3$s)"
+msgstr "[%1$s] 채팅: %2$s 님이 메시지를 보냈습니다 (%3$s)"
+
+#, php-format
+msgid "As written, in %s:"
+msgstr "원문 (%s):"
+
+msgid "Answer here:"
+msgstr "여기에서 답변:"
+
+msgid "From the phone, without logging in (a private link: do not forward it):"
+msgstr "휴대폰에서 로그인 없이 (비공개 링크: 전달하지 마세요):"
+
+msgid "Their e-mail:"
+msgstr "상대방 이메일:"
+
+msgid "TranslateRocket: chat"
+msgstr "TranslateRocket: 채팅"
+
+msgid "Messages"
+msgstr "메시지"
+
+msgid "Chat with visitors"
+msgstr "방문자와 채팅"
+
+msgid "A small chat at the bottom of your pages. Choose one foreign language: whoever writes in it, you read in yours, and your answers reach them in theirs. Messages in other languages arrive as they were written."
+msgstr "페이지 하단의 작은 채팅입니다. 외국어 하나를 선택하세요. 그 언어로 쓴 메시지는 내 언어로 읽고, 내 답변은 상대방 언어로 전달됩니다. 다른 언어의 메시지는 작성된 그대로 도착합니다."
+
+msgid "TranslateRocket Premium is active: its chat, in every language, is the one your visitors see. This one is off."
+msgstr "TranslateRocket Premium이 활성화되어 있습니다. 방문자에게는 모든 언어를 지원하는 Premium 채팅이 보입니다. 이 채팅은 꺼져 있습니다."
+
+msgid "Conversation deleted."
+msgstr "대화를 삭제했습니다."
+
+#, php-format
+msgid "No translation engine is set up yet: messages arrive as they were written. Add one on %s (several are free)."
+msgstr "아직 번역 엔진이 설정되지 않았습니다. 메시지는 작성된 그대로 도착합니다. %s에서 추가하세요 (무료 엔진도 있습니다)."
+
+msgid "Conversations"
+msgstr "대화"
+
+msgid "No conversation yet. When a visitor writes, it appears here and you are told by e-mail."
+msgstr "아직 대화가 없습니다. 방문자가 메시지를 보내면 여기에 표시되고 이메일로 알려 드립니다."
+
+msgid "closed"
+msgstr "종료됨"
+
+msgid "You"
+msgstr "나"
+
+msgid "the page they wrote from"
+msgstr "작성한 페이지"
+
+#, php-format
+msgid "This visitor writes in a language the chat does not translate (it translates %s): their messages and your answers go as they are written. TranslateRocket Premium translates every language."
+msgstr "이 방문자는 채팅이 번역하지 않는 언어로 쓰고 있습니다 (번역 언어: %s). 상대방의 메시지와 내 답변은 작성된 그대로 전달됩니다. TranslateRocket Premium은 모든 언어를 번역합니다."
+
+msgid "Open it again"
+msgstr "다시 열기"
+
+msgid "Close the conversation"
+msgstr "대화 종료"
+
+msgid "Delete this conversation and all its messages? It cannot be undone."
+msgstr "이 대화와 모든 메시지를 삭제할까요? 되돌릴 수 없습니다."
+
+msgid "Delete"
+msgstr "삭제"
+
+msgid "Answer from the phone"
+msgstr "휴대폰에서 답변"
+
+msgid "A private link to this conversation, without logging in. Do not forward it: whoever has it can answer as you."
+msgstr "로그인 없이 이 대화를 여는 비공개 링크입니다. 전달하지 마세요. 링크를 가진 사람은 나 대신 답변할 수 있습니다."
+
+msgid "Private link"
+msgstr "비공개 링크"
+
+msgid "Choose a conversation to read it and answer."
+msgstr "대화를 선택해 읽고 답변하세요."
+
+msgid "Turn the chat on"
+msgstr "채팅 켜기"
+
+msgid "Where visitors see it"
+msgstr "방문자에게 보이는 위치"
+
+msgid "A button at the bottom of every page"
+msgstr "모든 페이지 하단의 버튼"
+
+msgid "Only where I put the shortcode [translaterocket_chat]"
+msgstr "쇼트코드 [translaterocket_chat]를 넣은 곳에만"
+
+msgid "The language you read and answer in"
+msgstr "읽고 답변하는 언어"
+
+msgid "The foreign language the chat translates"
+msgstr "채팅이 번역하는 외국어"
+
+msgid "Add a language to your site first"
+msgstr "먼저 사이트에 언어를 추가하세요"
+
+msgid "The language most of your foreign visitors speak. Messages in it are translated both ways; the others arrive as written. TranslateRocket Premium translates every language."
+msgstr "외국인 방문자 대부분이 쓰는 언어입니다. 이 언어의 메시지는 양방향으로 번역되고, 다른 언어는 작성된 그대로 도착합니다. TranslateRocket Premium은 모든 언어를 번역합니다."
+
+msgid "The line of welcome (write it in the language of your site: it is translated with the pages)"
+msgstr "환영 문구 (사이트 언어로 작성하세요: 페이지와 함께 번역됩니다)"
+
+msgid "Colour"
+msgstr "색상"
+
+msgid "Side of the screen"
+msgstr "화면 위치"
+
+msgid "Tell me by e-mail when a visitor writes"
+msgstr "방문자가 메시지를 보내면 이메일로 알림"
+
+msgid "E-mail address"
+msgstr "이메일 주소"
+
+msgid "Ask the visitor for an e-mail (optional for them), to tell them when you answer"
+msgstr "답변 시 알려 주기 위해 방문자에게 이메일 요청 (방문자에게는 선택 사항)"
+
+msgid "Delete conversations after so many days without messages"
+msgstr "메시지가 없는 기간이 이 일수를 넘은 대화 삭제"
+
+msgid "See all results"
+msgstr "모든 결과 보기"

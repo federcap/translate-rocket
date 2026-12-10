@@ -8799,3 +8799,193 @@ msgid "Done: %d text replaced. Reloading the editor…"
 msgid_plural "Done: %d texts replaced. Reloading the editor…"
 msgstr[0] "Tamam: %d metin değiştirildi. Düzenleyici yeniden yükleniyor…"
 msgstr[1] "Tamam: %d metin değiştirildi. Düzenleyici yeniden yükleniyor…"
+
+msgid "Chat"
+msgstr "Sohbet"
+
+msgid "Chat with us"
+msgstr "Bize yazın"
+
+msgid "Close the chat"
+msgstr "Sohbeti kapat"
+
+msgid "Your e-mail (optional: to be told when we answer)"
+msgstr "E-postanız (isteğe bağlı: yanıt verdiğimizde haber vermek için)"
+
+msgid "You write in"
+msgstr "Yazdığınız dil:"
+
+msgid "Your message"
+msgstr "Mesajınız"
+
+msgid "Your message may be translated automatically and is kept so that we can answer you."
+msgstr "Mesajınız otomatik olarak çevrilebilir ve size yanıt verebilmemiz için saklanır."
+
+msgid "Privacy"
+msgstr "Gizlilik"
+
+msgid "Send"
+msgstr "Gönder"
+
+msgid "Write here…"
+msgstr "Buraya yazın…"
+
+msgid "Start a new conversation"
+msgstr "Yeni bir sohbet başlat"
+
+msgid "The message did not go through. Try again."
+msgstr "Mesaj gönderilemedi. Tekrar deneyin."
+
+msgid "Too many messages in a short time: wait a moment."
+msgstr "Kısa sürede çok fazla mesaj: biraz bekleyin."
+
+msgid "Write your name and your message."
+msgstr "Adınızı ve mesajınızı yazın."
+
+msgid "Sent. We answer here as soon as we can: you can come back to this page later."
+msgstr "Gönderildi. En kısa sürede burada yanıt veriyoruz: bu sayfaya daha sonra geri dönebilirsiniz."
+
+msgid "This conversation is closed."
+msgstr "Bu sohbet kapatıldı."
+
+msgid "Show the original"
+msgstr "Orijinali göster"
+
+msgid "Show the translation"
+msgstr "Çeviriyi göster"
+
+msgid "not translated"
+msgstr "çevrilmedi"
+
+msgid "This conversation is no longer here."
+msgstr "Bu sohbet artık yok."
+
+#, php-format
+msgid "[%1$s] Chat: %2$s wrote to you (%3$s)"
+msgstr "[%1$s] Sohbet: %2$s size yazdı (%3$s)"
+
+#, php-format
+msgid "As written, in %s:"
+msgstr "Yazıldığı gibi, %s:"
+
+msgid "Answer here:"
+msgstr "Buradan yanıtlayın:"
+
+msgid "From the phone, without logging in (a private link: do not forward it):"
+msgstr "Telefondan, giriş yapmadan (özel bir bağlantı: başkasına iletmeyin):"
+
+msgid "Their e-mail:"
+msgstr "E-postası:"
+
+msgid "TranslateRocket: chat"
+msgstr "TranslateRocket: sohbet"
+
+msgid "Messages"
+msgstr "Mesajlar"
+
+msgid "Chat with visitors"
+msgstr "Ziyaretçilerle sohbet"
+
+msgid "A small chat at the bottom of your pages. Choose one foreign language: whoever writes in it, you read in yours, and your answers reach them in theirs. Messages in other languages arrive as they were written."
+msgstr "Sayfalarınızın altında küçük bir sohbet. Bir yabancı dil seçin: o dilde yazanı siz kendi dilinizde okursunuz, yanıtlarınız da ona kendi dilinde ulaşır. Diğer dillerdeki mesajlar yazıldığı gibi gelir."
+
+msgid "TranslateRocket Premium is active: its chat, in every language, is the one your visitors see. This one is off."
+msgstr "TranslateRocket Premium etkin: ziyaretçileriniz onun sohbetini tüm dillerde görür. Bu sohbet kapalı."
+
+msgid "Conversation deleted."
+msgstr "Sohbet silindi."
+
+#, php-format
+msgid "No translation engine is set up yet: messages arrive as they were written. Add one on %s (several are free)."
+msgstr "Henüz bir çeviri motoru ayarlanmadı: mesajlar yazıldığı gibi gelir. %s bölümünden bir tane ekleyin (birkaçı ücretsiz)."
+
+msgid "Conversations"
+msgstr "Sohbetler"
+
+msgid "No conversation yet. When a visitor writes, it appears here and you are told by e-mail."
+msgstr "Henüz sohbet yok. Bir ziyaretçi yazdığında burada görünür ve size e-posta gelir."
+
+msgid "closed"
+msgstr "kapalı"
+
+msgid "You"
+msgstr "Siz"
+
+msgid "the page they wrote from"
+msgstr "yazdığı sayfa"
+
+#, php-format
+msgid "This visitor writes in a language the chat does not translate (it translates %s): their messages and your answers go as they are written. TranslateRocket Premium translates every language."
+msgstr "Bu ziyaretçi sohbetin çevirmediği bir dilde yazıyor (çevirdiği dil: %s): mesajları ve yanıtlarınız yazıldığı gibi gider. TranslateRocket Premium tüm dilleri çevirir."
+
+msgid "Open it again"
+msgstr "Yeniden aç"
+
+msgid "Close the conversation"
+msgstr "Sohbeti kapat"
+
+msgid "Delete this conversation and all its messages? It cannot be undone."
+msgstr "Bu sohbet ve tüm mesajları silinsin mi? Geri alınamaz."
+
+msgid "Delete"
+msgstr "Sil"
+
+msgid "Answer from the phone"
+msgstr "Telefondan yanıtla"
+
+msgid "A private link to this conversation, without logging in. Do not forward it: whoever has it can answer as you."
+msgstr "Bu sohbete giriş yapmadan açılan özel bir bağlantı. Başkasına iletmeyin: elinde olan sizin yerinize yanıt verebilir."
+
+msgid "Private link"
+msgstr "Özel bağlantı"
+
+msgid "Choose a conversation to read it and answer."
+msgstr "Okumak ve yanıtlamak için bir sohbet seçin."
+
+msgid "Turn the chat on"
+msgstr "Sohbeti aç"
+
+msgid "Where visitors see it"
+msgstr "Ziyaretçilerin gördüğü yer"
+
+msgid "A button at the bottom of every page"
+msgstr "Her sayfanın altında bir düğme"
+
+msgid "Only where I put the shortcode [translaterocket_chat]"
+msgstr "Yalnızca [translaterocket_chat] kısa kodunu koyduğum yerde"
+
+msgid "The language you read and answer in"
+msgstr "Okuyup yanıtladığınız dil"
+
+msgid "The foreign language the chat translates"
+msgstr "Sohbetin çevirdiği yabancı dil"
+
+msgid "Add a language to your site first"
+msgstr "Önce sitenize bir dil ekleyin"
+
+msgid "The language most of your foreign visitors speak. Messages in it are translated both ways; the others arrive as written. TranslateRocket Premium translates every language."
+msgstr "Yabancı ziyaretçilerinizin çoğunun konuştuğu dil. Bu dildeki mesajlar iki yönde çevrilir; diğerleri yazıldığı gibi gelir. TranslateRocket Premium tüm dilleri çevirir."
+
+msgid "The line of welcome (write it in the language of your site: it is translated with the pages)"
+msgstr "Karşılama satırı (sitenizin dilinde yazın: sayfalarla birlikte çevrilir)"
+
+msgid "Colour"
+msgstr "Renk"
+
+msgid "Side of the screen"
+msgstr "Ekranın tarafı"
+
+msgid "Tell me by e-mail when a visitor writes"
+msgstr "Bir ziyaretçi yazdığında bana e-postayla haber ver"
+
+msgid "E-mail address"
+msgstr "E-posta adresi"
+
+msgid "Ask the visitor for an e-mail (optional for them), to tell them when you answer"
+msgstr "Yanıt verdiğinizde haber vermek için ziyaretçiden e-posta isteyin (onun için isteğe bağlı)"
+
+msgid "Delete conversations after so many days without messages"
+msgstr "Bu kadar gün mesaj gelmeyen sohbetleri sil"
+
+msgid "See all results"
+msgstr "Tüm sonuçları gör"

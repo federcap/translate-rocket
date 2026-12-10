@@ -7952,3 +7952,193 @@ msgid "Done: %d text replaced. Reloading the editor…"
 msgid_plural "Done: %d texts replaced. Reloading the editor…"
 msgstr[0] "Hecho: %d texto reemplazado. Recargando el editor…"
 msgstr[1] "Hecho: %d textos reemplazados. Recargando el editor…"
+
+msgid "Chat"
+msgstr "Chat"
+
+msgid "Chat with us"
+msgstr "Escríbenos"
+
+msgid "Close the chat"
+msgstr "Cerrar el chat"
+
+msgid "Your e-mail (optional: to be told when we answer)"
+msgstr "Tu correo (opcional: para avisarte cuando respondamos)"
+
+msgid "You write in"
+msgstr "Escribes en"
+
+msgid "Your message"
+msgstr "Tu mensaje"
+
+msgid "Your message may be translated automatically and is kept so that we can answer you."
+msgstr "Tu mensaje puede traducirse automáticamente y se guarda para poder responderte."
+
+msgid "Privacy"
+msgstr "Privacidad"
+
+msgid "Send"
+msgstr "Enviar"
+
+msgid "Write here…"
+msgstr "Escribe aquí…"
+
+msgid "Start a new conversation"
+msgstr "Iniciar una conversación nueva"
+
+msgid "The message did not go through. Try again."
+msgstr "El mensaje no se envió. Inténtalo de nuevo."
+
+msgid "Too many messages in a short time: wait a moment."
+msgstr "Demasiados mensajes en poco tiempo: espera un momento."
+
+msgid "Write your name and your message."
+msgstr "Escribe tu nombre y tu mensaje."
+
+msgid "Sent. We answer here as soon as we can: you can come back to this page later."
+msgstr "Enviado. Respondemos aquí en cuanto podamos: puedes volver a esta página más tarde."
+
+msgid "This conversation is closed."
+msgstr "Esta conversación está cerrada."
+
+msgid "Show the original"
+msgstr "Mostrar el original"
+
+msgid "Show the translation"
+msgstr "Mostrar la traducción"
+
+msgid "not translated"
+msgstr "sin traducir"
+
+msgid "This conversation is no longer here."
+msgstr "Esta conversación ya no existe."
+
+#, php-format
+msgid "[%1$s] Chat: %2$s wrote to you (%3$s)"
+msgstr "[%1$s] Chat: %2$s te ha escrito (%3$s)"
+
+#, php-format
+msgid "As written, in %s:"
+msgstr "Tal como se escribió, en %s:"
+
+msgid "Answer here:"
+msgstr "Responde aquí:"
+
+msgid "From the phone, without logging in (a private link: do not forward it):"
+msgstr "Desde el móvil, sin iniciar sesión (un enlace privado: no lo reenvíes):"
+
+msgid "Their e-mail:"
+msgstr "Su correo:"
+
+msgid "TranslateRocket: chat"
+msgstr "TranslateRocket: chat"
+
+msgid "Messages"
+msgstr "Mensajes"
+
+msgid "Chat with visitors"
+msgstr "Chat con los visitantes"
+
+msgid "A small chat at the bottom of your pages. Choose one foreign language: whoever writes in it, you read in yours, and your answers reach them in theirs. Messages in other languages arrive as they were written."
+msgstr "Un pequeño chat en la parte inferior de tus páginas. Elige un idioma extranjero: quien escriba en él, tú lo lees en el tuyo, y tus respuestas le llegan en el suyo. Los mensajes en otros idiomas llegan tal como se escribieron."
+
+msgid "TranslateRocket Premium is active: its chat, in every language, is the one your visitors see. This one is off."
+msgstr "TranslateRocket Premium está activo: tus visitantes ven su chat, en todos los idiomas. Este está apagado."
+
+msgid "Conversation deleted."
+msgstr "Conversación eliminada."
+
+#, php-format
+msgid "No translation engine is set up yet: messages arrive as they were written. Add one on %s (several are free)."
+msgstr "Aún no hay ningún motor de traducción: los mensajes llegan tal como se escribieron. Añade uno en %s (varios son gratuitos)."
+
+msgid "Conversations"
+msgstr "Conversaciones"
+
+msgid "No conversation yet. When a visitor writes, it appears here and you are told by e-mail."
+msgstr "Aún no hay conversaciones. Cuando un visitante escribe, aparece aquí y recibes un correo."
+
+msgid "closed"
+msgstr "cerrada"
+
+msgid "You"
+msgstr "Tú"
+
+msgid "the page they wrote from"
+msgstr "la página desde la que escribió"
+
+#, php-format
+msgid "This visitor writes in a language the chat does not translate (it translates %s): their messages and your answers go as they are written. TranslateRocket Premium translates every language."
+msgstr "Este visitante escribe en un idioma que el chat no traduce (traduce %s): sus mensajes y tus respuestas van tal como se escriben. TranslateRocket Premium traduce todos los idiomas."
+
+msgid "Open it again"
+msgstr "Volver a abrirla"
+
+msgid "Close the conversation"
+msgstr "Cerrar la conversación"
+
+msgid "Delete this conversation and all its messages? It cannot be undone."
+msgstr "¿Eliminar esta conversación y todos sus mensajes? No se puede deshacer."
+
+msgid "Delete"
+msgstr "Eliminar"
+
+msgid "Answer from the phone"
+msgstr "Responder desde el móvil"
+
+msgid "A private link to this conversation, without logging in. Do not forward it: whoever has it can answer as you."
+msgstr "Un enlace privado a esta conversación, sin iniciar sesión. No lo reenvíes: quien lo tenga puede responder como tú."
+
+msgid "Private link"
+msgstr "Enlace privado"
+
+msgid "Choose a conversation to read it and answer."
+msgstr "Elige una conversación para leerla y responder."
+
+msgid "Turn the chat on"
+msgstr "Activar el chat"
+
+msgid "Where visitors see it"
+msgstr "Dónde lo ven los visitantes"
+
+msgid "A button at the bottom of every page"
+msgstr "Un botón en la parte inferior de cada página"
+
+msgid "Only where I put the shortcode [translaterocket_chat]"
+msgstr "Solo donde ponga el shortcode [translaterocket_chat]"
+
+msgid "The language you read and answer in"
+msgstr "El idioma en el que lees y respondes"
+
+msgid "The foreign language the chat translates"
+msgstr "El idioma extranjero que traduce el chat"
+
+msgid "Add a language to your site first"
+msgstr "Primero añade un idioma a tu sitio"
+
+msgid "The language most of your foreign visitors speak. Messages in it are translated both ways; the others arrive as written. TranslateRocket Premium translates every language."
+msgstr "El idioma que habla la mayoría de tus visitantes extranjeros. Los mensajes en ese idioma se traducen en ambos sentidos; los demás llegan tal como se escribieron. TranslateRocket Premium traduce todos los idiomas."
+
+msgid "The line of welcome (write it in the language of your site: it is translated with the pages)"
+msgstr "La línea de bienvenida (escríbela en el idioma de tu sitio: se traduce con las páginas)"
+
+msgid "Colour"
+msgstr "Color"
+
+msgid "Side of the screen"
+msgstr "Lado de la pantalla"
+
+msgid "Tell me by e-mail when a visitor writes"
+msgstr "Avisarme por correo cuando escriba un visitante"
+
+msgid "E-mail address"
+msgstr "Dirección de correo"
+
+msgid "Ask the visitor for an e-mail (optional for them), to tell them when you answer"
+msgstr "Pedir al visitante un correo (opcional para él), para avisarle cuando respondas"
+
+msgid "Delete conversations after so many days without messages"
+msgstr "Eliminar las conversaciones tras tantos días sin mensajes"
+
+msgid "See all results"
+msgstr "Ver todos los resultados"

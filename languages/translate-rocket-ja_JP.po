@@ -7920,3 +7920,193 @@ msgstr[0] "このページの %d 件のテキストに翻訳があり、置き�
 msgid "Done: %d text replaced. Reloading the editor…"
 msgid_plural "Done: %d texts replaced. Reloading the editor…"
 msgstr[0] "完了：%d 件のテキストを置き換えました。エディターを再読み込みしています…"
+
+msgid "Chat"
+msgstr "チャット"
+
+msgid "Chat with us"
+msgstr "お問い合わせ"
+
+msgid "Close the chat"
+msgstr "チャットを閉じる"
+
+msgid "Your e-mail (optional: to be told when we answer)"
+msgstr "メールアドレス（任意：返信をお知らせします）"
+
+msgid "You write in"
+msgstr "入力言語"
+
+msgid "Your message"
+msgstr "メッセージ"
+
+msgid "Your message may be translated automatically and is kept so that we can answer you."
+msgstr "メッセージは自動翻訳される場合があり、返信のために保存されます。"
+
+msgid "Privacy"
+msgstr "プライバシー"
+
+msgid "Send"
+msgstr "送信"
+
+msgid "Write here…"
+msgstr "ここに入力…"
+
+msgid "Start a new conversation"
+msgstr "新しい会話を始める"
+
+msgid "The message did not go through. Try again."
+msgstr "メッセージを送信できませんでした。もう一度お試しください。"
+
+msgid "Too many messages in a short time: wait a moment."
+msgstr "短時間にメッセージが多すぎます。少し待ってください。"
+
+msgid "Write your name and your message."
+msgstr "お名前とメッセージを入力してください。"
+
+msgid "Sent. We answer here as soon as we can: you can come back to this page later."
+msgstr "送信しました。できるだけ早くここで返信します。後でこのページに戻ってきてください。"
+
+msgid "This conversation is closed."
+msgstr "この会話は終了しています。"
+
+msgid "Show the original"
+msgstr "原文を表示"
+
+msgid "Show the translation"
+msgstr "翻訳を表示"
+
+msgid "not translated"
+msgstr "未翻訳"
+
+msgid "This conversation is no longer here."
+msgstr "この会話はもうありません。"
+
+#, php-format
+msgid "[%1$s] Chat: %2$s wrote to you (%3$s)"
+msgstr "[%1$s] チャット：%2$s さんからメッセージ（%3$s）"
+
+#, php-format
+msgid "As written, in %s:"
+msgstr "原文（%s）："
+
+msgid "Answer here:"
+msgstr "こちらから返信："
+
+msgid "From the phone, without logging in (a private link: do not forward it):"
+msgstr "スマートフォンから、ログインなしで（非公開リンク：転送しないでください）："
+
+msgid "Their e-mail:"
+msgstr "相手のメール："
+
+msgid "TranslateRocket: chat"
+msgstr "TranslateRocket：チャット"
+
+msgid "Messages"
+msgstr "メッセージ"
+
+msgid "Chat with visitors"
+msgstr "訪問者とのチャット"
+
+msgid "A small chat at the bottom of your pages. Choose one foreign language: whoever writes in it, you read in yours, and your answers reach them in theirs. Messages in other languages arrive as they were written."
+msgstr "ページの下部に小さなチャットを表示します。外国語を1つ選んでください。その言語で書かれたメッセージはあなたの言語で読め、あなたの返信は相手の言語で届きます。ほかの言語のメッセージは書かれたまま届きます。"
+
+msgid "TranslateRocket Premium is active: its chat, in every language, is the one your visitors see. This one is off."
+msgstr "TranslateRocket Premium が有効です。訪問者にはすべての言語に対応した Premium のチャットが表示されます。こちらはオフです。"
+
+msgid "Conversation deleted."
+msgstr "会話を削除しました。"
+
+#, php-format
+msgid "No translation engine is set up yet: messages arrive as they were written. Add one on %s (several are free)."
+msgstr "翻訳エンジンがまだ設定されていません。メッセージは書かれたまま届きます。%s で追加してください（無料のものもあります）。"
+
+msgid "Conversations"
+msgstr "会話"
+
+msgid "No conversation yet. When a visitor writes, it appears here and you are told by e-mail."
+msgstr "まだ会話はありません。訪問者がメッセージを送るとここに表示され、メールでお知らせします。"
+
+msgid "closed"
+msgstr "終了"
+
+msgid "You"
+msgstr "あなた"
+
+msgid "the page they wrote from"
+msgstr "送信元のページ"
+
+#, php-format
+msgid "This visitor writes in a language the chat does not translate (it translates %s): their messages and your answers go as they are written. TranslateRocket Premium translates every language."
+msgstr "この訪問者はチャットが翻訳しない言語で書いています（翻訳するのは %s）。相手のメッセージとあなたの返信は書かれたまま届きます。TranslateRocket Premium はすべての言語を翻訳します。"
+
+msgid "Open it again"
+msgstr "再開する"
+
+msgid "Close the conversation"
+msgstr "会話を終了"
+
+msgid "Delete this conversation and all its messages? It cannot be undone."
+msgstr "この会話とすべてのメッセージを削除しますか？元に戻せません。"
+
+msgid "Delete"
+msgstr "削除"
+
+msgid "Answer from the phone"
+msgstr "スマートフォンから返信"
+
+msgid "A private link to this conversation, without logging in. Do not forward it: whoever has it can answer as you."
+msgstr "ログインなしで開けるこの会話への非公開リンクです。転送しないでください。リンクを持つ人はあなたとして返信できます。"
+
+msgid "Private link"
+msgstr "非公開リンク"
+
+msgid "Choose a conversation to read it and answer."
+msgstr "会話を選んで読み、返信してください。"
+
+msgid "Turn the chat on"
+msgstr "チャットをオンにする"
+
+msgid "Where visitors see it"
+msgstr "訪問者に表示する場所"
+
+msgid "A button at the bottom of every page"
+msgstr "すべてのページの下部にボタン"
+
+msgid "Only where I put the shortcode [translaterocket_chat]"
+msgstr "ショートコード [translaterocket_chat] を置いた場所のみ"
+
+msgid "The language you read and answer in"
+msgstr "あなたが読んで返信する言語"
+
+msgid "The foreign language the chat translates"
+msgstr "チャットが翻訳する外国語"
+
+msgid "Add a language to your site first"
+msgstr "先にサイトに言語を追加してください"
+
+msgid "The language most of your foreign visitors speak. Messages in it are translated both ways; the others arrive as written. TranslateRocket Premium translates every language."
+msgstr "外国からの訪問者の多くが話す言語です。この言語のメッセージは双方向に翻訳され、ほかの言語は書かれたまま届きます。TranslateRocket Premium はすべての言語を翻訳します。"
+
+msgid "The line of welcome (write it in the language of your site: it is translated with the pages)"
+msgstr "ウェルカムメッセージ（サイトの言語で書いてください。ページと一緒に翻訳されます）"
+
+msgid "Colour"
+msgstr "色"
+
+msgid "Side of the screen"
+msgstr "画面の左右"
+
+msgid "Tell me by e-mail when a visitor writes"
+msgstr "訪問者からメッセージが来たらメールで知らせる"
+
+msgid "E-mail address"
+msgstr "メールアドレス"
+
+msgid "Ask the visitor for an e-mail (optional for them), to tell them when you answer"
+msgstr "返信を知らせるため、訪問者にメールアドレスを尋ねる（相手は任意）"
+
+msgid "Delete conversations after so many days without messages"
+msgstr "メッセージのない日数がこれを超えた会話を削除"
+
+msgid "See all results"
+msgstr "すべての結果を表示"

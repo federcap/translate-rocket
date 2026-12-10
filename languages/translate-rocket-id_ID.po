@@ -8765,3 +8765,193 @@ msgstr[0] "%d teks di halaman ini punya terjemahan dan akan diganti."
 msgid "Done: %d text replaced. Reloading the editor…"
 msgid_plural "Done: %d texts replaced. Reloading the editor…"
 msgstr[0] "Selesai: %d teks diganti. Memuat ulang editor…"
+
+msgid "Chat"
+msgstr "Obrolan"
+
+msgid "Chat with us"
+msgstr "Hubungi kami"
+
+msgid "Close the chat"
+msgstr "Tutup obrolan"
+
+msgid "Your e-mail (optional: to be told when we answer)"
+msgstr "E-mail Anda (opsional: agar diberi tahu saat kami menjawab)"
+
+msgid "You write in"
+msgstr "Anda menulis dalam"
+
+msgid "Your message"
+msgstr "Pesan Anda"
+
+msgid "Your message may be translated automatically and is kept so that we can answer you."
+msgstr "Pesan Anda dapat diterjemahkan secara otomatis dan disimpan agar kami bisa menjawab Anda."
+
+msgid "Privacy"
+msgstr "Privasi"
+
+msgid "Send"
+msgstr "Kirim"
+
+msgid "Write here…"
+msgstr "Tulis di sini…"
+
+msgid "Start a new conversation"
+msgstr "Mulai percakapan baru"
+
+msgid "The message did not go through. Try again."
+msgstr "Pesan tidak terkirim. Coba lagi."
+
+msgid "Too many messages in a short time: wait a moment."
+msgstr "Terlalu banyak pesan dalam waktu singkat: tunggu sebentar."
+
+msgid "Write your name and your message."
+msgstr "Tulis nama dan pesan Anda."
+
+msgid "Sent. We answer here as soon as we can: you can come back to this page later."
+msgstr "Terkirim. Kami menjawab di sini secepatnya: Anda bisa kembali ke halaman ini nanti."
+
+msgid "This conversation is closed."
+msgstr "Percakapan ini sudah ditutup."
+
+msgid "Show the original"
+msgstr "Tampilkan aslinya"
+
+msgid "Show the translation"
+msgstr "Tampilkan terjemahannya"
+
+msgid "not translated"
+msgstr "belum diterjemahkan"
+
+msgid "This conversation is no longer here."
+msgstr "Percakapan ini sudah tidak ada."
+
+#, php-format
+msgid "[%1$s] Chat: %2$s wrote to you (%3$s)"
+msgstr "[%1$s] Obrolan: %2$s menulis kepada Anda (%3$s)"
+
+#, php-format
+msgid "As written, in %s:"
+msgstr "Seperti ditulis, dalam %s:"
+
+msgid "Answer here:"
+msgstr "Jawab di sini:"
+
+msgid "From the phone, without logging in (a private link: do not forward it):"
+msgstr "Dari ponsel, tanpa masuk (tautan pribadi: jangan diteruskan):"
+
+msgid "Their e-mail:"
+msgstr "E-mailnya:"
+
+msgid "TranslateRocket: chat"
+msgstr "TranslateRocket: obrolan"
+
+msgid "Messages"
+msgstr "Pesan"
+
+msgid "Chat with visitors"
+msgstr "Obrolan dengan pengunjung"
+
+msgid "A small chat at the bottom of your pages. Choose one foreign language: whoever writes in it, you read in yours, and your answers reach them in theirs. Messages in other languages arrive as they were written."
+msgstr "Obrolan kecil di bagian bawah halaman Anda. Pilih satu bahasa asing: siapa pun yang menulis dalam bahasa itu, Anda membacanya dalam bahasa Anda, dan jawaban Anda sampai dalam bahasanya. Pesan dalam bahasa lain tiba seperti ditulis."
+
+msgid "TranslateRocket Premium is active: its chat, in every language, is the one your visitors see. This one is off."
+msgstr "TranslateRocket Premium aktif: pengunjung Anda melihat obrolannya, dalam semua bahasa. Yang ini dimatikan."
+
+msgid "Conversation deleted."
+msgstr "Percakapan dihapus."
+
+#, php-format
+msgid "No translation engine is set up yet: messages arrive as they were written. Add one on %s (several are free)."
+msgstr "Belum ada mesin terjemahan: pesan tiba seperti ditulis. Tambahkan satu di %s (beberapa gratis)."
+
+msgid "Conversations"
+msgstr "Percakapan"
+
+msgid "No conversation yet. When a visitor writes, it appears here and you are told by e-mail."
+msgstr "Belum ada percakapan. Saat pengunjung menulis, percakapan muncul di sini dan Anda diberi tahu lewat e-mail."
+
+msgid "closed"
+msgstr "ditutup"
+
+msgid "You"
+msgstr "Anda"
+
+msgid "the page they wrote from"
+msgstr "halaman tempat mereka menulis"
+
+#, php-format
+msgid "This visitor writes in a language the chat does not translate (it translates %s): their messages and your answers go as they are written. TranslateRocket Premium translates every language."
+msgstr "Pengunjung ini menulis dalam bahasa yang tidak diterjemahkan obrolan (yang diterjemahkan: %s): pesan mereka dan jawaban Anda dikirim seperti ditulis. TranslateRocket Premium menerjemahkan semua bahasa."
+
+msgid "Open it again"
+msgstr "Buka lagi"
+
+msgid "Close the conversation"
+msgstr "Tutup percakapan"
+
+msgid "Delete this conversation and all its messages? It cannot be undone."
+msgstr "Hapus percakapan ini beserta semua pesannya? Tidak bisa dibatalkan."
+
+msgid "Delete"
+msgstr "Hapus"
+
+msgid "Answer from the phone"
+msgstr "Jawab dari ponsel"
+
+msgid "A private link to this conversation, without logging in. Do not forward it: whoever has it can answer as you."
+msgstr "Tautan pribadi ke percakapan ini, tanpa masuk. Jangan diteruskan: siapa pun yang memilikinya dapat menjawab atas nama Anda."
+
+msgid "Private link"
+msgstr "Tautan pribadi"
+
+msgid "Choose a conversation to read it and answer."
+msgstr "Pilih percakapan untuk membaca dan menjawabnya."
+
+msgid "Turn the chat on"
+msgstr "Nyalakan obrolan"
+
+msgid "Where visitors see it"
+msgstr "Tempat pengunjung melihatnya"
+
+msgid "A button at the bottom of every page"
+msgstr "Tombol di bagian bawah setiap halaman"
+
+msgid "Only where I put the shortcode [translaterocket_chat]"
+msgstr "Hanya di tempat saya memasang shortcode [translaterocket_chat]"
+
+msgid "The language you read and answer in"
+msgstr "Bahasa yang Anda gunakan untuk membaca dan menjawab"
+
+msgid "The foreign language the chat translates"
+msgstr "Bahasa asing yang diterjemahkan obrolan"
+
+msgid "Add a language to your site first"
+msgstr "Tambahkan bahasa ke situs Anda terlebih dahulu"
+
+msgid "The language most of your foreign visitors speak. Messages in it are translated both ways; the others arrive as written. TranslateRocket Premium translates every language."
+msgstr "Bahasa yang digunakan sebagian besar pengunjung asing Anda. Pesan dalam bahasa ini diterjemahkan dua arah; yang lain tiba seperti ditulis. TranslateRocket Premium menerjemahkan semua bahasa."
+
+msgid "The line of welcome (write it in the language of your site: it is translated with the pages)"
+msgstr "Baris sambutan (tulis dalam bahasa situs Anda: diterjemahkan bersama halaman)"
+
+msgid "Colour"
+msgstr "Warna"
+
+msgid "Side of the screen"
+msgstr "Sisi layar"
+
+msgid "Tell me by e-mail when a visitor writes"
+msgstr "Beri tahu saya lewat e-mail saat pengunjung menulis"
+
+msgid "E-mail address"
+msgstr "Alamat e-mail"
+
+msgid "Ask the visitor for an e-mail (optional for them), to tell them when you answer"
+msgstr "Minta e-mail pengunjung (opsional baginya), untuk memberi tahu saat Anda menjawab"
+
+msgid "Delete conversations after so many days without messages"
+msgstr "Hapus percakapan setelah sekian hari tanpa pesan"
+
+msgid "See all results"
+msgstr "Lihat semua hasil"

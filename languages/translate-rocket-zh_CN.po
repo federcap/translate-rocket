@@ -8765,3 +8765,193 @@ msgstr[0] "此页面有 %d 条文本已有翻译，将被替换。"
 msgid "Done: %d text replaced. Reloading the editor…"
 msgid_plural "Done: %d texts replaced. Reloading the editor…"
 msgstr[0] "完成：已替换 %d 条文本。正在重新加载编辑器…"
+
+msgid "Chat"
+msgstr "聊天"
+
+msgid "Chat with us"
+msgstr "联系我们"
+
+msgid "Close the chat"
+msgstr "关闭聊天"
+
+msgid "Your e-mail (optional: to be told when we answer)"
+msgstr "您的邮箱（可选：我们回复时通知您）"
+
+msgid "You write in"
+msgstr "您使用的语言"
+
+msgid "Your message"
+msgstr "您的消息"
+
+msgid "Your message may be translated automatically and is kept so that we can answer you."
+msgstr "您的消息可能会被自动翻译，并会保存以便我们回复您。"
+
+msgid "Privacy"
+msgstr "隐私"
+
+msgid "Send"
+msgstr "发送"
+
+msgid "Write here…"
+msgstr "在此输入…"
+
+msgid "Start a new conversation"
+msgstr "开始新的对话"
+
+msgid "The message did not go through. Try again."
+msgstr "消息未发送成功，请重试。"
+
+msgid "Too many messages in a short time: wait a moment."
+msgstr "短时间内消息过多，请稍等。"
+
+msgid "Write your name and your message."
+msgstr "请填写您的姓名和消息。"
+
+msgid "Sent. We answer here as soon as we can: you can come back to this page later."
+msgstr "已发送。我们会尽快在这里回复：您可以稍后再回到此页面。"
+
+msgid "This conversation is closed."
+msgstr "此对话已关闭。"
+
+msgid "Show the original"
+msgstr "显示原文"
+
+msgid "Show the translation"
+msgstr "显示译文"
+
+msgid "not translated"
+msgstr "未翻译"
+
+msgid "This conversation is no longer here."
+msgstr "此对话已不存在。"
+
+#, php-format
+msgid "[%1$s] Chat: %2$s wrote to you (%3$s)"
+msgstr "[%1$s] 聊天：%2$s 给您发了消息（%3$s）"
+
+#, php-format
+msgid "As written, in %s:"
+msgstr "原文（%s）："
+
+msgid "Answer here:"
+msgstr "在此回复："
+
+msgid "From the phone, without logging in (a private link: do not forward it):"
+msgstr "在手机上，无需登录（私人链接：请勿转发）："
+
+msgid "Their e-mail:"
+msgstr "对方邮箱："
+
+msgid "TranslateRocket: chat"
+msgstr "TranslateRocket：聊天"
+
+msgid "Messages"
+msgstr "消息"
+
+msgid "Chat with visitors"
+msgstr "与访客聊天"
+
+msgid "A small chat at the bottom of your pages. Choose one foreign language: whoever writes in it, you read in yours, and your answers reach them in theirs. Messages in other languages arrive as they were written."
+msgstr "页面底部的小型聊天。选择一种外语：用这种语言写的消息您可以用自己的语言阅读，您的回复会以对方的语言送达。其他语言的消息按原文送达。"
+
+msgid "TranslateRocket Premium is active: its chat, in every language, is the one your visitors see. This one is off."
+msgstr "TranslateRocket Premium 已启用：访客看到的是它的聊天，支持所有语言。此聊天已关闭。"
+
+msgid "Conversation deleted."
+msgstr "对话已删除。"
+
+#, php-format
+msgid "No translation engine is set up yet: messages arrive as they were written. Add one on %s (several are free)."
+msgstr "尚未设置翻译引擎：消息按原文送达。请在 %s 中添加一个（有几个是免费的）。"
+
+msgid "Conversations"
+msgstr "对话"
+
+msgid "No conversation yet. When a visitor writes, it appears here and you are told by e-mail."
+msgstr "还没有对话。访客发消息后会显示在这里，并通过邮件通知您。"
+
+msgid "closed"
+msgstr "已关闭"
+
+msgid "You"
+msgstr "您"
+
+msgid "the page they wrote from"
+msgstr "对方发消息的页面"
+
+#, php-format
+msgid "This visitor writes in a language the chat does not translate (it translates %s): their messages and your answers go as they are written. TranslateRocket Premium translates every language."
+msgstr "此访客使用的语言聊天不翻译（它翻译 %s）：对方的消息和您的回复按原文发送。TranslateRocket Premium 翻译所有语言。"
+
+msgid "Open it again"
+msgstr "重新打开"
+
+msgid "Close the conversation"
+msgstr "关闭对话"
+
+msgid "Delete this conversation and all its messages? It cannot be undone."
+msgstr "删除此对话及其所有消息？此操作无法撤销。"
+
+msgid "Delete"
+msgstr "删除"
+
+msgid "Answer from the phone"
+msgstr "在手机上回复"
+
+msgid "A private link to this conversation, without logging in. Do not forward it: whoever has it can answer as you."
+msgstr "无需登录即可打开此对话的私人链接。请勿转发：持有链接的人可以以您的身份回复。"
+
+msgid "Private link"
+msgstr "私人链接"
+
+msgid "Choose a conversation to read it and answer."
+msgstr "选择一个对话来阅读和回复。"
+
+msgid "Turn the chat on"
+msgstr "开启聊天"
+
+msgid "Where visitors see it"
+msgstr "访客看到它的位置"
+
+msgid "A button at the bottom of every page"
+msgstr "每个页面底部的按钮"
+
+msgid "Only where I put the shortcode [translaterocket_chat]"
+msgstr "仅在我放置短代码 [translaterocket_chat] 的地方"
+
+msgid "The language you read and answer in"
+msgstr "您阅读和回复使用的语言"
+
+msgid "The foreign language the chat translates"
+msgstr "聊天翻译的外语"
+
+msgid "Add a language to your site first"
+msgstr "请先为网站添加一种语言"
+
+msgid "The language most of your foreign visitors speak. Messages in it are translated both ways; the others arrive as written. TranslateRocket Premium translates every language."
+msgstr "大多数外国访客使用的语言。这种语言的消息双向翻译；其他语言按原文送达。TranslateRocket Premium 翻译所有语言。"
+
+msgid "The line of welcome (write it in the language of your site: it is translated with the pages)"
+msgstr "欢迎语（请用网站的语言填写：它会随页面一起翻译）"
+
+msgid "Colour"
+msgstr "颜色"
+
+msgid "Side of the screen"
+msgstr "屏幕一侧"
+
+msgid "Tell me by e-mail when a visitor writes"
+msgstr "访客发消息时通过邮件通知我"
+
+msgid "E-mail address"
+msgstr "邮箱地址"
+
+msgid "Ask the visitor for an e-mail (optional for them), to tell them when you answer"
+msgstr "向访客索要邮箱（对方可选填），以便您回复时通知对方"
+
+msgid "Delete conversations after so many days without messages"
+msgstr "无新消息超过这么多天后删除对话"
+
+msgid "See all results"
+msgstr "查看全部结果"

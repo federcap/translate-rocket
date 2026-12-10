@@ -104,6 +104,19 @@
 		}
 	} );
 
+	// 1.8.80 (Federico, 10/12): «See all results» opens the results page, with the visitor's filters.
+	function seeAll( box ) {
+		var f = box.querySelector( '.trrocket-search-form' );
+		if ( ! f ) {
+			return false;
+		}
+		if ( f.requestSubmit ) {
+			f.requestSubmit();
+			return true;
+		}
+		return false;
+	}
+
 	// Suggestions while typing: 3 letters, a short pause, the answers kept for the page's life.
 	var memoria = {};
 	function suggest( box, input ) {
@@ -130,6 +143,9 @@
 				hideList( box );
 				return;
 			}
+			var quanti = parseInt( box.getAttribute( 'data-count' ) || '6', 10 ),
+				altri = items.length > quanti;
+			items = items.slice( 0, quanti );
 			items.forEach( function ( it, n ) {
 				var li = document.createElement( 'li' ),
 					a = document.createElement( 'a' ),
@@ -145,6 +161,25 @@
 				li.appendChild( a );
 				list.appendChild( li );
 			} );
+			if ( altri && f ) {
+				var mli = document.createElement( 'li' ),
+					ma = document.createElement( 'a' ),
+					mu = new URL( f.getAttribute( 'action' ) || window.location.href, window.location.href );
+				mu.searchParams.set( 's', q );
+				mli.setAttribute( 'role', 'option' );
+				mli.className = 'trrocket-search-more';
+				mli.id = list.id + '-' + items.length;
+				ma.href = mu.toString();
+				ma.textContent = ( box.getAttribute( 'data-more' ) || 'See all results' ) + ' \u2192';
+				ma.tabIndex = -1;
+				ma.addEventListener( 'click', function ( ev ) {
+					if ( seeAll( box ) ) {
+						ev.preventDefault();
+					}
+				} );
+				mli.appendChild( ma );
+				list.appendChild( mli );
+			}
 			list.hidden = false;
 			input.setAttribute( 'aria-expanded', 'true' );
 		};
@@ -158,7 +193,7 @@
 		var fine = function () {
 			box.classList.remove( 'trrocket-search--loading' );
 		};
-		var dati = 'q=' + encodeURIComponent( q ) + '&lang=' + encodeURIComponent( box.getAttribute( 'data-lang' ) || '' ) + '&types=' + encodeURIComponent( types ) + '&all=' + all + '&n=' + ( box.getAttribute( 'data-count' ) || '6' );
+		var dati = 'q=' + encodeURIComponent( q ) + '&lang=' + encodeURIComponent( box.getAttribute( 'data-lang' ) || '' ) + '&types=' + encodeURIComponent( types ) + '&all=' + all + '&n=' + ( parseInt( box.getAttribute( 'data-count' ) || '6', 10 ) + 1 );
 		// 1.8.10: the light endpoint (suggest.php) answers in a fraction of the time of the REST one, because it
 		// starts only a slice of WordPress. If a host blocks it, or it errs, the REST one takes over for the visit.
 		var leggero = box.getAttribute( 'data-light' );
@@ -222,6 +257,9 @@
 		if ( 'Enter' === e.key ) {
 			if ( cur >= 0 ) {
 				e.preventDefault();
+				if ( opts[ cur ].classList.contains( 'trrocket-search-more' ) && seeAll( box ) ) {
+					return;
+				}
 				window.location.href = opts[ cur ].querySelector( 'a' ).href;
 			}
 			return;

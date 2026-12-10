@@ -86,7 +86,7 @@ final class Convert {
 	/**
 	 * What a conversion would do, without writing anything.
 	 *
-	 * @return array{changed:int,missing:string[],parts:array<string,int>,kept:string[]}|\WP_Error
+	 * @return array{changed:int,missing:string[],missing_src:string[],pairs:array<string,string>,parts:array<string,int>,kept:string[]}|\WP_Error
 	 */
 	public static function preview( int $post_id, string $lang ) {
 		return self::run( $post_id, $lang, false );
@@ -95,10 +95,64 @@ final class Convert {
 	/**
 	 * Write the translation in place of the original.
 	 *
-	 * @return array{changed:int,missing:string[],parts:array<string,int>,kept:string[]}|\WP_Error
+	 * @return array{changed:int,missing:string[],missing_src:string[],pairs:array<string,string>,parts:array<string,int>,kept:string[]}|\WP_Error
 	 */
 	public static function convert( int $post_id, string $lang ) {
 		return self::run( $post_id, $lang, true );
+	}
+
+	/**
+	 * Lists a sentence with no saved translation. $src is the form the saved translations are looked up
+	 * by — with the <1>…</1> placeholders for a sentence with links or bold — when it differs from the
+	 * text shown (9/12/2026, for Premium: a translation stored under the shown text was never found).
+	 *
+	 * @param array<string,mixed> $st State.
+	 */
+	private static function miss( array &$st, string $shown, ?string $src = null ): void {
+		$st['missing'][]     = $shown;
+		$st['missing_src'][] = null === $src ? $shown : $src;
+	}
+
+	/**
+	 * Notes which saved original became which written text (9/12/2026, for Premium: after a whole-site
+	 * conversion the other languages' translations can be filed again under the new originals).
+	 *
+	 * @param array<string,mixed> $st State.
+	 */
+	private static function pair( array &$st, string $old, string $written ): void {
+		$st['pairs'][ $old ] = $written;
+	}
+
+	/**
+	 * The saved translations of some originals into a language, found with the same forgiving lookup
+	 * the conversion uses (raw, collapsed spaces, curly quotes, entities). Keys are the texts asked for.
+	 *
+	 * @param string[] $texts Originals, as in «pairs» keys.
+	 * @return array<string,string>
+	 */
+	public static function translations_of( array $texts, string $lang ): array {
+		if ( ! self::lang_ok( $lang ) ) {
+			return array();
+		}
+		return self::lookup( array_values( array_filter( array_map( 'strval', $texts ), 'strlen' ) ), $lang );
+	}
+
+	/**
+	 * The lookup forms of the missing sentences, same order and same cap as «missing» once made unique.
+	 *
+	 * @param array<string,mixed> $st State.
+	 * @return string[]
+	 */
+	private static function missing_src( array $st, int $cap ): array {
+		$src = (array) ( $st['missing_src'] ?? array() );
+		$out = array();
+		foreach ( array_unique( (array) $st['missing'] ) as $i => $shown ) {
+			$out[] = (string) ( $src[ $i ] ?? $shown );
+			if ( count( $out ) >= $cap ) {
+				break;
+			}
+		}
+		return $out;
 	}
 
 	/**
@@ -107,21 +161,23 @@ final class Convert {
 	 * TranslateRocket Premium's «whole site»). Plain text goes whole or line by line, HTML keeps its own
 	 * tags; if the HTML would not come back with the same elements, the value comes back unchanged.
 	 *
-	 * @return array{text:string,changed:int,missing:string[]}
+	 * @return array{text:string,changed:int,missing:string[],missing_src:string[],pairs:array<string,string>}
 	 */
 	public static function value( string $value, string $lang ): array {
 		$st = array( 'changed' => 0, 'missing' => array(), 'parts' => array(), 'kept' => array() );
 		if ( '' === trim( $value ) || ! self::lang_ok( $lang ) || ! class_exists( '\DOMDocument' ) ) {
-			return array( 'text' => $value, 'changed' => 0, 'missing' => array() );
+			return array( 'text' => $value, 'changed' => 0, 'missing' => array(), 'missing_src' => array(), 'pairs' => array() );
 		}
 		$new = self::bake_value( $value, $lang, $st, true );
 		if ( $new !== $value && false !== strpos( $value, '<' ) && ! self::same_structure( $value, $new ) ) {
-			return array( 'text' => $value, 'changed' => 0, 'missing' => array() );
+			return array( 'text' => $value, 'changed' => 0, 'missing' => array(), 'missing_src' => array(), 'pairs' => array() );
 		}
 		return array(
 			'text'    => $new,
 			'changed' => (int) $st['changed'],
 			'missing' => array_values( array_unique( $st['missing'] ) ),
+			'missing_src' => self::missing_src( $st, PHP_INT_MAX ),
+			'pairs'       => (array) ( $st['pairs'] ?? array() ),
 		);
 	}
 
@@ -216,10 +272,13 @@ final class Convert {
 			if ( $new !== $val ) {
 				$new_meta[ $key ]     = $new;
 				$st['changed']       += $quiet['changed'];
+				$st['pairs']          = array_merge( (array) ( $st['pairs'] ?? array() ), (array) ( $quiet['pairs'] ?? array() ) );
 				$st['parts']['seo']   = ( $st['parts']['seo'] ?? 0 ) + ( $st['changed'] - $before );
 			}
 		}
 
+		$st['missing_src'] = self::missing_src( $st, 50 );
+		$st['pairs']       = (array) ( $st['pairs'] ?? array() );
 		$st['missing'] = array_slice( array_values( array_unique( $st['missing'] ) ), 0, 50 );
 
 		if ( ! $write || ( empty( $new_post ) && empty( $new_meta ) ) ) {
@@ -444,6 +503,7 @@ final class Convert {
 		$map = self::lookup( array( $t ), $lang );
 		if ( isset( $map[ $t ] ) ) {
 			++$st['changed'];
+			self::pair( $st, $t, self::plain( $map[ $t ] ) );
 			return str_replace( $t, self::plain( $map[ $t ] ), $text );
 		}
 		if ( false !== strpos( $t, "\n" ) ) {
@@ -455,9 +515,10 @@ final class Convert {
 				if ( '' !== $k && isset( $map[ $k ] ) ) {
 					$out .= str_replace( $k, self::plain( $map[ $k ] ), $line );
 					++$st['changed'];
+					self::pair( $st, $k, self::plain( $map[ $k ] ) );
 				} else {
 					if ( $list && self::worth( $k ) ) {
-						$st['missing'][] = $k;
+						self::miss( $st, $k );
 					}
 					$out .= $line;
 				}
@@ -465,7 +526,7 @@ final class Convert {
 			return $out;
 		}
 		if ( $list && self::worth( $t ) ) {
-			$st['missing'][] = $t;
+			self::miss( $st, $t );
 		}
 		return $text;
 	}
@@ -607,6 +668,7 @@ final class Convert {
 				}
 				$changed = true;
 				++$st['changed'];
+				self::pair( $st, $src, (string) $map[ $src ] );
 				continue;
 			}
 			// No translation for the whole sentence: its pieces are tried one by one below (sites
@@ -620,7 +682,7 @@ final class Convert {
 				$inside[ spl_object_id( $n ) ] = 'unit';
 			}
 			if ( 0 === $pieces && $list && self::worth( wp_strip_all_tags( InlineText::to_tags( $src ) ) ) ) {
-				$st['missing'][] = trim( wp_strip_all_tags( InlineText::to_tags( $src ) ) );
+				self::miss( $st, trim( wp_strip_all_tags( InlineText::to_tags( $src ) ) ), $src );
 			}
 		}
 		foreach ( $nodes as $node ) {
@@ -637,8 +699,9 @@ final class Convert {
 				$node->nodeValue = str_replace( $t, self::plain( $map[ $t ] ), $val );
 				$changed         = true;
 				++$st['changed'];
+				self::pair( $st, $t, self::plain( $map[ $t ] ) );
 			} elseif ( '' === $state && $list && self::worth( $t ) ) {
-				$st['missing'][] = $t;
+				self::miss( $st, $t );
 			}
 		}
 		foreach ( $attrs as $p ) {
@@ -648,6 +711,7 @@ final class Convert {
 				$el->setAttribute( $attr, self::plain( $map[ $t ] ) );
 				$changed = true;
 				++$st['changed'];
+				self::pair( $st, $t, self::plain( $map[ $t ] ) );
 			}
 		}
 		if ( ! $changed ) {

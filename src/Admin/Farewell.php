@@ -178,7 +178,9 @@ class Farewell {
 				// phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching, WordPress.DB.PreparedSQL.InterpolatedNotPrepared
 				$strings = (int) $wpdb->get_var( "SELECT COUNT(*) FROM {$table}" );
 			}
-			set_transient( 'trrocket_conta_frasi', $strings, DAY_IN_SECONDS );
+			// 9/12/2026 (an exit report said «strings 0» on a site where 531 had been read): a 0 kept for a day
+			// hid the reading done in the meantime. Only a real count is kept for long.
+			set_transient( 'trrocket_conta_frasi', $strings, $strings > 0 ? DAY_IN_SECONDS : 5 * MINUTE_IN_SECONDS );
 		}
 		$strings = (int) $strings;
 		// 9/10/2026: the engine lives in «active_provider»; the old keys read here never existed, so
@@ -201,7 +203,7 @@ class Farewell {
 			foreach ( (array) ( $settings['target_languages'] ?? array() ) as $code ) {
 				$tradotte += \TranslateRocket\Strings::translated_count( (string) $code, true );
 			}
-			set_transient( 'trrocket_conta_tradotte', $tradotte, HOUR_IN_SECONDS );
+			set_transient( 'trrocket_conta_tradotte', $tradotte, $tradotte > 0 ? HOUR_IN_SECONDS : 5 * MINUTE_IN_SECONDS );
 		}
 		$sw   = (array) ( $settings['switcher'] ?? array() );
 		$dove = ! empty( $sw['in_menu'] ) ? 'menu' : ( ! empty( $sw['in_spot'] ) ? 'spot' : ( ! empty( $sw['floating'] ) ? 'floating' : 'manual' ) );

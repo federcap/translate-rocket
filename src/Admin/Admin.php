@@ -4917,6 +4917,7 @@ JS;
 			'translate-rocket-ai'         => array( __( 'AI', 'translate-rocket' ), 'dashicons-superhero' ),
 			'translate-rocket-switcher'   => array( __( 'Switcher', 'translate-rocket' ), 'dashicons-flag' ),
 			'translate-rocket-search'     => array( __( 'Search', 'translate-rocket' ), 'dashicons-search' ), // 1.8.8: the search box, its own screen
+			'translate-rocket-chat'       => array( __( 'Chat', 'translate-rocket' ), 'dashicons-format-chat' ), // 1.8.80: chat with visitors in one foreign language
 			'translate-rocket-memory'     => array( __( 'Memory', 'translate-rocket' ), 'dashicons-database' ),
 		);
 		$altre = array(

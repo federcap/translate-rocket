@@ -5,7 +5,7 @@ Tags: translate, translation, multilingual, language, woocommerce
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.8.79
+Stable tag: 1.8.80
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -116,6 +116,7 @@ This plugin can connect to third-party services, but only with your involvement:
   * Groq — service: https://console.groq.com , privacy: https://groq.com/privacy-policy/
   * OpenRouter (and the provider of the model you pick there) — service: https://openrouter.ai , privacy: https://openrouter.ai/privacy . With an OpenRouter key saved, the dashboard also asks https://openrouter.ai/api/v1/key, at most twice a day, how many free-model requests a day your account has (50, or 1,000 after you bought credit); only the key is sent, no text.
   * Model watch: for each AI engine you use with your own key, once a day (and when a translation is refused because of the model) your server asks the provider for its list of models, with your key and no text, to know whether the model you chose still exists. The list is kept on your site for a day.
+  * Chat with visitors (only if you turn it on in TranslateRocket → Chat): the messages written in the chat by a visitor and by you, between your language and the foreign language you chose, are sent to the translation engine you use, like the text of your pages, to be translated. Messages are kept on your site; nothing is sent to translaterocket.com.
   * DeepSeek — service: https://platform.deepseek.com , terms: https://cdn.deepseek.com/policies/en-US/deepseek-open-platform-terms-of-service.html , privacy: https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html
   * Qwen, on Alibaba Cloud Model Studio (in the region of your key: Singapore, United States or China) — service: https://www.alibabacloud.com/product/modelstudio , privacy: https://www.alibabacloud.com/help/en/legal/latest/alibaba-cloud-international-website-privacy-policy
 * **TranslateRocket server (optional, only if you paste a connection code).** For sites looked after by a web agency. The agency runs TranslateRocket Premium on its own WordPress site and gives you a connection code. If you paste it in the «TranslateRocket server» engine and ask to translate, the sentences to translate, your site's address, the two language codes and the names you protect in «Words & phrases» that appear in those sentences are sent to the WordPress site named in the code, which returns the translations. Each request is signed with the code; its secret part is never sent. That site is chosen by you and run by your agency, not by us: its terms and privacy policy are the agency's. Nothing is sent to translaterocket.com. No request is made until you paste a code.
@@ -239,6 +240,12 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 6. Design the language switcher — dropdown or list, flags, colours — with a live preview.
 
 == Changelog ==
+
+= 1.8.80 =
+* New: chat with your visitors in one foreign language (TranslateRocket → Chat, off until you turn it on). A small button at the bottom of your pages, or only where you put [translaterocket_chat]. Choose the foreign language most of your visitors speak: whoever writes in it, you read in yours, and your answers reach them in theirs, with your translation engine. You answer from the Chat screen, or from your phone through a private link, and you are told by e-mail. Conversations are kept on your site, deleted after the days you choose, and included in WordPress's privacy export and erase tools. TranslateRocket Premium translates every language and takes over the conversations when it is active.
+* New: «See all results» at the end of the search suggestions when there are more than fit. It opens the full results page with the visitor's filters, in the page's language, by click or keyboard.
+* Improved: the exit report keeps a count of zero for 5 minutes instead of a day, so it no longer says «0 strings» after hundreds were read.
+* For TranslateRocket Premium: the conversion of a page lists the sentences still missing in their lookup form and the pairs it wrote, so a whole-site conversion can re-file the other languages.
 
 = 1.8.79 =
 * New: «Convert to another language» (Advanced view, on the screen of a page or post). For a site that must be in ONE language — a template or products imported in English, a site that sells in one country: the translation already saved is written into the page itself, in place of the original text. «Check what would change» first, nothing written; your tags, links, images, blocks and Elementor layout stay as they are; a copy of the original is kept and «Put the original back» restores it exactly.
@@ -895,6 +902,9 @@ plugin and readable at
 https://plugins.svn.wordpress.org/translate-rocket/trunk/changelog.txt
 
 == Upgrade Notice ==
+
+= 1.8.80 =
+New: chat with your visitors in one foreign language (off until you turn it on); «See all results» in the search suggestions.
 
 = 1.8.79 =
 New: convert a page into another language (the translation written in place of the original, with «Put the original back»); AI models retired by a provider are replaced by themselves.

@@ -22,6 +22,12 @@ if ( is_array( $trrocket_settings ) && ! empty( $trrocket_settings['delete_data_
 	$wpdb->query( "DROP TABLE IF EXISTS {$wpdb->prefix}trrocket_occurrences" );
 	$wpdb->query( "DROP TABLE IF EXISTS {$wpdb->prefix}trrocket_search" );
 	$wpdb->query( "DROP TABLE IF EXISTS {$wpdb->prefix}trrocket_stats" );
+	$wpdb->query( "DROP TABLE IF EXISTS {$wpdb->prefix}trrocket_chat_msgs" ); // 1.8.80: the chat with visitors
+	$wpdb->query( "DROP TABLE IF EXISTS {$wpdb->prefix}trrocket_chats" );
+	delete_option( 'trrocket_chat' );
+	delete_option( 'trrocket_chat_db' );
+	delete_option( 'trrocket_chat_phrases' );
+	wp_clear_scheduled_hook( 'trrocket_chat_daily' );
 	wp_clear_scheduled_hook( 'trrocket_stats_prune' );
 	delete_option( 'trrocket_search_cursor' );
 	delete_option( 'trrocket_dyn_miss' );

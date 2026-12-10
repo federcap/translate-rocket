@@ -8799,3 +8799,193 @@ msgid "Done: %d text replaced. Reloading the editor…"
 msgid_plural "Done: %d texts replaced. Reloading the editor…"
 msgstr[0] "انجام شد: %d متن جایگزین شد. در حال بارگذاری دوبارهٔ ویرایشگر…"
 msgstr[1] "انجام شد: %d متن جایگزین شد. در حال بارگذاری دوبارهٔ ویرایشگر…"
+
+msgid "Chat"
+msgstr "گفتگو"
+
+msgid "Chat with us"
+msgstr "با ما گفتگو کنید"
+
+msgid "Close the chat"
+msgstr "بستن گفتگو"
+
+msgid "Your e-mail (optional: to be told when we answer)"
+msgstr "ایمیل شما (اختیاری: برای اطلاع از پاسخ ما)"
+
+msgid "You write in"
+msgstr "شما می‌نویسید به"
+
+msgid "Your message"
+msgstr "پیام شما"
+
+msgid "Your message may be translated automatically and is kept so that we can answer you."
+msgstr "پیام شما ممکن است به‌صورت خودکار ترجمه شود و برای پاسخ دادن به شما نگه داشته می‌شود."
+
+msgid "Privacy"
+msgstr "حریم خصوصی"
+
+msgid "Send"
+msgstr "ارسال"
+
+msgid "Write here…"
+msgstr "اینجا بنویسید…"
+
+msgid "Start a new conversation"
+msgstr "شروع یک گفتگوی جدید"
+
+msgid "The message did not go through. Try again."
+msgstr "پیام ارسال نشد. دوباره تلاش کنید."
+
+msgid "Too many messages in a short time: wait a moment."
+msgstr "پیام‌های زیاد در زمان کوتاه: کمی صبر کنید."
+
+msgid "Write your name and your message."
+msgstr "نام و پیام خود را بنویسید."
+
+msgid "Sent. We answer here as soon as we can: you can come back to this page later."
+msgstr "ارسال شد. هرچه زودتر همین‌جا پاسخ می‌دهیم: می‌توانید بعداً به این صفحه برگردید."
+
+msgid "This conversation is closed."
+msgstr "این گفتگو بسته شده است."
+
+msgid "Show the original"
+msgstr "نمایش متن اصلی"
+
+msgid "Show the translation"
+msgstr "نمایش ترجمه"
+
+msgid "not translated"
+msgstr "ترجمه نشده"
+
+msgid "This conversation is no longer here."
+msgstr "این گفتگو دیگر وجود ندارد."
+
+#, php-format
+msgid "[%1$s] Chat: %2$s wrote to you (%3$s)"
+msgstr "[%1$s] گفتگو: %2$s برای شما نوشت (%3$s)"
+
+#, php-format
+msgid "As written, in %s:"
+msgstr "همان‌طور که نوشته شده، به %s:"
+
+msgid "Answer here:"
+msgstr "اینجا پاسخ دهید:"
+
+msgid "From the phone, without logging in (a private link: do not forward it):"
+msgstr "از تلفن، بدون ورود (یک پیوند خصوصی: آن را برای کسی نفرستید):"
+
+msgid "Their e-mail:"
+msgstr "ایمیل او:"
+
+msgid "TranslateRocket: chat"
+msgstr "TranslateRocket: گفتگو"
+
+msgid "Messages"
+msgstr "پیام‌ها"
+
+msgid "Chat with visitors"
+msgstr "گفتگو با بازدیدکنندگان"
+
+msgid "A small chat at the bottom of your pages. Choose one foreign language: whoever writes in it, you read in yours, and your answers reach them in theirs. Messages in other languages arrive as they were written."
+msgstr "یک گفتگوی کوچک پایین صفحه‌های شما. یک زبان خارجی انتخاب کنید: هر کس به آن زبان بنویسد، شما به زبان خودتان می‌خوانید و پاسخ‌هایتان به زبان او می‌رسد. پیام‌ها به زبان‌های دیگر همان‌طور که نوشته شده‌اند می‌رسند."
+
+msgid "TranslateRocket Premium is active: its chat, in every language, is the one your visitors see. This one is off."
+msgstr "TranslateRocket Premium فعال است: بازدیدکنندگان گفتگوی آن را به همه زبان‌ها می‌بینند. این یکی خاموش است."
+
+msgid "Conversation deleted."
+msgstr "گفتگو حذف شد."
+
+#, php-format
+msgid "No translation engine is set up yet: messages arrive as they were written. Add one on %s (several are free)."
+msgstr "هنوز هیچ موتور ترجمه‌ای تنظیم نشده است: پیام‌ها همان‌طور که نوشته شده‌اند می‌رسند. یکی را در %s اضافه کنید (چندتا رایگان هستند)."
+
+msgid "Conversations"
+msgstr "گفتگوها"
+
+msgid "No conversation yet. When a visitor writes, it appears here and you are told by e-mail."
+msgstr "هنوز گفتگویی نیست. وقتی بازدیدکننده‌ای بنویسد، اینجا نمایش داده می‌شود و ایمیلی برایتان می‌آید."
+
+msgid "closed"
+msgstr "بسته"
+
+msgid "You"
+msgstr "شما"
+
+msgid "the page they wrote from"
+msgstr "صفحه‌ای که از آن نوشته است"
+
+#, php-format
+msgid "This visitor writes in a language the chat does not translate (it translates %s): their messages and your answers go as they are written. TranslateRocket Premium translates every language."
+msgstr "این بازدیدکننده به زبانی می‌نویسد که گفتگو ترجمه نمی‌کند (زبانی که ترجمه می‌کند: %s): پیام‌های او و پاسخ‌های شما همان‌طور که نوشته شده‌اند می‌روند. TranslateRocket Premium همه زبان‌ها را ترجمه می‌کند."
+
+msgid "Open it again"
+msgstr "باز کردن دوباره"
+
+msgid "Close the conversation"
+msgstr "بستن گفتگو"
+
+msgid "Delete this conversation and all its messages? It cannot be undone."
+msgstr "این گفتگو و همه پیام‌هایش حذف شود؟ قابل بازگشت نیست."
+
+msgid "Delete"
+msgstr "حذف"
+
+msgid "Answer from the phone"
+msgstr "پاسخ از تلفن"
+
+msgid "A private link to this conversation, without logging in. Do not forward it: whoever has it can answer as you."
+msgstr "یک پیوند خصوصی به این گفتگو، بدون ورود. آن را برای کسی نفرستید: هر کس آن را داشته باشد می‌تواند به جای شما پاسخ دهد."
+
+msgid "Private link"
+msgstr "پیوند خصوصی"
+
+msgid "Choose a conversation to read it and answer."
+msgstr "یک گفتگو را برای خواندن و پاسخ دادن انتخاب کنید."
+
+msgid "Turn the chat on"
+msgstr "روشن کردن گفتگو"
+
+msgid "Where visitors see it"
+msgstr "جایی که بازدیدکنندگان آن را می‌بینند"
+
+msgid "A button at the bottom of every page"
+msgstr "یک دکمه پایین هر صفحه"
+
+msgid "Only where I put the shortcode [translaterocket_chat]"
+msgstr "فقط جایی که کد کوتاه [translaterocket_chat] را بگذارم"
+
+msgid "The language you read and answer in"
+msgstr "زبانی که با آن می‌خوانید و پاسخ می‌دهید"
+
+msgid "The foreign language the chat translates"
+msgstr "زبان خارجی‌ای که گفتگو ترجمه می‌کند"
+
+msgid "Add a language to your site first"
+msgstr "ابتدا یک زبان به سایت اضافه کنید"
+
+msgid "The language most of your foreign visitors speak. Messages in it are translated both ways; the others arrive as written. TranslateRocket Premium translates every language."
+msgstr "زبانی که بیشتر بازدیدکنندگان خارجی شما با آن صحبت می‌کنند. پیام‌ها به این زبان در هر دو جهت ترجمه می‌شوند؛ بقیه همان‌طور که نوشته شده‌اند می‌رسند. TranslateRocket Premium همه زبان‌ها را ترجمه می‌کند."
+
+msgid "The line of welcome (write it in the language of your site: it is translated with the pages)"
+msgstr "خط خوشامد (به زبان سایت خود بنویسید: همراه صفحه‌ها ترجمه می‌شود)"
+
+msgid "Colour"
+msgstr "رنگ"
+
+msgid "Side of the screen"
+msgstr "سمت صفحه"
+
+msgid "Tell me by e-mail when a visitor writes"
+msgstr "وقتی بازدیدکننده‌ای می‌نویسد با ایمیل به من خبر بده"
+
+msgid "E-mail address"
+msgstr "نشانی ایمیل"
+
+msgid "Ask the visitor for an e-mail (optional for them), to tell them when you answer"
+msgstr "از بازدیدکننده ایمیل بخواه (برای او اختیاری)، تا وقتی پاسخ دادی به او خبر داده شود"
+
+msgid "Delete conversations after so many days without messages"
+msgstr "حذف گفتگوها پس از این تعداد روز بدون پیام"
+
+msgid "See all results"
+msgstr "دیدن همه نتایج"

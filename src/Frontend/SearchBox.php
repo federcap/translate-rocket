@@ -134,6 +134,23 @@ class SearchBox {
 	);
 
 	/**
+	 * «See all results» in each language: the last row of the suggestions when there are more than fit.
+	 *
+	 * @var array<string,string>
+	 */
+	const TUTTI = array(
+		'en' => 'See all results', 'it' => 'Vedi tutti i risultati', 'es' => 'Ver todos los resultados', 'fr' => 'Voir tous les résultats',
+		'de' => 'Alle Ergebnisse anzeigen', 'pt' => 'Ver todos os resultados', 'nl' => 'Alle resultaten bekijken', 'ru' => 'Все результаты',
+		'pl' => 'Zobacz wszystkie wyniki', 'sv' => 'Visa alla resultat', 'da' => 'Se alle resultater', 'fi' => 'Näytä kaikki tulokset',
+		'no' => 'Se alle resultater', 'cs' => 'Zobrazit všechny výsledky', 'el' => 'Όλα τα αποτελέσματα', 'tr' => 'Tüm sonuçları gör',
+		'ar' => 'عرض كل النتائج', 'he' => 'הצג את כל התוצאות', 'hi' => 'सभी परिणाम देखें', 'ja' => 'すべての結果を見る', 'ko' => '모든 결과 보기',
+		'zh' => '查看全部结果', 'zh-tw' => '查看所有結果', 'uk' => 'Усі результати', 'ro' => 'Vezi toate rezultatele', 'hu' => 'Összes találat',
+		'bg' => 'Всички резултати', 'hr' => 'Prikaži sve rezultate', 'sk' => 'Zobraziť všetky výsledky', 'sl' => 'Prikaži vse rezultate',
+		'th' => 'ดูผลลัพธ์ทั้งหมด', 'vi' => 'Xem tất cả kết quả', 'id' => 'Lihat semua hasil', 'ms' => 'Lihat semua hasil', 'fa' => 'مشاهده همه نتایج',
+		'ca' => 'Veure tots els resultats',
+	);
+
+	/**
 	 * «Close» in each language, for the overlay's button.
 	 *
 	 * @var array<string,string>
@@ -215,7 +232,7 @@ class SearchBox {
 		if ( ! in_array( $lang, $public, true ) ) {
 			$lang = (string) $router->default_language();
 		}
-		$n     = max( 3, min( 12, (int) $req->get_param( 'n' ) ) );
+		$n     = max( 3, min( 13, (int) $req->get_param( 'n' ) ) ); // 1.8.80: the box asks one more than it shows, to know if there are others.
 		$tipi  = self::clean_types( (string) $req->get_param( 'types' ) );
 		$tutte = '1' === (string) $req->get_param( 'all' );
 		// Kept 10 minutes: the same letters typed by many visitors cost one search (renewed when translations change).
@@ -474,10 +491,12 @@ class SearchBox {
 		$suggest = ( 'yes' === (string) $atts['autocomplete'] || '1' === (string) $atts['autocomplete'] ) && Search::enabled();
 		list( $parola, $gia ) = self::word( self::PAROLA, __( 'Search', 'translate-rocket' ) );
 		list( $chiudi )       = self::word( self::CHIUDI, __( 'Close', 'translate-rocket' ) );
+		list( $tutti )        = self::word( self::TUTTI, __( 'See all results', 'translate-rocket' ) );
 		// 17/10/2026: the preview in the dashboard speaks the plugin's language («Cerca…»), not the site's («Search…»).
 		if ( '' !== (string) $atts['preview'] ) {
 			$parola = __( 'Search', 'translate-rocket' );
 			$chiudi = __( 'Close', 'translate-rocket' );
+			$tutti  = __( 'See all results', 'translate-rocket' );
 		}
 		$segnaposto = '' !== trim( (string) $atts['placeholder'] ) ? (string) $atts['placeholder'] : $parola . '…';
 		// Our own words are already in the page's language: the translation engine leaves them alone.
@@ -522,7 +541,7 @@ class SearchBox {
 
 		// 1.8.10: the light endpoint first (suggest.php, SHORTINIT: no plugins, no theme), the REST one if it fails.
 		$leggero = $suggest && is_array( get_option( Search::LIGHT ) ) && \TranslateRocket\Database::DB_VERSION === get_option( 'trrocket_db_version' ) && apply_filters( 'trrocket_search_light', true ) ? ' data-light="' . esc_url( TRROCKET_URL . 'suggest.php' ) . '"' : '';
-		$dati = $suggest ? $leggero . ' data-suggest="' . esc_url( rest_url( 'translaterocket/v1/suggest' ) ) . '" data-lang="' . esc_attr( self::lang() ) . '" data-count="' . (int) $s['count'] . '" data-types="' . esc_attr( implode( ',', $tipi ) ) . '" data-all="' . ( $tutte ? '1' : '0' ) . '"' : '';
+		$dati = $suggest ? $leggero . ' data-suggest="' . esc_url( rest_url( 'translaterocket/v1/suggest' ) ) . '" data-lang="' . esc_attr( self::lang() ) . '" data-count="' . (int) $s['count'] . '" data-types="' . esc_attr( implode( ',', $tipi ) ) . '" data-all="' . ( $tutte ? '1' : '0' ) . '" data-more="' . esc_attr( $tutti ) . '"' : '';
 		$form = '<form role="search" method="get" class="trrocket-search-form" action="' . esc_url( $act ) . '">'
 			. '<div class="trrocket-search-row">'
 			. '<label class="trrocket-search-label" for="' . esc_attr( $id ) . '"' . $no . '>' . esc_html( $parola ) . '</label>'
@@ -589,6 +608,8 @@ class SearchBox {
 			. '.trrocket-search-suggest a{display:flex;justify-content:space-between;gap:12px;padding:.5em .8em;color:inherit;text-decoration:none;line-height:1.3;text-align:start}'
 			. '.trrocket-search-suggest li.is-active a,.trrocket-search-suggest a:hover{background:var(--trrs-btn-bg,#f0f0f1);color:var(--trrs-btn-text,inherit)}'
 			. '.trrocket-search-kind{font-size:.8em;opacity:.65;white-space:nowrap}'
+			. '.trrocket-search-suggest li.trrocket-search-more{border-top:1px solid var(--trrs-border,rgba(127,127,127,.25));margin-top:4px;padding-top:4px}'
+			. '.trrocket-search-suggest li.trrocket-search-more a{font-weight:600;justify-content:flex-start}'
 			. '.trrocket-search-filters{margin-top:6px;font-size:.9em}'
 			. '.trrocket-search-filters--chips,.trrocket-search-filterbox{display:flex;flex-wrap:wrap;gap:6px}'
 			. '.trrocket-search-chip{display:inline-flex;align-items:center;cursor:pointer;margin:0}'

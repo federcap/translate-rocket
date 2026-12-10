@@ -7988,3 +7988,193 @@ msgid_plural "Done: %d texts replaced. Reloading the editor…"
 msgstr[0] "Готово: заменён %d текст. Редактор перезагружается…"
 msgstr[1] "Готово: заменено %d текста. Редактор перезагружается…"
 msgstr[2] "Готово: заменено %d текстов. Редактор перезагружается…"
+
+msgid "Chat"
+msgstr "Чат"
+
+msgid "Chat with us"
+msgstr "Напишите нам"
+
+msgid "Close the chat"
+msgstr "Закрыть чат"
+
+msgid "Your e-mail (optional: to be told when we answer)"
+msgstr "Ваш e-mail (необязательно: чтобы сообщить, когда мы ответим)"
+
+msgid "You write in"
+msgstr "Вы пишете на языке:"
+
+msgid "Your message"
+msgstr "Ваше сообщение"
+
+msgid "Your message may be translated automatically and is kept so that we can answer you."
+msgstr "Ваше сообщение может быть переведено автоматически и хранится, чтобы мы могли вам ответить."
+
+msgid "Privacy"
+msgstr "Конфиденциальность"
+
+msgid "Send"
+msgstr "Отправить"
+
+msgid "Write here…"
+msgstr "Напишите здесь…"
+
+msgid "Start a new conversation"
+msgstr "Начать новый разговор"
+
+msgid "The message did not go through. Try again."
+msgstr "Сообщение не отправлено. Попробуйте ещё раз."
+
+msgid "Too many messages in a short time: wait a moment."
+msgstr "Слишком много сообщений за короткое время: подождите немного."
+
+msgid "Write your name and your message."
+msgstr "Напишите своё имя и сообщение."
+
+msgid "Sent. We answer here as soon as we can: you can come back to this page later."
+msgstr "Отправлено. Мы ответим здесь, как только сможем: вы можете вернуться на эту страницу позже."
+
+msgid "This conversation is closed."
+msgstr "Этот разговор закрыт."
+
+msgid "Show the original"
+msgstr "Показать оригинал"
+
+msgid "Show the translation"
+msgstr "Показать перевод"
+
+msgid "not translated"
+msgstr "не переведено"
+
+msgid "This conversation is no longer here."
+msgstr "Этого разговора больше нет."
+
+#, php-format
+msgid "[%1$s] Chat: %2$s wrote to you (%3$s)"
+msgstr "[%1$s] Чат: %2$s написал(а) вам (%3$s)"
+
+#, php-format
+msgid "As written, in %s:"
+msgstr "Как написано, на языке %s:"
+
+msgid "Answer here:"
+msgstr "Ответьте здесь:"
+
+msgid "From the phone, without logging in (a private link: do not forward it):"
+msgstr "С телефона, без входа (личная ссылка: не пересылайте её):"
+
+msgid "Their e-mail:"
+msgstr "Его e-mail:"
+
+msgid "TranslateRocket: chat"
+msgstr "TranslateRocket: чат"
+
+msgid "Messages"
+msgstr "Сообщения"
+
+msgid "Chat with visitors"
+msgstr "Чат с посетителями"
+
+msgid "A small chat at the bottom of your pages. Choose one foreign language: whoever writes in it, you read in yours, and your answers reach them in theirs. Messages in other languages arrive as they were written."
+msgstr "Небольшой чат внизу ваших страниц. Выберите один иностранный язык: кто пишет на нём, того вы читаете на своём, а ваши ответы приходят ему на его языке. Сообщения на других языках приходят так, как были написаны."
+
+msgid "TranslateRocket Premium is active: its chat, in every language, is the one your visitors see. This one is off."
+msgstr "TranslateRocket Premium активен: посетители видят его чат, на всех языках. Этот выключен."
+
+msgid "Conversation deleted."
+msgstr "Разговор удалён."
+
+#, php-format
+msgid "No translation engine is set up yet: messages arrive as they were written. Add one on %s (several are free)."
+msgstr "Движок перевода ещё не настроен: сообщения приходят так, как были написаны. Добавьте его в разделе %s (несколько бесплатных)."
+
+msgid "Conversations"
+msgstr "Разговоры"
+
+msgid "No conversation yet. When a visitor writes, it appears here and you are told by e-mail."
+msgstr "Разговоров пока нет. Когда посетитель напишет, разговор появится здесь, а вы получите e-mail."
+
+msgid "closed"
+msgstr "закрыт"
+
+msgid "You"
+msgstr "Вы"
+
+msgid "the page they wrote from"
+msgstr "страница, с которой написали"
+
+#, php-format
+msgid "This visitor writes in a language the chat does not translate (it translates %s): their messages and your answers go as they are written. TranslateRocket Premium translates every language."
+msgstr "Этот посетитель пишет на языке, который чат не переводит (он переводит %s): его сообщения и ваши ответы идут так, как написаны. TranslateRocket Premium переводит все языки."
+
+msgid "Open it again"
+msgstr "Открыть снова"
+
+msgid "Close the conversation"
+msgstr "Закрыть разговор"
+
+msgid "Delete this conversation and all its messages? It cannot be undone."
+msgstr "Удалить этот разговор и все его сообщения? Это нельзя отменить."
+
+msgid "Delete"
+msgstr "Удалить"
+
+msgid "Answer from the phone"
+msgstr "Ответить с телефона"
+
+msgid "A private link to this conversation, without logging in. Do not forward it: whoever has it can answer as you."
+msgstr "Личная ссылка на этот разговор, без входа. Не пересылайте её: тот, у кого она есть, может отвечать от вашего имени."
+
+msgid "Private link"
+msgstr "Личная ссылка"
+
+msgid "Choose a conversation to read it and answer."
+msgstr "Выберите разговор, чтобы прочитать его и ответить."
+
+msgid "Turn the chat on"
+msgstr "Включить чат"
+
+msgid "Where visitors see it"
+msgstr "Где его видят посетители"
+
+msgid "A button at the bottom of every page"
+msgstr "Кнопка внизу каждой страницы"
+
+msgid "Only where I put the shortcode [translaterocket_chat]"
+msgstr "Только там, где я вставлю шорткод [translaterocket_chat]"
+
+msgid "The language you read and answer in"
+msgstr "Язык, на котором вы читаете и отвечаете"
+
+msgid "The foreign language the chat translates"
+msgstr "Иностранный язык, который переводит чат"
+
+msgid "Add a language to your site first"
+msgstr "Сначала добавьте язык на сайт"
+
+msgid "The language most of your foreign visitors speak. Messages in it are translated both ways; the others arrive as written. TranslateRocket Premium translates every language."
+msgstr "Язык, на котором говорит большинство ваших иностранных посетителей. Сообщения на нём переводятся в обе стороны; остальные приходят так, как написаны. TranslateRocket Premium переводит все языки."
+
+msgid "The line of welcome (write it in the language of your site: it is translated with the pages)"
+msgstr "Строка приветствия (напишите её на языке сайта: она переводится вместе со страницами)"
+
+msgid "Colour"
+msgstr "Цвет"
+
+msgid "Side of the screen"
+msgstr "Сторона экрана"
+
+msgid "Tell me by e-mail when a visitor writes"
+msgstr "Сообщать мне по e-mail, когда пишет посетитель"
+
+msgid "E-mail address"
+msgstr "Адрес e-mail"
+
+msgid "Ask the visitor for an e-mail (optional for them), to tell them when you answer"
+msgstr "Просить у посетителя e-mail (для него необязательно), чтобы сообщить ему о вашем ответе"
+
+msgid "Delete conversations after so many days without messages"
+msgstr "Удалять разговоры после стольких дней без сообщений"
+
+msgid "See all results"
+msgstr "Все результаты"

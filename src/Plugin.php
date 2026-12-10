@@ -96,6 +96,7 @@ final class Plugin {
 		// Language switcher Gutenberg block + block-based widget.
 		( new \TranslateRocket\Frontend\SwitcherBlock() )->register();
 		( new \TranslateRocket\Frontend\SearchBox() )->register(); // 1.8.8: shortcode, block, menu entry
+		\TranslateRocket\Chat::boot(); // 1.8.80: chat with visitors in one foreign language (Premium: every language)
 
 		// Front-end visual editor (also registers its AJAX endpoints on admin).
 		( new \TranslateRocket\Frontend\VisualEditor() )->boot();
