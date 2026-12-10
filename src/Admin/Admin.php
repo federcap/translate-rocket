@@ -7196,7 +7196,10 @@ JS;
 			if ( slowBox ) { slowBox.hidden = si || ! scelta; }
 			// 3/11/2026: Chrome has no Estonian, no Latvian…: the way without a key for those is Labs — said here.
 			var nolang = document.getElementById( 'trr-wiz-nolang' );
-			if ( nolang ) { nolang.hidden = si || typeof Translator === 'undefined' || ! document.querySelector( '.trr-wiz-target input:checked' ); }
+			// 10/12/2026 (who left after 4 minutes, site in Catalan, Chrome: «no traduce del catalan a otras lenguas»): this
+			// line (ask for Labs or add a key) showed together with the blue one above it, which says the truth since 1.8.32 —
+			// one button translates for free with MyMemory, Catalan included. It read as «cannot translate»: no longer shown.
+			if ( nolang ) { nolang.hidden = true; }
 			if ( si ) {
 				// the no-key way becomes the first and chosen one in «How do you want to translate?»
 				var man = document.querySelector( 'input[name="trr_method"][value="manual"]' );

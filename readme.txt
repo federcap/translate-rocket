@@ -5,7 +5,7 @@ Tags: translate, translation, multilingual, language, woocommerce
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.8.81
+Stable tag: 1.8.82
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -240,6 +240,9 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 6. Design the language switcher — dropdown or list, flags, colours — with a live preview.
 
 == Changelog ==
+
+= 1.8.82 =
+* Fixed: in the setup wizard, when the translator built into your browser does not know one of your languages (Catalan, Estonian, Latvian and others), a yellow line suggested asking for Labs or adding a key, as if the site could not be translated. It can: one button translates it for free, with no key, as the line next to it already said. The yellow line is gone.
 
 = 1.8.81 =
 * New: «Try Premium free for 14 days». TranslateRocket Premium can now be tried in full for 14 days before paying. The button is on the Premium page and where Premium would help (the time estimate of a large site, the end of «Translate my site», a chat language the free plugin does not translate). It opens the checkout on Freemius in a new tab: nothing is downloaded or installed from here, and the button disappears when Premium is active. If you do not go on after the trial, your translations stay.
@@ -906,6 +909,9 @@ plugin and readable at
 https://plugins.svn.wordpress.org/translate-rocket/trunk/changelog.txt
 
 == Upgrade Notice ==
+
+= 1.8.82 =
+Fixed: a misleading line in the setup wizard for languages the browser translator does not know (Catalan and others).
 
 = 1.8.81 =
 New: TranslateRocket Premium can be tried in full, free for 14 days; a small layout fix on phones.
