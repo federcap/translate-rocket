@@ -112,15 +112,46 @@ class Translator {
 		}
 		// The maps are flushed once at the end of the step, not after every sentence saved.
 		Strings::defer_start();
+		$deadline       = self::host_deadline( $deadline );
+		self::$deadline = $deadline;
 		try {
 			// 5/12/2026: what is running, for «TranslateRocket server» when it has to wait and come back (ServerQueue).
 			ServerQueue::$scope = $migliora ? null : array( $lang, $url_hash, $solo );
 			return self::translate_missing_now( $lang, $url_hash, $batch, $migliora, $solo, $deadline );
 		} finally {
 			ServerQueue::$scope = null;
+			self::$deadline     = 0.0;
 			Strings::defer_end();
 			self::unlock();
 		}
+	}
+
+	/**
+	 * The step's deadline, while a step runs (0 = none): engines that send one request per sentence (MyMemory) stop
+	 * starting new requests at it, not only between groups of sentences.
+	 *
+	 * @var float
+	 */
+	public static $deadline = 0.0;
+
+	/**
+	 * A deadline that fits the time the host gives PHP.
+	 *
+	 * 1.8.85 (11/12/2026, error report: «Translate my site» -> HTTP 500, PHP 8.5, 16,156 sentences, MyMemory): a step
+	 * stops starting work at 25 s, but a request already started still runs (MyMemory: up to eight sentences one after
+	 * the other). On the bench, with 1.5 s per MyMemory answer, a step lasted 31-32 s. A host that stops PHP at 30 s and
+	 * does not let set_time_limit() raise it ends that step with a fatal error: HTTP 500 in the browser. The deadline now
+	 * leaves 12 s to the host's own limit, counted from the start of the request.
+	 *
+	 * @param float $deadline microtime(true) asked by the caller (0 = none).
+	 */
+	public static function host_deadline( float $deadline ): float {
+		$limite = (int) ini_get( 'max_execution_time' );
+		if ( $deadline <= 0 || $limite <= 0 ) {
+			return $deadline;
+		}
+		$inizio = isset( $_SERVER['REQUEST_TIME_FLOAT'] ) ? (float) $_SERVER['REQUEST_TIME_FLOAT'] : microtime( true );
+		return min( $deadline, max( microtime( true ) + 4, $inizio + $limite - 12 ) );
 	}
 
 	/**

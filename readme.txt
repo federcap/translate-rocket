@@ -5,7 +5,7 @@ Tags: translate, translation, multilingual, language, woocommerce
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.8.84
+Stable tag: 1.8.85
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -240,6 +240,9 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 6. Design the language switcher — dropdown or list, flags, colours — with a live preview.
 
 == Changelog ==
+
+= 1.8.85 =
+* Fix: «Translate my site» could stop with «HTTP 500» on hosts that give PHP 30 seconds and do not let plugins ask for more, when the free engine answered slowly. Each step now stays inside the time the host allows, and the free engine stops between one sentence and the next when the step is over. The error report also says which step failed.
 
 = 1.8.84 =
 * Fix: on some sites a translated page address answered 404 (for example /es/sobre-nosotros/), while the original address sent visitors there with a redirect. It happened when the theme or a plugin hides pages from the site search, or changes the site's queries. Translated addresses are now found directly, on every site.
@@ -917,6 +920,9 @@ plugin and readable at
 https://plugins.svn.wordpress.org/translate-rocket/trunk/changelog.txt
 
 == Upgrade Notice ==
+
+= 1.8.85 =
+Fix: «Translate my site» stopping with HTTP 500 on hosts with a 30-second PHP limit.
 
 = 1.8.84 =
 Fix: translated page addresses that answered 404 on sites whose theme or plugins hide pages from the search.

@@ -93,7 +93,7 @@
 		Object.keys( data ).forEach( function ( k ) { b.append( k, data[ k ] ); } );
 		if ( /^trrocket_(translate_step|browser_pending|browser_store|browser_beat)$/.test( data.action || '' ) ) { b.append( 'tab', tabId() ); }
 		return fetch( C.ajax, { method: 'POST', credentials: 'same-origin', body: b } ).then( function ( r ) {
-			if ( ! r.ok ) { throw new Error( 'HTTP ' + r.status ); }
+			if ( ! r.ok ) { throw new Error( 'HTTP ' + r.status + ' (' + String( data.action || '' ).replace( /^trrocket_/, '' ) + ')' ); } // 1.8.85: which step, in «Send the error»
 			return r.json();
 		} );
 	}

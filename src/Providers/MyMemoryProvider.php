@@ -100,6 +100,12 @@ class MyMemoryProvider extends AbstractProvider {
 		foreach ( $texts as $i => $text ) {
 			$text = (string) $text;
 			$h    = InlineText::has_parts( $text ) ? InlineText::to_tags( $text ) : esc_html( $text );
+			// 1.8.85: the step's clock, between one sentence and the next - a group of eight slow answers went past the
+			// time the host gives PHP (HTTP 500). The sentences not reached stay missing for the next step.
+			$fine = \TranslateRocket\Translator::$deadline;
+			if ( $i > 0 && $fine > 0 && microtime( true ) >= $fine ) {
+				break;
+			}
 			if ( $i > 0 ) {
 				usleep( 250000 );
 			}
@@ -113,7 +119,7 @@ class MyMemoryProvider extends AbstractProvider {
 					'https://api.mymemory.translated.net/get'
 				),
 				array(
-					'timeout'    => 20,
+					'timeout'    => $fine > 0 ? (int) max( 5, min( 20, ceil( $fine + 8 - microtime( true ) ) ) ) : 20,
 					'user-agent' => 'TranslateRocket (+https://translaterocket.com)',
 				)
 			);
