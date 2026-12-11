@@ -219,17 +219,13 @@ class Slugs {
 		if ( '' === $slug ) {
 			return 0;
 		}
-		$ids = get_posts(
-			array(
-				'post_type'     => 'any',
-				'post_status'   => 'publish',
-				'numberposts'   => 1,
-				'fields'        => 'ids',
-				'no_found_rows' => true,
-				'meta_key'      => self::META_PREFIX . $lang, // phpcs:ignore WordPress.DB.SlowDBQuery
-				'meta_value'    => $slug,                      // phpcs:ignore WordPress.DB.SlowDBQuery
-			)
-		);
-		return ! empty( $ids ) ? (int) $ids[0] : 0;
+		// 1.8.84 (11/12/2026, ticket 44 on LiteSpeed + Elementor + Astra: /es/about-us/ went with a 301 to /es/sobre-nosotros/,
+		// which answered 404): get_posts( 'post_type' => 'any' ) skips the types marked «exclude from search» — some themes
+		// and plugins mark pages so — and runs every pre_get_posts hook of the site. The links used the translated slug, the
+		// page behind it was not found. Read straight from the tables, as resolve_old() does: any published post type
+		// except the technical ones.
+		global $wpdb;
+		$id = (int) $wpdb->get_var( $wpdb->prepare( "SELECT pm.post_id FROM {$wpdb->postmeta} pm INNER JOIN {$wpdb->posts} p ON p.ID = pm.post_id WHERE pm.meta_key = %s AND pm.meta_value = %s AND p.post_status = 'publish' AND p.post_type NOT IN ( 'attachment', 'revision', 'nav_menu_item' ) ORDER BY pm.meta_id ASC LIMIT 1", self::META_PREFIX . $lang, $slug ) ); // phpcs:ignore WordPress.DB
+		return $id > 0 ? $id : 0;
 	}
 }

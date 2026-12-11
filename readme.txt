@@ -5,7 +5,7 @@ Tags: translate, translation, multilingual, language, woocommerce
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.8.83
+Stable tag: 1.8.84
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -240,6 +240,9 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 6. Design the language switcher — dropdown or list, flags, colours — with a live preview.
 
 == Changelog ==
+
+= 1.8.84 =
+* Fix: on some sites a translated page address answered 404 (for example /es/sobre-nosotros/), while the original address sent visitors there with a redirect. It happened when the theme or a plugin hides pages from the site search, or changes the site's queries. Translated addresses are now found directly, on every site.
 
 = 1.8.83 =
 * Security hardening of the chat with visitors: what the chat translates now counts in the daily character limit of the AI screen and has a daily limit of its own, so nobody can use the chat to spend a paid translation key. Past the limit, messages still arrive, as they were written.
@@ -914,6 +917,9 @@ plugin and readable at
 https://plugins.svn.wordpress.org/translate-rocket/trunk/changelog.txt
 
 == Upgrade Notice ==
+
+= 1.8.84 =
+Fix: translated page addresses that answered 404 on sites whose theme or plugins hide pages from the search.
 
 = 1.8.83 =
 Security hardening of the chat with visitors: translation limits, fewer messages in a short time, private links not cached or passed on.
