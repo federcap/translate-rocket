@@ -2395,7 +2395,8 @@ class Admin {
 							// Polylang and WPML count translated pages and terms, TranslatePress counts
 							// strings: «5 found» then «Imported 33 translations» read as a contradiction
 							// (seen recording the wordpress.org screenshots, 30/09/2026).
-							printf( esc_html__( '%d translated items found (pages, terms or strings).', 'translate-rocket' ), (int) $count );
+							// 1.8.86: «1 translated items found» read wrong — singular and plural from _n().
+							printf( esc_html( _n( '%d translated item found (pages, terms or strings).', '%d translated items found (pages, terms or strings).', (int) $count, 'translate-rocket' ) ), (int) $count );
 							?>
 						</p>
 						<form method="post" action="">

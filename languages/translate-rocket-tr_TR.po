@@ -4641,9 +4641,6 @@ msgid_plural "%d are errors"
 msgstr[0] "%d tanesi hata"
 msgstr[1] "%d tanesi hata"
 
-msgid "%d translated items found (pages, terms or strings)."
-msgstr "%d çevrilmiş öğe bulundu (sayfalar, terimler veya metinler)."
-
 msgid "Not shown to visitors yet (offline): %s."
 msgstr "Henüz ziyaretçilere gösterilmiyor (çevrimdışı): %s."
 
@@ -8998,3 +8995,36 @@ msgstr "Premium'un tamamı, 14 gün boyunca. Başlangıçta bir kart istenir; s�
 
 msgid "Want it done for you? TranslateRocket Premium has an AI hosted in Europe with no key, double-checked translation, and keeps the site translated by itself."
 msgstr "Sizin yerinize yapılsın ister misiniz? TranslateRocket Premium'da anahtar gerektirmeyen, Avrupa'da barındırılan bir yapay zekâ ve çift kontrollü çeviri vardır; siteyi kendiliğinden çevrilmiş tutar."
+
+msgid "This browser has no translator built in, so TranslateRocket cannot use it to translate for free."
+msgstr "Bu tarayıcıda yerleşik bir çevirmen yok, bu yüzden TranslateRocket onu ücretsiz çeviri için kullanamaz."
+
+msgid "Safari has more limits here than Chrome and Edge: for a whole site, Chrome or Edge on a computer work best."
+msgstr "Safari'nin burada Chrome ve Edge'den daha fazla sınırı var: bütün bir site için en iyisi bilgisayarda Chrome veya Edge."
+
+msgid "Choose how to translate for free:"
+msgstr "Ücretsiz nasıl çevireceğinizi seçin:"
+
+msgid "MyMemory: starts now, about 5,000 characters a day (about 10 times more if you tick the box with your e-mail below)."
+msgstr "MyMemory: hemen başlar, günde yaklaşık 5.000 karakter (aşağıdaki e-posta kutusunu işaretlerseniz yaklaşık 10 kat fazlası)."
+
+msgid "A free AI key: recommended for a whole site."
+msgstr "Ücretsiz bir AI anahtarı: bütün bir site için önerilir."
+
+msgid "Open this page in Chrome or Edge on a computer: no daily limit."
+msgstr "Bu sayfayı bir bilgisayarda Chrome veya Edge'de açın: günlük sınır yok."
+
+msgid "Copy the address of this page"
+msgstr "Bu sayfanın adresini kopyala"
+
+msgid "Copied: paste it in Chrome or Edge."
+msgstr "Kopyalandı: Chrome veya Edge'e yapıştırın."
+
+msgid "MyMemory has already used up the free limit of today for this server, so option 1 would translate nothing until tomorrow: choose option 2 or 3."
+msgstr "MyMemory bu sunucu için bugünkü ücretsiz sınırı zaten doldurdu, bu yüzden 1. seçenek yarına kadar hiçbir şey çevirmez: 2. veya 3. seçeneği seçin."
+
+#, php-format
+msgid "%d translated item found (pages, terms or strings)."
+msgid_plural "%d translated items found (pages, terms or strings)."
+msgstr[0] "%d çevrilmiş öğe bulundu (sayfalar, terimler veya metinler)."
+msgstr[1] "%d çevrilmiş öğe bulundu (sayfalar, terimler veya metinler)."

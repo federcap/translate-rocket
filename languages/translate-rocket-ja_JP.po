@@ -3593,9 +3593,6 @@ msgstr "別の無料エンジン"
 msgid "Labs is a separate plugin, sent by e-mail with a key for your site. The free TranslateRocket stays complete and unchanged. Some engines in Labs are optional free services, each with its own conditions, and marked as experimental."
 msgstr "Labs は別のプラグインで、サイト用のキーと一緒にメールでお届けします。無料の TranslateRocket はそのまま完全に使えます。Labs の一部のエンジンは任意の無料サービスで、それぞれに利用条件があり、実験的と明示されています。"
 
-msgid "%d translated items found (pages, terms or strings)."
-msgstr "翻訳済みの項目が %d 件見つかりました（ページ、用語、文字列）。"
-
 msgid "Not shown to visitors yet (offline): %s."
 msgstr "訪問者にはまだ表示されません（オフライン）: %s"
 
@@ -8119,3 +8116,35 @@ msgstr "Premium のすべての機能を14日間お試しいただけます。�
 
 msgid "Want it done for you? TranslateRocket Premium has an AI hosted in Europe with no key, double-checked translation, and keeps the site translated by itself."
 msgstr "おまかせにしたいですか？TranslateRocket Premium には、キー不要でヨーロッパでホストされる AI とダブルチェック翻訳があり、サイトを自動で翻訳済みに保ちます。"
+
+msgid "This browser has no translator built in, so TranslateRocket cannot use it to translate for free."
+msgstr "このブラウザーには翻訳機能が組み込まれていないため、TranslateRocket は無料翻訳に使えません。"
+
+msgid "Safari has more limits here than Chrome and Edge: for a whole site, Chrome or Edge on a computer work best."
+msgstr "ここでは Safari は Chrome や Edge より制限が多く、サイト全体ならパソコンの Chrome か Edge が最適です。"
+
+msgid "Choose how to translate for free:"
+msgstr "無料で翻訳する方法を選んでください："
+
+msgid "MyMemory: starts now, about 5,000 characters a day (about 10 times more if you tick the box with your e-mail below)."
+msgstr "MyMemory：すぐに始まり、1 日約 5,000 文字（下のメールアドレスのチェックボックスをオンにすると約 10 倍）。"
+
+msgid "A free AI key: recommended for a whole site."
+msgstr "無料の AI キー：サイト全体におすすめです。"
+
+msgid "Open this page in Chrome or Edge on a computer: no daily limit."
+msgstr "このページをパソコンの Chrome か Edge で開く：1 日の上限なし。"
+
+msgid "Copy the address of this page"
+msgstr "このページのアドレスをコピー"
+
+msgid "Copied: paste it in Chrome or Edge."
+msgstr "コピーしました：Chrome か Edge に貼り付けてください。"
+
+msgid "MyMemory has already used up the free limit of today for this server, so option 1 would translate nothing until tomorrow: choose option 2 or 3."
+msgstr "MyMemory はこのサーバーの今日の無料上限をすでに使い切っているため、方法 1 では明日まで何も翻訳されません。方法 2 か 3 を選んでください。"
+
+#, php-format
+msgid "%d translated item found (pages, terms or strings)."
+msgid_plural "%d translated items found (pages, terms or strings)."
+msgstr[0] "翻訳済みの項目が %d 件見つかりました（ページ、用語、文字列）。"

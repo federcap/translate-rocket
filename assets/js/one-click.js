@@ -144,12 +144,82 @@
 		a.textContent = T.keyBtn;
 		box.appendChild( a );
 	}
+	// 1.8.86 (12/12/2026, Federico: «per Safari non c'è un traduttore alternativo?»): Safari, Firefox and the phones have no
+	// translator a site can use. Before the click, the three free ways in plain words, with Safari's limits said openly;
+	// then one real word through MyMemory says whether its free day is already over on this server.
+	var noBrowser = ! C.hasKey && ! browserOk && typeof window.Translator === 'undefined' && T.nbTitle;
+	var isSafari = /^((?!chrome|chromium|android|crios|fxios|edg|opr).)*safari/i.test( navigator.userAgent || '' );
+	var nbList = null;
+	function noBrowserBox() {
+		warn.innerHTML = '';
+		warn.setAttribute( 'data-trrocket', 'no-browser-translator' );
+		var h = document.createElement( 'p' );
+		var hs = document.createElement( 'strong' );
+		hs.textContent = T.nbTitle;
+		h.appendChild( hs );
+		if ( isSafari && T.nbSafari ) { h.appendChild( document.createTextNode( ' ' + T.nbSafari ) ); }
+		warn.appendChild( h );
+		var c = document.createElement( 'p' );
+		c.textContent = T.nbChoose;
+		warn.appendChild( c );
+		nbList = document.createElement( 'ol' );
+		nbList.className = 'trr-oneclick-ways';
+		var l1 = document.createElement( 'li' );
+		l1.className = 'trr-way-mm';
+		l1.textContent = T.nbMm;
+		nbList.appendChild( l1 );
+		var l2 = document.createElement( 'li' );
+		l2.className = 'trr-way-key';
+		l2.appendChild( document.createTextNode( T.nbKey + ' ' ) );
+		keyButton( l2, false );
+		nbList.appendChild( l2 );
+		var l3 = document.createElement( 'li' );
+		l3.className = 'trr-way-open';
+		l3.appendChild( document.createTextNode( T.nbOpen + ' ' ) );
+		var cp = document.createElement( 'button' );
+		cp.type = 'button';
+		cp.className = 'button';
+		cp.textContent = T.nbCopy;
+		var ok = document.createElement( 'span' );
+		ok.className = 'description';
+		ok.setAttribute( 'role', 'status' );
+		cp.addEventListener( 'click', function () {
+			var u = String( window.location.href );
+			var done = function () { ok.textContent = ' ' + T.nbCopied; };
+			if ( navigator.clipboard && navigator.clipboard.writeText ) {
+				navigator.clipboard.writeText( u ).then( done ).catch( function () { window.prompt( T.nbCopy, u ); } );
+			} else {
+				window.prompt( T.nbCopy, u );
+			}
+		} );
+		l3.appendChild( cp );
+		l3.appendChild( ok );
+		nbList.appendChild( l3 );
+		warn.appendChild( nbList );
+		warn.hidden = false;
+	}
+	if ( warn && noBrowser ) { noBrowserBox(); }
 	if ( warn && ! C.hasKey && ! browserOk && T.warnReach ) {
-		post( { action: 'trrocket_oneclick_reach', nonce: C.nonce } ).then( function ( j ) {
+		post( { action: 'trrocket_oneclick_reach', nonce: C.nonce, 'try': noBrowser ? '1' : '' } ).then( function ( j ) {
 			var d = j && j.success && j.data;
 			if ( ! d || d.ok ) { return; }
+			if ( 'limit' === d.state && nbList ) {
+				// MyMemory answers, but today's free share of this server is gone: way 1 is crossed out, way 2 comes first
+				warn.setAttribute( 'data-trr-mm', 'limit' );
+				nbList.firstChild.style.textDecoration = 'line-through';
+				var lim = document.createElement( 'p' );
+				var ls = document.createElement( 'strong' );
+				ls.textContent = T.nbLimit;
+				lim.appendChild( ls );
+				warn.insertBefore( lim, nbList );
+				var kb = nbList.querySelector( '.trr-way-key .button' );
+				if ( kb ) { kb.className = 'button button-primary'; }
+				return;
+			}
+			if ( 'limit' === d.state ) { return; }
 			preUnreach = String( d.detail || d.state || '?' );
 			warn.innerHTML = '';
+			warn.setAttribute( 'data-trrocket', 'unreach-before' );
 			var a = document.createElement( 'p' );
 			var s = document.createElement( 'strong' );
 			s.textContent = fmt( T.warnReach, preUnreach );

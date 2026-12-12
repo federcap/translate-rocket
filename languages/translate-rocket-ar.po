@@ -4733,9 +4733,6 @@ msgstr[3] "%d منها أخطاء"
 msgstr[4] "%d منها أخطاء"
 msgstr[5] "%d منها أخطاء"
 
-msgid "%d translated items found (pages, terms or strings)."
-msgstr "تم العثور على %d عنصرًا مترجمًا (صفحات أو مصطلحات أو نصوص)."
-
 msgid "Not shown to visitors yet (offline): %s."
 msgstr "غير ظاهرة للزوار بعد (غير متصلة): %s."
 
@@ -9134,3 +9131,40 @@ msgstr "كل ما في Premium لمدة 14 يومًا. تُطلب بطاقة ف�
 
 msgid "Want it done for you? TranslateRocket Premium has an AI hosted in Europe with no key, double-checked translation, and keeps the site translated by itself."
 msgstr "هل تريد أن يتولى الأمر عنك؟ في TranslateRocket Premium ذكاء اصطناعي مستضاف في أوروبا دون مفتاح، وترجمة بتحقق مزدوج، ويُبقي الموقع مترجمًا من تلقاء نفسه."
+
+msgid "This browser has no translator built in, so TranslateRocket cannot use it to translate for free."
+msgstr "لا يحتوي هذا المتصفح على مترجم مدمج، لذا لا يستطيع TranslateRocket استخدامه للترجمة مجانًا."
+
+msgid "Safari has more limits here than Chrome and Edge: for a whole site, Chrome or Edge on a computer work best."
+msgstr "لدى Safari هنا قيود أكثر من Chrome وEdge: لترجمة موقع كامل، يعمل Chrome أو Edge على الحاسوب بشكل أفضل."
+
+msgid "Choose how to translate for free:"
+msgstr "اختر طريقة الترجمة المجانية:"
+
+msgid "MyMemory: starts now, about 5,000 characters a day (about 10 times more if you tick the box with your e-mail below)."
+msgstr "MyMemory: يبدأ الآن، نحو 5,000 حرف يوميًا (نحو 10 أضعاف إذا حددت المربع الذي يحمل بريدك الإلكتروني أدناه)."
+
+msgid "A free AI key: recommended for a whole site."
+msgstr "مفتاح ذكاء اصطناعي مجاني: موصى به لموقع كامل."
+
+msgid "Open this page in Chrome or Edge on a computer: no daily limit."
+msgstr "افتح هذه الصفحة في Chrome أو Edge على الحاسوب: بلا حد يومي."
+
+msgid "Copy the address of this page"
+msgstr "انسخ عنوان هذه الصفحة"
+
+msgid "Copied: paste it in Chrome or Edge."
+msgstr "تم النسخ: الصقه في Chrome أو Edge."
+
+msgid "MyMemory has already used up the free limit of today for this server, so option 1 would translate nothing until tomorrow: choose option 2 or 3."
+msgstr "استنفد MyMemory بالفعل الحد المجاني لهذا اليوم لهذا الخادم، لذا لن يترجم الخيار 1 شيئًا حتى الغد: اختر الخيار 2 أو 3."
+
+#, php-format
+msgid "%d translated item found (pages, terms or strings)."
+msgid_plural "%d translated items found (pages, terms or strings)."
+msgstr[0] "تم العثور على %d عنصر مترجم (صفحات أو مصطلحات أو نصوص)."
+msgstr[1] "تم العثور على %d عنصر مترجم (صفحات أو مصطلحات أو نصوص)."
+msgstr[2] "تم العثور على %d عنصرين مترجمين (صفحات أو مصطلحات أو نصوص)."
+msgstr[3] "تم العثور على %d عناصر مترجمة (صفحات أو مصطلحات أو نصوص)."
+msgstr[4] "تم العثور على %d عنصرًا مترجمًا (صفحات أو مصطلحات أو نصوص)."
+msgstr[5] "تم العثور على %d عنصر مترجم (صفحات أو مصطلحات أو نصوص)."

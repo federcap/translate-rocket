@@ -4641,9 +4641,6 @@ msgid_plural "%d are errors"
 msgstr[0] "%d مورد خطاست"
 msgstr[1] "%d مورد خطا هستند"
 
-msgid "%d translated items found (pages, terms or strings)."
-msgstr "%d مورد ترجمه‌شده یافت شد (برگه‌ها، اصطلاحات یا متن‌ها)."
-
 msgid "Not shown to visitors yet (offline): %s."
 msgstr "هنوز به بازدیدکنندگان نمایش داده نمی‌شود (آفلاین): %s."
 
@@ -8998,3 +8995,36 @@ msgstr "همه امکانات Premium، به مدت ۱۴ روز. در شروع �
 
 msgid "Want it done for you? TranslateRocket Premium has an AI hosted in Europe with no key, double-checked translation, and keeps the site translated by itself."
 msgstr "می‌خواهید خودش انجام شود؟ TranslateRocket Premium یک هوش مصنوعی میزبانی‌شده در اروپا بدون کلید و ترجمه با بازبینی دوگانه دارد و سایت را خودش ترجمه‌شده نگه می‌دارد."
+
+msgid "This browser has no translator built in, so TranslateRocket cannot use it to translate for free."
+msgstr "این مرورگر مترجم داخلی ندارد، بنابراین TranslateRocket نمی‌تواند از آن برای ترجمهٔ رایگان استفاده کند."
+
+msgid "Safari has more limits here than Chrome and Edge: for a whole site, Chrome or Edge on a computer work best."
+msgstr "Safari در اینجا محدودیت‌های بیشتری از Chrome و Edge دارد: برای کل سایت، Chrome یا Edge روی رایانه بهترین کارایی را دارند."
+
+msgid "Choose how to translate for free:"
+msgstr "روش ترجمهٔ رایگان را انتخاب کنید:"
+
+msgid "MyMemory: starts now, about 5,000 characters a day (about 10 times more if you tick the box with your e-mail below)."
+msgstr "MyMemory: همین حالا شروع می‌شود، حدود ۵٬۰۰۰ نویسه در روز (اگر کادر ایمیل خود را در پایین تیک بزنید حدود ۱۰ برابر)."
+
+msgid "A free AI key: recommended for a whole site."
+msgstr "یک کلید رایگان هوش مصنوعی: برای کل سایت توصیه می‌شود."
+
+msgid "Open this page in Chrome or Edge on a computer: no daily limit."
+msgstr "این صفحه را در Chrome یا Edge روی رایانه باز کنید: بدون محدودیت روزانه."
+
+msgid "Copy the address of this page"
+msgstr "کپی نشانی این صفحه"
+
+msgid "Copied: paste it in Chrome or Edge."
+msgstr "کپی شد: آن را در Chrome یا Edge جای‌گذاری کنید."
+
+msgid "MyMemory has already used up the free limit of today for this server, so option 1 would translate nothing until tomorrow: choose option 2 or 3."
+msgstr "MyMemory سهمیهٔ رایگان امروزِ این سرور را تمام کرده است، پس گزینهٔ ۱ تا فردا چیزی ترجمه نمی‌کند: گزینهٔ ۲ یا ۳ را انتخاب کنید."
+
+#, php-format
+msgid "%d translated item found (pages, terms or strings)."
+msgid_plural "%d translated items found (pages, terms or strings)."
+msgstr[0] "%d مورد ترجمه‌شده پیدا شد (صفحه‌ها، اصطلاح‌ها یا متن‌ها)."
+msgstr[1] "%d مورد ترجمه‌شده پیدا شد (صفحه‌ها، اصطلاح‌ها یا متن‌ها)."

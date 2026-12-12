@@ -5,7 +5,7 @@ Tags: translate, translation, multilingual, language, woocommerce
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.8.85
+Stable tag: 1.8.86
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -240,6 +240,12 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 6. Design the language switcher — dropdown or list, flags, colours — with a live preview.
 
 == Changelog ==
+
+= 1.8.86 =
+* New: in Safari, Firefox and on phones, which have no translator a site can use, «Translate my site» now shows the free ways before the click: MyMemory (about 5,000 characters a day, 10 times more with your e-mail), a free AI key (recommended for a whole site), or the same page in Chrome or Edge on a computer (no daily limit), with a button that copies the address. Safari's extra limits are said openly.
+* New: before the click, one real word is translated through MyMemory: if its free day is already used up on your server, the card says so at once and puts the free AI key first.
+* Compatibility: WP Super Cache 3.1.6+ — saving a post now also clears its translated pages and the home page of every language (through WP Super Cache's own filter for multilingual plugins), so /de/ or /it/ no longer show an old copy.
+* Fix: «1 translated item found» in the import box (it said «items»).
 
 = 1.8.85 =
 * Fix: «Translate my site» could stop with «HTTP 500» on hosts that give PHP 30 seconds and do not let plugins ask for more, when the free engine answered slowly. Each step now stays inside the time the host allows, and the free engine stops between one sentence and the next when the step is over. The error report also says which step failed.
@@ -920,6 +926,9 @@ plugin and readable at
 https://plugins.svn.wordpress.org/translate-rocket/trunk/changelog.txt
 
 == Upgrade Notice ==
+
+= 1.8.86 =
+New: the free ways for Safari and Firefox before the click; WP Super Cache clears translated pages too.
 
 = 1.8.85 =
 Fix: «Translate my site» stopping with HTTP 500 on hosts with a 30-second PHP limit.

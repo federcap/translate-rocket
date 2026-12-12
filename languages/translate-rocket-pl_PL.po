@@ -3635,9 +3635,6 @@ msgstr "Kolejna darmowa usługa"
 msgid "Labs is a separate plugin, sent by e-mail with a key for your site. The free TranslateRocket stays complete and unchanged. Some engines in Labs are optional free services, each with its own conditions, and marked as experimental."
 msgstr "Labs to osobna wtyczka, wysyłana e-mailem z kluczem dla twojej strony. Darmowy TranslateRocket pozostaje kompletny i bez zmian. Niektóre usługi w Labs są opcjonalnymi darmowymi usługami, każda z własnymi warunkami, oznaczone jako eksperymentalne."
 
-msgid "%d translated items found (pages, terms or strings)."
-msgstr "Znaleziono %d przetłumaczonych elementów (strony, terminy lub teksty)."
-
 msgid "Not shown to visitors yet (offline): %s."
 msgstr "Jeszcze niewidoczne dla odwiedzających (offline): %s."
 
@@ -8187,3 +8184,37 @@ msgstr "Całe Premium przez 14 dni. Na początku trzeba podać kartę; jeśli zr
 
 msgid "Want it done for you? TranslateRocket Premium has an AI hosted in Europe with no key, double-checked translation, and keeps the site translated by itself."
 msgstr "Wolisz, żeby zrobiło się samo? TranslateRocket Premium ma AI hostowaną w Europie bez klucza, tłumaczenie z podwójną kontrolą i samo utrzymuje witrynę przetłumaczoną."
+
+msgid "This browser has no translator built in, so TranslateRocket cannot use it to translate for free."
+msgstr "Ta przeglądarka nie ma wbudowanego tłumacza, więc TranslateRocket nie może jej użyć do darmowego tłumaczenia."
+
+msgid "Safari has more limits here than Chrome and Edge: for a whole site, Chrome or Edge on a computer work best."
+msgstr "Safari ma tu więcej ograniczeń niż Chrome i Edge: do całej witryny najlepiej sprawdzają się Chrome lub Edge na komputerze."
+
+msgid "Choose how to translate for free:"
+msgstr "Wybierz, jak tłumaczyć za darmo:"
+
+msgid "MyMemory: starts now, about 5,000 characters a day (about 10 times more if you tick the box with your e-mail below)."
+msgstr "MyMemory: startuje od razu, około 5000 znaków dziennie (około 10 razy więcej, jeśli zaznaczysz poniżej pole ze swoim e-mailem)."
+
+msgid "A free AI key: recommended for a whole site."
+msgstr "Darmowy klucz AI: zalecany do całej witryny."
+
+msgid "Open this page in Chrome or Edge on a computer: no daily limit."
+msgstr "Otwórz tę stronę w Chrome lub Edge na komputerze: bez dziennego limitu."
+
+msgid "Copy the address of this page"
+msgstr "Skopiuj adres tej strony"
+
+msgid "Copied: paste it in Chrome or Edge."
+msgstr "Skopiowano: wklej go w Chrome lub Edge."
+
+msgid "MyMemory has already used up the free limit of today for this server, so option 1 would translate nothing until tomorrow: choose option 2 or 3."
+msgstr "MyMemory wykorzystało już dzisiejszy darmowy limit dla tego serwera, więc opcja 1 nie przetłumaczy niczego do jutra: wybierz opcję 2 lub 3."
+
+#, php-format
+msgid "%d translated item found (pages, terms or strings)."
+msgid_plural "%d translated items found (pages, terms or strings)."
+msgstr[0] "Znaleziono %d przetłumaczony element (strony, terminy lub teksty)."
+msgstr[1] "Znaleziono %d przetłumaczone elementy (strony, terminy lub teksty)."
+msgstr[2] "Znaleziono %d przetłumaczonych elementów (strony, terminy lub teksty)."

@@ -4618,9 +4618,6 @@ msgid "%d is an error"
 msgid_plural "%d are errors"
 msgstr[0] "%d adalah kesalahan"
 
-msgid "%d translated items found (pages, terms or strings)."
-msgstr "%d item terjemahan ditemukan (halaman, istilah, atau teks)."
-
 msgid "Not shown to visitors yet (offline): %s."
 msgstr "Belum ditampilkan ke pengunjung (luring): %s."
 
@@ -8964,3 +8961,35 @@ msgstr "Semua fitur Premium, selama 14 hari. Kartu diminta di awal; batalkan seb
 
 msgid "Want it done for you? TranslateRocket Premium has an AI hosted in Europe with no key, double-checked translation, and keeps the site translated by itself."
 msgstr "Ingin dikerjakan untuk Anda? TranslateRocket Premium memiliki AI yang di-hosting di Eropa tanpa kunci, terjemahan dengan pemeriksaan ganda, dan menjaga situs tetap diterjemahkan dengan sendirinya."
+
+msgid "This browser has no translator built in, so TranslateRocket cannot use it to translate for free."
+msgstr "Browser ini tidak punya penerjemah bawaan, jadi TranslateRocket tidak bisa memakainya untuk menerjemahkan gratis."
+
+msgid "Safari has more limits here than Chrome and Edge: for a whole site, Chrome or Edge on a computer work best."
+msgstr "Di sini Safari punya lebih banyak batasan daripada Chrome dan Edge: untuk seluruh situs, Chrome atau Edge di komputer bekerja paling baik."
+
+msgid "Choose how to translate for free:"
+msgstr "Pilih cara menerjemahkan gratis:"
+
+msgid "MyMemory: starts now, about 5,000 characters a day (about 10 times more if you tick the box with your e-mail below)."
+msgstr "MyMemory: langsung mulai, sekitar 5.000 karakter per hari (sekitar 10 kali lipat jika Anda mencentang kotak dengan e-mail Anda di bawah)."
+
+msgid "A free AI key: recommended for a whole site."
+msgstr "Kunci AI gratis: disarankan untuk seluruh situs."
+
+msgid "Open this page in Chrome or Edge on a computer: no daily limit."
+msgstr "Buka halaman ini di Chrome atau Edge di komputer: tanpa batas harian."
+
+msgid "Copy the address of this page"
+msgstr "Salin alamat halaman ini"
+
+msgid "Copied: paste it in Chrome or Edge."
+msgstr "Disalin: tempelkan di Chrome atau Edge."
+
+msgid "MyMemory has already used up the free limit of today for this server, so option 1 would translate nothing until tomorrow: choose option 2 or 3."
+msgstr "MyMemory sudah menghabiskan batas gratis hari ini untuk server ini, jadi opsi 1 tidak akan menerjemahkan apa pun sampai besok: pilih opsi 2 atau 3."
+
+#, php-format
+msgid "%d translated item found (pages, terms or strings)."
+msgid_plural "%d translated items found (pages, terms or strings)."
+msgstr[0] "%d item terjemahan ditemukan (halaman, istilah, atau teks)."

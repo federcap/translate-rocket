@@ -181,6 +181,7 @@ final class Plugin {
 		\TranslateRocket\Integrations\Brizy::boot(); // 1.8.24: Brizy photos and links on translated pages
 		\TranslateRocket\Integrations\Themify::boot(); // 1.8.26: Themify's page cache, one file per language
 		\TranslateRocket\Integrations\SiteGroundCache::boot(); // 8/12/2026: SiteGround's file cache, one file per language
+		\TranslateRocket\Integrations\SuperCache::boot(); // 1.8.86: WP Super Cache clears the translated pages of a saved post too
 		\TranslateRocket\Integrations\ConsentBanners::boot(); // 1.8.18: Complianz consent on the whole site, not per language
 		\TranslateRocket\Integrations\RedirectionPlugin::boot(); // 1.8.65: Redirection's rules written with a language, no loop
 		// The CDN purge (NitroPack, Cloudflare), a minute after the last change.

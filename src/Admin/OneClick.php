@@ -67,6 +67,33 @@ class OneClick {
 			$r = \TranslateRocket\Providers\Reach::check( $id );
 		}
 		$r = is_array( $r ) ? $r : array( 'state' => 'ok', 'detail' => '' );
+		// 1.8.86 (12/12/2026, Safari users: the server reached MyMemory, but its free day for this server's address was
+		// already used up, and the run found out only after the click): when the browser has no translator of its own,
+		// one real word is translated before the click. The answer is kept 10 minutes, so reloading the page costs nothing.
+		if ( 'ok' === (string) $r['state'] && ! empty( $_POST['try'] ) ) {
+			$tried = get_transient( 'trrocket_mm_try' );
+			if ( ! is_array( $tried ) ) {
+				$s       = Settings::get();
+				$source  = (string) ( $s['source_language'] ?? 'en' );
+				$targets = self::targets();
+				$target  = $targets ? (string) reset( $targets ) : ( 'en' === $source ? 'it' : 'en' );
+				$res     = ( new MyMemoryProvider() )->translate( array( 'en' === $source ? 'Welcome' : 'OK' ), $source, $target );
+				if ( $res->resting > 0 ) {
+					$tried = array( 'state' => 'limit', 'detail' => (string) $res->error );
+				} elseif ( ! $res->success ) {
+					$tried = array( 'state' => 'net', 'detail' => (string) $res->error );
+				} else {
+					$tried = array( 'state' => 'ok', 'detail' => '' );
+				}
+				set_transient( 'trrocket_mm_try', $tried, 10 * MINUTE_IN_SECONDS );
+			}
+			if ( 'limit' === $tried['state'] ) {
+				wp_send_json_success( array( 'ok' => false, 'state' => 'limit', 'detail' => 'MyMemory: ' . preg_replace( '/^MyMemory:\s*/', '', (string) $tried['detail'] ) ) );
+			}
+			if ( 'ok' !== $tried['state'] ) {
+				$r = array( 'state' => 'net', 'detail' => preg_replace( '/^MyMemory:\s*/', '', (string) $tried['detail'] ) );
+			}
+		}
 		wp_send_json_success(
 			array(
 				'ok'     => 'ok' === (string) $r['state'],
@@ -410,6 +437,15 @@ class OneClick {
 					// 1.8.74 (6/12/2026): before the click, and a report the owner may send when a run fails.
 					/* translators: %s: the error, e.g. "MyMemory: cURL error 28: Connection timed out". */
 					'warnReach'  => __( 'Before you start: your server cannot reach the free translation service right now («%s»). Waiting will not help: usually the hosting, a firewall or the country of the server blocks the connection.', 'translate-rocket' ),
+					'nbTitle'    => __( 'This browser has no translator built in, so TranslateRocket cannot use it to translate for free.', 'translate-rocket' ),
+					'nbSafari'   => __( 'Safari has more limits here than Chrome and Edge: for a whole site, Chrome or Edge on a computer work best.', 'translate-rocket' ),
+					'nbChoose'   => __( 'Choose how to translate for free:', 'translate-rocket' ),
+					'nbMm'       => __( 'MyMemory: starts now, about 5,000 characters a day (about 10 times more if you tick the box with your e-mail below).', 'translate-rocket' ),
+					'nbKey'      => __( 'A free AI key: recommended for a whole site.', 'translate-rocket' ),
+					'nbOpen'     => __( 'Open this page in Chrome or Edge on a computer: no daily limit.', 'translate-rocket' ),
+					'nbCopy'     => __( 'Copy the address of this page', 'translate-rocket' ),
+					'nbCopied'   => __( 'Copied: paste it in Chrome or Edge.', 'translate-rocket' ),
+					'nbLimit'    => __( 'MyMemory has already used up the free limit of today for this server, so option 1 would translate nothing until tomorrow: choose option 2 or 3.', 'translate-rocket' ),
 					'warnWays'   => __( 'Two free ways work without it: open this page in Chrome or Edge on a computer, where the browser translates, or use a free AI key.', 'translate-rocket' ),
 					'reportAsk'  => __( 'Help us fix it: send this error to the TranslateRocket developer.', 'translate-rocket' ),
 					'reportWhat' => __( 'Only the error, the plugin, WordPress and PHP versions, the theme and the names of the other active plugins are sent. No site address, no content, no e-mail.', 'translate-rocket' ),

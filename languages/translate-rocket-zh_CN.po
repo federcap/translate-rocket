@@ -4618,9 +4618,6 @@ msgid "%d is an error"
 msgid_plural "%d are errors"
 msgstr[0] "其中 %d 条是错误"
 
-msgid "%d translated items found (pages, terms or strings)."
-msgstr "找到 %d 个已翻译项目（页面、术语或文本）。"
-
 msgid "Not shown to visitors yet (offline): %s."
 msgstr "尚未向访客显示（离线）：%s。"
 
@@ -8964,3 +8961,35 @@ msgstr "Premium 的全部功能，试用 14 天。开始时需要填写银行卡
 
 msgid "Want it done for you? TranslateRocket Premium has an AI hosted in Europe with no key, double-checked translation, and keeps the site translated by itself."
 msgstr "想让它替您完成？TranslateRocket Premium 提供无需密钥、托管在欧洲的 AI 和双重检查翻译，并自动保持网站处于已翻译状态。"
+
+msgid "This browser has no translator built in, so TranslateRocket cannot use it to translate for free."
+msgstr "此浏览器没有内置翻译器，因此 TranslateRocket 无法用它免费翻译。"
+
+msgid "Safari has more limits here than Chrome and Edge: for a whole site, Chrome or Edge on a computer work best."
+msgstr "在这里 Safari 的限制比 Chrome 和 Edge 更多：翻译整个网站，最好在电脑上使用 Chrome 或 Edge。"
+
+msgid "Choose how to translate for free:"
+msgstr "选择免费翻译的方式："
+
+msgid "MyMemory: starts now, about 5,000 characters a day (about 10 times more if you tick the box with your e-mail below)."
+msgstr "MyMemory：立即开始，每天约 5,000 个字符（勾选下方填有你邮箱的复选框后约为 10 倍）。"
+
+msgid "A free AI key: recommended for a whole site."
+msgstr "免费 AI 密钥：推荐用于整个网站。"
+
+msgid "Open this page in Chrome or Edge on a computer: no daily limit."
+msgstr "在电脑上用 Chrome 或 Edge 打开此页面：没有每日限额。"
+
+msgid "Copy the address of this page"
+msgstr "复制此页面的地址"
+
+msgid "Copied: paste it in Chrome or Edge."
+msgstr "已复制：请粘贴到 Chrome 或 Edge 中。"
+
+msgid "MyMemory has already used up the free limit of today for this server, so option 1 would translate nothing until tomorrow: choose option 2 or 3."
+msgstr "MyMemory 已用完此服务器今天的免费额度，因此方式 1 在明天之前不会翻译任何内容：请选择方式 2 或 3。"
+
+#, php-format
+msgid "%d translated item found (pages, terms or strings)."
+msgid_plural "%d translated items found (pages, terms or strings)."
+msgstr[0] "找到 %d 个已翻译的项目（页面、术语或字符串）。"
