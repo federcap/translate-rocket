@@ -46,6 +46,53 @@ class OneClick {
 		add_action( 'wp_ajax_trrocket_oneclick_read', array( $this, 'ajax_read' ) );
 		add_action( 'wp_ajax_trrocket_oneclick_reach', array( $this, 'ajax_reach' ) );
 		add_action( 'wp_ajax_trrocket_oneclick_report', array( $this, 'ajax_report' ) );
+		add_action( 'wp_ajax_trrocket_oneclick_diag', array( $this, 'ajax_diag' ) );
+	}
+
+	/** The last run, in a few technical words (1.8.87). */
+	const DIAG = 'trrocket_oneclick_diag';
+
+	/**
+	 * 1.8.87 (12/12/2026, a deactivation «Other»: Chrome, 37 of 50 sentences in 11 minutes, not reproduced on the same
+	 * theme): the end of a run keeps how it went — outcome, sentences still missing, per language the engine and the
+	 * state of the browser's translator, sentences that came back empty or failed. No site text, no address. Kept on this
+	 * site only; the deactivation box sends it with its other numbers when the owner presses Send.
+	 */
+	public function ajax_diag(): void {
+		check_ajax_referer( self::NONCE, 'nonce' );
+		if ( ! current_user_can( 'manage_options' ) ) {
+			wp_send_json_error( array(), 403 );
+		}
+		$get = static function ( string $k, int $max ): string {
+			$v = isset( $_POST[ $k ] ) ? sanitize_text_field( wp_unslash( $_POST[ $k ] ) ) : ''; // phpcs:ignore WordPress.Security.NonceVerification.Missing -- checked above.
+			return substr( (string) preg_replace( '/[^a-z0-9:,\/_-]/i', '', $v ), 0, $max );
+		};
+		update_option(
+			self::DIAG,
+			array(
+				'outcome' => $get( 'outcome', 40 ),
+				'missing' => (int) $get( 'missing', 9 ),
+				'langs'   => $get( 'langs', 400 ),
+				'empty'   => (int) $get( 'empty', 9 ),
+				'fail'    => (int) $get( 'fail', 9 ),
+				'when'    => time(),
+			),
+			false
+		);
+		wp_send_json_success();
+	}
+
+	/**
+	 * The last run in one line, for the deactivation box: «done-some · missing 13 · de:browser/stuck40 · empty 2 · 25 min ago».
+	 */
+	public static function diag_line(): string {
+		$d = get_option( self::DIAG );
+		if ( ! is_array( $d ) || empty( $d['outcome'] ) ) {
+			return 'no run';
+		}
+		return $d['outcome'] . ' · missing ' . (int) $d['missing'] . ' · ' . ( '' !== (string) $d['langs'] ? (string) $d['langs'] : '-' )
+			. ' · empty ' . (int) $d['empty'] . ' · failed ' . (int) $d['fail']
+			. ' · ' . (int) floor( max( 0, time() - (int) $d['when'] ) / MINUTE_IN_SECONDS ) . ' min ago';
 	}
 
 	/** Where a report of a failed run goes, only when the owner presses «Send» (1.8.74). */
@@ -425,6 +472,8 @@ class OneClick {
 					'see'        => '' !== $coex ? __( 'Preview', 'translate-rocket' ) : __( 'See it', 'translate-rocket' ),
 					/* translators: 1: list of languages online, 2: how many languages wait. */
 					'donePart'   => __( 'Online now: %1$s. %2$s languages wait for the next run and stay hidden from visitors until then.', 'translate-rocket' ),
+					/* translators: %s: list of languages online. 1.8.87: one language waiting («1 languages wait» before). */
+					'donePart1'  => __( 'Online now: %s. One more language waits for the next run and stays hidden from visitors until then.', 'translate-rocket' ),
 					'noneYet'    => __( 'No language could be translated yet: the free daily limit was already reached.', 'translate-rocket' ),
 					/* translators: %s: number of sentences. */
 					'partial'    => __( '%s sentences are still waiting. Press the button again tomorrow to finish them — or open this page in Chrome or Edge on a computer, which translates without a daily limit.', 'translate-rocket' ),

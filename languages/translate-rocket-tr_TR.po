@@ -9028,3 +9028,7 @@ msgid "%d translated item found (pages, terms or strings)."
 msgid_plural "%d translated items found (pages, terms or strings)."
 msgstr[0] "%d çevrilmiş öğe bulundu (sayfalar, terimler veya metinler)."
 msgstr[1] "%d çevrilmiş öğe bulundu (sayfalar, terimler veya metinler)."
+
+#, php-format
+msgid "Online now: %s. One more language waits for the next run and stays hidden from visitors until then."
+msgstr "Şu anda yayında: %s. Bir dil daha bir sonraki çalıştırmayı bekliyor ve o zamana kadar ziyaretçilerden gizli kalıyor."

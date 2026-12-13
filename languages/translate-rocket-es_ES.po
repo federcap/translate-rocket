@@ -8181,3 +8181,7 @@ msgid "%d translated item found (pages, terms or strings)."
 msgid_plural "%d translated items found (pages, terms or strings)."
 msgstr[0] "%d elemento traducido encontrado (páginas, términos o textos)."
 msgstr[1] "%d elementos traducidos encontrados (páginas, términos o textos)."
+
+#, php-format
+msgid "Online now: %s. One more language waits for the next run and stays hidden from visitors until then."
+msgstr "En línea ahora: %s. Un idioma más espera a la próxima ejecución y hasta entonces queda oculto a los visitantes."

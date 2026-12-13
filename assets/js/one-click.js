@@ -131,6 +131,14 @@
 	}
 	var browserOk = ! C.hasKey && ! onAPhone() && window.isSecureContext && typeof window.Translator !== 'undefined' && !! window.Translator.create;
 	var translators = {}; // language code → Promise of a translator (null when this language cannot be done here)
+	// 1.8.87 (12/12/2026, deactivation «Other»: Chrome, 37 of 50 sentences in 11 minutes, not reproduced): how the run
+	// went, in a few words and no site text — per language the engine and the state of the browser's translator, and
+	// how many sentences came back empty or failed. Saved on the site at the end; the deactivation box sends it.
+	var diag = { tr: {}, eng: {}, empty: 0, fail: 0 };
+	function saveDiag( outcome, missing ) {
+		var langs = C.langs.map( function ( l ) { return l.code + ':' + ( diag.eng[ l.code ] || '-' ) + ( diag.tr[ l.code ] ? '/' + diag.tr[ l.code ] : '' ); } ).join( ',' );
+		post( { action: 'trrocket_oneclick_diag', nonce: C.nonce, outcome: outcome, missing: String( missing || 0 ), langs: langs, empty: String( diag.empty ), fail: String( diag.fail ) } ).catch( function () {} );
+	}
 
 	// 1.8.74 (6/12/2026, the fa_IR deactivation: 6 minutes before the card said the server could not reach MyMemory, then
 	// back to TranslatePress): when MyMemory is the engine that will work, ask before the click whether this server reaches
@@ -268,7 +276,8 @@
 		}
 		var lastPct = -1;
 		var p = Promise.resolve( window.Translator.availability ? window.Translator.availability( { sourceLanguage: C.source, targetLanguage: l.bcp } ) : 'available' ).then( function ( st ) {
-			if ( ! st || 'unavailable' === st ) { return null; }
+			if ( ! st || 'unavailable' === st ) { diag.tr[ l.code ] = 'unavailable'; return null; }
+			diag.tr[ l.code ] = 'available' === st ? 'ready' : 'download';
 			return window.Translator.create( {
 				sourceLanguage: C.source,
 				targetLanguage: l.bcp,
@@ -279,9 +288,14 @@
 					} );
 				},
 			} );
-		} ).catch( function () { return null; } );
+		} ).then( function ( tr ) {
+			if ( tr && 'download' === diag.tr[ l.code ] ) { diag.tr[ l.code ] = 'downloaded'; }
+			return tr;
+		} ).catch( function ( e ) { diag.tr[ l.code ] = 'error-' + String( ( e && e.name ) || 'x' ).replace( /[^A-Za-z]/g, '' ).slice( 0, 24 ); return null; } );
+		var settled = false;
+		p = p.then( function ( tr ) { settled = true; return tr; } );
 		// A model that never arrives must not hold the whole run: after 90 s this language goes to the server.
-		return Promise.race( [ p, wait( 90 ).then( function () { return null; } ) ] );
+		return Promise.race( [ p, wait( 90 ).then( function () { if ( ! settled ) { diag.tr[ l.code ] = 'stuck' + ( lastPct >= 0 ? lastPct : '' ); } return null; } ) ] );
 	}
 
 	var MARK = /<\/?\d{1,3}\/?>/g;
@@ -348,8 +362,8 @@
 						now( T.nowText, shortText( it.text ) );
 						return tagSafe( tr, it.text ).then( function ( t ) {
 							t = keepCapital( it.text, t, l.bcp );
-							if ( t && t.trim() ) { out.push( { text: it.text, ids: it.ids, translation: t } ); }
-						}, function () {} ).then( function () {
+							if ( t && t.trim() ) { out.push( { text: it.text, ids: it.ids, translation: t } ); } else { diag.empty++; }
+						}, function () { diag.fail++; } ).then( function () {
 							seen++;
 							say( fmt( T.translating, l.label, seen, total ) + eta( total - seen + ( after || 0 ) * perLang, seen, since ) );
 							share( seen / total );
@@ -502,7 +516,7 @@
 			unreach = ! limited && unreach ? String( unreach ) : '';
 			var empty = ! limited && ! unreach && 0 === missing && ! live.length;
 			h.textContent = live.length === langs.length ? fmt( missing > 0 && T.doneSome ? T.doneSome : T.done, names )
-				: ( live.length ? fmt( T.donePart, names, langs.length - live.length ) : ( empty ? ( T.nothing || '' ) : ( unreach && T.noneReach ? T.noneReach : ( T.noneYet || '' ) ) ) );
+				: ( live.length ? ( 1 === langs.length - live.length && T.donePart1 ? fmt( T.donePart1, names ) : fmt( T.donePart, names, langs.length - live.length ) ) : ( empty ? ( T.nothing || '' ) : ( unreach && T.noneReach ? T.noneReach : ( T.noneYet || '' ) ) ) );
 			if ( missing > 0 ) { h.className = 'trr-oneclick-part'; }
 			end.appendChild( h );
 			if ( empty && T.nothingWhy ) {
@@ -521,6 +535,7 @@
 			// 6/12/2026: the night check read «daily limit» in English and took three sites in es/id/fa for broken ones.
 			var outcome = empty ? 'nothing' : ( unreach && ! live.length ? 'unreach' : ( limited && ! live.length ? 'limit' : ( live.length === langs.length ? ( missing > 0 ? 'done-some' : 'done' ) : ( live.length ? 'part' : 'none' ) ) ) );
 			end.setAttribute( 'data-trr-outcome', outcome );
+			saveDiag( outcome + ( unreach ? '-unreach' : '' ) + ( limited ? '-limit' : '' ), missing );
 			if ( 'nothing' === outcome || 'unreach' === outcome ) {
 				var rb = reportBox( outcome, 'unreach' === outcome ? unreach : 'reading found no text, ' + ( C.scan && C.scan.urls ? C.scan.urls.length : 0 ) + ' pages listed' );
 				if ( rb ) { end.appendChild( rb ); }
@@ -762,13 +777,16 @@
 					return translators[ l.code ].then( function ( tr ) {
 						if ( C.hasKey ) {
 							eng.textContent = T.withKey;
+							diag.eng[ l.code ] = 'key';
 							return onServer( l, '', share, after );
 						}
 						if ( tr ) {
 							eng.textContent = T.withBrowser;
+							diag.eng[ l.code ] = 'browser';
 							return inBrowser( l, tr, share, after );
 						}
 						eng.textContent = C.mmEmail && T.withFreeMail ? T.withFreeMail : T.withFree;
+						diag.eng[ l.code ] = C.mmEmail ? 'mymemory-mail' : 'mymemory';
 						// d998 (26/11/2026): MyMemory's day is over — the other languages are not asked one by one
 						// («Español: 0 of 69», «Français: 0 of 69»… for 74 languages, five minutes of a bar that moved for nothing).
 						if ( limited || unreach ) { return { left: l.missing || 0 }; }
@@ -799,6 +817,7 @@
 			}
 			say( fmt( T.error, e && e.message ? e.message : '?' ) );
 			run.setAttribute( 'data-trr-outcome', 'error' );
+			saveDiag( 'error', 0 );
 			var old = run.querySelector( '.trr-oneclick-report' );
 			if ( old ) { old.parentNode.removeChild( old ); }
 			var rb = reportBox( 'error', e && e.message ? e.message : '?' );

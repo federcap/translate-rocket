@@ -214,10 +214,22 @@ class Slugs {
 	/**
 	 * Find the post whose translated slug (for a language) matches, or 0.
 	 */
-	public static function resolve( string $slug, string $lang ): int {
+	public static function resolve( string $slug, string $lang, array $types = array() ): int {
 		$slug = sanitize_title( $slug );
 		if ( '' === $slug ) {
 			return 0;
+		}
+		// 13/12/2026 (a novel and a film with the same translated address, /it/novel/harry-potter-ita/ and
+		// /it/film/harry-potter-ita/: both showed the novel): when the address says which content type it is, a post of
+		// that type wins; otherwise, or when none of that type has the address, the first one as before.
+		$types = array_values( array_filter( array_map( 'strval', $types ) ) );
+		if ( $types ) {
+			global $wpdb;
+			$segnaposto = implode( ',', array_fill( 0, count( $types ), '%s' ) );
+			$id         = (int) $wpdb->get_var( $wpdb->prepare( "SELECT pm.post_id FROM {$wpdb->postmeta} pm INNER JOIN {$wpdb->posts} p ON p.ID = pm.post_id WHERE pm.meta_key = %s AND pm.meta_value = %s AND p.post_status = 'publish' AND p.post_type IN ({$segnaposto}) ORDER BY pm.meta_id ASC LIMIT 1", array_merge( array( self::META_PREFIX . $lang, $slug ), $types ) ) ); // phpcs:ignore WordPress.DB
+			if ( $id > 0 ) {
+				return $id;
+			}
 		}
 		// 1.8.84 (11/12/2026, ticket 44 on LiteSpeed + Elementor + Astra: /es/about-us/ went with a 301 to /es/sobre-nosotros/,
 		// which answered 404): get_posts( 'post_type' => 'any' ) skips the types marked «exclude from search» — some themes

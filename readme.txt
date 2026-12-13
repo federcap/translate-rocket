@@ -5,7 +5,7 @@ Tags: translate, translation, multilingual, language, woocommerce
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.8.86
+Stable tag: 1.8.87
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -240,6 +240,12 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 6. Design the language switcher — dropdown or list, flags, colours — with a live preview.
 
 == Changelog ==
+
+= 1.8.87 =
+* Improved: when you deactivate and choose to send the answer, it now includes a short technical summary of the last «Translate my site» (outcome, engine and state of the browser translator for each language, how many sentences came back empty). No text of your site and no address are sent; nothing leaves the site unless you press Send.
+* Fix: «One more language waits for the next run» in the final card when a single language is left (it said «1 languages wait»).
+* Fix: two items of different content types with the same translated address (a novel and a film both at /it/…/harry-potter/) each open their own page; before, both showed the first one.
+* Compatibility: Formidable Forms payments (Stripe, PayPal, Square) on translated pages. Formidable signs its requests to the payments server with the site address, which carried the language (/it/): the server did not recognise the site and the payment field did not appear. That signature now uses the site without the language; links stay translated.
 
 = 1.8.86 =
 * New: in Safari, Firefox and on phones, which have no translator a site can use, «Translate my site» now shows the free ways before the click: MyMemory (about 5,000 characters a day, 10 times more with your e-mail), a free AI key (recommended for a whole site), or the same page in Chrome or Edge on a computer (no daily limit), with a button that copies the address. Safari's extra limits are said openly.
@@ -926,6 +932,9 @@ plugin and readable at
 https://plugins.svn.wordpress.org/translate-rocket/trunk/changelog.txt
 
 == Upgrade Notice ==
+
+= 1.8.87 =
+Improved: the deactivation answer can carry a short summary of the last run. Fixed: same translated address in two content types; Formidable Forms payments on translated pages.
 
 = 1.8.86 =
 New: the free ways for Safari and Firefox before the click; WP Super Cache clears translated pages too.

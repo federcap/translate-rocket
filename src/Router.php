@@ -805,8 +805,6 @@ class Router {
 	 * @return string
 	 */
 	public function filter_home_url( $url, $path ) {
-		unset( $path );
-
 		// Never touch admin, AJAX or REST URLs.
 		if ( is_admin() || wp_doing_ajax() || ( defined( 'REST_REQUEST' ) && REST_REQUEST ) ) {
 			return $url;
@@ -814,6 +812,14 @@ class Router {
 
 		$lang = $this->current_language();
 		if ( $this->is_default( $lang ) ) {
+			return $url;
+		}
+
+		// 13/12/2026 (TranslatePress 3.4.2 changelog; reproduced with Formidable Forms 7.2): Formidable signs every request
+		// to its payments server (Stripe, PayPal, Square) with home_url(). On /it/ that was «example.com/it/», not the site
+		// the account was connected with, so the server refused it and the payment field did not appear on translated
+		// pages. Formidable removes WPML's language by itself; for that one call the site goes without the language.
+		if ( ( null === $path || '' === $path || '/' === $path ) && class_exists( 'FrmAppHelper', false ) && self::from_formidable_connect() ) {
 			return $url;
 		}
 
@@ -845,6 +851,19 @@ class Router {
 
 		// /product/borsa/ → /it/prodotto/borsa/ (1.8.37, translated URL bases; nothing when the setting is off).
 		return rtrim( $base, '/' ) . '/' . $lang . UrlBases::to_translated( $rest, $lang );
+	}
+
+	/**
+	 * Whether home_url() is being called while Formidable builds the signature for its payments server
+	 * (FrmStrpLiteConnectHelper, FrmPayPalLiteConnectHelper, FrmSquareLiteConnectHelper::build_headers_for_post).
+	 */
+	private static function from_formidable_connect(): bool {
+		foreach ( debug_backtrace( DEBUG_BACKTRACE_IGNORE_ARGS, 12 ) as $f ) { // phpcs:ignore WordPress.PHP.DevelopmentFunctions
+			if ( isset( $f['function'], $f['class'] ) && 'build_headers_for_post' === $f['function'] && 0 === strpos( (string) $f['class'], 'Frm' ) && 'ConnectHelper' === substr( (string) $f['class'], -13 ) ) {
+				return true;
+			}
+		}
+		return false;
 	}
 
 	/**
@@ -1732,7 +1751,17 @@ class Router {
 			return $query_vars;
 		}
 
-		$id = Slugs::resolve( $slug, $this->current_language() );
+		// 13/12/2026: the content type the address names (a custom type's own query var sets post_type; a page path is a
+		// page; a bare name is a post), so two types sharing a translated address each open their own.
+		$tipi = array();
+		if ( ! empty( $query_vars['post_type'] ) && is_string( $query_vars['post_type'] ) ) {
+			$tipi = array( $query_vars['post_type'] );
+		} elseif ( ! empty( $query_vars['pagename'] ) ) {
+			$tipi = array( 'page' );
+		} elseif ( ! empty( $query_vars['name'] ) ) {
+			$tipi = array( 'post' );
+		}
+		$id = Slugs::resolve( $slug, $this->current_language(), $tipi );
 		if ( ! $id ) {
 			// 1.8.38: an address this page had before in this language (changed by hand, or made again): the page
 			// answers, then template_redirect sends the visitor to the present address with a 301.

@@ -8993,3 +8993,7 @@ msgstr "MyMemory 已用完此服务器今天的免费额度，因此方式 1 在
 msgid "%d translated item found (pages, terms or strings)."
 msgid_plural "%d translated items found (pages, terms or strings)."
 msgstr[0] "找到 %d 个已翻译的项目（页面、术语或字符串）。"
+
+#, php-format
+msgid "Online now: %s. One more language waits for the next run and stays hidden from visitors until then."
+msgstr "已上线：%s。还有一种语言等待下一次运行，在此之前对访客隐藏。"

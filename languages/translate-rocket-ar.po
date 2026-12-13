@@ -9168,3 +9168,7 @@ msgstr[2] "تم العثور على %d عنصرين مترجمين (صفحات �
 msgstr[3] "تم العثور على %d عناصر مترجمة (صفحات أو مصطلحات أو نصوص)."
 msgstr[4] "تم العثور على %d عنصرًا مترجمًا (صفحات أو مصطلحات أو نصوص)."
 msgstr[5] "تم العثور على %d عنصر مترجم (صفحات أو مصطلحات أو نصوص)."
+
+#, php-format
+msgid "Online now: %s. One more language waits for the next run and stays hidden from visitors until then."
+msgstr "متاح الآن: %s. لغة أخرى تنتظر التشغيل التالي وتبقى مخفية عن الزوار حتى ذلك الحين."

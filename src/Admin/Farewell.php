@@ -238,6 +238,8 @@ class Farewell {
 			'minutes'   => (int) floor( ( time() - (int) get_option( Growth::INSTALLED, time() ) ) / MINUTE_IN_SECONDS ),
 			'theme'     => sanitize_key( (string) get_stylesheet() ),
 			'plugins'   => implode( ',', array_slice( $altri, 0, 40 ) ),
+			// 1.8.87: how the last «Translate my site» went (engine, browser translator, empty sentences), no site text
+			'last_run'  => class_exists( '\TranslateRocket\Admin\OneClick' ) ? OneClick::diag_line() : '',
 		);
 	}
 
@@ -507,7 +509,8 @@ class Farewell {
 				. ' [browser: ' . self::browser( $ua ) . ']'
 				. ' [minutes: ' . $ctx['minutes'] . ' | translated: ' . $ctx['translated'] . ' | switcher: ' . $ctx['switcher'] . ' | keys: ' . $ctx['keys'] . ' | theme: ' . $ctx['theme'] . ']'
 				. ( '' !== $mail && is_email( $mail ) ? ' [reply to: ' . $mail . ']' : '' )
-				. "\n[plugins: " . mb_substr( (string) $ctx['plugins'], 0, 600 ) . ']';
+				. "\n[plugins: " . mb_substr( (string) $ctx['plugins'], 0, 600 ) . ']'
+				. "\n[last run: " . mb_substr( (string) ( $ctx['last_run'] ?? '' ), 0, 500 ) . ']';
 			$inviato = $testa . ( '' !== $text ? "\n\n" . $text : '' );
 			update_option(
 				self::ANSWER,

@@ -8148,3 +8148,7 @@ msgstr "MyMemory はこのサーバーの今日の無料上限をすでに使い
 msgid "%d translated item found (pages, terms or strings)."
 msgid_plural "%d translated items found (pages, terms or strings)."
 msgstr[0] "翻訳済みの項目が %d 件見つかりました（ページ、用語、文字列）。"
+
+#, php-format
+msgid "Online now: %s. One more language waits for the next run and stays hidden from visitors until then."
+msgstr "公開中: %s。もう1つの言語は次の実行を待っており、それまで訪問者には表示されません。"

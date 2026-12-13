@@ -8993,3 +8993,7 @@ msgstr "MyMemory sudah menghabiskan batas gratis hari ini untuk server ini, jadi
 msgid "%d translated item found (pages, terms or strings)."
 msgid_plural "%d translated items found (pages, terms or strings)."
 msgstr[0] "%d item terjemahan ditemukan (halaman, istilah, atau teks)."
+
+#, php-format
+msgid "Online now: %s. One more language waits for the next run and stays hidden from visitors until then."
+msgstr "Online sekarang: %s. Satu bahasa lagi menunggu proses berikutnya dan tetap tersembunyi dari pengunjung sampai saat itu."
