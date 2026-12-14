@@ -5,7 +5,7 @@ Tags: translate, translation, multilingual, language, woocommerce
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.8.87
+Stable tag: 1.8.88
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -240,6 +240,11 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 6. Design the language switcher — dropdown or list, flags, colours — with a live preview.
 
 == Changelog ==
+
+= 1.8.88 =
+* Fix: next to Polylang (or WPML), on a site whose WordPress language is a regional one — Dutch (Belgium), English (UK), German (Austria), French (Belgium), Spanish (Mexico)… — «Translate my site» read the pages but collected no sentence and ended with «found no text». The site's language and TranslateRocket's were compared as whole locales (nl_BE against nl_NL); now the language is what counts.
+* Fix: in the Simple view, a language still offline (a run stopped early, or translated on the Translations screen) had no switch to put it online. Its switch now shows next to it.
+* Improved: flags drawn in full — South Korea with its four trigrams, Georgia's four crosses, the stars of Bosnia, Azerbaijan, Uzbekistan and the United States (50), the sun of the Philippines, Taiwan and Kazakhstan, the Ashoka wheel on every Indian language, Ethiopia, Nepal, Portugal, Mongolia, Australia and New Zealand.
 
 = 1.8.87 =
 * Improved: when you deactivate and choose to send the answer, it now includes a short technical summary of the last «Translate my site» (outcome, engine and state of the browser translator for each language, how many sentences came back empty). No text of your site and no address are sent; nothing leaves the site unless you press Send.
@@ -932,6 +937,9 @@ plugin and readable at
 https://plugins.svn.wordpress.org/translate-rocket/trunk/changelog.txt
 
 == Upgrade Notice ==
+
+= 1.8.88 =
+Fix: next to Polylang or WPML, sites in a regional language (nl_BE, en_GB, de_AT…) collected no text.
 
 = 1.8.87 =
 Improved: the deactivation answer can carry a short summary of the last run. Fixed: same translated address in two content types; Formidable Forms payments on translated pages.

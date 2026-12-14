@@ -7603,7 +7603,7 @@ JS;
 								$perc    = $totale > 0 ? (int) floor( 100 * $fatte / $totale ) : 0; // floor: 99.6% is not «100%»
 								$is_off  = in_array( (string) $code, $offline_ora, true );
 								?>
-								<tr class="<?php echo $is_off ? 'is-offline' : ''; ?>" data-code="<?php echo esc_attr( (string) $code ); ?>" data-trr-live="<?php echo esc_attr( (string) $code ); ?>" data-manca="<?php echo (int) $manca; ?>" data-totale="<?php echo (int) $totale; ?>" data-nome="<?php echo esc_attr( $nome ); ?>" data-vai="<?php echo esc_url( add_query_arg( 'trr_go', '1', $this->editor_url( (string) $code ) ) ); ?>">
+								<tr class="<?php echo $is_off ? 'is-offline' : ''; ?>" data-era-spenta="<?php echo $is_off ? '1' : '0'; ?>" data-code="<?php echo esc_attr( (string) $code ); ?>" data-trr-live="<?php echo esc_attr( (string) $code ); ?>" data-manca="<?php echo (int) $manca; ?>" data-totale="<?php echo (int) $totale; ?>" data-nome="<?php echo esc_attr( $nome ); ?>" data-vai="<?php echo esc_url( add_query_arg( 'trr_go', '1', $this->editor_url( (string) $code ) ) ); ?>">
 									<th scope="row">
 										<span class="trrocket-flag"><?php echo wp_kses( \TranslateRocket\Flags::html( (string) $code, '' ), \TranslateRocket\Kses::html_rules() ); ?></span>
 										<strong><?php echo esc_html( $nome ); ?></strong>

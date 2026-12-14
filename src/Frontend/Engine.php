@@ -585,6 +585,27 @@ class Engine {
 	private $do_collect = false;
 
 	/**
+	 * The language of a WordPress locale, as the catalogue codes it: nl_BE and nl_NL → «nl», en_GB → «en»;
+	 * the variants the catalogue keeps apart stay apart (pt_BR → «pt-br», zh_TW / zh_HK → «zh-tw», nb_NO / nn_NO → «no»).
+	 *
+	 * @param string $locale WordPress locale.
+	 */
+	private static function language_of_locale( string $locale ): string {
+		$l       = strtolower( str_replace( '_', '-', $locale ) );
+		$special = array(
+			'pt-br' => 'pt-br',
+			'zh-tw' => 'zh-tw',
+			'zh-hk' => 'zh-tw',
+			'nb-no' => 'no',
+			'nn-no' => 'no',
+		);
+		if ( isset( $special[ $l ] ) ) {
+			return $special[ $l ];
+		}
+		return (string) strtok( $l, '-' );
+	}
+
+	/**
 	 * This request collects source text, on a source-language page. Read by the
 	 * collector for text that JavaScript adds after the page has loaded (cookie
 	 * banners, pop-ups), which the engine itself never sees.
@@ -1035,9 +1056,12 @@ class Engine {
 		// Side by side, the other plugin serves its own translated pages on its
 		// own addresses (/en/about/): their text is not the source language. Collect
 		// only where WordPress still runs in the source language.
+		// 14/12/2026 (anonymous report, 1.8.87: nl_BE site with Polylang, «reading found no text, 22 pages listed»;
+		// reproduced): the locales were compared whole, nl_BE against nl_NL (the catalogue's locale for «nl»), so on a
+		// Belgian, British, Austrian… site nothing was ever collected. The language is what counts.
 		if ( $this->do_collect && \TranslateRocket\Coexistence::on() && '' === \TranslateRocket\Coexistence::preview_language()
 			&& function_exists( 'determine_locale' )
-			&& determine_locale() !== \TranslateRocket\Languages::locale( $router->default_language() ) ) {
+			&& self::language_of_locale( determine_locale() ) !== self::language_of_locale( \TranslateRocket\Languages::locale( $router->default_language() ) ) ) {
 			$this->do_collect = false;
 		}
 

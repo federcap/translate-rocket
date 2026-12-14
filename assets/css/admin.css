@@ -2655,6 +2655,11 @@ textarea.trr-etr { width: 100%; box-sizing: border-box; resize: vertical; overfl
 .trr-simple .trr-lang-state-switch,
 .trr-simple .trrocket-lang-item .trr-onoff,
 .trr-simple .trr-offline-hint { display: none !important; }
+/* 14/12/2026 ticket #45 (Alan: English at 100%, «I can't find the online/offline switch as your guide says»): a language
+   that is still offline when the page opens — a run stopped early, or translated on the Translations screen — kept no
+   way to be published in the Simple view. Its switch shows; the ones already online stay hidden as before. */
+.trr-simple .trrocket-lang-item.is-chosen[data-era-spenta="1"] .trr-onoff { display: flex !important; }
+.trr-simple .trr-lang-state-table tr[data-era-spenta="1"] .trr-lang-state-switch { display: table-cell !important; }
 
 /* 6/11/2026: the pencil next to the MyMemory e-mail and the field it opens */
 .trr-mm-edit { vertical-align: middle; text-decoration: none; color: #2271b1; cursor: pointer; }
