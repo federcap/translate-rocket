@@ -9032,3 +9032,14 @@ msgstr[1] "%d çevrilmiş öğe bulundu (sayfalar, terimler veya metinler)."
 #, php-format
 msgid "Online now: %s. One more language waits for the next run and stays hidden from visitors until then."
 msgstr "Şu anda yayında: %s. Bir dil daha bir sonraki çalıştırmayı bekliyor ve o zamana kadar ziyaretçilerden gizli kalıyor."
+
+#, php-format
+msgid "Chrome needs one more click to download the %s translator (once, it stays on this computer)."
+msgstr "Chrome'un %s çevirmenini indirmek için bir tıklamaya daha ihtiyacı var (yalnızca bir kez, bu bilgisayarda kalır)."
+
+#, php-format
+msgid "Download the %s translator"
+msgstr "%s çevirmenini indir"
+
+msgid "Use the free online service instead"
+msgstr "Bunun yerine ücretsiz çevrimiçi hizmeti kullan"

@@ -462,6 +462,13 @@ class OneClick {
 					'preparing'  => __( 'Getting the translator ready…', 'translate-rocket' ),
 					/* translators: %s: percent. */
 					'download'   => __( 'Downloading the language model, once: %s', 'translate-rocket' ),
+					// 15/12/2026 (deactivation 1237, «switching to another plugin» after 3 minutes; reproduced in Chrome): one
+					// click lets Chrome download ONE language model — the others answered NotAllowedError and went to MyMemory.
+					/* translators: %s: language name. */
+					'needClick'  => __( 'Chrome needs one more click to download the %s translator (once, it stays on this computer).', 'translate-rocket' ),
+					/* translators: %s: language name. */
+					'needClickBtn' => __( 'Download the %s translator', 'translate-rocket' ),
+					'needClickSkip' => __( 'Use the free online service instead', 'translate-rocket' ),
 					'withKey'    => __( 'Translating with your AI key.', 'translate-rocket' ),
 					'withBrowser' => __( 'Translating with the translator built into your browser — free, on this computer.', 'translate-rocket' ),
 					'withFree'   => __( 'Translating with MyMemory — free, about 5,000 characters a day.', 'translate-rocket' ),

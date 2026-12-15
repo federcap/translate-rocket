@@ -9172,3 +9172,14 @@ msgstr[5] "تم العثور على %d عنصر مترجم (صفحات أو مص
 #, php-format
 msgid "Online now: %s. One more language waits for the next run and stays hidden from visitors until then."
 msgstr "متاح الآن: %s. لغة أخرى تنتظر التشغيل التالي وتبقى مخفية عن الزوار حتى ذلك الحين."
+
+#, php-format
+msgid "Chrome needs one more click to download the %s translator (once, it stays on this computer)."
+msgstr "يحتاج Chrome إلى نقرة أخرى لتنزيل مترجم %s (مرة واحدة فقط، ويبقى على هذا الكمبيوتر)."
+
+#, php-format
+msgid "Download the %s translator"
+msgstr "تنزيل مترجم %s"
+
+msgid "Use the free online service instead"
+msgstr "استخدام الخدمة المجانية عبر الإنترنت بدلاً من ذلك"

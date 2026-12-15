@@ -8997,3 +8997,14 @@ msgstr[0] "%d item terjemahan ditemukan (halaman, istilah, atau teks)."
 #, php-format
 msgid "Online now: %s. One more language waits for the next run and stays hidden from visitors until then."
 msgstr "Online sekarang: %s. Satu bahasa lagi menunggu proses berikutnya dan tetap tersembunyi dari pengunjung sampai saat itu."
+
+#, php-format
+msgid "Chrome needs one more click to download the %s translator (once, it stays on this computer)."
+msgstr "Chrome perlu satu klik lagi untuk mengunduh penerjemah %s (sekali saja, tetap ada di komputer ini)."
+
+#, php-format
+msgid "Download the %s translator"
+msgstr "Unduh penerjemah %s"
+
+msgid "Use the free online service instead"
+msgstr "Gunakan layanan online gratis sebagai gantinya"

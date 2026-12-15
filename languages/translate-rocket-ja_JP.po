@@ -8152,3 +8152,14 @@ msgstr[0] "翻訳済みの項目が %d 件見つかりました（ページ、�
 #, php-format
 msgid "Online now: %s. One more language waits for the next run and stays hidden from visitors until then."
 msgstr "公開中: %s。もう1つの言語は次の実行を待っており、それまで訪問者には表示されません。"
+
+#, php-format
+msgid "Chrome needs one more click to download the %s translator (once, it stays on this computer)."
+msgstr "%s の翻訳機能をダウンロードするには、Chrome でもう一度クリックが必要です（1回だけで、このパソコンに残ります）。"
+
+#, php-format
+msgid "Download the %s translator"
+msgstr "%s の翻訳機能をダウンロード"
+
+msgid "Use the free online service instead"
+msgstr "代わりに無料のオンラインサービスを使う"

@@ -298,6 +298,44 @@
 		return Promise.race( [ p, wait( 90 ).then( function () { if ( ! settled ) { diag.tr[ l.code ] = 'stuck' + ( lastPct >= 0 ? lastPct : '' ); } return null; } ) ] );
 	}
 
+	// 15/12/2026: a button for the language model Chrome would not download without a click of its own.
+	function askClick( l ) {
+		return new Promise( function ( ok ) {
+			var box = document.createElement( 'p' );
+			box.className = 'trr-oneclick-needclick';
+			var msg = document.createElement( 'span' );
+			msg.textContent = fmt( T.needClick, l.label || l.code ) + ' ';
+			var b = document.createElement( 'button' );
+			b.type = 'button';
+			b.className = 'button button-primary';
+			b.textContent = fmt( T.needClickBtn, l.label || l.code );
+			var s = document.createElement( 'button' );
+			s.type = 'button';
+			s.className = 'button-link';
+			s.textContent = T.needClickSkip;
+			box.appendChild( msg );
+			box.appendChild( b );
+			box.appendChild( document.createTextNode( ' ' ) );
+			box.appendChild( s );
+			step.parentNode.insertBefore( box, step.nextSibling );
+			var done = false;
+			function finish( tr ) {
+				if ( done ) { return; }
+				done = true;
+				if ( box.parentNode ) { box.parentNode.removeChild( box ); }
+				ok( tr );
+			}
+			b.addEventListener( 'click', function () {
+				b.disabled = true;
+				s.disabled = true;
+				diag.tr[ l.code ] = 'clicked';
+				prepare( l ).then( finish ); // inside this click: Chrome lets this download start
+			} );
+			s.addEventListener( 'click', function () { diag.tr[ l.code ] = 'skipped'; finish( null ); } );
+			wait( 120 ).then( function () { if ( ! b.disabled ) { diag.tr[ l.code ] = 'noclick'; finish( null ); } } );
+		} );
+	}
+
 	var MARK = /<\/?\d{1,3}\/?>/g;
 	function marks( t ) { return ( String( t ).match( MARK ) || [] ).join( '' ); }
 	function firstLetter( t ) {
@@ -775,6 +813,11 @@
 					var share = function ( f ) { bar( 20 + ( 78 * ( k + Math.min( 1, f ) ) ) / nL ); };
 					var after = nL - k - 1;
 					return translators[ l.code ].then( function ( tr ) {
+						// One click gives Chrome ONE model download: the next languages answer NotAllowedError. Ask for
+						// a click for this one; nobody there (2 minutes) → the free online service, as before.
+						if ( ! tr && ! C.hasKey && 'error-NotAllowedError' === diag.tr[ l.code ] ) { return askClick( l ); }
+						return tr;
+					} ).then( function ( tr ) {
 						if ( C.hasKey ) {
 							eng.textContent = T.withKey;
 							diag.eng[ l.code ] = 'key';

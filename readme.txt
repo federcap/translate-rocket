@@ -5,7 +5,7 @@ Tags: translate, translation, multilingual, language, woocommerce
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.8.88
+Stable tag: 1.8.89
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -223,6 +223,9 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 
 == Changelog ==
 
+= 1.8.89 =
+* Fix: «Translate my site» with the translator built into Chrome and more than one language: Chrome downloads one language model per click, so every language after the first was refused and went to the free online service, which soon reached its daily limit. Now each of those languages asks for its own click («Download the … translator»), or uses the online service if you prefer.
+
 = 1.8.88 =
 * Fix: next to Polylang (or WPML), on a site whose WordPress language is a regional one — Dutch (Belgium), English (UK), German (Austria), French (Belgium), Spanish (Mexico)… — «Translate my site» read the pages but collected no sentence and ended with «found no text». The site's language and TranslateRocket's were compared as whole locales (nl_BE against nl_NL); now the language is what counts.
 * Fix: in the Simple view, a language still offline (a run stopped early, or translated on the Translations screen) had no switch to put it online. Its switch now shows next to it.
@@ -295,6 +298,9 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 Older versions: see changelog.txt in the plugin folder.
 
 == Upgrade Notice ==
+
+= 1.8.89 =
+Fix: with Chrome's built-in translator, every language after the first now gets its own download click instead of falling to the online service.
 
 = 1.8.88 =
 Fix: next to Polylang or WPML, sites in a regional language (nl_BE, en_GB, de_AT…) collected no text.

@@ -8185,3 +8185,14 @@ msgstr[1] "%d itens traduzidos encontrados (páginas, termos ou textos)."
 #, php-format
 msgid "Online now: %s. One more language waits for the next run and stays hidden from visitors until then."
 msgstr "No ar agora: %s. Mais um idioma aguarda a próxima execução e fica oculto para os visitantes até lá."
+
+#, php-format
+msgid "Chrome needs one more click to download the %s translator (once, it stays on this computer)."
+msgstr "O Chrome precisa de mais um clique para baixar o tradutor de %s (só uma vez, ele fica neste computador)."
+
+#, php-format
+msgid "Download the %s translator"
+msgstr "Baixar o tradutor de %s"
+
+msgid "Use the free online service instead"
+msgstr "Usar o serviço online gratuito"

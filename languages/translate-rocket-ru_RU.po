@@ -8222,3 +8222,14 @@ msgstr[2] "Найдено %d переведённых элементов (стр
 #, php-format
 msgid "Online now: %s. One more language waits for the next run and stays hidden from visitors until then."
 msgstr "Уже на сайте: %s. Ещё один язык ждёт следующего запуска и до тех пор скрыт от посетителей."
+
+#, php-format
+msgid "Chrome needs one more click to download the %s translator (once, it stays on this computer)."
+msgstr "Chrome нужен ещё один щелчок, чтобы скачать переводчик (%s) — один раз, он останется на этом компьютере."
+
+#, php-format
+msgid "Download the %s translator"
+msgstr "Скачать переводчик (%s)"
+
+msgid "Use the free online service instead"
+msgstr "Использовать бесплатный онлайн-сервис"
