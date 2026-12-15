@@ -5,7 +5,7 @@ Tags: translate, translation, multilingual, language, woocommerce
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.8.89
+Stable tag: 1.8.90
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -223,6 +223,9 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 
 == Changelog ==
 
+= 1.8.90 =
+* Fix: «Translate my site» on a site whose firewall or security plugin refuses every page said «the free daily limit was already reached, press the button again tomorrow» when the free limit happened to be over that day. Tomorrow the pages are still refused: now it says that no text could be read, and what usually causes it.
+
 = 1.8.89 =
 * Fix: «Translate my site» with the translator built into Chrome and more than one language: Chrome downloads one language model per click, so every language after the first was refused and went to the free online service, which soon reached its daily limit. Now each of those languages asks for its own click («Download the … translator»), or uses the online service if you prefer.
 
@@ -298,6 +301,9 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 Older versions: see changelog.txt in the plugin folder.
 
 == Upgrade Notice ==
+
+= 1.8.90 =
+Fix: a site that refuses its own pages to the reading is told so, not «daily limit reached».
 
 = 1.8.89 =
 Fix: with Chrome's built-in translator, every language after the first now gets its own download click instead of falling to the online service.

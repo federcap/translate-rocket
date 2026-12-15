@@ -455,6 +455,10 @@
 	}
 
 	/* ---- 1. read the site ---- */
+	// 16/12/2026 (night check, three nights): a site whose firewall refuses every page (403) on a day MyMemory's limit
+	// was already over was told «the free daily limit was already reached… press the button again tomorrow» — the
+	// estimate of the sentences still counted. Tomorrow the pages are still refused: count what the reading got back.
+	var readOk = 0, readBad = 0;
 	function readSite( share ) {
 		var S = C.scan || {};
 		var urls = ( S.urls || [] ).slice();
@@ -504,7 +508,9 @@
 			share( i / total );
 			// The visit itself collects the page's sentences; the answer is thrown away.
 			// 1.8.77: a site address on another origin than the dashboard carries the guest token (GuestScan::for_reader): no login cookie goes there, so it is asked without one (an opaque answer is enough: the visit collects).
-			return fetch( urls[ i ], ( function ( u ) { var x = false; try { x = new URL( u, location.href ).origin !== location.origin; } catch ( e ) {} return x ? { mode: 'no-cors', credentials: 'omit', cache: 'no-store' } : { credentials: 'same-origin', cache: 'no-store' }; } )( urls[ i ] ) ).catch( function () {} ).then( function () {
+			return fetch( urls[ i ], ( function ( u ) { var x = false; try { x = new URL( u, location.href ).origin !== location.origin; } catch ( e ) {} return x ? { mode: 'no-cors', credentials: 'omit', cache: 'no-store' } : { credentials: 'same-origin', cache: 'no-store' }; } )( urls[ i ] ) ).then( function ( r ) {
+				if ( r && 'opaque' !== r.type && ! r.ok ) { readBad++; } else { readOk++; }
+			}, function () { readBad++; } ).then( function () {
 				i++;
 				return wait( 0.12 ).then( next );
 			} );
@@ -551,8 +557,11 @@
 			// 5/12/2026 (deactivation fa_IR: Firefox, no key, 0 of 174 after 6 minutes, back to TranslatePress): a server that
 			// cannot reach MyMemory (a firewall, a blocked country) was told «the free daily limit was already reached…
 			// press the button again tomorrow». Tomorrow is the same: say what happened, and the two free ways around it.
+			// every page refused (none read): «no text found» and its why (firewall, security plugin, maintenance mode)
+			var refused = readBad > 0 && 0 === readOk && ! live.length;
+			if ( refused ) { limited = false; unreach = ''; }
 			unreach = ! limited && unreach ? String( unreach ) : '';
-			var empty = ! limited && ! unreach && 0 === missing && ! live.length;
+			var empty = refused || ( ! limited && ! unreach && 0 === missing && ! live.length );
 			h.textContent = live.length === langs.length ? fmt( missing > 0 && T.doneSome ? T.doneSome : T.done, names )
 				: ( live.length ? ( 1 === langs.length - live.length && T.donePart1 ? fmt( T.donePart1, names ) : fmt( T.donePart, names, langs.length - live.length ) ) : ( empty ? ( T.nothing || '' ) : ( unreach && T.noneReach ? T.noneReach : ( T.noneYet || '' ) ) ) );
 			if ( missing > 0 ) { h.className = 'trr-oneclick-part'; }
@@ -789,6 +798,8 @@
 		run.hidden = false;
 		bar( 2 );
 		say( T.preparing );
+		readOk = 0;
+		readBad = 0;
 		// Inside the click: Chrome downloads a language model only after a real gesture of the user.
 		C.langs.forEach( function ( l ) { translators[ l.code ] = prepare( l ); } );
 		// 1.8.74: the check before the click already said the free engine cannot be reached — no minutes spent waiting for it.
