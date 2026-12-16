@@ -5,7 +5,7 @@ Tags: translate, translation, multilingual, language, woocommerce
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.8.90
+Stable tag: 1.8.91
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -223,6 +223,9 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 
 == Changelog ==
 
+= 1.8.91 =
+* Fix: «Fixed words in addresses» now covers the archive of a custom post type whose archive and address use the same word: /pt/casos/ opens the Portuguese archive (it gave a 404), /pt/cases/ redirects to it with a 301, and canonical and hreflang use the translated address.
+
 = 1.8.90 =
 * Fix: «Translate my site» on a site whose firewall or security plugin refuses every page said «the free daily limit was already reached, press the button again tomorrow» when the free limit happened to be over that day. Tomorrow the pages are still refused: now it says that no text could be read, and what usually causes it.
 
@@ -286,21 +289,12 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 * Fixed: «Translate my site» found no text on any page when the site address and the dashboard are on different origins (http and https, with or without www). Your browser opens each page to read it, and it was sending no login there. Now each page is read with a short-lived signed token instead, and an http address is asked over https when the dashboard is on https.
 * Fixed: when MyMemory's free day was used up and another engine of the chain failed in the same step, the card said «It is not a daily limit… the hosting blocks the connection» right under «MyMemory's free daily limit is reached». It now says it is the daily limit, and offers the e-mail for MyMemory.
 
-= 1.8.76 =
-* Improved: when «Translate my site» could not translate anything because the free daily share of your server was already used (often by other sites on the same hosting), the first button now says it works right away: with your e-mail MyMemory gives you a share of your own. After the click the translation starts again by itself. Nothing is sent unless you press it.
-
-= 1.8.75 =
-* Fixed: OpenRouter accounts that bought credit get 1,000 free-model requests a day, but TranslateRocket stopped at 50 and passed the work to the next engine. It now asks OpenRouter the real daily limit of your key (at most twice a day) and uses it. Without credit, or if OpenRouter does not answer, the limit stays 50.
-
-= 1.8.74 =
-* New: «Translate my site» checks before the click whether your server can reach the free translation service. If it cannot (a firewall, the hosting or the country of the server blocks it), the card says so at once, with the two free ways that do not need it, instead of after minutes of waiting.
-* New: when «Translate my site» fails (the free service out of reach, no text found on your pages, an error), a button lets you send the error to the developer. Nothing is sent unless you press it: see «External services».
-* Improved: the card records what happened in a way that does not depend on the admin language, so the nightly tests we run on new WordPress sites in many languages catch problems before you meet them.
-* Fixed: the support report wrote the times of the recent log in UTC, while the messages inside use the site's time zone, so a pause could look already over. Both now use the site's time.
-
 Older versions: see changelog.txt in the plugin folder.
 
 == Upgrade Notice ==
+
+= 1.8.91 =
+Fix: translated custom post type archive addresses (/pt/casos/) no longer return a 404.
 
 = 1.8.90 =
 Fix: a site that refuses its own pages to the reading is told so, not «daily limit reached».
@@ -313,12 +307,3 @@ Fix: next to Polylang or WPML, sites in a regional language (nl_BE, en_GB, de_AT
 
 = 1.8.87 =
 Improved: the deactivation answer can carry a short summary of the last run. Fixed: same translated address in two content types; Formidable Forms payments on translated pages.
-
-= 1.8.86 =
-New: the free ways for Safari and Firefox before the click; WP Super Cache clears translated pages too.
-
-= 1.8.85 =
-Fix: «Translate my site» stopping with HTTP 500 on hosts with a 30-second PHP limit.
-
-= 1.8.84 =
-Fix: translated page addresses that answered 404 on sites whose theme or plugins hide pages from the search.

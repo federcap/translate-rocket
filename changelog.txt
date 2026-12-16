@@ -1,3 +1,15 @@
+= 1.8.76 =
+* Improved: when «Translate my site» could not translate anything because the free daily share of your server was already used (often by other sites on the same hosting), the first button now says it works right away: with your e-mail MyMemory gives you a share of your own. After the click the translation starts again by itself. Nothing is sent unless you press it.
+
+= 1.8.75 =
+* Fixed: OpenRouter accounts that bought credit get 1,000 free-model requests a day, but TranslateRocket stopped at 50 and passed the work to the next engine. It now asks OpenRouter the real daily limit of your key (at most twice a day) and uses it. Without credit, or if OpenRouter does not answer, the limit stays 50.
+
+= 1.8.74 =
+* New: «Translate my site» checks before the click whether your server can reach the free translation service. If it cannot (a firewall, the hosting or the country of the server blocks it), the card says so at once, with the two free ways that do not need it, instead of after minutes of waiting.
+* New: when «Translate my site» fails (the free service out of reach, no text found on your pages, an error), a button lets you send the error to the developer. Nothing is sent unless you press it: see «External services».
+* Improved: the card records what happened in a way that does not depend on the admin language, so the nightly tests we run on new WordPress sites in many languages catch problems before you meet them.
+* Fixed: the support report wrote the times of the recent log in UTC, while the messages inside use the site's time zone, so a pause could look already over. Both now use the site's time.
+
 = 1.8.74 =
 * New: «Translate my site» checks before the click whether your server can reach the free translation service. If it cannot (a firewall, the hosting or the country of the server blocks it), the card says so at once, with the two free ways that do not need it, instead of after minutes of waiting.
 * New: when «Translate my site» fails (the free service out of reach, no text found on your pages, an error), a button lets you send the error to the developer. Nothing is sent unless you press it: see «External services».

@@ -158,9 +158,17 @@ class UrlBases {
 			if ( get_page_by_path( $base ) ) {
 				continue;
 			}
+			// 1.8.91 (forum, 16/12/2026): a post type whose archive sits on the same word (/cases/ and /cases/x/)
+			// gets the bare word translated too: /pt/casos/.
+			$arch = false;
+			if ( $pt && ! empty( $pt->has_archive ) ) {
+				$aslug = true === $pt->has_archive ? $base : strtolower( trim( (string) $pt->has_archive, '/' ) );
+				$arch  = ( $aslug === $base );
+			}
 			$out[ $base ] = array(
-				'label' => html_entity_decode( wp_strip_all_tags( $label ), ENT_QUOTES, 'UTF-8' ),
-				'key'   => (string) $name,
+				'label'   => html_entity_decode( wp_strip_all_tags( $label ), ENT_QUOTES, 'UTF-8' ),
+				'key'     => (string) $name,
+				'archive' => $arch,
 			);
 		}
 		return $out;
@@ -204,7 +212,8 @@ class UrlBases {
 		$langs  = array_values( array_map( 'strtolower', (array) ( $s['target_languages'] ?? array() ) ) );
 		$custom = isset( $s['url_bases_custom'] ) && is_array( $s['url_bases_custom'] ) ? $s['url_bases_custom'] : array();
 		$bases  = $on ? self::bases() : array();
-		$sig    = md5( wp_json_encode( array( $on, $langs, array_keys( $bases ), $custom ) ) );
+		$arch   = array_keys( array_filter( wp_list_pluck( $bases, 'archive' ) ) );
+		$sig    = md5( wp_json_encode( array( $on, $langs, array_keys( $bases ), $custom, $arch ) ) );
 		$d      = self::data();
 		if ( ( $d['sig'] ?? '' ) === $sig && (int) ( $d['at'] ?? 0 ) > time() - DAY_IN_SECONDS ) {
 			return;
@@ -234,9 +243,21 @@ class UrlBases {
 				unset( $old[ $lang ][ $slug ] );
 			}
 		}
-		$d = array( 'sig' => $sig, 'at' => time(), 'map' => $map, 'old' => $old );
+		$d = array( 'sig' => $sig, 'at' => time(), 'map' => $map, 'old' => $old, 'arch' => array_fill_keys( $arch, true ) );
 		update_option( self::OPTION, $d, true );
 		self::$data = $d;
+	}
+
+	/** 1.8.91: the bare base is a post type archive (/cases/), so it is translated as well. */
+	private static function is_archive( string $base ): bool {
+		$d = self::data();
+		return ! empty( $d['arch'][ strtolower( $base ) ] );
+	}
+
+	/** Nothing after the base, or only a query: «/cases», «/cases/», «/cases/?x=1». */
+	private static function bare( $rest ): bool {
+		$rest = (string) $rest;
+		return '' === $rest || '/' === $rest || 0 === strpos( $rest, '/?' ) || 0 === strpos( $rest, '?' ) || 0 === strpos( $rest, '#' );
 	}
 
 	/** Same segment? Addresses can carry a word encoded (%d0%ba…) or not. */
@@ -286,8 +307,9 @@ class UrlBases {
 			return $path;
 		}
 		$first = strtolower( (string) $m[1] );
-		if ( isset( $map[ $lang ][ $first ] ) && ( isset( $m[2] ) && '' !== $m[2] && '/' !== $m[2] ) ) {
-			return '/' . $map[ $lang ][ $first ] . $m[2];
+		$rest = isset( $m[2] ) ? (string) $m[2] : '';
+		if ( isset( $map[ $lang ][ $first ] ) && ( ! self::bare( $rest ) || self::is_archive( $first ) ) ) {
+			return '/' . $map[ $lang ][ $first ] . $rest;
 		}
 		return $path;
 	}
@@ -307,14 +329,19 @@ class UrlBases {
 		$d    = self::data();
 		// Switched off: today's words are gone from the map but sit among the old ones, so the addresses search
 		// engines know still lead to the page, with a 301 to the plain address.
-		if ( ( empty( $map[ $lang ] ) && empty( $d['old'][ $lang ] ) ) || ! preg_match( '~^/([^/?#]+)(/.*)?$~s', $path, $m ) || empty( $m[2] ) || '/' === $m[2] ) {
+		if ( ( empty( $map[ $lang ] ) && empty( $d['old'][ $lang ] ) ) || ! preg_match( '~^/([^/?#]+)(/.*)?$~s', $path, $m ) ) {
 			return $path;
 		}
 		$first = (string) $m[1];
+		$rest  = isset( $m[2] ) ? (string) $m[2] : '';
+		$bare  = self::bare( $rest );
 		foreach ( (array) ( $map[ $lang ] ?? array() ) as $base => $slug ) {
+			if ( $bare && ! self::is_archive( (string) $base ) ) {
+				continue; // 1.8.91: only a post type archive answers on the bare word
+			}
 			if ( self::same( $first, $slug ) ) {
 				$how = 'translated';
-				return '/' . $base . $m[2];
+				return '/' . $base . $rest;
 			}
 			if ( self::same( $first, $base ) ) {
 				$how = 'original';
@@ -322,9 +349,12 @@ class UrlBases {
 			}
 		}
 		foreach ( (array) ( $d['old'][ $lang ] ?? array() ) as $was => $base ) {
+			if ( $bare && ! self::is_archive( (string) $base ) ) {
+				continue;
+			}
 			if ( self::same( $first, (string) $was ) ) {
 				$how = 'old';
-				return '/' . $base . $m[2];
+				return '/' . $base . $rest;
 			}
 		}
 		return $path;
