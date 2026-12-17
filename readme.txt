@@ -5,7 +5,7 @@ Tags: translate, translation, multilingual, language, woocommerce
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.8.92
+Stable tag: 1.8.93
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -223,6 +223,9 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 
 == Changelog ==
 
+= 1.8.93 =
+* Fix: a translation run left open longer than about a day («Translate my site» or «Translate all missing») stopped with «HTTP 403 (translate_step)» at every step, because WordPress' security code of the page had expired. The page now gets a new code and goes on by itself.
+
 = 1.8.92 =
 * New: «Translate without changing addresses» (Languages, Advanced view), for a site that cannot serve the language addresses (/it/, /de/…) because a server rule or a firewall stops them, or the permalinks are plain. The page stays on the same address and its text changes language, with the same translations, engines and memory. Three choices: off, only the pages you list, the whole site. With the whole site, search engines index the original language only: the screen says so.
 * New: when a language address does not answer (not found, forbidden) or the permalinks are plain, a box in the plugin screens says it and leads to the setting. The check runs in your browser, like a visitor.
@@ -285,15 +288,10 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 * New: an honest estimate before you choose many languages without a key. The wizard, the Languages screen and the «Translate my site» card say how long the free engine needs for your site («7 languages × 1,561 sentences with the free engine alone: more than 4 months») and the free ways to go faster: start with 1–2 languages, add a free AI key, or use Chrome or Edge on a computer.
 * Improved: while «Translate my site» works with the free engine, the progress line says how long the rest takes at that pace.
 
-= 1.8.78 =
-* Fixed: with SiteGround Speed Optimizer's file-based cache switched on, the original page could be served in a translated language to every visitor, once somebody had opened its translation. Each language is now stored under its own address.
-* Fixed: with Jetpack Boost's page cache, visitors kept seeing the old text of a translated page after a translation was corrected. Its cache is now emptied whenever a translation changes.
-* Fixed: a visit arriving in the instant an update is replacing the plugin's files no longer ends in a PHP fatal error; that one request is served without the plugin.
-* New: the «Premium» page, the Premium card and the support box say that TranslateRocket Premium customers get priority support.
-
-Older versions: see changelog.txt in the plugin folder.
-
 == Upgrade Notice ==
+
+= 1.8.93 =
+Fix: long translation runs no longer stop with «HTTP 403» after about a day with the page open.
 
 = 1.8.92 =
 New: show the languages on the same address when a server or firewall stops /it/, /de/… A box warns you when a language address does not answer.
@@ -306,6 +304,3 @@ Fix: a site that refuses its own pages to the reading is told so, not «daily li
 
 = 1.8.89 =
 Fix: with Chrome's built-in translator, every language after the first now gets its own download click instead of falling to the online service.
-
-= 1.8.88 =
-Fix: next to Polylang or WPML, sites in a regional language (nl_BE, en_GB, de_AT…) collected no text.

@@ -88,11 +88,31 @@
 			return v;
 		} catch ( e ) { return window.trrTabId || ( window.trrTabId = Math.random().toString( 36 ).slice( 2, 14 ) ); }
 	}
-	function post( data ) {
+	// 17/12/2026 (uhpedrive.com: two days, «HTTP 403 (translate_step)»): WordPress keeps a page's security codes 12 to
+	// 24 hours; a run that outlives them is refused at every step. New codes are asked once and the step is sent again.
+	function fresh() {
+		var b = new FormData();
+		b.append( 'action', 'trrocket_fresh_nonces' );
+		return fetch( C.ajax, { method: 'POST', credentials: 'same-origin', body: b } ).then( function ( r ) { return r.ok ? r.json() : null; } ).then( function ( j ) {
+			if ( ! j || ! j.success || ! j.data ) { return null; }
+			var map = {};
+			[ 'nonce', 'stepNonce', 'brNonce' ].forEach( function ( k ) { if ( j.data[ k ] ) { map[ C[ k ] ] = j.data[ k ]; C[ k ] = j.data[ k ]; } } );
+			return map;
+		}, function () { return null; } );
+	}
+	function post( data, again ) {
 		var b = new FormData();
 		Object.keys( data ).forEach( function ( k ) { b.append( k, data[ k ] ); } );
 		if ( /^trrocket_(translate_step|browser_pending|browser_store|browser_beat)$/.test( data.action || '' ) ) { b.append( 'tab', tabId() ); }
 		return fetch( C.ajax, { method: 'POST', credentials: 'same-origin', body: b } ).then( function ( r ) {
+			if ( 403 === r.status && ! again ) {
+				return fresh().then( function ( map ) {
+					if ( ! map ) { throw new Error( 'HTTP 403 (' + String( data.action || '' ).replace( /^trrocket_/, '' ) + ')' ); }
+					var d = {};
+					Object.keys( data ).forEach( function ( k ) { d[ k ] = Object.prototype.hasOwnProperty.call( map, data[ k ] ) ? map[ data[ k ] ] : data[ k ]; } );
+					return post( d, true );
+				} );
+			}
 			if ( ! r.ok ) { throw new Error( 'HTTP ' + r.status + ' (' + String( data.action || '' ).replace( /^trrocket_/, '' ) + ')' ); } // 1.8.85: which step, in «Send the error»
 			return r.json();
 		} );

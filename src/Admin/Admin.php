@@ -4221,7 +4221,7 @@ JS;
 				function passi(pagina){
 					var go=document.getElementById('trr-engine-go'),box=document.getElementById('trr-step');
 					if(!box){box=document.createElement('div');box.id='trr-step';box.className='trr-step';box.setAttribute('role','status');box.innerHTML='<span class="trr-prog-bar"><span class="trr-prog-fill" style="width:0"></span></span> <span class="trr-step-txt"></span>';f.parentNode.insertBefore(box,f.nextSibling);}
-					var fill=box.querySelector('.trr-prog-fill'),txt=box.querySelector('.trr-step-txt'),fatte=0,giri=0,tenute=0,riprove=0;
+					var fill=box.querySelector('.trr-prog-fill'),txt=box.querySelector('.trr-step-txt'),fatte=0,giri=0,tenute=0,riprove=0,rinnovo=0;
 					box.hidden=false;box.classList.remove('is-error');if(go){go.disabled=true;}
 					function scrivi(left){txt.textContent=(left>=0?(T.busy||'').replace('%1$s',fatte).replace('%2$s',left):(T.busyPage||'').replace('%s',fatte));if(left>=0){fill.style.width=Math.max(3,Math.round(100*fatte/Math.max(1,fatte+left)))+'%';}}
 					function ferma(msg){box.classList.add('is-error');txt.textContent=msg;if(go){go.disabled=false;}
@@ -4233,10 +4233,14 @@ JS;
 						// 15/10/2026: the «AI» button of one page goes the same way, in short steps (it was one request: 504).
 						if(pagina){d.set('loc',pagina.loc);d.set('engine',pagina.engine);d.delete('engine_main');}
 						fetch(window.ajaxurl,{method:'POST',body:d,credentials:'same-origin'}).then(function(r){
+							// 17/12/2026 (uhpedrive.com: «HTTP 403» after a day with the page open): the page's security code has
+							// expired; a new one is asked once (OneClick::ajax_fresh_nonces) and the step is sent again.
+							if(r.status===403&&!rinnovo){rinnovo=1;var q=new FormData();q.append('action','trrocket_fresh_nonces');return fetch(window.ajaxurl,{method:'POST',body:q,credentials:'same-origin'}).then(function(a){return a.ok?a.json():null;}).then(function(n){var h=f.querySelector('input[name="trrocket_auto_nonce"]');if(!n||!n.success||!h){throw new Error('HTTP 403');}h.value=n.data.stepNonce;return 'trr-again';});}
 							if(!r.ok){throw new Error('HTTP '+r.status);}return r.json();
 						}).then(function(j){
+							if('trr-again'===j){giro();return;}
 							if(!j||!j.success){throw new Error((j&&j.data&&j.data.error)||'?');}
-							var x=j.data;if(x.already||x.stopped){ferma(x.already||x.stopped);return;}riprove=0;fatte=x.total;tenute=x.kept||0;giri++;scrivi(x.left);if(x.wait&&giri<2000){txt.textContent=x.waitmsg||T.wait||txt.textContent;setTimeout(giro,x.wait*1000);return;}
+							var x=j.data;if(x.already||x.stopped){ferma(x.already||x.stopped);return;}riprove=0;rinnovo=0;fatte=x.total;tenute=x.kept||0;giri++;scrivi(x.left);if(x.wait&&giri<2000){txt.textContent=x.waitmsg||T.wait||txt.textContent;setTimeout(giro,x.wait*1000);return;}
 							// 1.8.51 (19/11/2026, Matjaž: «why does the translate all stop… until i refresh»): a step that translated
 							// something and then met a broken engine reloaded the page as if all were done, without a word.
 							// When sentences are left and nothing more is coming, the reason stays on the screen.

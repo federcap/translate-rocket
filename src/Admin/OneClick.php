@@ -47,10 +47,30 @@ class OneClick {
 		add_action( 'wp_ajax_trrocket_oneclick_reach', array( $this, 'ajax_reach' ) );
 		add_action( 'wp_ajax_trrocket_oneclick_report', array( $this, 'ajax_report' ) );
 		add_action( 'wp_ajax_trrocket_oneclick_diag', array( $this, 'ajax_diag' ) );
+		add_action( 'wp_ajax_trrocket_fresh_nonces', array( $this, 'ajax_fresh_nonces' ) );
 	}
 
 	/** The last run, in a few technical words (1.8.87). */
 	const DIAG = 'trrocket_oneclick_diag';
+
+	/**
+	 * 17/12/2026 (uhpedrive.com, Labs request: «running for two days … HTTP 403 (translate_step)»): a run left open
+	 * longer than WordPress keeps a page's security codes (12 to 24 hours) had every step refused. The page asks here
+	 * for new ones and goes on. Only a logged-in administrator gets them, and another site cannot read the answer.
+	 */
+	public function ajax_fresh_nonces(): void {
+		if ( ! current_user_can( 'manage_options' ) ) {
+			wp_send_json_error( array(), 403 );
+		}
+		nocache_headers();
+		wp_send_json_success(
+			array(
+				'nonce'     => wp_create_nonce( self::NONCE ),
+				'stepNonce' => wp_create_nonce( 'trrocket_auto_translate' ),
+				'brNonce'   => wp_create_nonce( 'trrocket_browser' ),
+			)
+		);
+	}
 
 	/**
 	 * 1.8.87 (12/12/2026, a deactivation «Other»: Chrome, 37 of 50 sentences in 11 minutes, not reproduced on the same

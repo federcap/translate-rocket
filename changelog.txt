@@ -1,3 +1,11 @@
+= 1.8.78 =
+* Fixed: with SiteGround Speed Optimizer's file-based cache switched on, the original page could be served in a translated language to every visitor, once somebody had opened its translation. Each language is now stored under its own address.
+* Fixed: with Jetpack Boost's page cache, visitors kept seeing the old text of a translated page after a translation was corrected. Its cache is now emptied whenever a translation changes.
+* Fixed: a visit arriving in the instant an update is replacing the plugin's files no longer ends in a PHP fatal error; that one request is served without the plugin.
+* New: the «Premium» page, the Premium card and the support box say that TranslateRocket Premium customers get priority support.
+
+Older versions: see changelog.txt in the plugin folder.
+
 = 1.8.77 =
 * Fixed: «Translate my site» found no text on any page when the site address and the dashboard are on different origins (http and https, with or without www). Your browser opens each page to read it, and it was sending no login there. Now each page is read with a short-lived signed token instead, and an http address is asked over https when the dashboard is on https.
 * Fixed: when MyMemory's free day was used up and another engine of the chain failed in the same step, the card said «It is not a daily limit… the hosting blocks the connection» right under «MyMemory's free daily limit is reached». It now says it is the daily limit, and offers the e-mail for MyMemory.
