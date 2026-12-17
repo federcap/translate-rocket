@@ -703,6 +703,112 @@ class Comune {
 	}
 
 	/**
+	 * SEO title and description written by hand in the copy (Yoast, Rank Math, SEOPress, All in One SEO).
+	 *
+	 * 18/12/2026 (ticket 47): a site that came from Polylang had its own French SEO titles and descriptions
+	 * on every French copy; the import took title, excerpt, slug and body and left these behind, so the
+	 * translated page went out with a title translated from the English one. The page shows the title after
+	 * the SEO plugin has filled its variables in («%title% %sep% %sitename%»), so the words between the
+	 * variables are paired one by one: the engine puts a title back together from its translated pieces.
+	 *
+	 * @param mixed  $origine  Source-language post (WP_Post).
+	 * @param mixed  $tradotto Translated post (WP_Post).
+	 * @param string $lingua   Our language code.
+	 * @param bool   $salva    Store, or only count.
+	 */
+	public static function seo( $origine, $tradotto, string $lingua, bool $salva ): int {
+		$n = 0;
+		foreach ( self::coppie_seo( $origine, $tradotto ) as $coppia ) {
+			if ( self::coppia( $coppia[0], $lingua, $coppia[1], $salva ) ) {
+				++$n;
+			}
+		}
+		return $n;
+	}
+
+	/**
+	 * The pairs seo() stores.
+	 *
+	 * @param mixed $origine  Source-language post (WP_Post).
+	 * @param mixed $tradotto Translated post (WP_Post).
+	 * @return array<int,array{0:string,1:string}>
+	 */
+	public static function coppie_seo( $origine, $tradotto ): array {
+		if ( ! $origine instanceof \WP_Post || ! $tradotto instanceof \WP_Post ) {
+			return array();
+		}
+		$chiavi = array(
+			'_yoast_wpseo_title'     => true,
+			'_yoast_wpseo_metadesc'  => false,
+			'rank_math_title'        => true,
+			'rank_math_description'  => false,
+			'_seopress_titles_title' => true,
+			'_seopress_titles_desc'  => false,
+			'_aioseo_title'          => true,
+			'_aioseo_description'    => false,
+		);
+		$coppie = array();
+		$viste  = array();
+		foreach ( $chiavi as $chiave => $titolo ) {
+			$a = get_post_meta( (int) $origine->ID, $chiave, true );
+			$b = get_post_meta( (int) $tradotto->ID, $chiave, true );
+			if ( ! is_string( $a ) || ! is_string( $b ) || '' === trim( $a ) || '' === trim( $b ) ) {
+				continue;
+			}
+			// A description is shown as one sentence, variables filled in: its fragments are of no use on the
+			// page and, stored alone («Read more on»), could change the same words somewhere else.
+			if ( ! $titolo && ( self::ha_variabili( $a ) || self::ha_variabili( $b ) ) ) {
+				continue;
+			}
+			$pa = $titolo ? self::pezzi_seo( $a, true ) : array();
+			$pb = $titolo ? self::pezzi_seo( $b, true ) : array();
+			// The whole text, when it has no variable: it is what the page shows.
+			if ( 1 === count( self::pezzi_seo( $a, false ) ) && 1 === count( self::pezzi_seo( $b, false ) ) && ! self::ha_variabili( $a ) && ! self::ha_variabili( $b ) ) {
+				$pa[] = trim( $a );
+				$pb[] = trim( $b );
+			} elseif ( count( $pa ) !== count( $pb ) ) {
+				continue; // different shape: no way to say which words go with which
+			}
+			if ( count( $pa ) !== count( $pb ) ) {
+				$pa = array( trim( $a ) );
+				$pb = array( trim( $b ) );
+			}
+			foreach ( $pa as $i => $pezzo ) {
+				$k = $pezzo . "\n" . $pb[ $i ];
+				if ( isset( $viste[ $k ] ) ) {
+					continue;
+				}
+				$viste[ $k ] = true;
+				$coppie[]    = array( $pezzo, $pb[ $i ] );
+			}
+		}
+		return $coppie;
+	}
+
+	/** Whether an SEO field holds a variable of its plugin («%title%», «%%sitename%%», «#site_title»). */
+	private static function ha_variabili( string $testo ): bool {
+		return 1 === preg_match( '/%%[a-z0-9_-]+%%|%[a-z0-9_]+(?:\([^)%]*\))?%|(?<![\w&])#[a-z][a-z0-9_]+/i', $testo );
+	}
+
+	/**
+	 * The words of an SEO field, without its variables; a title is also cut at its separators (« - », « | »).
+	 *
+	 * @return string[]
+	 */
+	private static function pezzi_seo( string $testo, bool $titolo ): array {
+		$testo = (string) preg_replace( '/%%[a-z0-9_-]+%%|%[a-z0-9_]+(?:\([^)%]*\))?%|(?<![\w&])#[a-z][a-z0-9_]+/i', "\x1F", $testo );
+		$parti = preg_split( $titolo ? '/\x1F|\s+[-|–—·•»]{1,2}\s+/u' : '/\x1F/u', $testo );
+		$fuori = array();
+		foreach ( (array) $parti as $p ) {
+			$p = trim( (string) $p, " \t\n\r\0\x0B-|–—·•»" );
+			if ( '' !== $p ) {
+				$fuori[] = $p;
+			}
+		}
+		return $fuori;
+	}
+
+	/**
 	 * Store one pair, or just say whether it would count.
 	 */
 	public static function coppia( string $origine, string $lingua, string $testo, bool $salva ): bool {

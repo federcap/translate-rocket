@@ -964,10 +964,46 @@ final class Chat {
 		add_submenu_page( 'translate-rocket', __( 'Chat with visitors', 'translate-rocket' ), __( 'Chat', 'translate-rocket' ), 'manage_options', self::SLUG, array( self::class, 'render' ) );
 	}
 
+	/**
+	 * 100 conversations of the owner's list, newest first, from $offset (17/12/2026: the first block and «Load more»,
+	 * through Admin::ajax_more_rows()). One query for the block: counts and last message come with each row.
+	 *
+	 * @return array{html:string,next:int,total:int,more:bool}
+	 */
+	public static function admin_block( int $offset, int $open = 0 ): array {
+		global $wpdb;
+		if ( (int) get_option( self::DB_OPT ) < self::DB_VER ) {
+			return array( 'html' => '', 'next' => 0, 'total' => 0, 'more' => false );
+		}
+		$a     = self::chats();
+		$b     = self::msgs();
+		$per   = Admin::MORE_BLOCK;
+		$rows  = (array) $wpdb->get_results( $wpdb->prepare( "SELECT c.*, (SELECT COUNT(*) FROM {$b} m WHERE m.chat_id = c.id AND m.sender = 'visitor' AND m.id > c.seen_a) AS news, (SELECT m2.body FROM {$b} m2 WHERE m2.id = c.last_id) AS last_body, (SELECT m3.shown FROM {$b} m3 WHERE m3.id = c.last_id) AS last_shown FROM {$a} c ORDER BY c.updated DESC, c.id DESC LIMIT %d OFFSET %d", $per, $offset ) ); // phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared, WordPress.DB.DirectDatabaseQuery
+		$total = (int) $wpdb->get_var( "SELECT COUNT(*) FROM {$a}" ); // phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared, WordPress.DB.DirectDatabaseQuery
+		$base  = admin_url( 'admin.php?page=' . self::SLUG );
+		$html  = '';
+		foreach ( $rows as $c ) {
+			$last  = 'visitor' === $c->last_from && '' !== (string) $c->last_shown ? (string) $c->last_shown : (string) $c->last_body;
+			$html .= '<li class="' . ( (int) $c->id === $open ? 'is-open' : '' ) . ( (int) $c->news ? ' is-new' : '' ) . '"><a href="' . esc_url( add_query_arg( 'chat', (int) $c->id, $base ) . '#trrocket-chat-thread' ) . '"><strong>' . esc_html( (string) $c->name ) . '</strong> <span class="trrocket-chat-lang">' . esc_html( self::language_name( (string) $c->lang ) ) . '</span>';
+			if ( (int) $c->news ) {
+				$html .= ' <span class="trrocket-chat-news">' . (int) $c->news . '</span>';
+			}
+			if ( (int) $c->status ) {
+				$html .= ' <span class="trrocket-chat-closed">' . esc_html__( 'closed', 'translate-rocket' ) . '</span>';
+			}
+			/* translators: %s: how long ago, e.g. «5 minutes» */
+			$html .= '<em>' . esc_html( ( 'agent' === $c->last_from ? __( 'You', 'translate-rocket' ) . ': ' : '' ) . wp_html_excerpt( $last, 70, '…' ) ) . '</em><small>' . esc_html( sprintf( __( '%s ago', 'translate-rocket' ), human_time_diff( (int) strtotime( $c->updated . ' UTC' ) ) ) ) . '</small></a></li>';
+		}
+		$next = $offset + count( $rows );
+		return array( 'html' => $html, 'next' => $next, 'total' => $total, 'more' => $next < $total );
+	}
+
 	public static function render(): void {
 		global $wpdb;
 		$s    = self::settings();
 		$base = admin_url( 'admin.php?page=' . self::SLUG );
+		// 17/12/2026: the list's style (its own scroll box) came only with an open conversation: with none open, 100 bare links.
+		wp_enqueue_style( 'trrocket-chat', TRROCKET_URL . 'assets/css/chat.css', array(), Plugin::asset_ver( 'assets/css/chat.css' ) );
 		echo '<div class="wrap trrocket-wrap">';
 		Admin::header( self::SLUG );
 		echo '<h1 class="trr-page-title">' . esc_html__( 'Chat with visitors', 'translate-rocket' ) . '</h1>';
@@ -993,28 +1029,18 @@ final class Chat {
 
 		// Conversations.
 		if ( (int) get_option( self::DB_OPT ) >= self::DB_VER ) {
-			$a    = self::chats();
-			$b    = self::msgs();
-			$rows = (array) $wpdb->get_results( "SELECT c.*, (SELECT COUNT(*) FROM {$b} m WHERE m.chat_id = c.id AND m.sender = 'visitor' AND m.id > c.seen_a) AS news, (SELECT m2.body FROM {$b} m2 WHERE m2.id = c.last_id) AS last_body, (SELECT m3.shown FROM {$b} m3 WHERE m3.id = c.last_id) AS last_shown FROM {$a} c ORDER BY c.updated DESC LIMIT 100" ); // phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared, WordPress.DB.DirectDatabaseQuery
-			$open = absint( wp_unslash( $_GET['chat'] ?? 0 ) ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended
+			// 17/12/2026 (Federico: «metterne tipo 100 e poi load more»): the 100 newest, as before, and now «Load more» for the
+			// older ones (they could not be opened at all past the 100th).
+			$open  = absint( wp_unslash( $_GET['chat'] ?? 0 ) ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended
+			$primo = self::admin_block( 0, $open );
+			$rows  = '' !== $primo['html'];
 			echo '<div class="trrocket-card trrocket-chat-card" id="trrocket-chat-list"><h2>' . esc_html__( 'Conversations', 'translate-rocket' ) . '</h2>';
 			if ( ! $rows ) {
 				echo '<p class="description">' . esc_html__( 'No conversation yet. When a visitor writes, it appears here and you are told by e-mail.', 'translate-rocket' ) . '</p>';
 			} else {
-				echo '<div class="trrocket-chat-cols"><ul class="trrocket-chat-list">';
-				foreach ( $rows as $c ) {
-					$last = 'visitor' === $c->last_from && '' !== (string) $c->last_shown ? (string) $c->last_shown : (string) $c->last_body;
-					echo '<li class="' . ( (int) $c->id === $open ? 'is-open' : '' ) . ( (int) $c->news ? ' is-new' : '' ) . '"><a href="' . esc_url( add_query_arg( 'chat', (int) $c->id, $base ) . '#trrocket-chat-thread' ) . '"><strong>' . esc_html( (string) $c->name ) . '</strong> <span class="trrocket-chat-lang">' . esc_html( self::language_name( (string) $c->lang ) ) . '</span>';
-					if ( (int) $c->news ) {
-						echo ' <span class="trrocket-chat-news">' . (int) $c->news . '</span>';
-					}
-					if ( (int) $c->status ) {
-						echo ' <span class="trrocket-chat-closed">' . esc_html__( 'closed', 'translate-rocket' ) . '</span>';
-					}
-					/* translators: %s: how long ago, e.g. «5 minutes» */
-					echo '<em>' . esc_html( ( 'agent' === $c->last_from ? __( 'You', 'translate-rocket' ) . ': ' : '' ) . wp_html_excerpt( $last, 70, '…' ) ) . '</em><small>' . esc_html( sprintf( __( '%s ago', 'translate-rocket' ), human_time_diff( (int) strtotime( $c->updated . ' UTC' ) ) ) ) . '</small></a></li>';
-				}
-				echo '</ul><div class="trrocket-chat-thread" id="trrocket-chat-thread">';
+				echo '<div class="trrocket-chat-cols"><div class="trrocket-chat-side"><ul class="trrocket-chat-list" id="trrocket-chat-ul"' . Admin::more_attrs( 'chat', array( 'open' => $open ), $primo ) . '>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in more_attrs().
+				echo $primo['html']; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built escaped in admin_block().
+				echo '</ul>' . Admin::more_bar( 'trrocket-chat-ul' ) . '</div><div class="trrocket-chat-thread" id="trrocket-chat-thread">'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in more_bar().
 				$c = $open ? self::chat( $open ) : null;
 				if ( $c ) {
 					echo '<p class="trrocket-chat-who"><strong>' . esc_html( (string) $c->name ) . '</strong> · ' . esc_html( self::language_name( (string) $c->lang ) );

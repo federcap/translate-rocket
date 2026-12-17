@@ -9090,3 +9090,49 @@ msgstr "با «کل سایت» زبان‌ها نشانی جداگانه‌ای 
 
 msgid "off"
 msgstr "خاموش"
+
+msgid "Load more"
+msgstr "بارگذاری بیشتر"
+
+#. translators: 1: rows shown, 2: all rows.
+#, php-format
+msgid "Showing %1$s of %2$s"
+msgstr "نمایش %1$s از %2$s"
+
+msgid "Ask for help with the setup"
+msgstr "درخواست کمک برای راه‌اندازی"
+
+msgid "Free setup on request, for small sites (up to 20 pages and 3 languages): we configure TranslateRocket for you and start the translation."
+msgstr "راه‌اندازی رایگان در صورت درخواست، برای سایت‌های کوچک (تا ۲۰ صفحه و ۳ زبان): TranslateRocket را برایتان تنظیم می‌کنیم و ترجمه را شروع می‌کنیم."
+
+msgid "Hello, I would like a free setup of TranslateRocket on my site."
+msgstr "سلام، یک راه‌اندازی رایگان TranslateRocket روی سایتم می‌خواهم."
+
+msgid "Hello, I would like help to set up TranslateRocket on my site."
+msgstr "سلام، برای راه‌اندازی TranslateRocket روی سایتم کمک می‌خواهم."
+
+msgid "Help with the setup"
+msgstr "کمک برای راه‌اندازی"
+
+msgid "Open Premium → Automatic"
+msgstr "باز کردن Premium ← Automatic"
+
+msgid "Or ask for help with the setup"
+msgstr "یا برای راه‌اندازی کمک بخواهید"
+
+#, php-format
+msgid "Published pages: %1$d. Languages to translate into: %2$d."
+msgstr "صفحه‌های منتشرشده: %1$d. زبان‌های ترجمه: %2$d."
+
+#, php-format
+msgid "The free setup is for small sites, up to 20 pages and 3 languages; yours has %1$d pages and %2$d languages. We can still help you set it up: tell us what you need and we answer with the steps for your site."
+msgstr "راه‌اندازی رایگان برای سایت‌های کوچک است، تا ۲۰ صفحه و ۳ زبان؛ سایت شما %1$d صفحه و %2$d زبان دارد. باز هم می‌توانیم در راه‌اندازی کمکتان کنیم: بنویسید چه نیاز دارید تا با مراحل مناسب سایتتان پاسخ دهیم."
+
+msgid "TranslateRocket Premium is active on this site: the switches for the whole site and for new pages are in Premium → Automatic."
+msgstr "TranslateRocket Premium روی این سایت فعال است: کلیدهای کل سایت و صفحه‌های جدید در Premium ← Automatic هستند."
+
+msgid "What I need:"
+msgstr "آنچه نیاز دارم:"
+
+msgid "What my site is about:"
+msgstr "موضوع سایتم:"

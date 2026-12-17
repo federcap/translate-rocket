@@ -9230,3 +9230,49 @@ msgstr "مع «الموقع كله» لا يكون للغات عنوان خاص 
 
 msgid "off"
 msgstr "معطّل"
+
+msgid "Load more"
+msgstr "تحميل المزيد"
+
+#. translators: 1: rows shown, 2: all rows.
+#, php-format
+msgid "Showing %1$s of %2$s"
+msgstr "عرض %1$s من %2$s"
+
+msgid "Ask for help with the setup"
+msgstr "اطلب المساعدة في الإعداد"
+
+msgid "Free setup on request, for small sites (up to 20 pages and 3 languages): we configure TranslateRocket for you and start the translation."
+msgstr "إعداد مجاني عند الطلب للمواقع الصغيرة (حتى 20 صفحة و3 لغات): نُعدّ TranslateRocket لك ونبدأ الترجمة."
+
+msgid "Hello, I would like a free setup of TranslateRocket on my site."
+msgstr "مرحبًا، أودّ إعدادًا مجانيًا لـ TranslateRocket على موقعي."
+
+msgid "Hello, I would like help to set up TranslateRocket on my site."
+msgstr "مرحبًا، أودّ المساعدة في إعداد TranslateRocket على موقعي."
+
+msgid "Help with the setup"
+msgstr "المساعدة في الإعداد"
+
+msgid "Open Premium → Automatic"
+msgstr "افتح Premium ← Automatic"
+
+msgid "Or ask for help with the setup"
+msgstr "أو اطلب المساعدة في الإعداد"
+
+#, php-format
+msgid "Published pages: %1$d. Languages to translate into: %2$d."
+msgstr "الصفحات المنشورة: %1$d. اللغات المراد الترجمة إليها: %2$d."
+
+#, php-format
+msgid "The free setup is for small sites, up to 20 pages and 3 languages; yours has %1$d pages and %2$d languages. We can still help you set it up: tell us what you need and we answer with the steps for your site."
+msgstr "الإعداد المجاني مخصص للمواقع الصغيرة، حتى 20 صفحة و3 لغات؛ موقعك فيه %1$d صفحة و%2$d لغات. ومع ذلك يمكننا مساعدتك في إعداده: أخبرنا بما تحتاجه وسنرد عليك بالخطوات المناسبة لموقعك."
+
+msgid "TranslateRocket Premium is active on this site: the switches for the whole site and for new pages are in Premium → Automatic."
+msgstr "TranslateRocket Premium مفعّل على هذا الموقع: مفاتيح الموقع كله والصفحات الجديدة موجودة في Premium ← Automatic."
+
+msgid "What I need:"
+msgstr "ما أحتاجه:"
+
+msgid "What my site is about:"
+msgstr "موضوع موقعي:"

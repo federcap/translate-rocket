@@ -8243,3 +8243,49 @@ msgstr "Con «Todo el sitio» los idiomas no tienen dirección propia: los busca
 
 msgid "off"
 msgstr "desactivado"
+
+msgid "Load more"
+msgstr "Cargar más"
+
+#. translators: 1: rows shown, 2: all rows.
+#, php-format
+msgid "Showing %1$s of %2$s"
+msgstr "Mostrando %1$s de %2$s"
+
+msgid "Ask for help with the setup"
+msgstr "Pedir ayuda con la configuración"
+
+msgid "Free setup on request, for small sites (up to 20 pages and 3 languages): we configure TranslateRocket for you and start the translation."
+msgstr "Configuración gratuita bajo petición, para sitios pequeños (hasta 20 páginas y 3 idiomas): configuramos TranslateRocket por ti e iniciamos la traducción."
+
+msgid "Hello, I would like a free setup of TranslateRocket on my site."
+msgstr "Hola, me gustaría una configuración gratuita de TranslateRocket en mi sitio."
+
+msgid "Hello, I would like help to set up TranslateRocket on my site."
+msgstr "Hola, me gustaría ayuda para configurar TranslateRocket en mi sitio."
+
+msgid "Help with the setup"
+msgstr "Ayuda con la configuración"
+
+msgid "Open Premium → Automatic"
+msgstr "Abrir Premium → Automatic"
+
+msgid "Or ask for help with the setup"
+msgstr "O pide ayuda con la configuración"
+
+#, php-format
+msgid "Published pages: %1$d. Languages to translate into: %2$d."
+msgstr "Páginas publicadas: %1$d. Idiomas a los que traducir: %2$d."
+
+#, php-format
+msgid "The free setup is for small sites, up to 20 pages and 3 languages; yours has %1$d pages and %2$d languages. We can still help you set it up: tell us what you need and we answer with the steps for your site."
+msgstr "La configuración gratuita es para sitios pequeños, hasta 20 páginas y 3 idiomas; el tuyo tiene %1$d páginas y %2$d idiomas. Aun así podemos ayudarte a configurarlo: cuéntanos qué necesitas y te responderemos con los pasos para tu sitio."
+
+msgid "TranslateRocket Premium is active on this site: the switches for the whole site and for new pages are in Premium → Automatic."
+msgstr "TranslateRocket Premium está activo en este sitio: los interruptores para todo el sitio y para las páginas nuevas están en Premium → Automatic."
+
+msgid "What I need:"
+msgstr "Lo que necesito:"
+
+msgid "What my site is about:"
+msgstr "De qué trata mi sitio:"

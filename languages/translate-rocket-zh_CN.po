@@ -9055,3 +9055,49 @@ msgstr "选择“整个网站”后，各语言没有自己的地址：搜索引
 
 msgid "off"
 msgstr "关闭"
+
+msgid "Load more"
+msgstr "加载更多"
+
+#. translators: 1: rows shown, 2: all rows.
+#, php-format
+msgid "Showing %1$s of %2$s"
+msgstr "显示 %2$s 项中的 %1$s 项"
+
+msgid "Ask for help with the setup"
+msgstr "请求设置帮助"
+
+msgid "Free setup on request, for small sites (up to 20 pages and 3 languages): we configure TranslateRocket for you and start the translation."
+msgstr "按需免费设置，适用于小型网站（最多 20 个页面和 3 种语言）：我们为您配置 TranslateRocket 并开始翻译。"
+
+msgid "Hello, I would like a free setup of TranslateRocket on my site."
+msgstr "您好，我想在我的网站上免费设置 TranslateRocket。"
+
+msgid "Hello, I would like help to set up TranslateRocket on my site."
+msgstr "您好，我需要帮助在我的网站上设置 TranslateRocket。"
+
+msgid "Help with the setup"
+msgstr "设置帮助"
+
+msgid "Open Premium → Automatic"
+msgstr "打开 Premium → Automatic"
+
+msgid "Or ask for help with the setup"
+msgstr "或请求设置帮助"
+
+#, php-format
+msgid "Published pages: %1$d. Languages to translate into: %2$d."
+msgstr "已发布页面：%1$d。要翻译的语言：%2$d。"
+
+#, php-format
+msgid "The free setup is for small sites, up to 20 pages and 3 languages; yours has %1$d pages and %2$d languages. We can still help you set it up: tell us what you need and we answer with the steps for your site."
+msgstr "免费设置适用于最多 20 个页面和 3 种语言的小型网站；您的网站有 %1$d 个页面和 %2$d 种语言。我们仍然可以帮您设置：告诉我们您的需求，我们会回复适合您网站的步骤。"
+
+msgid "TranslateRocket Premium is active on this site: the switches for the whole site and for new pages are in Premium → Automatic."
+msgstr "此网站已启用 TranslateRocket Premium：整个网站和新页面的开关位于 Premium → Automatic。"
+
+msgid "What I need:"
+msgstr "我需要的："
+
+msgid "What my site is about:"
+msgstr "我的网站内容："

@@ -353,6 +353,23 @@ class AutoPage {
 	 * 1.8.24 (27/10/2026, Federico: «always show the total and the pages left»): the published pages, posts and
 	 * products a visitor can open — the ones Labs reads — counted without loading them.
 	 */
+	/** 17/12/2026 (Federico, ticket 49): the free setup is for sites up to these sizes. */
+	const SETUP_MAX_PAGES = 20;
+	const SETUP_MAX_LANGS = 3;
+
+	/** Languages the site translates into. */
+	public static function setup_langs(): int {
+		return count( (array) \TranslateRocket\Plugin::instance()->router()->secondary_languages() );
+	}
+
+	/**
+	 * Can this site ask for the free setup? Up to 20 published pages and 3 languages; a site with Premium
+	 * always (it has priority support).
+	 */
+	public static function free_setup_ok(): bool {
+		return defined( 'TRRPREM_VERSION' ) || ( self::site_pages() <= self::SETUP_MAX_PAGES && self::setup_langs() <= self::SETUP_MAX_LANGS );
+	}
+
 	public static function site_pages(): int {
 		$n = 0;
 		foreach ( array_diff( get_post_types( array( 'public' => true ) ), array( 'attachment' ) ) as $tipo ) {
@@ -609,6 +626,12 @@ class AutoPage {
 						<p class="trr-auto-tot description" id="trr-auto-tot" <?php echo '' === $tot_riga ? 'hidden' : ''; ?>><?php echo esc_html( $tot_riga ); ?></p>
 					<?php elseif ( $labs_in ) : ?>
 						<p class="trr-auto-old"><strong><?php esc_html_e( 'Update TranslateRocket Labs to 0.9 or later', 'translate-rocket' ); ?></strong> — <?php esc_html_e( 'then its engines and automatic translation are switched on here. Until then they stay on the Labs page.', 'translate-rocket' ); ?> <a href="<?php echo esc_url( admin_url( 'plugins.php' ) ); ?>"><?php esc_html_e( 'Plugins', 'translate-rocket' ); ?></a></p>
+					<?php elseif ( defined( 'TRRPREM_VERSION' ) ) : ?>
+						<?php // 17/12/2026 (ticket 47): with Premium active this said «comes with Premium — See Premium»; its switches are in Premium → Automatic. ?>
+						<div class="trr-auto-premium">
+							<p><strong>✅ <?php esc_html_e( 'Translate my site by itself', 'translate-rocket' ); ?></strong> — <?php esc_html_e( 'TranslateRocket Premium is active on this site: the switches for the whole site and for new pages are in Premium → Automatic.', 'translate-rocket' ); ?></p>
+							<p><a class="button button-primary" href="<?php echo esc_url( admin_url( 'admin.php?page=translate-rocket-premium&trrp_tab=auto' ) ); ?>"><?php esc_html_e( 'Open Premium → Automatic', 'translate-rocket' ); ?></a></p>
+						</div>
 					<?php else : ?>
 						<div class="trr-auto-locked">
 							<p><strong>🔒 <?php esc_html_e( 'Translate my site by itself', 'translate-rocket' ); ?></strong> — <?php esc_html_e( 'comes with TranslateRocket Premium: the whole site in the background and every new page as you publish it, with the double check.', 'translate-rocket' ); ?></p><p class="description"><?php esc_html_e( 'Labs, the free add-on, can also translate the whole site in the background, without the double check; its functions other than the engines with no key are no longer developed.', 'translate-rocket' ); ?> <a href="<?php echo esc_url( LabsPromo::site_url( 'auto' ) ); ?>" target="_blank" rel="noopener"><?php esc_html_e( 'Ask for Labs — free', 'translate-rocket' ); ?> ↗</a></p><?php // 25/11/2026 (Federico): the site translated by itself is Premium's now; Labs is offered for its engines without a key. ?>
@@ -800,8 +823,14 @@ class AutoPage {
 			<div class="trrocket-card trr-auto-setup">
 				<h2><?php esc_html_e( 'Prefer that we do it for you?', 'translate-rocket' ); ?></h2>
 				<?php // 24/11/2026 (Federico, ticket #38 con 9.500 pagine): installazione gratuita solo per siti piccoli, gli altri caso per caso; niente offerta di account amministratore. ?>
-				<p><?php esc_html_e( 'Free setup on request, for small sites: we configure TranslateRocket for you and start the translation. Larger sites need more time and resources, so we look at each case and tell you what we can do.', 'translate-rocket' ); ?></p>
+				<?php // 17/12/2026 (Federico, ticket 49 con 6.000 pagine in 15 lingue): gratuita fino a 20 pagine e 3 lingue; sopra, aiuto con i passi. ?>
+				<?php if ( self::free_setup_ok() ) : ?>
+				<p><?php esc_html_e( 'Free setup on request, for small sites (up to 20 pages and 3 languages): we configure TranslateRocket for you and start the translation.', 'translate-rocket' ); ?></p>
 				<p><a class="button button-primary" href="<?php echo esc_url( admin_url( 'admin.php?page=translate-rocket-diagnostics&setup=1#trr-tk-subject' ) ); ?>"><?php esc_html_e( 'Ask for a free setup', 'translate-rocket' ); ?></a></p>
+				<?php else : ?>
+				<p><?php echo esc_html( sprintf( /* translators: 1: pages, 2: languages */ __( 'The free setup is for small sites, up to 20 pages and 3 languages; yours has %1$d pages and %2$d languages. We can still help you set it up: tell us what you need and we answer with the steps for your site.', 'translate-rocket' ), self::site_pages(), self::setup_langs() ) ); ?></p>
+				<p><a class="button" href="<?php echo esc_url( admin_url( 'admin.php?page=translate-rocket-diagnostics&setup=1#trr-tk-subject' ) ); ?>"><?php esc_html_e( 'Ask for help with the setup', 'translate-rocket' ); ?></a></p>
+				<?php endif; ?>
 			</div>
 		</div>
 		<script><?php echo self::live_script(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></script>

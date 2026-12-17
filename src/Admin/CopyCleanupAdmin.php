@@ -251,13 +251,15 @@ class CopyCleanupAdmin {
 							<th><?php esc_html_e( 'What to do', 'translate-rocket' ); ?></th>
 						</tr>
 					</thead>
-					<tbody>
+					<?php // 17/12/2026 (Federico: «metterne tipo 100 e poi load more»): every row stays in the form (Apply sends each choice), 100 are shown at a time. ?>
+					<tbody id="trr-cleanup-rows"<?php echo Admin::more_attrs(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in more_attrs(). ?>>
 					<?php foreach ( $rows as $row ) : ?>
 						<?php self::row( $row ); ?>
 					<?php endforeach; ?>
 					</tbody>
 				</table>
 				</div>
+				<?php echo Admin::more_bar( 'trr-cleanup-rows' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in more_bar(). ?>
 				<p><?php submit_button( __( 'Apply', 'translate-rocket' ), 'primary', 'submit', false ); ?></p>
 			</form>
 		</div>

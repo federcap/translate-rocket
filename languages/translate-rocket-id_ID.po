@@ -9055,3 +9055,49 @@ msgstr "Dengan «Seluruh situs», bahasa tidak punya alamat sendiri: mesin penca
 
 msgid "off"
 msgstr "nonaktif"
+
+msgid "Load more"
+msgstr "Muat lainnya"
+
+#. translators: 1: rows shown, 2: all rows.
+#, php-format
+msgid "Showing %1$s of %2$s"
+msgstr "Menampilkan %1$s dari %2$s"
+
+msgid "Ask for help with the setup"
+msgstr "Minta bantuan penyiapan"
+
+msgid "Free setup on request, for small sites (up to 20 pages and 3 languages): we configure TranslateRocket for you and start the translation."
+msgstr "Penyiapan gratis atas permintaan, untuk situs kecil (hingga 20 halaman dan 3 bahasa): kami menyiapkan TranslateRocket untuk Anda dan memulai terjemahan."
+
+msgid "Hello, I would like a free setup of TranslateRocket on my site."
+msgstr "Halo, saya ingin penyiapan TranslateRocket gratis di situs saya."
+
+msgid "Hello, I would like help to set up TranslateRocket on my site."
+msgstr "Halo, saya ingin bantuan untuk menyiapkan TranslateRocket di situs saya."
+
+msgid "Help with the setup"
+msgstr "Bantuan penyiapan"
+
+msgid "Open Premium → Automatic"
+msgstr "Buka Premium → Automatic"
+
+msgid "Or ask for help with the setup"
+msgstr "Atau minta bantuan penyiapan"
+
+#, php-format
+msgid "Published pages: %1$d. Languages to translate into: %2$d."
+msgstr "Halaman terbit: %1$d. Bahasa tujuan terjemahan: %2$d."
+
+#, php-format
+msgid "The free setup is for small sites, up to 20 pages and 3 languages; yours has %1$d pages and %2$d languages. We can still help you set it up: tell us what you need and we answer with the steps for your site."
+msgstr "Penyiapan gratis untuk situs kecil, hingga 20 halaman dan 3 bahasa; situs Anda memiliki %1$d halaman dan %2$d bahasa. Kami tetap bisa membantu penyiapannya: beri tahu apa yang Anda perlukan dan kami membalas dengan langkah-langkah untuk situs Anda."
+
+msgid "TranslateRocket Premium is active on this site: the switches for the whole site and for new pages are in Premium → Automatic."
+msgstr "TranslateRocket Premium aktif di situs ini: sakelar untuk seluruh situs dan halaman baru ada di Premium → Automatic."
+
+msgid "What I need:"
+msgstr "Yang saya perlukan:"
+
+msgid "What my site is about:"
+msgstr "Tentang situs saya:"

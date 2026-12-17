@@ -8280,3 +8280,49 @@ msgstr "Przy opcji «Cała strona» języki nie mają własnego adresu: wyszukiw
 
 msgid "off"
 msgstr "wyłączone"
+
+msgid "Load more"
+msgstr "Wczytaj więcej"
+
+#. translators: 1: rows shown, 2: all rows.
+#, php-format
+msgid "Showing %1$s of %2$s"
+msgstr "Wyświetlono %1$s z %2$s"
+
+msgid "Ask for help with the setup"
+msgstr "Poproś o pomoc w konfiguracji"
+
+msgid "Free setup on request, for small sites (up to 20 pages and 3 languages): we configure TranslateRocket for you and start the translation."
+msgstr "Bezpłatna konfiguracja na prośbę, dla małych stron (do 20 stron i 3 języków): skonfigurujemy TranslateRocket za Ciebie i uruchomimy tłumaczenie."
+
+msgid "Hello, I would like a free setup of TranslateRocket on my site."
+msgstr "Dzień dobry, chciałbym bezpłatną konfigurację TranslateRocket na mojej stronie."
+
+msgid "Hello, I would like help to set up TranslateRocket on my site."
+msgstr "Dzień dobry, potrzebuję pomocy w konfiguracji TranslateRocket na mojej stronie."
+
+msgid "Help with the setup"
+msgstr "Pomoc w konfiguracji"
+
+msgid "Open Premium → Automatic"
+msgstr "Otwórz Premium → Automatic"
+
+msgid "Or ask for help with the setup"
+msgstr "Albo poproś o pomoc w konfiguracji"
+
+#, php-format
+msgid "Published pages: %1$d. Languages to translate into: %2$d."
+msgstr "Opublikowane strony: %1$d. Języki docelowe: %2$d."
+
+#, php-format
+msgid "The free setup is for small sites, up to 20 pages and 3 languages; yours has %1$d pages and %2$d languages. We can still help you set it up: tell us what you need and we answer with the steps for your site."
+msgstr "Bezpłatna konfiguracja jest dla małych stron, do 20 stron i 3 języków; Twoja ma %1$d stron i %2$d języków. Mimo to możemy pomóc w konfiguracji: napisz, czego potrzebujesz, a odpowiemy z krokami dla Twojej strony."
+
+msgid "TranslateRocket Premium is active on this site: the switches for the whole site and for new pages are in Premium → Automatic."
+msgstr "TranslateRocket Premium jest aktywny na tej stronie: przełączniki dla całej strony i dla nowych stron są w Premium → Automatic."
+
+msgid "What I need:"
+msgstr "Czego potrzebuję:"
+
+msgid "What my site is about:"
+msgstr "O czym jest moja strona:"

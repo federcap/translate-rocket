@@ -239,6 +239,8 @@ class PolylangImporter implements ProvidesCopies {
 				$count += Comune::prodotto( $source, $tpost, $lang, true );
 				// Advanced Custom Fields filled in the copy.
 				$count += Comune::campi_acf( $source, $tpost, $lang, true );
+				// SEO title and description written by hand in the copy (ticket 47).
+				$count += Comune::seo( $source, $tpost, $lang, true );
 			}
 		}
 

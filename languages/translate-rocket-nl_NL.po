@@ -8245,3 +8245,49 @@ msgstr "Met «De hele site» hebben de talen geen eigen adres: zoekmachines inde
 
 msgid "off"
 msgstr "uit"
+
+msgid "Load more"
+msgstr "Meer laden"
+
+#. translators: 1: rows shown, 2: all rows.
+#, php-format
+msgid "Showing %1$s of %2$s"
+msgstr "%1$s van %2$s getoond"
+
+msgid "Ask for help with the setup"
+msgstr "Vraag hulp bij het instellen"
+
+msgid "Free setup on request, for small sites (up to 20 pages and 3 languages): we configure TranslateRocket for you and start the translation."
+msgstr "Gratis installatie op aanvraag, voor kleine sites (tot 20 pagina’s en 3 talen): wij stellen TranslateRocket voor je in en starten de vertaling."
+
+msgid "Hello, I would like a free setup of TranslateRocket on my site."
+msgstr "Hallo, ik wil graag een gratis installatie van TranslateRocket op mijn site."
+
+msgid "Hello, I would like help to set up TranslateRocket on my site."
+msgstr "Hallo, ik wil graag hulp bij het instellen van TranslateRocket op mijn site."
+
+msgid "Help with the setup"
+msgstr "Hulp bij het instellen"
+
+msgid "Open Premium → Automatic"
+msgstr "Open Premium → Automatic"
+
+msgid "Or ask for help with the setup"
+msgstr "Of vraag hulp bij het instellen"
+
+#, php-format
+msgid "Published pages: %1$d. Languages to translate into: %2$d."
+msgstr "Gepubliceerde pagina’s: %1$d. Talen om naar te vertalen: %2$d."
+
+#, php-format
+msgid "The free setup is for small sites, up to 20 pages and 3 languages; yours has %1$d pages and %2$d languages. We can still help you set it up: tell us what you need and we answer with the steps for your site."
+msgstr "De gratis installatie is voor kleine sites, tot 20 pagina’s en 3 talen; jouw site heeft %1$d pagina’s en %2$d talen. We helpen je toch graag met het instellen: vertel ons wat je nodig hebt en we antwoorden met de stappen voor jouw site."
+
+msgid "TranslateRocket Premium is active on this site: the switches for the whole site and for new pages are in Premium → Automatic."
+msgstr "TranslateRocket Premium is actief op deze site: de schakelaars voor de hele site en voor nieuwe pagina’s staan in Premium → Automatic."
+
+msgid "What I need:"
+msgstr "Wat ik nodig heb:"
+
+msgid "What my site is about:"
+msgstr "Waar mijn site over gaat:"

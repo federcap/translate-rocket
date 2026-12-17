@@ -8243,3 +8243,49 @@ msgstr "Bei «Die ganze Website» haben die Sprachen keine eigene Adresse: Suchm
 
 msgid "off"
 msgstr "aus"
+
+msgid "Load more"
+msgstr "Mehr laden"
+
+#. translators: 1: rows shown, 2: all rows.
+#, php-format
+msgid "Showing %1$s of %2$s"
+msgstr "%1$s von %2$s angezeigt"
+
+msgid "Ask for help with the setup"
+msgstr "Um Hilfe bei der Einrichtung bitten"
+
+msgid "Free setup on request, for small sites (up to 20 pages and 3 languages): we configure TranslateRocket for you and start the translation."
+msgstr "Kostenlose Einrichtung auf Anfrage, für kleine Websites (bis 20 Seiten und 3 Sprachen): Wir richten TranslateRocket für Sie ein und starten die Übersetzung."
+
+msgid "Hello, I would like a free setup of TranslateRocket on my site."
+msgstr "Hallo, ich hätte gern eine kostenlose Einrichtung von TranslateRocket auf meiner Website."
+
+msgid "Hello, I would like help to set up TranslateRocket on my site."
+msgstr "Hallo, ich hätte gern Hilfe bei der Einrichtung von TranslateRocket auf meiner Website."
+
+msgid "Help with the setup"
+msgstr "Hilfe bei der Einrichtung"
+
+msgid "Open Premium → Automatic"
+msgstr "Premium → Automatic öffnen"
+
+msgid "Or ask for help with the setup"
+msgstr "Oder um Hilfe bei der Einrichtung bitten"
+
+#, php-format
+msgid "Published pages: %1$d. Languages to translate into: %2$d."
+msgstr "Veröffentlichte Seiten: %1$d. Sprachen, in die übersetzt wird: %2$d."
+
+#, php-format
+msgid "The free setup is for small sites, up to 20 pages and 3 languages; yours has %1$d pages and %2$d languages. We can still help you set it up: tell us what you need and we answer with the steps for your site."
+msgstr "Die kostenlose Einrichtung gilt für kleine Websites, bis 20 Seiten und 3 Sprachen; Ihre hat %1$d Seiten und %2$d Sprachen. Wir helfen Ihnen trotzdem bei der Einrichtung: Schreiben Sie uns, was Sie brauchen, und wir antworten mit den Schritten für Ihre Website."
+
+msgid "TranslateRocket Premium is active on this site: the switches for the whole site and for new pages are in Premium → Automatic."
+msgstr "TranslateRocket Premium ist auf dieser Website aktiv: Die Schalter für die ganze Website und für neue Seiten finden Sie unter Premium → Automatic."
+
+msgid "What I need:"
+msgstr "Was ich brauche:"
+
+msgid "What my site is about:"
+msgstr "Worum es auf meiner Website geht:"

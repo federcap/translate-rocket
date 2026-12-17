@@ -69,8 +69,9 @@
 	/* Sopra i banner dei cookie: Complianz, CookieYes e Iubenda stanno a 99999 e piu',
 	   e con 9999 il selettore finiva DIETRO il banner finche' non si accettava (23/9/2026). */
 	z-index: 2147483000;
-	/* Never wider than the screen, so it can't be cropped on small viewports. */
-	max-width: calc( 100vw - 16px );
+	/* Never wider than the screen, so it can't be cropped on small viewports. It sits 20px from the edge,
+	   so 40px leaves the same gap on both sides (17/12/2026: on a phone it went 2px past the left edge). */
+	max-width: calc( 100vw - 40px );
 	background: #fff;
 	border: 1px solid #e2e2e2;
 	border-radius: 8px;

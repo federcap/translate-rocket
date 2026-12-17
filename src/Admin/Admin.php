@@ -57,6 +57,7 @@ class Admin {
 		add_action( 'wp_ajax_trrocket_sw_preview', array( $this, 'ajax_switcher_preview' ) );
 		add_action( 'wp_ajax_trrocket_scan_urls', array( $this, 'ajax_scan_urls' ) );
 		add_action( 'wp_ajax_trrocket_pages_rows', array( $this, 'ajax_pages_rows' ) );
+		add_action( 'wp_ajax_trrocket_more_rows', array( $this, 'ajax_more_rows' ) ); // 17/12/2026: «Load more» of the long lists
 		add_action( 'wp_ajax_trrocket_sw_try', array( $this, 'ajax_switcher_try' ) );
 		add_action( 'wp_ajax_trrocket_gt', array( $this, 'ajax_gt' ) );
 		add_action( 'wp_ajax_trrocket_deepl_usage', array( $this, 'ajax_deepl_usage' ) );
@@ -5228,15 +5229,10 @@ JS;
 		}
 		echo '</div>';
 
-		$pages = get_posts(
-			array(
-				'post_type'   => $this->copy_post_types(),
-				'post_status' => 'publish',
-				'numberposts' => 500,
-				'orderby'     => 'title',
-				'order'       => 'ASC',
-			)
-		);
+		// 17/12/2026 (Federico: «when there is a list of many things it lists them all: show 100 and then Load more»):
+		// it drew up to 500 pages at once (and never the 501st); now 100, «Load more» and the search box ask the server
+		// for the next ones (ajax_more_rows → copies_block()).
+		$blocco = $this->copies_block( $lang, '', 0 );
 		?>
 		<form method="post">
 			<?php wp_nonce_field( 'trr_copies', 'trr_copies_nonce' ); ?>
@@ -5248,6 +5244,7 @@ JS;
 					<option value="delete"><?php esc_html_e( 'Delete copy', 'translate-rocket' ); ?></option>
 				</select>
 				<button type="submit" class="button button-secondary"><?php esc_html_e( 'Apply to selected', 'translate-rocket' ); ?></button>
+				<input type="search" class="regular-text trr-more-search" id="trr-copies-s" data-for="trr-copies-rows" autocomplete="off" style="max-width:100%" placeholder="<?php esc_attr_e( 'Search…', 'translate-rocket' ); ?>" aria-label="<?php esc_attr_e( 'Search…', 'translate-rocket' ); ?>" />
 			</div>
 			<table class="widefat striped">
 				<thead><tr>
@@ -5260,33 +5257,11 @@ JS;
 						?>
 					</th>
 				</tr></thead>
-				<tbody>
-				<?php
-				foreach ( $pages as $pg ) :
-					$pid    = (int) $pg->ID;
-					$cid    = \TranslateRocket\Copies::copy_id( $pid, $lang );
-					if ( $cid > 0 && ! ( get_post( $cid ) instanceof \WP_Post ) ) {
-						$cid = 0;
-					}
-					$active = $cid > 0 && \TranslateRocket\Copies::is_active( $pid, $lang );
-					?>
-					<tr>
-						<th class="check-column"><input type="checkbox" name="ids[]" value="<?php echo esc_attr( (string) $pid ); ?>" /></th>
-						<td><strong><?php echo esc_html( '' !== $pg->post_title ? $pg->post_title : __( '(no title)', 'translate-rocket' ) ); ?></strong></td>
-						<td>
-							<?php if ( $active ) : ?>
-								<span style="color:#1a7f37;font-weight:600">&#9679; <?php esc_html_e( 'Independent copy active', 'translate-rocket' ); ?></span>
-								&middot; <a href="<?php echo esc_url( admin_url( 'post.php?post=' . $cid . '&action=edit' ) ); ?>"><?php esc_html_e( 'Edit copy', 'translate-rocket' ); ?></a>
-							<?php elseif ( $cid > 0 ) : ?>
-								<span style="color:#996800;font-weight:600">&#9675; <?php esc_html_e( 'Copy paused (reattached)', 'translate-rocket' ); ?></span>
-							<?php else : ?>
-								<span style="color:#646970">&mdash; <?php esc_html_e( 'String translation', 'translate-rocket' ); ?></span>
-							<?php endif; ?>
-						</td>
-					</tr>
-				<?php endforeach; ?>
+				<tbody id="trr-copies-rows"<?php echo self::more_attrs( 'copies', array( 'lang' => $lang ), $blocco ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in more_attrs(). ?>>
+				<?php echo $blocco['html']; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built escaped in copies_row(). ?>
 				</tbody>
 			</table>
+			<?php echo self::more_bar( 'trr-copies-rows' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in more_bar(). ?>
 		</form>
 		</div>
 		</div>
@@ -5303,6 +5278,127 @@ JS;
 }() );
 JS
 		);
+	}
+
+	/** 17/12/2026: rows drawn at a time in the long lists, before «Load more» (Federico: «metterne tipo 100 e poi load more»). */
+	const MORE_BLOCK = 100;
+
+	/**
+	 * The attributes that make a tbody or ul a list with «Load more» (assets/js/admin-info.js, TRRMore).
+	 * Without a list name the rows are all in the page and only shown 100 at a time; with one, the next
+	 * block comes from ajax_more_rows().
+	 *
+	 * @param string              $list   Which list ajax_more_rows() serves ('' = rows already in the page).
+	 * @param array<string,mixed> $args   Extra fields sent back with every request (language, search…).
+	 * @param array<string,mixed> $blocco The first block: next, total (-1 = unknown), more.
+	 */
+	public static function more_attrs( string $list = '', array $args = array(), array $blocco = array() ): string {
+		$out = ' data-trr-more="' . (int) self::MORE_BLOCK . '"';
+		if ( '' === $list ) {
+			return $out;
+		}
+		return $out . ' data-trr-more-ajax="1" data-list="' . esc_attr( $list ) . '" data-nonce="' . esc_attr( wp_create_nonce( 'trrocket_more_rows' ) ) . '"'
+			. ' data-ajax="' . esc_url( admin_url( 'admin-ajax.php' ) ) . '" data-args="' . esc_attr( (string) wp_json_encode( (object) $args ) ) . '"'
+			. ' data-next="' . (int) ( $blocco['next'] ?? 0 ) . '" data-total="' . (int) ( $blocco['total'] ?? -1 ) . '" data-has-more="' . ( empty( $blocco['more'] ) ? '0' : '1' ) . '"';
+	}
+
+	/**
+	 * The «Load more» bar under a list marked by more_attrs(); hidden until the script says there is more.
+	 *
+	 * @param string $for Id of the tbody or ul.
+	 */
+	public static function more_bar( string $for ): string {
+		return '<p class="trr-morebar" data-for="' . esc_attr( $for ) . '" hidden><button type="button" class="button trr-more-btn">'
+			. esc_html__( 'Load more', 'translate-rocket' ) . '</button> <span class="trr-more-count" aria-live="polite" data-label="'
+			/* translators: 1: rows shown, 2: all rows. */
+			. esc_attr__( 'Showing %1$s of %2$s', 'translate-rocket' ) . '"></span> <span class="spinner"></span></p>';
+	}
+
+	/**
+	 * AJAX: the next 100 rows of a long list (17/12/2026). Each list checks its own arguments; the rows are drawn by
+	 * the same function that drew the first block.
+	 */
+	public function ajax_more_rows(): void {
+		check_ajax_referer( 'trrocket_more_rows' );
+		if ( ! current_user_can( 'manage_options' ) ) {
+			wp_send_json_error( array( 'error' => 'forbidden' ), 403 );
+		}
+		// phpcs:disable WordPress.Security.NonceVerification.Missing -- checked above.
+		$list    = isset( $_POST['list'] ) ? sanitize_key( wp_unslash( $_POST['list'] ) ) : '';
+		$offset  = isset( $_POST['offset'] ) ? max( 0, (int) $_POST['offset'] ) : 0;
+		$targets = (array) Settings::get()['target_languages'];
+		if ( 'copies' === $list ) {
+			$lang = isset( $_POST['lang'] ) ? sanitize_text_field( wp_unslash( $_POST['lang'] ) ) : '';
+			if ( ! in_array( $lang, $targets, true ) ) {
+				wp_send_json_error( array( 'error' => 'bad-language' ) );
+			}
+			$s = isset( $_POST['s'] ) ? sanitize_text_field( wp_unslash( $_POST['s'] ) ) : '';
+			wp_send_json_success( $this->copies_block( $lang, $s, $offset ) );
+		}
+		if ( 'missing' === $list || 'kept' === $list ) {
+			wp_send_json_success( self::keep_block( $list, $targets, $offset ) );
+		}
+		if ( 'chat' === $list ) {
+			wp_send_json_success( \TranslateRocket\Chat::admin_block( $offset, isset( $_POST['open'] ) ? absint( $_POST['open'] ) : 0 ) );
+		}
+		// phpcs:enable
+		wp_send_json_error( array( 'error' => 'bad-list' ) );
+	}
+
+	/**
+	 * One block of the Independent copies table: 100 published pages by title, from $offset, optionally searched.
+	 *
+	 * @return array{html:string,next:int,total:int,more:bool}
+	 */
+	private function copies_block( string $lang, string $s, int $offset ): array {
+		$args = array(
+			'post_type'           => $this->copy_post_types(),
+			'post_status'         => 'publish',
+			'posts_per_page'      => self::MORE_BLOCK,
+			'offset'              => $offset,
+			'orderby'             => 'title',
+			'order'               => 'ASC',
+			'ignore_sticky_posts' => true,
+		);
+		if ( '' !== $s ) {
+			$args['s']              = $s;
+			$args['search_columns'] = array( 'post_title' ); // WordPress 6.2+; older ones also search the content
+		}
+		$q    = new \WP_Query( $args );
+		$html = '';
+		foreach ( $q->posts as $pg ) {
+			$html .= $this->copies_row( $pg, $lang );
+		}
+		$next = $offset + count( $q->posts );
+		return array(
+			'html'  => $html,
+			'next'  => $next,
+			'total' => (int) $q->found_posts,
+			'more'  => $next < (int) $q->found_posts,
+		);
+	}
+
+	/**
+	 * One row of the Independent copies table (its meta comes from the cache WP_Query filled for the block).
+	 */
+	private function copies_row( \WP_Post $pg, string $lang ): string {
+		$pid = (int) $pg->ID;
+		$cid = \TranslateRocket\Copies::copy_id( $pid, $lang );
+		if ( $cid > 0 && ! ( get_post( $cid ) instanceof \WP_Post ) ) {
+			$cid = 0;
+		}
+		$active = $cid > 0 && \TranslateRocket\Copies::is_active( $pid, $lang );
+		if ( $active ) {
+			$stato = '<span style="color:#1a7f37;font-weight:600">&#9679; ' . esc_html__( 'Independent copy active', 'translate-rocket' ) . '</span>'
+				. ' &middot; <a href="' . esc_url( admin_url( 'post.php?post=' . $cid . '&action=edit' ) ) . '">' . esc_html__( 'Edit copy', 'translate-rocket' ) . '</a>';
+		} elseif ( $cid > 0 ) {
+			$stato = '<span style="color:#996800;font-weight:600">&#9675; ' . esc_html__( 'Copy paused (reattached)', 'translate-rocket' ) . '</span>';
+		} else {
+			$stato = '<span style="color:#646970">&mdash; ' . esc_html__( 'String translation', 'translate-rocket' ) . '</span>';
+		}
+		return '<tr><th class="check-column"><input type="checkbox" name="ids[]" value="' . esc_attr( (string) $pid ) . '" /></th>'
+			. '<td><strong>' . esc_html( '' !== $pg->post_title ? $pg->post_title : __( '(no title)', 'translate-rocket' ) ) . '</strong></td>'
+			. '<td>' . $stato . '</td></tr>';
 	}
 
 	public function render_ai_page(): void {
@@ -5919,19 +6015,14 @@ JS
 	 * @param string[] $targets Languages.
 	 */
 	private function render_keep_as_is( array $targets ): void {
-		$limite  = 300;
-		$manca   = Strings::missing_anywhere( $targets, $limite );
-		$tenute  = Strings::kept_as_is( $limite );
+		// 17/12/2026 (Federico: «metterne tipo 100 e poi load more»): both lists drew 300 rows at once and never the
+		// 301st; now 100, and «Load more» asks the server for the next 100 (ajax_more_rows → keep_block()).
+		$b_manca  = self::keep_block( 'missing', $targets, 0 );
 		$n_tenute = Strings::kept_count();
-		if ( empty( $manca ) && 0 === $n_tenute ) {
+		$b_tenute = $n_tenute > 0 ? self::keep_block( 'kept', $targets, 0 ) : array();
+		if ( '' === $b_manca['html'] && 0 === $n_tenute ) {
 			return;
 		}
-		$riga = static function ( array $r ): string {
-			// Shown as text, tags included (a code sample must be seen to be judged); only the numbered marks of links go.
-			$t = trim( (string) preg_replace( '#</?\d{1,3}/?>#', '', (string) $r['original'] ) );
-			$t = mb_strlen( $t ) > 220 ? mb_substr( $t, 0, 220 ) . '…' : $t;
-			return $t;
-		};
 		?>
 		<div class="trrocket-card" id="trr-keep" style="max-width:none">
 			<h2><?php esc_html_e( 'Still to translate', 'translate-rocket' ); ?> <?php $this->info( __( 'Every sentence that is still without a translation, with the languages it misses. Some are better left as they are: a code sample, a product code, a name, an address. «Keep as they are» shows the original in those languages and stops counting it as missing, so the progress can reach 100%. Translations already made are never touched. «Translate the selected again» undoes it.', 'translate-rocket' ) ); ?></h2>
@@ -5952,18 +6043,18 @@ JS
 				</p></div>
 			<?php endif; ?>
 
-			<?php if ( empty( $manca ) ) : ?>
+			<?php if ( '' === $b_manca['html'] ) : ?>
 				<p><?php esc_html_e( 'Nothing is missing: every sentence has a translation or is kept as it is.', 'translate-rocket' ); ?></p>
 			<?php else : ?>
 				<details>
 					<summary style="cursor:pointer">
 						<?php
-						if ( count( $manca ) >= $limite ) {
+						if ( $b_manca['more'] ) {
 							/* translators: %d: number of sentences shown. */
-							printf( esc_html__( 'See the first %d sentences still to translate', 'translate-rocket' ), (int) $limite );
+							printf( esc_html__( 'See the first %d sentences still to translate', 'translate-rocket' ), (int) self::MORE_BLOCK );
 						} else {
 							/* translators: %d: number of sentences. */
-							printf( esc_html__( 'Sentences still to translate: %d — see the list', 'translate-rocket' ), (int) count( $manca ) );
+							printf( esc_html__( 'Sentences still to translate: %d — see the list', 'translate-rocket' ), (int) $b_manca['next'] );
 						}
 						?>
 					</summary>
@@ -5975,16 +6066,11 @@ JS
 								<th><?php esc_html_e( 'Sentence', 'translate-rocket' ); ?></th>
 								<th><?php esc_html_e( 'Missing in', 'translate-rocket' ); ?></th>
 							</tr></thead>
-							<tbody>
-								<?php foreach ( $manca as $r ) : ?>
-									<tr>
-										<th scope="row" class="check-column"><input type="checkbox" name="ids[]" value="<?php echo (int) $r['id']; ?>" /></th>
-										<td><code style="white-space:pre-wrap;word-break:break-word"><?php echo esc_html( $riga( $r ) ); ?></code></td>
-										<td><?php echo esc_html( count( $r['langs'] ) === count( $targets ) ? __( 'all languages', 'translate-rocket' ) : strtoupper( implode( ', ', $r['langs'] ) ) ); ?></td>
-									</tr>
-								<?php endforeach; ?>
+							<tbody id="trr-keep-missing"<?php echo self::more_attrs( 'missing', array(), $b_manca ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in more_attrs(). ?>>
+								<?php echo $b_manca['html']; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built escaped in keep_row(). ?>
 							</tbody>
 						</table>
+						<?php echo self::more_bar( 'trr-keep-missing' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in more_bar(). ?>
 						<p>
 							<button type="submit" name="keep" value="selected" class="button"><?php esc_html_e( 'Keep the selected as they are', 'translate-rocket' ); ?></button>
 							<button type="submit" name="keep" value="all" class="button" onclick="return confirm(this.getAttribute('data-q'));" data-q="<?php esc_attr_e( 'Keep every sentence still missing as it is, in every language? You can undo it below.', 'translate-rocket' ); ?>"><?php esc_html_e( 'Keep all as they are', 'translate-rocket' ); ?></button>
@@ -6009,22 +6095,64 @@ JS
 								<th><?php esc_html_e( 'Sentence', 'translate-rocket' ); ?></th>
 								<th><?php esc_html_e( 'Kept in', 'translate-rocket' ); ?></th>
 							</tr></thead>
-							<tbody>
-								<?php foreach ( $tenute as $r ) : ?>
-									<tr>
-										<th scope="row" class="check-column"><input type="checkbox" name="ids[]" value="<?php echo (int) $r['id']; ?>" /></th>
-										<td><code style="white-space:pre-wrap;word-break:break-word"><?php echo esc_html( $riga( $r ) ); ?></code></td>
-										<td><?php echo esc_html( count( $r['langs'] ) >= count( $targets ) ? __( 'all languages', 'translate-rocket' ) : strtoupper( implode( ', ', $r['langs'] ) ) ); ?></td>
-									</tr>
-								<?php endforeach; ?>
+							<tbody id="trr-keep-kept"<?php echo self::more_attrs( 'kept', array(), $b_tenute ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in more_attrs(). ?>>
+								<?php echo $b_tenute['html']; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built escaped in keep_row(). ?>
 							</tbody>
 						</table>
+						<?php echo self::more_bar( 'trr-keep-kept' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in more_bar(). ?>
 						<p><button type="submit" name="keep" value="undo" class="button"><?php esc_html_e( 'Translate the selected again', 'translate-rocket' ); ?></button></p>
 					</form>
 				</details>
 			<?php endif; ?>
 		</div>
 		<?php
+	}
+
+	/**
+	 * One block of «Still to translate» (missing) or «Sentences kept as they are» (kept): 100 rows from $offset.
+	 *
+	 * @param string   $list    'missing' or 'kept'.
+	 * @param string[] $targets Languages.
+	 * @return array{html:string,next:int,total:int,more:bool}
+	 */
+	private static function keep_block( string $list, array $targets, int $offset ): array {
+		if ( 'kept' === $list ) {
+			$righe = Strings::kept_as_is( self::MORE_BLOCK, $offset );
+			$total = Strings::kept_count();
+			$more  = $offset + count( $righe ) < $total;
+		} else {
+			// One more than shown says whether there is a next block, without counting every missing sentence.
+			$righe = Strings::missing_anywhere( $targets, self::MORE_BLOCK + 1, $offset );
+			$more  = count( $righe ) > self::MORE_BLOCK;
+			$righe = array_slice( $righe, 0, self::MORE_BLOCK );
+			$total = $more ? -1 : $offset + count( $righe );
+		}
+		$html = '';
+		foreach ( $righe as $r ) {
+			$html .= self::keep_row( $r, $targets, 'kept' === $list );
+		}
+		return array(
+			'html'  => $html,
+			'next'  => $offset + count( $righe ),
+			'total' => $total,
+			'more'  => $more,
+		);
+	}
+
+	/**
+	 * One row of the two lists above.
+	 *
+	 * @param array{id:int,original:string,langs:string[]} $r       The sentence.
+	 * @param string[]                                       $targets Languages.
+	 */
+	private static function keep_row( array $r, array $targets, bool $kept ): string {
+		// Shown as text, tags included (a code sample must be seen to be judged); only the numbered marks of links go.
+		$t   = trim( (string) preg_replace( '#</?\d{1,3}/?>#', '', (string) $r['original'] ) );
+		$t   = mb_strlen( $t ) > 220 ? mb_substr( $t, 0, 220 ) . '…' : $t;
+		$all = $kept ? count( $r['langs'] ) >= count( $targets ) : count( $r['langs'] ) === count( $targets );
+		return '<tr><th scope="row" class="check-column"><input type="checkbox" name="ids[]" value="' . (int) $r['id'] . '" /></th>'
+			. '<td><code style="white-space:pre-wrap;word-break:break-word">' . esc_html( $t ) . '</code></td>'
+			. '<td>' . esc_html( $all ? __( 'all languages', 'translate-rocket' ) : strtoupper( implode( ', ', $r['langs'] ) ) ) . '</td></tr>';
 	}
 
 	/**
@@ -9231,8 +9359,12 @@ JS;
 			Array.prototype.forEach.call( wrap.querySelectorAll( 'tr.trr-erow' ), function ( tr ) {
 				var t    = tr.getAttribute( 'data-type' );
 				var show = ( ! v || t === v ) && ( ! only || tr.className.indexOf( 'trr-emissing' ) !== -1 );
-				tr.style.display = show ? '' : 'none';
-				if ( show ) { any = true; }
+				// 17/12/2026: the rows left out are marked, and TRRMore shows the first 100 of the others (and «Load more»).
+				if ( show ) { tr.removeAttribute( 'data-trr-out' ); any = true; } else { tr.setAttribute( 'data-trr-out', '1' ); }
+			} );
+			Array.prototype.forEach.call( wrap.querySelectorAll( '[data-trr-more]' ), function ( box ) {
+				box._trrLimite = 0;
+				if ( window.TRRMore ) { window.TRRMore.apply( box ); }
 			} );
 			wrap.style.display = any ? '' : 'none';
 		} );
@@ -9373,8 +9505,13 @@ JS;
 			<?php if ( $con_segni ) : ?>
 				<p class="description trr-ph-hint"><span class="trr-ph">&lt;1&gt;</span>…<span class="trr-ph">&lt;/1&gt;</span> <?php esc_html_e( 'marks a link or formatted words. On your site they stay as they are — same link, same address. Keep the marks, with their numbers, around the words that belong to them.', 'translate-rocket' ); ?></p>
 			<?php endif; ?>
+			<?php
+			// 17/12/2026 (Federico: «metterne tipo 100 e poi load more»): a long page drew every sentence at once. The rows are
+			// all still in the form (Save sends them, the type filter looks at all of them), but 100 are shown at a time.
+			$trr_more_id = 'trr-ebody-' . substr( md5( $title ), 0, 8 );
+			?>
 			<table class="widefat striped">
-				<tbody>
+				<tbody id="<?php echo esc_attr( $trr_more_id ); ?>"<?php echo self::more_attrs(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in more_attrs(). ?>>
 					<?php
 					foreach ( $rows as $row ) :
 						$key     = $row->type . ( $row->context ? '/' . $row->context : '' );
@@ -9394,6 +9531,7 @@ JS;
 					<?php endforeach; ?>
 				</tbody>
 			</table>
+			<?php echo self::more_bar( $trr_more_id ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in more_bar(). ?>
 		</div>
 		<?php
 	}

@@ -59,6 +59,15 @@ class Visibility {
 
 			case 'url':
 				if ( '' !== $rule['url'] ) {
+					// 18/12/2026 (found with the Cloudflare Worker tests, reproduced): «send /it/page/ to its own original
+					// address» came back as /it/page/ — the router puts the language in front of every redirect — and the
+					// page redirected to itself for ever. When the address with the language is the page being served,
+					// the destination is taken as written.
+					$here  = untrailingslashit( (string) strtok( home_url( (string) wp_parse_url( isset( $_SERVER['REQUEST_URI'] ) ? esc_url_raw( wp_unslash( $_SERVER['REQUEST_URI'] ) ) : '/', PHP_URL_PATH ) ), '?' ) );
+					$there = untrailingslashit( (string) strtok( (string) $router->keep_language_on_redirect( $rule['url'] ), '?#' ) );
+					if ( '' !== $there && 0 === strcasecmp( rawurldecode( $here ), rawurldecode( $there ) ) ) {
+						remove_filter( 'wp_redirect', array( $router, 'keep_language_on_redirect' ), 0 );
+					}
 					wp_redirect( $rule['url'], 302 ); // phpcs:ignore WordPress.Security.SafeRedirect -- admin-set destination, may be external.
 					exit;
 				}

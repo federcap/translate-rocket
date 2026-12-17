@@ -891,10 +891,11 @@ class Strings {
 	 * sentences still missing in at least one of these languages, with the languages they miss.
 	 *
 	 * @param string[] $langs Languages.
-	 * @param int      $limit Sentences at most.
+	 * @param int      $limit  Sentences at most.
+	 * @param int      $offset Sentences skipped first (17/12/2026: «Load more», 100 at a time).
 	 * @return array<int,array{id:int,original:string,langs:string[]}>
 	 */
-	public static function missing_anywhere( array $langs, int $limit = 300 ): array {
+	public static function missing_anywhere( array $langs, int $limit = 300, int $offset = 0 ): array {
 		global $wpdb;
 		$strings      = Database::strings_table();
 		$translations = Database::translations_table();
@@ -913,7 +914,7 @@ class Strings {
 					 ORDER BY st.id DESC
 					 LIMIT %d",
 					(string) $l,
-					$limit
+					$limit + $offset // the first limit + offset of every language hold the whole block from offset (all newest first)
 				)
 			); // phpcs:ignore WordPress.DB
 			foreach ( $righe as $r ) {
@@ -925,7 +926,7 @@ class Strings {
 			}
 		}
 		krsort( $out );
-		return array_slice( array_values( $out ), 0, $limit );
+		return array_slice( array_values( $out ), $offset, $limit );
 	}
 
 	/**
@@ -983,15 +984,16 @@ class Strings {
 	/**
 	 * Sentences kept as they are, with their languages (newest first).
 	 *
-	 * @param int $limit Sentences at most.
+	 * @param int $limit  Sentences at most.
+	 * @param int $offset Sentences skipped first (17/12/2026: «Load more»).
 	 * @return array<int,array{id:int,original:string,langs:string[]}>
 	 */
-	public static function kept_as_is( int $limit = 300 ): array {
+	public static function kept_as_is( int $limit = 300, int $offset = 0 ): array {
 		global $wpdb;
 		$st  = Database::strings_table();
 		$tt  = Database::translations_table();
 		$out = array();
-		foreach ( (array) $wpdb->get_results( $wpdb->prepare( "SELECT st.id, st.original, GROUP_CONCAT(tr.language ORDER BY tr.language) AS langs FROM {$tt} tr JOIN {$st} st ON st.id = tr.string_id WHERE tr.provider = %s GROUP BY st.id, st.original ORDER BY MAX(tr.updated_at) DESC, st.id DESC LIMIT %d", self::KEPT, $limit ) ) as $r ) { // phpcs:ignore WordPress.DB
+		foreach ( (array) $wpdb->get_results( $wpdb->prepare( "SELECT st.id, st.original, GROUP_CONCAT(tr.language ORDER BY tr.language) AS langs FROM {$tt} tr JOIN {$st} st ON st.id = tr.string_id WHERE tr.provider = %s GROUP BY st.id, st.original ORDER BY MAX(tr.updated_at) DESC, st.id DESC LIMIT %d OFFSET %d", self::KEPT, $limit, $offset ) ) as $r ) { // phpcs:ignore WordPress.DB
 			$out[] = array( 'id' => (int) $r->id, 'original' => (string) $r->original, 'langs' => explode( ',', (string) $r->langs ) );
 		}
 		return $out;

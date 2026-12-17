@@ -8286,3 +8286,49 @@ msgstr ""
 
 msgid "Need an answer sooner? TranslateRocket Premium includes priority support."
 msgstr ""
+
+msgid "Load more"
+msgstr ""
+
+#. translators: 1: rows shown, 2: all rows.
+#, php-format
+msgid "Showing %1$s of %2$s"
+msgstr ""
+
+msgid "Ask for help with the setup"
+msgstr ""
+
+msgid "Free setup on request, for small sites (up to 20 pages and 3 languages): we configure TranslateRocket for you and start the translation."
+msgstr ""
+
+msgid "Hello, I would like a free setup of TranslateRocket on my site."
+msgstr ""
+
+msgid "Hello, I would like help to set up TranslateRocket on my site."
+msgstr ""
+
+msgid "Help with the setup"
+msgstr ""
+
+msgid "Open Premium → Automatic"
+msgstr ""
+
+msgid "Or ask for help with the setup"
+msgstr ""
+
+#, php-format
+msgid "Published pages: %1$d. Languages to translate into: %2$d."
+msgstr ""
+
+#, php-format
+msgid "The free setup is for small sites, up to 20 pages and 3 languages; yours has %1$d pages and %2$d languages. We can still help you set it up: tell us what you need and we answer with the steps for your site."
+msgstr ""
+
+msgid "TranslateRocket Premium is active on this site: the switches for the whole site and for new pages are in Premium → Automatic."
+msgstr ""
+
+msgid "What I need:"
+msgstr ""
+
+msgid "What my site is about:"
+msgstr ""

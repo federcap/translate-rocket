@@ -5,7 +5,7 @@ Tags: translate, translation, multilingual, language, woocommerce
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.8.93
+Stable tag: 1.8.94
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -223,6 +223,14 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 
 == Changelog ==
 
+= 1.8.94 =
+* New: importing from Polylang or WPML also brings the SEO titles and descriptions written by hand in the translated copies (Yoast SEO, Rank Math, SEOPress, All in One SEO). Titles built from variables are matched piece by piece; nothing is guessed.
+* New: long lists in the admin (independent copies, «Still to translate», «Kept as they are», chat conversations) show the first 100 rows and a «Load more» button. The copies list no longer stops at 500 pages and has a title search.
+* Fix: a page hidden in one language and sent to its own original address no longer redirects to itself.
+* Fix: with Premium active, the «Automatic» page links to Premium › Automatic instead of showing the Premium lock.
+* Fix: on phones the floating language switcher keeps the same space from both sides of the screen.
+* Changed: the free setup help is for sites up to 20 pages and 3 languages; bigger sites can ask for help with the setup, and the request says how many pages and languages the site has.
+
 = 1.8.93 =
 * Fix: a translation run left open longer than about a day («Translate my site» or «Translate all missing») stopped with «HTTP 403 (translate_step)» at every step, because WordPress' security code of the page had expired. The page now gets a new code and goes on by itself.
 
@@ -282,13 +290,10 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 * Improved: the exit report keeps a count of zero for 5 minutes instead of a day, so it no longer says «0 strings» after hundreds were read.
 * For TranslateRocket Premium: the conversion of a page lists the sentences still missing in their lookup form and the pairs it wrote, so a whole-site conversion can re-file the other languages.
 
-= 1.8.79 =
-* New: «Convert to another language» (Advanced view, on the screen of a page or post). For a site that must be in ONE language — a template or products imported in English, a site that sells in one country: the translation already saved is written into the page itself, in place of the original text. «Check what would change» first, nothing written; your tags, links, images, blocks and Elementor layout stay as they are; a copy of the original is kept and «Put the original back» restores it exactly.
-* New: model watch for the AI engines on your own key. When a provider retires the model you use, TranslateRocket notices it — at the first refused request and in a quiet daily check — moves to the recommended model so translations do not stop, and tells you in one line, with «Keep», «Undo» or «Choose another». A model that still exists is never replaced. If no replacement fits, «Send the error» sends us only the engine, the model and the provider's answer, never your key.
-* New: an honest estimate before you choose many languages without a key. The wizard, the Languages screen and the «Translate my site» card say how long the free engine needs for your site («7 languages × 1,561 sentences with the free engine alone: more than 4 months») and the free ways to go faster: start with 1–2 languages, add a free AI key, or use Chrome or Edge on a computer.
-* Improved: while «Translate my site» works with the free engine, the progress line says how long the rest takes at that pace.
-
 == Upgrade Notice ==
+
+= 1.8.94 =
+New: SEO titles and descriptions come along when importing from Polylang or WPML; «Load more» in long admin lists; fix for a hidden page redirecting to itself.
 
 = 1.8.93 =
 Fix: long translation runs no longer stop with «HTTP 403» after about a day with the page open.
@@ -301,6 +306,3 @@ Fix: translated custom post type archive addresses (/pt/casos/) no longer return
 
 = 1.8.90 =
 Fix: a site that refuses its own pages to the reading is told so, not «daily limit reached».
-
-= 1.8.89 =
-Fix: with Chrome's built-in translator, every language after the first now gets its own download click instead of falling to the online service.

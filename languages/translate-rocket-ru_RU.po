@@ -8280,3 +8280,49 @@ msgstr "При выборе «Весь сайт» у языков нет соб�
 
 msgid "off"
 msgstr "выкл."
+
+msgid "Load more"
+msgstr "Загрузить ещё"
+
+#. translators: 1: rows shown, 2: all rows.
+#, php-format
+msgid "Showing %1$s of %2$s"
+msgstr "Показано %1$s из %2$s"
+
+msgid "Ask for help with the setup"
+msgstr "Попросить помощь с настройкой"
+
+msgid "Free setup on request, for small sites (up to 20 pages and 3 languages): we configure TranslateRocket for you and start the translation."
+msgstr "Бесплатная настройка по запросу для небольших сайтов (до 20 страниц и 3 языков): мы настроим TranslateRocket за вас и запустим перевод."
+
+msgid "Hello, I would like a free setup of TranslateRocket on my site."
+msgstr "Здравствуйте, я хотел бы бесплатную настройку TranslateRocket на моём сайте."
+
+msgid "Hello, I would like help to set up TranslateRocket on my site."
+msgstr "Здравствуйте, мне нужна помощь с настройкой TranslateRocket на моём сайте."
+
+msgid "Help with the setup"
+msgstr "Помощь с настройкой"
+
+msgid "Open Premium → Automatic"
+msgstr "Открыть Premium → Automatic"
+
+msgid "Or ask for help with the setup"
+msgstr "Или попросите помощь с настройкой"
+
+#, php-format
+msgid "Published pages: %1$d. Languages to translate into: %2$d."
+msgstr "Опубликовано страниц: %1$d. Языков для перевода: %2$d."
+
+#, php-format
+msgid "The free setup is for small sites, up to 20 pages and 3 languages; yours has %1$d pages and %2$d languages. We can still help you set it up: tell us what you need and we answer with the steps for your site."
+msgstr "Бесплатная настройка предназначена для небольших сайтов, до 20 страниц и 3 языков; на вашем %1$d страниц и %2$d языков. Мы всё равно можем помочь с настройкой: напишите, что вам нужно, и мы ответим шагами для вашего сайта."
+
+msgid "TranslateRocket Premium is active on this site: the switches for the whole site and for new pages are in Premium → Automatic."
+msgstr "TranslateRocket Premium активен на этом сайте: переключатели для всего сайта и для новых страниц находятся в Premium → Automatic."
+
+msgid "What I need:"
+msgstr "Что мне нужно:"
+
+msgid "What my site is about:"
+msgstr "О чём мой сайт:"

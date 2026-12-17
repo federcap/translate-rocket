@@ -288,12 +288,20 @@ class Ticket {
 				<tr>
 					<th scope="row"><label for="trr-tk-subject"><?php esc_html_e( 'Subject', 'translate-rocket' ); ?></label></th>
 					<td><?php $trr_setup = isset( $_GET['setup'] ); // phpcs:ignore WordPress.Security.NonceVerification ?>
-					<input type="text" id="trr-tk-subject" class="large-text" value="<?php echo $trr_setup ? esc_attr__( 'Free setup request', 'translate-rocket' ) : ''; ?>" placeholder="<?php esc_attr_e( 'In a few words, what is wrong?', 'translate-rocket' ); ?>" /></td>
+					<input type="text" id="trr-tk-subject" class="large-text" value="<?php echo $trr_setup ? ( AutoPage::free_setup_ok() ? esc_attr__( 'Free setup request', 'translate-rocket' ) : esc_attr__( 'Help with the setup', 'translate-rocket' ) ) : ''; ?>" placeholder="<?php esc_attr_e( 'In a few words, what is wrong?', 'translate-rocket' ); ?>" /></td>
 				</tr>
 				<tr>
 					<th scope="row"><label for="trr-tk-message"><?php esc_html_e( 'What happened', 'translate-rocket' ); ?></label></th>
 					<td>
-						<textarea id="trr-tk-message" rows="6" class="large-text" <?php echo $trr_setup ? 'autofocus' : ''; ?> placeholder="<?php esc_attr_e( 'What you were doing, what you expected, and what happened instead.', 'translate-rocket' ); ?>"><?php echo $trr_setup ? esc_textarea( __( "Hello, I would like a free setup of TranslateRocket on my site.\n\nLanguages I want:\nWhat my site is about:\nRoughly how many pages:", 'translate-rocket' ) ) : ''; ?></textarea>
+						<textarea id="trr-tk-message" rows="6" class="large-text" <?php echo $trr_setup ? 'autofocus' : ''; ?> placeholder="<?php esc_attr_e( 'What you were doing, what you expected, and what happened instead.', 'translate-rocket' ); ?>"><?php
+							// 17/12/2026 (ticket 49 came with the fields empty): pages and languages are filled in by the plugin.
+							echo $trr_setup ? esc_textarea(
+								( AutoPage::free_setup_ok() ? __( 'Hello, I would like a free setup of TranslateRocket on my site.', 'translate-rocket' ) : __( 'Hello, I would like help to set up TranslateRocket on my site.', 'translate-rocket' ) )
+								. "\n\n" . sprintf( /* translators: 1: pages, 2: languages */ __( 'Published pages: %1$d. Languages to translate into: %2$d.', 'translate-rocket' ), AutoPage::site_pages(), AutoPage::setup_langs() )
+								. "\n" . __( 'What my site is about:', 'translate-rocket' )
+								. "\n" . __( 'What I need:', 'translate-rocket' )
+							) : '';
+							?></textarea>
 					</td>
 				</tr>
 				<tr>

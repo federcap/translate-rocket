@@ -1,3 +1,9 @@
+= 1.8.79 =
+* New: «Convert to another language» (Advanced view, on the screen of a page or post). For a site that must be in ONE language — a template or products imported in English, a site that sells in one country: the translation already saved is written into the page itself, in place of the original text. «Check what would change» first, nothing written; your tags, links, images, blocks and Elementor layout stay as they are; a copy of the original is kept and «Put the original back» restores it exactly.
+* New: model watch for the AI engines on your own key. When a provider retires the model you use, TranslateRocket notices it — at the first refused request and in a quiet daily check — moves to the recommended model so translations do not stop, and tells you in one line, with «Keep», «Undo» or «Choose another». A model that still exists is never replaced. If no replacement fits, «Send the error» sends us only the engine, the model and the provider's answer, never your key.
+* New: an honest estimate before you choose many languages without a key. The wizard, the Languages screen and the «Translate my site» card say how long the free engine needs for your site («7 languages × 1,561 sentences with the free engine alone: more than 4 months») and the free ways to go faster: start with 1–2 languages, add a free AI key, or use Chrome or Edge on a computer.
+* Improved: while «Translate my site» works with the free engine, the progress line says how long the rest takes at that pace.
+
 = 1.8.78 =
 * Fixed: with SiteGround Speed Optimizer's file-based cache switched on, the original page could be served in a translated language to every visitor, once somebody had opened its translation. Each language is now stored under its own address.
 * Fixed: with Jetpack Boost's page cache, visitors kept seeing the old text of a translated page after a translation was corrected. Its cache is now emptied whenever a translation changes.

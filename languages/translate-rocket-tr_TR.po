@@ -9090,3 +9090,49 @@ msgstr "«Sitenin tamamı» ile dillerin kendi adresi olmaz: arama motorları ya
 
 msgid "off"
 msgstr "kapalı"
+
+msgid "Load more"
+msgstr "Daha fazla yükle"
+
+#. translators: 1: rows shown, 2: all rows.
+#, php-format
+msgid "Showing %1$s of %2$s"
+msgstr "%2$s öğeden %1$s tanesi gösteriliyor"
+
+msgid "Ask for help with the setup"
+msgstr "Kurulum için yardım isteyin"
+
+msgid "Free setup on request, for small sites (up to 20 pages and 3 languages): we configure TranslateRocket for you and start the translation."
+msgstr "İstek üzerine ücretsiz kurulum, küçük siteler için (20 sayfaya ve 3 dile kadar): TranslateRocket’ı sizin için ayarlar ve çeviriyi başlatırız."
+
+msgid "Hello, I would like a free setup of TranslateRocket on my site."
+msgstr "Merhaba, sitemde TranslateRocket için ücretsiz kurulum istiyorum."
+
+msgid "Hello, I would like help to set up TranslateRocket on my site."
+msgstr "Merhaba, sitemde TranslateRocket’ı kurmak için yardım istiyorum."
+
+msgid "Help with the setup"
+msgstr "Kurulum için yardım"
+
+msgid "Open Premium → Automatic"
+msgstr "Premium → Automatic’i açın"
+
+msgid "Or ask for help with the setup"
+msgstr "Ya da kurulum için yardım isteyin"
+
+#, php-format
+msgid "Published pages: %1$d. Languages to translate into: %2$d."
+msgstr "Yayınlanmış sayfalar: %1$d. Çevrilecek diller: %2$d."
+
+#, php-format
+msgid "The free setup is for small sites, up to 20 pages and 3 languages; yours has %1$d pages and %2$d languages. We can still help you set it up: tell us what you need and we answer with the steps for your site."
+msgstr "Ücretsiz kurulum küçük siteler içindir, 20 sayfaya ve 3 dile kadar; sizinkinde %1$d sayfa ve %2$d dil var. Yine de kurulumda yardımcı olabiliriz: neye ihtiyacınız olduğunu yazın, sitenize uygun adımlarla yanıt verelim."
+
+msgid "TranslateRocket Premium is active on this site: the switches for the whole site and for new pages are in Premium → Automatic."
+msgstr "TranslateRocket Premium bu sitede etkin: sitenin tamamı ve yeni sayfalar için anahtarlar Premium → Automatic içinde."
+
+msgid "What I need:"
+msgstr "İhtiyacım olan:"
+
+msgid "What my site is about:"
+msgstr "Sitemin konusu:"

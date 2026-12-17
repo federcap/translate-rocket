@@ -2895,3 +2895,12 @@ textarea.trr-etr { width: 100%; box-sizing: border-box; resize: vertical; overfl
 .trr-premium-note .button,.trr-estimate-prem .button{white-space:normal;height:auto;max-width:100%;margin-bottom:6px}
 /* 1.8.81: on a phone the «Show» button of an engine card went 13 px past the screen (long engine names) */
 @media (max-width:600px){.trrocket-wrap .trr-ai-phead{flex-wrap:wrap}}
+
+/* 17/12/2026 (Federico: «metterne tipo 100 e poi load more»): the «Load more» bar under the long lists (TRRMore in admin-info.js). */
+.trr-morebar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 10px 0; }
+.trr-morebar[hidden], .trr-morebar [hidden] { display: none !important; }
+.trr-morebar .spinner { float: none; margin: 0; }
+.trr-morebar .trr-more-count { color: #646970; font-size: 13px; }
+@media ( max-width: 600px ) {
+	.trr-morebar .trr-more-btn { flex: 1 1 100%; min-height: 40px; }
+}

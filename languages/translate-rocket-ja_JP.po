@@ -8210,3 +8210,49 @@ msgstr "「サイト全体」では、言語ごとのアドレスがなくなり
 
 msgid "off"
 msgstr "オフ"
+
+msgid "Load more"
+msgstr "さらに読み込む"
+
+#. translators: 1: rows shown, 2: all rows.
+#, php-format
+msgid "Showing %1$s of %2$s"
+msgstr "%2$s 件中 %1$s 件を表示"
+
+msgid "Ask for help with the setup"
+msgstr "設定のサポートを依頼する"
+
+msgid "Free setup on request, for small sites (up to 20 pages and 3 languages): we configure TranslateRocket for you and start the translation."
+msgstr "小規模サイト向けの無料設定（20 ページ・3 言語まで）：TranslateRocket を代わりに設定し、翻訳を開始します。"
+
+msgid "Hello, I would like a free setup of TranslateRocket on my site."
+msgstr "こんにちは。私のサイトで TranslateRocket の無料設定をお願いしたいです。"
+
+msgid "Hello, I would like help to set up TranslateRocket on my site."
+msgstr "こんにちは。私のサイトで TranslateRocket を設定するためのサポートをお願いしたいです。"
+
+msgid "Help with the setup"
+msgstr "設定のサポート"
+
+msgid "Open Premium → Automatic"
+msgstr "Premium → Automatic を開く"
+
+msgid "Or ask for help with the setup"
+msgstr "または設定のサポートを依頼する"
+
+#, php-format
+msgid "Published pages: %1$d. Languages to translate into: %2$d."
+msgstr "公開ページ数：%1$d。翻訳先の言語数：%2$d。"
+
+#, php-format
+msgid "The free setup is for small sites, up to 20 pages and 3 languages; yours has %1$d pages and %2$d languages. We can still help you set it up: tell us what you need and we answer with the steps for your site."
+msgstr "無料設定は 20 ページ・3 言語までの小規模サイトが対象です。あなたのサイトは %1$d ページ、%2$d 言語です。それでも設定のお手伝いはできます。必要なことを書いていただければ、あなたのサイト向けの手順をお返事します。"
+
+msgid "TranslateRocket Premium is active on this site: the switches for the whole site and for new pages are in Premium → Automatic."
+msgstr "このサイトでは TranslateRocket Premium が有効です。サイト全体と新しいページのスイッチは Premium → Automatic にあります。"
+
+msgid "What I need:"
+msgstr "必要なこと："
+
+msgid "What my site is about:"
+msgstr "サイトの内容："
