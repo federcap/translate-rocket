@@ -98,6 +98,10 @@ final class Plugin {
 		( new \TranslateRocket\Frontend\SearchBox() )->register(); // 1.8.8: shortcode, block, menu entry
 		\TranslateRocket\Chat::boot(); // 1.8.80: chat with visitors in one foreign language (Premium: every language)
 
+		if ( ! $coexist ) {
+			( new \TranslateRocket\Frontend\InPlace() )->boot(); // 1.8.92: «Translate without changing addresses»
+		}
+
 		// Front-end visual editor (also registers its AJAX endpoints on admin).
 		( new \TranslateRocket\Frontend\VisualEditor() )->boot();
 

@@ -1463,6 +1463,21 @@ class Admin {
 		$settings['translate_meta']      = ! empty( $_POST['translate_meta'] );
 		$settings['translate_term_slugs'] = ! empty( $_POST['translate_term_slugs'] );
 		$settings['translate_slugs']      = ! empty( $_POST['translate_slugs'] );
+		// 1.8.92: «Translate without changing addresses»: off, some pages, or the whole site.
+		$trr_ipm = isset( $_POST['inplace_mode'] ) ? sanitize_key( wp_unslash( $_POST['inplace_mode'] ) ) : 'off';
+		$trr_ipp = array();
+		if ( isset( $_POST['inplace_pages'] ) ) {
+			foreach ( preg_split( '/[\r\n]+/', sanitize_textarea_field( wp_unslash( $_POST['inplace_pages'] ) ) ) as $trr_line ) {
+				$trr_line = \TranslateRocket\Frontend\InPlace::norm( (string) $trr_line );
+				if ( '' !== $trr_line && strlen( $trr_line ) <= 300 ) {
+					$trr_ipp[ $trr_line ] = true;
+				}
+			}
+		}
+		$settings['inplace'] = array(
+			'mode'  => in_array( $trr_ipm, array( 'site', 'pages' ), true ) ? $trr_ipm : 'off',
+			'pages' => array_slice( array_keys( $trr_ipp ), 0, 200 ),
+		);
 		// 1.8.37: translated URL bases, and the words the owner typed (an empty box = the suggested word).
 		$settings['translate_url_bases'] = ! empty( $_POST['translate_url_bases'] );
 		if ( isset( $_POST['url_bases_custom'] ) && is_array( $_POST['url_bases_custom'] ) ) {
@@ -4907,6 +4922,64 @@ JS;
 	/**
 	 * Branded header with pill navigation, shared by every plugin screen.
 	 */
+	/**
+	 * 1.8.92: do the language addresses answer, seen from a browser like a visitor's? A server rule or a firewall in
+	 * front of the site can stop /it/ before WordPress sees it, and the owner finds out from a customer. The check
+	 * runs in the administrator's browser (same road as a visitor, no cookies), once every ten minutes at most, and
+	 * shows a box only when the answer is clearly wrong; the box proposes «Translate without changing addresses».
+	 */
+	private static function address_check(): void {
+		if ( ! current_user_can( 'manage_options' ) || 'off' !== \TranslateRocket\Frontend\InPlace::mode() ) {
+			return;
+		}
+		$s      = Settings::get();
+		$router = \TranslateRocket\Plugin::instance()->router();
+		$source = strtolower( (string) $router->default_language() );
+		$on     = array_values(
+			array_diff(
+				array_map( 'strtolower', (array) ( $s['target_languages'] ?? array() ) ),
+				array_map( 'strtolower', (array) ( $s['offline_languages'] ?? array() ) ),
+				array( $source )
+			)
+		);
+		if ( empty( $on ) ) {
+			return;
+		}
+		$plain = '' === (string) get_option( 'permalink_structure' );
+		$url   = $plain ? '' : (string) $router->home_for_language( $on[0] );
+		$set   = admin_url( 'admin.php?page=translate-rocket#trr-set-inplace' );
+		echo '<div id="trr-addr-check" class="notice notice-warning inline" style="margin:12px 0;padding:10px 14px"' . ( $plain ? '' : ' hidden' )
+			. ' data-url="' . esc_url( $url ) . '" data-lang="' . esc_attr( $on[0] ) . '" data-source="' . esc_attr( $source ) . '"'
+			/* translators: %s: what the address answered, for example 404. */
+			. ' data-code="' . esc_attr__( 'It answered: %s.', 'translate-rocket' ) . '"'
+			. ' data-original="' . esc_attr__( 'It shows the page in the original language.', 'translate-rocket' ) . '">';
+		echo '<p style="margin:0 0 6px"><strong>';
+		if ( $plain ) {
+			esc_html_e( 'Plain permalinks are on: the language addresses (/it/, /de/…) cannot work.', 'translate-rocket' );
+		} else {
+			/* translators: %s: a language address of the site, for example https://example.com/it/ */
+			printf( esc_html__( 'The address %s does not work on this site.', 'translate-rocket' ), '<code>' . esc_html( $url ) . '</code>' );
+		}
+		echo '</strong> <span class="trr-addr-why"></span></p>';
+		echo '<p style="margin:0">';
+		if ( $plain ) {
+			esc_html_e( 'Choose another structure in Settings → Permalinks. If you cannot, the languages can still be shown on the same address: search engines will index the original language only.', 'translate-rocket' );
+		} else {
+			esc_html_e( 'Something in front of WordPress (a server rule, a firewall, a cache) stops it, so visitors cannot open the languages. If you cannot change that, the languages can still be shown on the same address: search engines will index the original language only.', 'translate-rocket' );
+		}
+		echo ' <a href="' . esc_url( $set ) . '">' . esc_html__( 'Turn on «Translate without changing addresses»', 'translate-rocket' ) . '</a>';
+		echo ' · <a href="#" class="trr-addr-hide">' . esc_html__( 'Hide', 'translate-rocket' ) . '</a></p></div>';
+		if ( $plain ) {
+			return;
+		}
+		echo "<script>(function(){var b=document.getElementById('trr-addr-check');if(!b||!window.fetch){return;}var u=b.getAttribute('data-url'),l=b.getAttribute('data-lang').slice(0,2),s=b.getAttribute('data-source').slice(0,2),k='trrAddrCheck';"
+			. "function bad(w){var t=/^[0-9]+$/.test(w)?b.getAttribute('data-code').replace('%s',w):b.getAttribute('data-original');b.querySelector('.trr-addr-why').textContent=t;b.hidden=false;}"
+			. "b.querySelector('.trr-addr-hide').addEventListener('click',function(e){e.preventDefault();b.hidden=true;try{localStorage.setItem(k+'Hide',u);}catch(x){}});"
+			. "try{if(localStorage.getItem(k+'Hide')===u||new URL(u).origin!==location.origin||l===s){return;}var c=JSON.parse(sessionStorage.getItem(k)||'null');if(c&&c.u===u&&Date.now()-c.t<6e5){if(c.w){bad(c.w);}return;}}catch(x){return;}"
+			. "fetch(u,{credentials:'omit',cache:'no-store'}).then(function(r){if(403===r.status||404===r.status||410===r.status||r.status>=500){return String(r.status);}if(!r.ok){return '';}return r.text().then(function(h){var m=/<html[^>]*\\slang=[\"']([a-zA-Z]{2})/.exec(h);return m&&m[1].toLowerCase()===s&&m[1].toLowerCase()!==l?'original':'';});})"
+			. ".catch(function(){return '';}).then(function(w){try{sessionStorage.setItem(k,JSON.stringify({u:u,t:Date.now(),w:w}));}catch(x){}if(w){bad(w);}});})();</script>"; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- fixed script, no data in it.
+	}
+
 	public static function header( string $current ): void {
 		// 14/10/2026 (Federico, 11/10: «in order, at the top: Languages, Translations, Automatic, AI, Switcher,
 		// Memory, then the rest»): the pages used every day first; the rest under «More», which on a phone (one
@@ -4957,6 +5030,7 @@ JS;
 		\TranslateRocket\Admin\PluginLanguage::render();
 		echo '</div>';
 		echo '</div>';
+		self::address_check();
 
 		echo '<nav class="trr-nav">';
 		$pillola = static function ( string $slug, array $p, string $extra = '' ) use ( $current, $unseen, $in_attesa ): string {
@@ -7854,6 +7928,23 @@ JS;
 									echo '</tbody></table></div></details>';
 								}
 								?>
+							</td>
+						</tr>
+						<tr id="trr-set-inplace">
+							<th scope="row"><?php esc_html_e( 'Translate without changing addresses', 'translate-rocket' ); ?> <?php $this->info( __( 'For a site that cannot serve the language addresses (/it/, /de/…): a server rule or a firewall answers them, or the permalinks are plain. The visitor stays on the same address and the language changes on the page, with the same translations, engines and memory as always. The choice is kept in the visitor\'s browser only. Search engines see one address, so they index the original language only: when the language addresses work, leave this off. «Only these pages» is for a page that the usual translation breaks: that page changes language on the spot, the rest of the site keeps its addresses.', 'translate-rocket' ), self::doc( '/features/translate-without-changing-addresses/' ) ); ?></th>
+							<td>
+								<?php $trr_ip = \TranslateRocket\Frontend\InPlace::settings(); ?>
+								<fieldset class="trr-inplace">
+									<label><input type="radio" name="inplace_mode" value="off" <?php checked( 'off', $trr_ip['mode'] ); ?> /> <?php esc_html_e( 'Off: every language has its own address', 'translate-rocket' ); ?></label><br />
+									<label><input type="radio" name="inplace_mode" value="pages" <?php checked( 'pages', $trr_ip['mode'] ); ?> /> <?php esc_html_e( 'Only these pages', 'translate-rocket' ); ?></label><br />
+									<label><input type="radio" name="inplace_mode" value="site" <?php checked( 'site', $trr_ip['mode'] ); ?> /> <?php esc_html_e( 'The whole site', 'translate-rocket' ); ?></label>
+								</fieldset>
+								<p style="margin:8px 0 2px"><label for="trr-inplace-pages"><?php esc_html_e( 'Pages translated on the spot, one address per line:', 'translate-rocket' ); ?></label></p>
+								<textarea id="trr-inplace-pages" name="inplace_pages" rows="3" class="large-text code" placeholder="/booking/&#10;/contact/"><?php echo esc_textarea( implode( "\n", (array) ( $settings['inplace']['pages'] ?? array() ) ) ); ?></textarea>
+								<p class="description"><?php esc_html_e( 'With «The whole site» the languages have no address of their own: search engines index your original language only.', 'translate-rocket' ); ?></p>
+								<?php $this->consigliato( __( 'off', 'translate-rocket' ) ); ?>
+								<?php // The box «this address does not work» leads here: in the Simple view this table is hidden, so the link opens it. ?>
+								<script>(function(){function go(){if('#trr-set-inplace'!==location.hash){return;}var r=document.getElementById('trr-set-inplace'),t=r&&r.closest('.trr-adv');if(t){t.classList.remove('trr-adv');}if(r){r.scrollIntoView({block:'center'});r.style.outline='2px solid #4f46e5';}}go();window.addEventListener('hashchange',go);})();</script>
 							</td>
 						</tr>
 						<tr>

@@ -9008,3 +9008,50 @@ msgstr "下载 %s 翻译器"
 
 msgid "Use the free online service instead"
 msgstr "改用免费在线服务"
+
+#, php-format
+msgid "It answered: %s."
+msgstr "它回复了：%s。"
+
+msgid "It shows the page in the original language."
+msgstr "它以原始语言显示页面。"
+
+msgid "Plain permalinks are on: the language addresses (/it/, /de/…) cannot work."
+msgstr "已启用朴素固定链接：语言地址（/it/、/de/…）无法使用。"
+
+#, php-format
+msgid "The address %s does not work on this site."
+msgstr "地址 %s 在此网站上无法使用。"
+
+msgid "Choose another structure in Settings → Permalinks. If you cannot, the languages can still be shown on the same address: search engines will index the original language only."
+msgstr "请在“设置 → 固定链接”中选择其他结构。如果无法更改，仍然可以在同一地址上显示各语言：搜索引擎只会收录原始语言。"
+
+msgid "Something in front of WordPress (a server rule, a firewall, a cache) stops it, so visitors cannot open the languages. If you cannot change that, the languages can still be shown on the same address: search engines will index the original language only."
+msgstr "WordPress 前面有某些东西（服务器规则、防火墙或缓存）拦住了它，访客因此打不开各语言页面。如果您无法更改，仍然可以在同一地址上显示各语言：搜索引擎只会收录原始语言。"
+
+msgid "Turn on «Translate without changing addresses»"
+msgstr "开启“不更改地址进行翻译”"
+
+msgid "Translate without changing addresses"
+msgstr "不更改地址进行翻译"
+
+msgid "For a site that cannot serve the language addresses (/it/, /de/…): a server rule or a firewall answers them, or the permalinks are plain. The visitor stays on the same address and the language changes on the page, with the same translations, engines and memory as always. The choice is kept in the visitor's browser only. Search engines see one address, so they index the original language only: when the language addresses work, leave this off. «Only these pages» is for a page that the usual translation breaks: that page changes language on the spot, the rest of the site keeps its addresses."
+msgstr "适用于无法提供语言地址（/it/、/de/…）的网站：服务器规则或防火墙拦截了这些地址，或者固定链接是朴素格式。访客停留在同一地址，语言在页面上切换，翻译、引擎和记忆库与平常相同。该选择只保存在访客的浏览器中。搜索引擎只看到一个地址，因此只会收录原始语言：当语言地址可以正常使用时，请保持关闭。“仅这些页面”适用于被常规翻译弄坏的页面：该页面就地切换语言，网站其余部分保持原有地址。"
+
+msgid "Off: every language has its own address"
+msgstr "关闭：每种语言都有自己的地址"
+
+msgid "Only these pages"
+msgstr "仅这些页面"
+
+msgid "The whole site"
+msgstr "整个网站"
+
+msgid "Pages translated on the spot, one address per line:"
+msgstr "就地翻译的页面，每行一个地址："
+
+msgid "With «The whole site» the languages have no address of their own: search engines index your original language only."
+msgstr "选择“整个网站”后，各语言没有自己的地址：搜索引擎只会收录您的原始语言。"
+
+msgid "off"
+msgstr "关闭"

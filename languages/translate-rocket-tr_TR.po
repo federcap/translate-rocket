@@ -9043,3 +9043,50 @@ msgstr "%s çevirmenini indir"
 
 msgid "Use the free online service instead"
 msgstr "Bunun yerine ücretsiz çevrimiçi hizmeti kullan"
+
+#, php-format
+msgid "It answered: %s."
+msgstr "Şu yanıtı verdi: %s."
+
+msgid "It shows the page in the original language."
+msgstr "Sayfayı özgün dilde gösterir."
+
+msgid "Plain permalinks are on: the language addresses (/it/, /de/…) cannot work."
+msgstr "Düz kalıcı bağlantılar açık: dil adresleri (/it/, /de/…) çalışamaz."
+
+#, php-format
+msgid "The address %s does not work on this site."
+msgstr "%s adresi bu sitede çalışmıyor."
+
+msgid "Choose another structure in Settings → Permalinks. If you cannot, the languages can still be shown on the same address: search engines will index the original language only."
+msgstr "Ayarlar → Kalıcı bağlantılar bölümünden başka bir yapı seçin. Seçemiyorsanız, diller yine de aynı adreste gösterilebilir: arama motorları yalnızca özgün dili dizine ekler."
+
+msgid "Something in front of WordPress (a server rule, a firewall, a cache) stops it, so visitors cannot open the languages. If you cannot change that, the languages can still be shown on the same address: search engines will index the original language only."
+msgstr "WordPress'in önündeki bir şey (bir sunucu kuralı, bir güvenlik duvarı, bir önbellek) onu durduruyor, bu yüzden ziyaretçiler dilleri açamıyor. Bunu değiştiremiyorsanız, diller yine de aynı adreste gösterilebilir: arama motorları yalnızca özgün dili dizine ekler."
+
+msgid "Turn on «Translate without changing addresses»"
+msgstr "«Adresleri değiştirmeden çevir» seçeneğini açın"
+
+msgid "Translate without changing addresses"
+msgstr "Adresleri değiştirmeden çevir"
+
+msgid "For a site that cannot serve the language addresses (/it/, /de/…): a server rule or a firewall answers them, or the permalinks are plain. The visitor stays on the same address and the language changes on the page, with the same translations, engines and memory as always. The choice is kept in the visitor's browser only. Search engines see one address, so they index the original language only: when the language addresses work, leave this off. «Only these pages» is for a page that the usual translation breaks: that page changes language on the spot, the rest of the site keeps its addresses."
+msgstr "Dil adreslerini (/it/, /de/…) sunamayan bir site için: bunlara bir sunucu kuralı veya güvenlik duvarı yanıt veriyor ya da kalıcı bağlantılar düz. Ziyaretçi aynı adreste kalır ve dil sayfada değişir; çeviriler, motorlar ve bellek her zamanki gibidir. Seçim yalnızca ziyaretçinin tarayıcısında saklanır. Arama motorları tek bir adres görür, bu yüzden yalnızca özgün dili dizine ekler: dil adresleri çalışıyorsa bunu kapalı bırakın. «Yalnızca bu sayfalar», olağan çevirinin bozduğu bir sayfa içindir: o sayfa anında dil değiştirir, sitenin geri kalanı adreslerini korur."
+
+msgid "Off: every language has its own address"
+msgstr "Kapalı: her dilin kendi adresi var"
+
+msgid "Only these pages"
+msgstr "Yalnızca bu sayfalar"
+
+msgid "The whole site"
+msgstr "Sitenin tamamı"
+
+msgid "Pages translated on the spot, one address per line:"
+msgstr "Anında çevrilen sayfalar, her satıra bir adres:"
+
+msgid "With «The whole site» the languages have no address of their own: search engines index your original language only."
+msgstr "«Sitenin tamamı» ile dillerin kendi adresi olmaz: arama motorları yalnızca özgün dilinizi dizine ekler."
+
+msgid "off"
+msgstr "kapalı"

@@ -5,7 +5,7 @@ Tags: translate, translation, multilingual, language, woocommerce
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.8.91
+Stable tag: 1.8.92
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -223,6 +223,12 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 
 == Changelog ==
 
+= 1.8.92 =
+* New: «Translate without changing addresses» (Languages, Advanced view), for a site that cannot serve the language addresses (/it/, /de/…) because a server rule or a firewall stops them, or the permalinks are plain. The page stays on the same address and its text changes language, with the same translations, engines and memory. Three choices: off, only the pages you list, the whole site. With the whole site, search engines index the original language only: the screen says so.
+* New: when a language address does not answer (not found, forbidden) or the permalinks are plain, a box in the plugin screens says it and leads to the setting. The check runs in your browser, like a visitor.
+* Fix: on a phone, with the admin in a language with long words, the plugin-language picker in the header no longer pushes the page sideways.
+* Fix: long language names and engine names in the plugin screens go on two lines instead of being cut with «…».
+
 = 1.8.91 =
 * Fix: «Fixed words in addresses» now covers the archive of a custom post type whose archive and address use the same word: /pt/casos/ opens the Portuguese archive (it gave a 404), /pt/cases/ redirects to it with a 301, and canonical and hreflang use the translated address.
 
@@ -285,13 +291,12 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 * Fixed: a visit arriving in the instant an update is replacing the plugin's files no longer ends in a PHP fatal error; that one request is served without the plugin.
 * New: the «Premium» page, the Premium card and the support box say that TranslateRocket Premium customers get priority support.
 
-= 1.8.77 =
-* Fixed: «Translate my site» found no text on any page when the site address and the dashboard are on different origins (http and https, with or without www). Your browser opens each page to read it, and it was sending no login there. Now each page is read with a short-lived signed token instead, and an http address is asked over https when the dashboard is on https.
-* Fixed: when MyMemory's free day was used up and another engine of the chain failed in the same step, the card said «It is not a daily limit… the hosting blocks the connection» right under «MyMemory's free daily limit is reached». It now says it is the daily limit, and offers the e-mail for MyMemory.
-
 Older versions: see changelog.txt in the plugin folder.
 
 == Upgrade Notice ==
+
+= 1.8.92 =
+New: show the languages on the same address when a server or firewall stops /it/, /de/… A box warns you when a language address does not answer.
 
 = 1.8.91 =
 Fix: translated custom post type archive addresses (/pt/casos/) no longer return a 404.
@@ -304,6 +309,3 @@ Fix: with Chrome's built-in translator, every language after the first now gets 
 
 = 1.8.88 =
 Fix: next to Polylang or WPML, sites in a regional language (nl_BE, en_GB, de_AT…) collected no text.
-
-= 1.8.87 =
-Improved: the deactivation answer can carry a short summary of the last run. Fixed: same translated address in two content types; Formidable Forms payments on translated pages.

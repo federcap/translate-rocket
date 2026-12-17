@@ -92,6 +92,13 @@ class Router {
 	/**
 	 * The address as the visitor sent it (/de/, /de/team/…), before the language was stripped for WordPress.
 	 */
+	/** 1.8.92: this request is the script of «Translate without changing addresses» reading a page (?trr-view=xx). */
+	private $in_place = false;
+
+	public function in_place(): bool {
+		return $this->in_place;
+	}
+
 	public function original_request_uri(): string {
 		return $this->original_uri;
 	}
@@ -650,6 +657,17 @@ class Router {
 			$relative = substr( $request_path, strlen( $base_path ) );
 		}
 		$relative = '/' . ltrim( (string) $relative, '/' );
+
+		// 1.8.92 «Translate without changing addresses»: the script asked this very address in a language
+		// (?trr-view=xx). The page is translated as on /xx/, the address is read as it is.
+		$view = \TranslateRocket\Frontend\InPlace::view_language();
+		if ( '' !== $view ) {
+			$this->current      = $view;
+			$this->in_place     = true;
+			$this->visited_path = $relative;
+			$this->clean_path   = $relative;
+			return;
+		}
 
 		// A language on a domain of its own (mywebsite.de): the whole address is that language,
 		// with no prefix to strip.
@@ -1340,6 +1358,9 @@ class Router {
 	 * @return string|false
 	 */
 	public function filter_canonical( $redirect_url ) {
+		if ( $this->in_place ) {
+			return false; // ?trr-view=xx answers where it is asked
+		}
 		// On secondary languages our prefix/slug routing owns the URL.
 		$lang = $this->current_language();
 		if ( $this->is_default( $lang ) ) {
@@ -1565,6 +1586,9 @@ class Router {
 	 * wants to move the page anyway, so a source-slug address that is already «canonical» for it needs its own.
 	 */
 	public function redirect_source_slug(): void {
+		if ( $this->in_place ) {
+			return; // the script reads the page on its own address: nowhere to send it
+		}
 		if ( is_admin() || is_preview() || ( function_exists( 'is_customize_preview' ) && is_customize_preview() ) ) {
 			return;
 		}

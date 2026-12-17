@@ -9183,3 +9183,50 @@ msgstr "تنزيل مترجم %s"
 
 msgid "Use the free online service instead"
 msgstr "استخدام الخدمة المجانية عبر الإنترنت بدلاً من ذلك"
+
+#, php-format
+msgid "It answered: %s."
+msgstr "أجاب: %s."
+
+msgid "It shows the page in the original language."
+msgstr "يعرض الصفحة باللغة الأصلية."
+
+msgid "Plain permalinks are on: the language addresses (/it/, /de/…) cannot work."
+msgstr "الروابط الدائمة البسيطة مفعّلة: لا يمكن أن تعمل عناوين اللغات (/it/، /de/…)."
+
+#, php-format
+msgid "The address %s does not work on this site."
+msgstr "العنوان %s لا يعمل على هذا الموقع."
+
+msgid "Choose another structure in Settings → Permalinks. If you cannot, the languages can still be shown on the same address: search engines will index the original language only."
+msgstr "اختر بنية أخرى من الإعدادات → الروابط الدائمة. وإن لم تستطع، يمكن مع ذلك عرض اللغات على العنوان نفسه: ستفهرس محركات البحث اللغة الأصلية فقط."
+
+msgid "Something in front of WordPress (a server rule, a firewall, a cache) stops it, so visitors cannot open the languages. If you cannot change that, the languages can still be shown on the same address: search engines will index the original language only."
+msgstr "هناك ما يعترض طريق WordPress (قاعدة في الخادم أو جدار حماية أو ذاكرة تخزين مؤقت)، فلا يستطيع الزوار فتح اللغات. وإن لم تستطع تغيير ذلك، يمكن مع ذلك عرض اللغات على العنوان نفسه: ستفهرس محركات البحث اللغة الأصلية فقط."
+
+msgid "Turn on «Translate without changing addresses»"
+msgstr "فعّل «الترجمة دون تغيير العناوين»"
+
+msgid "Translate without changing addresses"
+msgstr "الترجمة دون تغيير العناوين"
+
+msgid "For a site that cannot serve the language addresses (/it/, /de/…): a server rule or a firewall answers them, or the permalinks are plain. The visitor stays on the same address and the language changes on the page, with the same translations, engines and memory as always. The choice is kept in the visitor's browser only. Search engines see one address, so they index the original language only: when the language addresses work, leave this off. «Only these pages» is for a page that the usual translation breaks: that page changes language on the spot, the rest of the site keeps its addresses."
+msgstr "لموقع لا يستطيع تقديم عناوين اللغات (/it/، /de/…): إما لأن قاعدة في الخادم أو جدار حماية يردّ عليها، أو لأن الروابط الدائمة بسيطة. يبقى الزائر على العنوان نفسه وتتغير اللغة داخل الصفحة، بالترجمات والمحركات والذاكرة نفسها كالمعتاد. يُحفظ الاختيار في متصفح الزائر فقط. ترى محركات البحث عنوانًا واحدًا، لذلك تفهرس اللغة الأصلية فقط: عندما تعمل عناوين اللغات، اترك هذا الخيار معطّلًا. «هذه الصفحات فقط» للصفحة التي تتعطل بالترجمة المعتادة: تتغير لغة تلك الصفحة في مكانها، وتحتفظ بقية الموقع بعناوينها."
+
+msgid "Off: every language has its own address"
+msgstr "معطّل: لكل لغة عنوانها الخاص"
+
+msgid "Only these pages"
+msgstr "هذه الصفحات فقط"
+
+msgid "The whole site"
+msgstr "الموقع كله"
+
+msgid "Pages translated on the spot, one address per line:"
+msgstr "الصفحات التي تُترجم في مكانها، عنوان واحد في كل سطر:"
+
+msgid "With «The whole site» the languages have no address of their own: search engines index your original language only."
+msgstr "مع «الموقع كله» لا يكون للغات عنوان خاص بها: ستفهرس محركات البحث لغتك الأصلية فقط."
+
+msgid "off"
+msgstr "معطّل"

@@ -8233,3 +8233,50 @@ msgstr "Pobierz tłumacza (%s)"
 
 msgid "Use the free online service instead"
 msgstr "Użyj zamiast tego darmowej usługi online"
+
+#, php-format
+msgid "It answered: %s."
+msgstr "Odpowiedź: %s."
+
+msgid "It shows the page in the original language."
+msgstr "Pokazuje stronę w języku oryginału."
+
+msgid "Plain permalinks are on: the language addresses (/it/, /de/…) cannot work."
+msgstr "Włączone są zwykłe odnośniki bezpośrednie: adresy językowe (/it/, /de/…) nie mogą działać."
+
+#, php-format
+msgid "The address %s does not work on this site."
+msgstr "Adres %s nie działa na tej stronie."
+
+msgid "Choose another structure in Settings → Permalinks. If you cannot, the languages can still be shown on the same address: search engines will index the original language only."
+msgstr "Wybierz inną strukturę w Ustawienia → Bezpośrednie odnośniki. Jeśli nie możesz, języki nadal mogą być pokazywane pod tym samym adresem: wyszukiwarki zaindeksują wtedy tylko język oryginału."
+
+msgid "Something in front of WordPress (a server rule, a firewall, a cache) stops it, so visitors cannot open the languages. If you cannot change that, the languages can still be shown on the same address: search engines will index the original language only."
+msgstr "Coś przed WordPressem (reguła serwera, zapora sieciowa, pamięć podręczna) go blokuje, więc odwiedzający nie mogą otworzyć języków. Jeśli nie możesz tego zmienić, języki nadal mogą być pokazywane pod tym samym adresem: wyszukiwarki zaindeksują wtedy tylko język oryginału."
+
+msgid "Turn on «Translate without changing addresses»"
+msgstr "Włącz «Tłumaczenie bez zmiany adresów»"
+
+msgid "Translate without changing addresses"
+msgstr "Tłumaczenie bez zmiany adresów"
+
+msgid "For a site that cannot serve the language addresses (/it/, /de/…): a server rule or a firewall answers them, or the permalinks are plain. The visitor stays on the same address and the language changes on the page, with the same translations, engines and memory as always. The choice is kept in the visitor's browser only. Search engines see one address, so they index the original language only: when the language addresses work, leave this off. «Only these pages» is for a page that the usual translation breaks: that page changes language on the spot, the rest of the site keeps its addresses."
+msgstr "Dla strony, która nie może obsługiwać adresów językowych (/it/, /de/…): odpowiada na nie reguła serwera lub zapora sieciowa albo włączone są zwykłe odnośniki bezpośrednie. Odwiedzający zostaje pod tym samym adresem, a język zmienia się na stronie, z tymi samymi tłumaczeniami, silnikami i pamięcią co zawsze. Wybór jest zapamiętywany tylko w przeglądarce odwiedzającego. Wyszukiwarki widzą jeden adres, więc indeksują tylko język oryginału: gdy adresy językowe działają, zostaw tę opcję wyłączoną. «Tylko te strony» jest dla strony, którą zwykłe tłumaczenie psuje: ta strona zmienia język na miejscu, reszta strony zachowuje swoje adresy."
+
+msgid "Off: every language has its own address"
+msgstr "Wyłączone: każdy język ma własny adres"
+
+msgid "Only these pages"
+msgstr "Tylko te strony"
+
+msgid "The whole site"
+msgstr "Cała strona"
+
+msgid "Pages translated on the spot, one address per line:"
+msgstr "Strony tłumaczone na miejscu, jeden adres w wierszu:"
+
+msgid "With «The whole site» the languages have no address of their own: search engines index your original language only."
+msgstr "Przy opcji «Cała strona» języki nie mają własnego adresu: wyszukiwarki zaindeksują tylko Twój język oryginalny."
+
+msgid "off"
+msgstr "wyłączone"

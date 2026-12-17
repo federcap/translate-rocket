@@ -1,3 +1,7 @@
+= 1.8.77 =
+* Fixed: «Translate my site» found no text on any page when the site address and the dashboard are on different origins (http and https, with or without www). Your browser opens each page to read it, and it was sending no login there. Now each page is read with a short-lived signed token instead, and an http address is asked over https when the dashboard is on https.
+* Fixed: when MyMemory's free day was used up and another engine of the chain failed in the same step, the card said «It is not a daily limit… the hosting blocks the connection» right under «MyMemory's free daily limit is reached». It now says it is the daily limit, and offers the e-mail for MyMemory.
+
 = 1.8.76 =
 * Improved: when «Translate my site» could not translate anything because the free daily share of your server was already used (often by other sites on the same hosting), the first button now says it works right away: with your e-mail MyMemory gives you a share of your own. After the click the translation starts again by itself. Nothing is sent unless you press it.
 

@@ -9008,3 +9008,50 @@ msgstr "%s 번역기 다운로드"
 
 msgid "Use the free online service instead"
 msgstr "대신 무료 온라인 서비스 사용"
+
+#, php-format
+msgid "It answered: %s."
+msgstr "응답: %s."
+
+msgid "It shows the page in the original language."
+msgstr "페이지를 원래 언어로 보여 줍니다."
+
+msgid "Plain permalinks are on: the language addresses (/it/, /de/…) cannot work."
+msgstr "기본 고유주소가 켜져 있습니다. 언어 주소(/it/, /de/…)는 작동할 수 없습니다."
+
+#, php-format
+msgid "The address %s does not work on this site."
+msgstr "주소 %s은(는) 이 사이트에서 작동하지 않습니다."
+
+msgid "Choose another structure in Settings → Permalinks. If you cannot, the languages can still be shown on the same address: search engines will index the original language only."
+msgstr "설정 → 고유주소에서 다른 구조를 선택하세요. 선택할 수 없더라도 같은 주소에 언어를 보여 줄 수 있습니다. 다만 검색 엔진은 원래 언어만 색인합니다."
+
+msgid "Something in front of WordPress (a server rule, a firewall, a cache) stops it, so visitors cannot open the languages. If you cannot change that, the languages can still be shown on the same address: search engines will index the original language only."
+msgstr "WordPress 앞단의 무언가(서버 규칙, 방화벽, 캐시)가 막고 있어서 방문자가 언어 페이지를 열 수 없습니다. 이를 바꿀 수 없더라도 같은 주소에 언어를 보여 줄 수 있습니다. 다만 검색 엔진은 원래 언어만 색인합니다."
+
+msgid "Turn on «Translate without changing addresses»"
+msgstr "“주소를 바꾸지 않고 번역” 켜기"
+
+msgid "Translate without changing addresses"
+msgstr "주소를 바꾸지 않고 번역"
+
+msgid "For a site that cannot serve the language addresses (/it/, /de/…): a server rule or a firewall answers them, or the permalinks are plain. The visitor stays on the same address and the language changes on the page, with the same translations, engines and memory as always. The choice is kept in the visitor's browser only. Search engines see one address, so they index the original language only: when the language addresses work, leave this off. «Only these pages» is for a page that the usual translation breaks: that page changes language on the spot, the rest of the site keeps its addresses."
+msgstr "언어 주소(/it/, /de/…)를 제공할 수 없는 사이트용입니다. 서버 규칙이나 방화벽이 그 주소에 응답하거나, 고유주소가 기본형인 경우입니다. 방문자는 같은 주소에 머물고 페이지에서 언어가 바뀝니다. 번역, 엔진, 메모리는 평소와 같습니다. 선택은 방문자의 브라우저에만 저장됩니다. 검색 엔진에는 주소가 하나로 보이므로 원래 언어만 색인합니다. 언어 주소가 작동한다면 꺼 두세요. “이 페이지들만”은 일반 번역으로 깨지는 페이지를 위한 것입니다. 그 페이지는 그 자리에서 언어가 바뀌고, 나머지 사이트는 기존 주소를 유지합니다."
+
+msgid "Off: every language has its own address"
+msgstr "끔: 언어마다 자기 주소를 가집니다"
+
+msgid "Only these pages"
+msgstr "이 페이지들만"
+
+msgid "The whole site"
+msgstr "사이트 전체"
+
+msgid "Pages translated on the spot, one address per line:"
+msgstr "그 자리에서 번역할 페이지, 한 줄에 주소 하나:"
+
+msgid "With «The whole site» the languages have no address of their own: search engines index your original language only."
+msgstr "“사이트 전체”를 선택하면 언어에 별도 주소가 없습니다. 검색 엔진은 원래 언어만 색인합니다."
+
+msgid "off"
+msgstr "끔"

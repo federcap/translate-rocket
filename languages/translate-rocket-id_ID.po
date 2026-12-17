@@ -9008,3 +9008,50 @@ msgstr "Unduh penerjemah %s"
 
 msgid "Use the free online service instead"
 msgstr "Gunakan layanan online gratis sebagai gantinya"
+
+#, php-format
+msgid "It answered: %s."
+msgstr "Jawabannya: %s."
+
+msgid "It shows the page in the original language."
+msgstr "Halaman ditampilkan dalam bahasa aslinya."
+
+msgid "Plain permalinks are on: the language addresses (/it/, /de/…) cannot work."
+msgstr "Permalink polos aktif: alamat bahasa (/it/, /de/…) tidak bisa berfungsi."
+
+#, php-format
+msgid "The address %s does not work on this site."
+msgstr "Alamat %s tidak berfungsi di situs ini."
+
+msgid "Choose another structure in Settings → Permalinks. If you cannot, the languages can still be shown on the same address: search engines will index the original language only."
+msgstr "Pilih struktur lain di Pengaturan → Permalink. Jika tidak bisa, bahasa tetap dapat ditampilkan di alamat yang sama: mesin pencari hanya akan mengindeks bahasa aslinya."
+
+msgid "Something in front of WordPress (a server rule, a firewall, a cache) stops it, so visitors cannot open the languages. If you cannot change that, the languages can still be shown on the same address: search engines will index the original language only."
+msgstr "Ada sesuatu di depan WordPress (aturan server, firewall, cache) yang menghentikannya, sehingga pengunjung tidak bisa membuka bahasa. Jika Anda tidak bisa mengubahnya, bahasa tetap dapat ditampilkan di alamat yang sama: mesin pencari hanya akan mengindeks bahasa aslinya."
+
+msgid "Turn on «Translate without changing addresses»"
+msgstr "Aktifkan «Terjemahkan tanpa mengubah alamat»"
+
+msgid "Translate without changing addresses"
+msgstr "Terjemahkan tanpa mengubah alamat"
+
+msgid "For a site that cannot serve the language addresses (/it/, /de/…): a server rule or a firewall answers them, or the permalinks are plain. The visitor stays on the same address and the language changes on the page, with the same translations, engines and memory as always. The choice is kept in the visitor's browser only. Search engines see one address, so they index the original language only: when the language addresses work, leave this off. «Only these pages» is for a page that the usual translation breaks: that page changes language on the spot, the rest of the site keeps its addresses."
+msgstr "Untuk situs yang tidak bisa melayani alamat bahasa (/it/, /de/…): aturan server atau firewall menjawabnya, atau permalink-nya polos. Pengunjung tetap di alamat yang sama dan bahasa berubah di halaman, dengan terjemahan, mesin, dan memori yang sama seperti biasa. Pilihan ini hanya disimpan di browser pengunjung. Mesin pencari melihat satu alamat, jadi hanya mengindeks bahasa aslinya: jika alamat bahasa berfungsi, biarkan ini nonaktif. «Hanya halaman ini» untuk halaman yang rusak oleh terjemahan biasa: halaman itu berganti bahasa di tempat, sisa situs tetap memakai alamatnya."
+
+msgid "Off: every language has its own address"
+msgstr "Nonaktif: setiap bahasa punya alamat sendiri"
+
+msgid "Only these pages"
+msgstr "Hanya halaman ini"
+
+msgid "The whole site"
+msgstr "Seluruh situs"
+
+msgid "Pages translated on the spot, one address per line:"
+msgstr "Halaman yang diterjemahkan di tempat, satu alamat per baris:"
+
+msgid "With «The whole site» the languages have no address of their own: search engines index your original language only."
+msgstr "Dengan «Seluruh situs», bahasa tidak punya alamat sendiri: mesin pencari hanya mengindeks bahasa asli Anda."
+
+msgid "off"
+msgstr "nonaktif"

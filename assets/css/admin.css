@@ -1649,10 +1649,12 @@ textarea.trr-etr { width: 100%; box-sizing: border-box; resize: vertical; overfl
 	cursor: pointer;
 }
 
+/* 1.8.92: a long name («Português (BR) Portuguese (Brazil)») goes on two lines instead of being cut with «…». */
 .trrocket-lang-name {
-	overflow: hidden;
-	text-overflow: ellipsis;
-	white-space: nowrap;
+	min-width: 0;
+	white-space: normal;
+	overflow-wrap: anywhere;
+	line-height: 1.3;
 }
 
 .trrocket-lang-item.is-offline .trrocket-lang-name {
@@ -2008,7 +2010,10 @@ textarea.trr-etr { width: 100%; box-sizing: border-box; resize: vertical; overfl
 	.trr-hero { flex-direction: row; justify-content: space-between; padding: 10px 12px; gap: 10px; }
 	.trr-hero-full { width: min( 150px, 42% ); }
 	.trr-hero-info .trr-hero-tag, .trr-hero-sub { display: none; }
-	.trr-hero-info { text-align: right; font-size: 12px; }
+	/* 17/12/2026 (nightly run, Polish admin on a phone): the plugin-language picker is longer in some languages and
+	   pushed the page 21 px sideways. The block may shrink, and the picker never leaves it. */
+	.trr-hero-info { text-align: right; font-size: 12px; min-width: 0; flex: 1 1 0; }
+	.trr-hero-info select, .trr-hero-info label, .trr-hero-info form { max-width: 100%; min-width: 0; }
 	.trr-nav {
 		flex-wrap: nowrap;
 		overflow-x: auto;
@@ -2402,7 +2407,7 @@ textarea.trr-etr { width: 100%; box-sizing: border-box; resize: vertical; overfl
 .trr-epick-item.is-off{cursor:not-allowed;opacity:.55}
 .trr-epick-item.is-off:hover{background:none}
 .trr-ename{display:flex;flex-direction:column;min-width:0;flex:1 1 auto;line-height:1.3}
-.trr-ename strong{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.trr-ename strong{font-weight:600;white-space:normal;overflow-wrap:anywhere}
 .trr-ename small{color:#646970;font-size:12px;white-space:normal}
 .trr-etier{flex:0 0 auto;min-width:64px;padding:2px 6px;border-radius:4px;font-size:10.5px;font-weight:700;letter-spacing:.03em;text-align:center;text-transform:uppercase;line-height:1.5}
 .trr-etier:empty{min-width:0;padding:0}
@@ -2741,7 +2746,7 @@ textarea.trr-etr { width: 100%; box-sizing: border-box; resize: vertical; overfl
 .trr-oneclick .button-hero#trr-oneclick-go{font-size:20px;padding:12px 36px 12px 24px;gap:11px}
 .trr-go-rocket{font-size:32px}
 @media screen and (max-width:600px){.trr-oneclick .button-hero#trr-oneclick-go{font-size:17px;padding:10px 22px 10px 16px}.trr-go-rocket{font-size:26px}}
-.trr-oneclick-now{margin:2px auto 8px;max-width:760px;font-size:13px;color:#3f3f46;background:#f5f3ff;border:1px solid #e0e7ff;border-radius:8px;padding:6px 12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.trr-oneclick-now{margin:2px auto 8px;max-width:760px;font-size:13px;color:#3f3f46;background:#f5f3ff;border:1px solid #e0e7ff;border-radius:8px;padding:6px 12px;white-space:normal;overflow-wrap:anywhere}
 .trr-oneclick-now-lab{font-weight:700;color:#4338ca}
 .trr-oneclick-now-what{font-family:inherit}
 

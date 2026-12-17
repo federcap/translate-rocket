@@ -109,6 +109,8 @@ class Settings {
 			'translate_slugs'          => false,
 			'translate_url_bases'      => false, // 1.8.37: /it/prodotto/… instead of /it/product/…
 			'url_bases_custom'         => array(), // 1.8.37: language => original base => word typed by the owner
+			// 1.8.92: «Translate without changing addresses» (Frontend\InPlace): 'off' | 'site' | 'pages' + the paths.
+			'inplace'                  => array( 'mode' => 'off', 'pages' => array() ),
 			'auto_redirect'            => false,
 			'cache_pages'              => true,
 			'show_poweredby'           => false,

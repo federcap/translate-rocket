@@ -8198,3 +8198,50 @@ msgstr "Vertaler voor %s downloaden"
 
 msgid "Use the free online service instead"
 msgstr "In plaats daarvan de gratis onlinedienst gebruiken"
+
+#, php-format
+msgid "It answered: %s."
+msgstr "Het antwoordde: %s."
+
+msgid "It shows the page in the original language."
+msgstr "Het toont de pagina in de oorspronkelijke taal."
+
+msgid "Plain permalinks are on: the language addresses (/it/, /de/…) cannot work."
+msgstr "Gewone permalinks staan aan: de taaladressen (/it/, /de/…) kunnen niet werken."
+
+#, php-format
+msgid "The address %s does not work on this site."
+msgstr "Het adres %s werkt niet op deze site."
+
+msgid "Choose another structure in Settings → Permalinks. If you cannot, the languages can still be shown on the same address: search engines will index the original language only."
+msgstr "Kies een andere structuur in Instellingen → Permalinks. Als dat niet kan, kunnen de talen nog steeds op hetzelfde adres worden getoond: zoekmachines indexeren dan alleen de oorspronkelijke taal."
+
+msgid "Something in front of WordPress (a server rule, a firewall, a cache) stops it, so visitors cannot open the languages. If you cannot change that, the languages can still be shown on the same address: search engines will index the original language only."
+msgstr "Iets vóór WordPress (een serverregel, een firewall, een cache) houdt het tegen, waardoor bezoekers de talen niet kunnen openen. Als je dat niet kunt wijzigen, kunnen de talen nog steeds op hetzelfde adres worden getoond: zoekmachines indexeren dan alleen de oorspronkelijke taal."
+
+msgid "Turn on «Translate without changing addresses»"
+msgstr "Zet «Vertalen zonder adressen te wijzigen» aan"
+
+msgid "Translate without changing addresses"
+msgstr "Vertalen zonder adressen te wijzigen"
+
+msgid "For a site that cannot serve the language addresses (/it/, /de/…): a server rule or a firewall answers them, or the permalinks are plain. The visitor stays on the same address and the language changes on the page, with the same translations, engines and memory as always. The choice is kept in the visitor's browser only. Search engines see one address, so they index the original language only: when the language addresses work, leave this off. «Only these pages» is for a page that the usual translation breaks: that page changes language on the spot, the rest of the site keeps its addresses."
+msgstr "Voor een site die de taaladressen (/it/, /de/…) niet kan aanbieden: een serverregel of een firewall beantwoordt ze, of de permalinks zijn gewoon. De bezoeker blijft op hetzelfde adres en de taal verandert op de pagina, met dezelfde vertalingen, engines en geheugen als altijd. De keuze wordt alleen in de browser van de bezoeker bewaard. Zoekmachines zien één adres, dus ze indexeren alleen de oorspronkelijke taal: als de taaladressen werken, laat dit dan uit. «Alleen deze pagina's» is voor een pagina die door de gewone vertaling kapotgaat: die pagina wisselt ter plekke van taal, de rest van de site behoudt zijn adressen."
+
+msgid "Off: every language has its own address"
+msgstr "Uit: elke taal heeft een eigen adres"
+
+msgid "Only these pages"
+msgstr "Alleen deze pagina's"
+
+msgid "The whole site"
+msgstr "De hele site"
+
+msgid "Pages translated on the spot, one address per line:"
+msgstr "Ter plekke vertaalde pagina's, één adres per regel:"
+
+msgid "With «The whole site» the languages have no address of their own: search engines index your original language only."
+msgstr "Met «De hele site» hebben de talen geen eigen adres: zoekmachines indexeren alleen je oorspronkelijke taal."
+
+msgid "off"
+msgstr "uit"

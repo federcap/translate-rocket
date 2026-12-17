@@ -8163,3 +8163,50 @@ msgstr "%s の翻訳機能をダウンロード"
 
 msgid "Use the free online service instead"
 msgstr "代わりに無料のオンラインサービスを使う"
+
+#, php-format
+msgid "It answered: %s."
+msgstr "応答: %s。"
+
+msgid "It shows the page in the original language."
+msgstr "ページを元の言語で表示します。"
+
+msgid "Plain permalinks are on: the language addresses (/it/, /de/…) cannot work."
+msgstr "シンプルなパーマリンクが使われています。言語別のアドレス (/it/、/de/…) は機能しません。"
+
+#, php-format
+msgid "The address %s does not work on this site."
+msgstr "アドレス %s はこのサイトでは機能しません。"
+
+msgid "Choose another structure in Settings → Permalinks. If you cannot, the languages can still be shown on the same address: search engines will index the original language only."
+msgstr "「設定 → パーマリンク」で別の構造を選んでください。選べない場合でも、同じアドレスで言語を表示できます。ただし、検索エンジンは元の言語だけをインデックスします。"
+
+msgid "Something in front of WordPress (a server rule, a firewall, a cache) stops it, so visitors cannot open the languages. If you cannot change that, the languages can still be shown on the same address: search engines will index the original language only."
+msgstr "WordPress の前段にある何か (サーバーのルール、ファイアウォール、キャッシュ) が妨げているため、訪問者は言語のページを開けません。変更できない場合でも、同じアドレスで言語を表示できます。ただし、検索エンジンは元の言語だけをインデックスします。"
+
+msgid "Turn on «Translate without changing addresses»"
+msgstr "「アドレスを変えずに翻訳」をオンにする"
+
+msgid "Translate without changing addresses"
+msgstr "アドレスを変えずに翻訳"
+
+msgid "For a site that cannot serve the language addresses (/it/, /de/…): a server rule or a firewall answers them, or the permalinks are plain. The visitor stays on the same address and the language changes on the page, with the same translations, engines and memory as always. The choice is kept in the visitor's browser only. Search engines see one address, so they index the original language only: when the language addresses work, leave this off. «Only these pages» is for a page that the usual translation breaks: that page changes language on the spot, the rest of the site keeps its addresses."
+msgstr "言語別のアドレス (/it/、/de/…) を使えないサイト向けです。サーバーのルールやファイアウォールがそれに応答してしまう場合や、パーマリンクがシンプルな場合に使います。訪問者は同じアドレスのまま、ページ上で言語が切り替わります。翻訳、エンジン、メモリはいつもと同じです。選択は訪問者のブラウザーにだけ保存されます。検索エンジンからはアドレスが1つに見えるため、元の言語だけがインデックスされます。言語別のアドレスが機能している場合は、オフのままにしてください。「これらのページだけ」は、通常の翻訳で表示が崩れるページ用です。そのページはその場で言語が切り替わり、サイトのほかの部分は今までのアドレスのままです。"
+
+msgid "Off: every language has its own address"
+msgstr "オフ: 言語ごとに別のアドレス"
+
+msgid "Only these pages"
+msgstr "これらのページだけ"
+
+msgid "The whole site"
+msgstr "サイト全体"
+
+msgid "Pages translated on the spot, one address per line:"
+msgstr "その場で翻訳するページ (1行に1アドレス):"
+
+msgid "With «The whole site» the languages have no address of their own: search engines index your original language only."
+msgstr "「サイト全体」では、言語ごとのアドレスがなくなります。検索エンジンは元の言語だけをインデックスします。"
+
+msgid "off"
+msgstr "オフ"

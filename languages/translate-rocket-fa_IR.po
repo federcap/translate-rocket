@@ -9043,3 +9043,50 @@ msgstr "دانلود مترجم %s"
 
 msgid "Use the free online service instead"
 msgstr "به جای آن از سرویس آنلاین رایگان استفاده کنید"
+
+#, php-format
+msgid "It answered: %s."
+msgstr "پاسخ داد: %s."
+
+msgid "It shows the page in the original language."
+msgstr "برگه را به زبان اصلی نشان می‌دهد."
+
+msgid "Plain permalinks are on: the language addresses (/it/, /de/…) cannot work."
+msgstr "پیوندهای یکتای ساده روشن هستند: نشانی‌های زبان (/it/، /de/…) نمی‌توانند کار کنند."
+
+#, php-format
+msgid "The address %s does not work on this site."
+msgstr "نشانی %s در این سایت کار نمی‌کند."
+
+msgid "Choose another structure in Settings → Permalinks. If you cannot, the languages can still be shown on the same address: search engines will index the original language only."
+msgstr "در تنظیمات ← پیوندهای یکتا ساختار دیگری انتخاب کنید. اگر نمی‌توانید، باز هم می‌شود زبان‌ها را روی همان نشانی نشان داد: موتورهای جست‌وجو فقط زبان اصلی را نمایه می‌کنند."
+
+msgid "Something in front of WordPress (a server rule, a firewall, a cache) stops it, so visitors cannot open the languages. If you cannot change that, the languages can still be shown on the same address: search engines will index the original language only."
+msgstr "چیزی پیش از WordPress جلوی آن را می‌گیرد (یک قانون سرور، یک فایروال یا یک حافظه نهان)، پس بازدیدکنندگان نمی‌توانند زبان‌ها را باز کنند. اگر نمی‌توانید آن را تغییر دهید، باز هم می‌شود زبان‌ها را روی همان نشانی نشان داد: موتورهای جست‌وجو فقط زبان اصلی را نمایه می‌کنند."
+
+msgid "Turn on «Translate without changing addresses»"
+msgstr "«ترجمه بدون تغییر نشانی‌ها» را روشن کنید"
+
+msgid "Translate without changing addresses"
+msgstr "ترجمه بدون تغییر نشانی‌ها"
+
+msgid "For a site that cannot serve the language addresses (/it/, /de/…): a server rule or a firewall answers them, or the permalinks are plain. The visitor stays on the same address and the language changes on the page, with the same translations, engines and memory as always. The choice is kept in the visitor's browser only. Search engines see one address, so they index the original language only: when the language addresses work, leave this off. «Only these pages» is for a page that the usual translation breaks: that page changes language on the spot, the rest of the site keeps its addresses."
+msgstr "برای سایتی که نمی‌تواند نشانی‌های زبان (/it/، /de/…) را ارائه دهد: یک قانون سرور یا یک فایروال به آن‌ها پاسخ می‌دهد، یا پیوندهای یکتا ساده هستند. بازدیدکننده روی همان نشانی می‌ماند و زبان در خود برگه عوض می‌شود، با همان ترجمه‌ها، موتورها و حافظهٔ همیشگی. این انتخاب فقط در مرورگر بازدیدکننده نگه داشته می‌شود. موتورهای جست‌وجو یک نشانی می‌بینند، پس فقط زبان اصلی را نمایه می‌کنند: وقتی نشانی‌های زبان کار می‌کنند، این گزینه را خاموش بگذارید. «فقط این برگه‌ها» برای برگه‌ای است که ترجمهٔ معمول آن را خراب می‌کند: زبان آن برگه همان‌جا عوض می‌شود و بقیهٔ سایت نشانی‌های خود را نگه می‌دارد."
+
+msgid "Off: every language has its own address"
+msgstr "خاموش: هر زبان نشانی خودش را دارد"
+
+msgid "Only these pages"
+msgstr "فقط این برگه‌ها"
+
+msgid "The whole site"
+msgstr "کل سایت"
+
+msgid "Pages translated on the spot, one address per line:"
+msgstr "برگه‌هایی که همان‌جا ترجمه می‌شوند، هر خط یک نشانی:"
+
+msgid "With «The whole site» the languages have no address of their own: search engines index your original language only."
+msgstr "با «کل سایت» زبان‌ها نشانی جداگانه‌ای ندارند: موتورهای جست‌وجو فقط زبان اصلی شما را نمایه می‌کنند."
+
+msgid "off"
+msgstr "خاموش"
