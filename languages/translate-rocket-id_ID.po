@@ -9101,3 +9101,6 @@ msgstr "Yang saya perlukan:"
 
 msgid "What my site is about:"
 msgstr "Tentang situs saya:"
+
+msgid "Today's free limits of your engines are used up. Translation goes on by itself tomorrow."
+msgstr "Batas gratis hari ini dari mesin Anda sudah habis. Terjemahan akan berlanjut sendiri besok."

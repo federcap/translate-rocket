@@ -98,6 +98,37 @@ final class FreeUsage {
 		return sprintf( __( '%d%% of today\'s free limit left', 'translate-rocket' ), (int) max( 0, round( 100 * ( 1 - self::share( $id ) ) ) ) );
 	}
 
+	/**
+	 * 1.8.95 (ticket #50, a shop in 16 languages: 22 «AI translation failed» in a night, Site status «not working»):
+	 * the engine itself said today's free share is gone — «free-models-per-day» (OpenRouter), «daily free allocation of
+	 * 10,000 neurons» (Cloudflare). Our count may not know it (the same account used elsewhere, requests that failed):
+	 * the engine now steps aside until tomorrow (UTC, when the share comes back), as when our own count reaches the end.
+	 *
+	 * @param string $id  Provider id.
+	 * @param string $raw What the engine answered.
+	 */
+	public static function used_up( string $id, string $raw ): bool {
+		$l = (float) self::limit( $id );
+		if ( $l <= 0 || ! preg_match( '/free-models-per-day|daily free allocation/i', $raw ) ) {
+			return false;
+		}
+		$u = self::today( $id );
+		if ( 'neurons' === ( self::LIMITS[ $id ][1] ?? '' ) ) {
+			$u['units'] = max( $u['units'], $l );
+		} else {
+			$u['requests'] = max( $u['requests'], (int) ceil( $l ) );
+		}
+		update_option( self::key( $id ), $u, false );
+		return true;
+	}
+
+	/**
+	 * When the free shares come back: the next midnight UTC (and a minute).
+	 */
+	public static function tomorrow(): int {
+		return (int) gmmktime( 0, 1, 0, (int) gmdate( 'n' ), (int) gmdate( 'j' ) + 1, (int) gmdate( 'Y' ) );
+	}
+
 	public static function exhausted( string $id ): bool {
 		return self::limit( $id ) > 0 && self::share( $id ) >= self::STOP_AT;
 	}

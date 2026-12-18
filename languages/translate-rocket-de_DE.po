@@ -8289,3 +8289,6 @@ msgstr "Was ich brauche:"
 
 msgid "What my site is about:"
 msgstr "Worum es auf meiner Website geht:"
+
+msgid "Today's free limits of your engines are used up. Translation goes on by itself tomorrow."
+msgstr "Die kostenlosen Tageslimits deiner Übersetzungsdienste sind für heute aufgebraucht. Die Übersetzung geht morgen von selbst weiter."

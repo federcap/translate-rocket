@@ -9276,3 +9276,6 @@ msgstr "ما أحتاجه:"
 
 msgid "What my site is about:"
 msgstr "موضوع موقعي:"
+
+msgid "Today's free limits of your engines are used up. Translation goes on by itself tomorrow."
+msgstr "تم استنفاد الحدود المجانية لمحركاتك لهذا اليوم. ستستمر الترجمة تلقائيًا غدًا."

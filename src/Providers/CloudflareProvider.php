@@ -106,6 +106,11 @@ class CloudflareProvider extends FreeAiProvider {
 				return array( 'error' => '' !== $perche ? $this->label() . ': HTTP ' . $r['code'] . ': ' . $perche : $this->unreadable( (string) $r['raw'] ) );
 			}
 			$out = array( 'error' => $this->label() . ': ' . $r['error'] );
+			// 1.8.95 (ticket #50): today's free share is gone: a rest until tomorrow, not a failure at every step.
+			if ( 429 === (int) $r['code'] && FreeUsage::used_up( $this->id(), (string) $r['raw'] ) ) {
+				$out['rest'] = FreeUsage::tomorrow();
+				return $out;
+			}
 			// 2/11/2026: a 429 that says when to come back is a short rest, not a failure (see OpenAiCompatProvider).
 			if ( 429 === (int) $r['code'] && (int) $r['retry'] > 0 && false === stripos( (string) $r['raw'], 'insufficient_quota' ) ) {
 				$out['rest'] = time() + min( 180, max( 3, (int) $r['retry'] + 1 ) );

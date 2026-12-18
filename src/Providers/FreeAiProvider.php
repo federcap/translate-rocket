@@ -25,6 +25,13 @@ abstract class FreeAiProvider extends LlmProvider {
 	}
 
 	/**
+	 * 1.8.95 (ticket #50): the key is there, only today's free share is used up — it is back tomorrow by itself.
+	 */
+	public function resting_for_today(): bool {
+		return parent::is_configured() && FreeUsage::exhausted( $this->id() );
+	}
+
+	/**
 	 * One free question (system + user): the answer as it came, or an error.
 	 *
 	 * @return array{text?:mixed,error?:string}

@@ -9101,3 +9101,6 @@ msgstr "필요한 것:"
 
 msgid "What my site is about:"
 msgstr "내 사이트의 주제:"
+
+msgid "Today's free limits of your engines are used up. Translation goes on by itself tomorrow."
+msgstr "오늘 사용할 수 있는 엔진의 무료 한도를 모두 사용했습니다. 번역은 내일 자동으로 이어집니다."

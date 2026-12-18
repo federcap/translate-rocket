@@ -5,7 +5,7 @@ Tags: translate, translation, multilingual, language, woocommerce
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.8.94
+Stable tag: 1.8.95
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -223,6 +223,9 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 
 == Changelog ==
 
+= 1.8.95 =
+* Fix: when a free AI engine says its share for the day is used up (OpenRouter «free-models-per-day», Cloudflare Workers AI «daily free allocation»), it now rests until the next day instead of being asked again and again. No more «AI translation failed» lines for a daily limit, far fewer requests, and when every engine is resting the run says the translation goes on by itself tomorrow.
+
 = 1.8.94 =
 * New: importing from Polylang or WPML also brings the SEO titles and descriptions written by hand in the translated copies (Yoast SEO, Rank Math, SEOPress, All in One SEO). Titles built from variables are matched piece by piece; nothing is guessed.
 * New: long lists in the admin (independent copies, «Still to translate», «Kept as they are», chat conversations) show the first 100 rows and a «Load more» button. The copies list no longer stops at 500 pages and has a title search.
@@ -284,13 +287,10 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 * New: «Try Premium free for 14 days». TranslateRocket Premium can now be tried in full for 14 days before paying. The button is on the Premium page and where Premium would help (the time estimate of a large site, the end of «Translate my site», a chat language the free plugin does not translate). It opens the checkout on Freemius in a new tab: nothing is downloaded or installed from here, and the button disappears when Premium is active. If you do not go on after the trial, your translations stay.
 * Fixed: on a phone, the header of an engine card no longer makes the page scroll sideways.
 
-= 1.8.80 =
-* New: chat with your visitors in one foreign language (TranslateRocket → Chat, off until you turn it on). A small button at the bottom of your pages, or only where you put [translaterocket_chat]. Choose the foreign language most of your visitors speak: whoever writes in it, you read in yours, and your answers reach them in theirs, with your translation engine. You answer from the Chat screen, or from your phone through a private link, and you are told by e-mail. Conversations are kept on your site, deleted after the days you choose, and included in WordPress's privacy export and erase tools. TranslateRocket Premium translates every language and takes over the conversations when it is active.
-* New: «See all results» at the end of the search suggestions when there are more than fit. It opens the full results page with the visitor's filters, in the page's language, by click or keyboard.
-* Improved: the exit report keeps a count of zero for 5 minutes instead of a day, so it no longer says «0 strings» after hundreds were read.
-* For TranslateRocket Premium: the conversion of a page lists the sentences still missing in their lookup form and the pairs it wrote, so a whole-site conversion can re-file the other languages.
-
 == Upgrade Notice ==
+
+= 1.8.95 =
+Fix: a free AI engine that used up its share for the day now rests until tomorrow, without errors or repeated requests.
 
 = 1.8.94 =
 New: SEO titles and descriptions come along when importing from Polylang or WPML; «Load more» in long admin lists; fix for a hidden page redirecting to itself.
@@ -303,6 +303,3 @@ New: show the languages on the same address when a server or firewall stops /it/
 
 = 1.8.91 =
 Fix: translated custom post type archive addresses (/pt/casos/) no longer return a 404.
-
-= 1.8.90 =
-Fix: a site that refuses its own pages to the reading is told so, not «daily limit reached».

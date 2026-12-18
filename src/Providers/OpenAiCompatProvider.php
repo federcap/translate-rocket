@@ -53,6 +53,12 @@ abstract class OpenAiCompatProvider extends FreeAiProvider {
 			);
 			if ( isset( $r['error'] ) ) {
 				$ultimo = array( 'error' => $this->label() . ': ' . $r['error'] );
+				// 1.8.95 (ticket #50): «free-models-per-day» is for every free model of the account: a rest until
+				// tomorrow, and no other model asked.
+				if ( 429 === (int) $r['code'] && FreeUsage::used_up( $this->id(), (string) $r['raw'] ) ) {
+					$ultimo['rest'] = FreeUsage::tomorrow();
+					break;
+				}
 				// 2/11/2026 (a shop on Hostinger left «could not make it work»; the same day Groq answered «Rate limit
 				// reached … tokens per minute» in bursts): a 429 that says when to come back is a short rest, not a
 				// failure — the step ends now and says «goes on by itself in N seconds», instead of sleeping and

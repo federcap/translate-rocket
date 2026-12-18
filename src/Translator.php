@@ -314,6 +314,18 @@ class Translator {
 			}
 		}
 		if ( empty( $providers ) ) {
+			// 1.8.95 (ticket #50): engines with a key whose free share of today is used up are not «no engine»: the
+			// translation waits for tomorrow (UTC) and goes on by itself.
+			foreach ( Registry::all() as $p ) {
+				if ( $p instanceof Providers\FreeAiProvider && $p->resting_for_today() && ! Registry::switched_off( $p->id() ) ) {
+					return array(
+						'ok'            => true,
+						'count'         => 0,
+						'error'         => __( 'Today\'s free limits of your engines are used up. Translation goes on by itself tomorrow.', 'translate-rocket' ),
+						'resting_until' => Providers\FreeUsage::tomorrow(),
+					);
+				}
+			}
 			return array(
 				'ok'    => false,
 				'count' => 0,

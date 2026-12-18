@@ -9136,3 +9136,6 @@ msgstr "آنچه نیاز دارم:"
 
 msgid "What my site is about:"
 msgstr "موضوع سایتم:"
+
+msgid "Today's free limits of your engines are used up. Translation goes on by itself tomorrow."
+msgstr "سهمیه رایگان امروز موتورهای شما تمام شده است. ترجمه فردا خودبه‌خود ادامه پیدا می‌کند."

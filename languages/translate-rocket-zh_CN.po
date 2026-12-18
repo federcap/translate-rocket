@@ -9101,3 +9101,6 @@ msgstr "我需要的："
 
 msgid "What my site is about:"
 msgstr "我的网站内容："
+
+msgid "Today's free limits of your engines are used up. Translation goes on by itself tomorrow."
+msgstr "您的翻译引擎今天的免费额度已用完。翻译将在明天自动继续。"
