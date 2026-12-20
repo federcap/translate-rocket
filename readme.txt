@@ -5,7 +5,7 @@ Tags: translate, translation, multilingual, language, woocommerce
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.8.95
+Stable tag: 1.8.96
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -223,6 +223,11 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 
 == Changelog ==
 
+= 1.8.96 =
+* Fix: next to Polylang or TranslatePress set up with only your site's own language, TranslateRocket no longer stands aside. They translate nothing in that case, so TranslateRocket now publishes its languages for visitors as usual instead of keeping them in preview. With a second language set up in Polylang or TranslatePress, it still runs side by side as before.
+* Fix: the language switcher placed in a spot you pick now accepts CSS selectors with attributes and lists, such as header a[rel="home"], [data-menu='main'] or header, footer. Before, it fell back to the floating switcher.
+* Improved: when «Translate my site» is left halfway, the exit report keeps where the run had got to, so a problem can be found without asking you.
+
 = 1.8.95 =
 * Fix: when a free AI engine says its share for the day is used up (OpenRouter «free-models-per-day», Cloudflare Workers AI «daily free allocation»), it now rests until the next day instead of being asked again and again. No more «AI translation failed» lines for a daily limit, far fewer requests, and when every engine is resting the run says the translation goes on by itself tomorrow.
 
@@ -283,11 +288,10 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 = 1.8.82 =
 * Fixed: in the setup wizard, when the translator built into your browser does not know one of your languages (Catalan, Estonian, Latvian and others), a yellow line suggested asking for Labs or adding a key, as if the site could not be translated. It can: one button translates it for free, with no key, as the line next to it already said. The yellow line is gone.
 
-= 1.8.81 =
-* New: «Try Premium free for 14 days». TranslateRocket Premium can now be tried in full for 14 days before paying. The button is on the Premium page and where Premium would help (the time estimate of a large site, the end of «Translate my site», a chat language the free plugin does not translate). It opens the checkout on Freemius in a new tab: nothing is downloaded or installed from here, and the button disappears when Premium is active. If you do not go on after the trial, your translations stay.
-* Fixed: on a phone, the header of an engine card no longer makes the page scroll sideways.
-
 == Upgrade Notice ==
+
+= 1.8.96 =
+Fix: Polylang or TranslatePress with only the site's language no longer keeps TranslateRocket in preview; switcher in a chosen spot with attribute selectors.
 
 = 1.8.95 =
 Fix: a free AI engine that used up its share for the day now rests until tomorrow, without errors or repeated requests.
@@ -301,5 +305,3 @@ Fix: long translation runs no longer stop with «HTTP 403» after about a day wi
 = 1.8.92 =
 New: show the languages on the same address when a server or firewall stops /it/, /de/… A box warns you when a language address does not answer.
 
-= 1.8.91 =
-Fix: translated custom post type archive addresses (/pt/casos/) no longer return a 404.

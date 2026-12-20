@@ -155,6 +155,26 @@
 	// went, in a few words and no site text — per language the engine and the state of the browser's translator, and
 	// how many sentences came back empty or failed. Saved on the site at the end; the deactivation box sends it.
 	var diag = { tr: {}, eng: {}, empty: 0, fail: 0 };
+	// 1.8.96 (19/12/2026, deactivation «I couldn't make it work» after 25 minutes, Chrome, wizard done, «last run: no
+	// run»): the run was saved only at its end, so a run left halfway looked like no click at all. Now the click, the end
+	// of the reading and leaving the page halfway are saved too (the end still replaces them).
+	var phase = '';
+	function savePhase( p ) {
+		phase = p;
+		saveDiag( p, 0 );
+	}
+	window.addEventListener( 'pagehide', function () {
+		if ( ! busy || ! phase || ! navigator.sendBeacon ) { return; }
+		var b = new FormData();
+		b.append( 'action', 'trrocket_oneclick_diag' );
+		b.append( 'nonce', C.nonce );
+		b.append( 'outcome', 'left-' + phase );
+		b.append( 'missing', '0' );
+		b.append( 'langs', '' );
+		b.append( 'empty', String( diag.empty ) );
+		b.append( 'fail', String( diag.fail ) );
+		navigator.sendBeacon( C.ajax, b );
+	} );
 	function saveDiag( outcome, missing ) {
 		var langs = C.langs.map( function ( l ) { return l.code + ':' + ( diag.eng[ l.code ] || '-' ) + ( diag.tr[ l.code ] ? '/' + diag.tr[ l.code ] : '' ); } ).join( ',' );
 		post( { action: 'trrocket_oneclick_diag', nonce: C.nonce, outcome: outcome, missing: String( missing || 0 ), langs: langs, empty: String( diag.empty ), fail: String( diag.fail ) } ).catch( function () {} );
@@ -820,6 +840,7 @@
 		say( T.preparing );
 		readOk = 0;
 		readBad = 0;
+		savePhase( 'started-reading' );
 		// Inside the click: Chrome downloads a language model only after a real gesture of the user.
 		C.langs.forEach( function ( l ) { translators[ l.code ] = prepare( l ); } );
 		// 1.8.74: the check before the click already said the free engine cannot be reached — no minutes spent waiting for it.
@@ -839,6 +860,7 @@
 		agreed.then( function () {
 			return readSite( function ( f ) { bar( 2 + f * 18 ); } );
 		} ).then( function () {
+			savePhase( 'translating-read-' + readOk + '-of-' + ( readOk + readBad ) );
 			return C.langs.reduce( function ( ch, l, k ) {
 				return ch.then( function () {
 					var share = function ( f ) { bar( 20 + ( 78 * ( k + Math.min( 1, f ) ) ) / nL ); };

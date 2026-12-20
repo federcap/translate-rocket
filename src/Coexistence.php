@@ -87,7 +87,8 @@ final class Coexistence {
 			'wpml'           => array( 'WPML', defined( 'ICL_SITEPRESS_VERSION' ) ),
 			// d1054 (26/11/2026): Polylang installed but never set up serves no language: nothing to stand aside for.
 			'polylang'       => array( 'Polylang', ( defined( 'POLYLANG_VERSION' ) || defined( 'POLYLANG_BASENAME' ) ) && self::polylang_set_up() ),
-			'translatepress' => array( 'TranslatePress', class_exists( 'TRP_Translate_Press', false ) ),
+			// 20/12/2026: TranslatePress with only the site's language translates nothing either.
+			'translatepress' => array( 'TranslatePress', class_exists( 'TRP_Translate_Press', false ) && self::translatepress_set_up() ),
 			'weglot'         => array( 'Weglot', defined( 'WEGLOT_VERSION' ) ),
 			'gtranslate'     => array( 'GTranslate', defined( 'GTRANSLATE_VERSION' ) || class_exists( 'GTranslate', false ) ),
 			'qtranslate'     => array( 'qTranslate-XT', defined( 'QTX_VERSION' ) ),
@@ -101,11 +102,29 @@ final class Coexistence {
 	}
 
 	/**
-	 * Has Polylang at least one language? (It records the default one with the first language added.)
+	 * Does Polylang serve a second language? A default language alone translates nothing,
+	 * so TranslateRocket must not stand aside for it (deactivation 19/12/2026: Polylang with
+	 * English only, TranslateRocket kept its languages in preview and the user gave up).
 	 */
 	private static function polylang_set_up(): bool {
 		$o = get_option( 'polylang' );
-		return is_array( $o ) && ! empty( $o['default_lang'] );
+		if ( ! is_array( $o ) || empty( $o['default_lang'] ) ) {
+			return false;
+		}
+		global $wpdb;
+		$count = (int) $wpdb->get_var( "SELECT COUNT(*) FROM {$wpdb->term_taxonomy} WHERE taxonomy = 'language'" ); // phpcs:ignore WordPress.DB.DirectDatabaseQuery
+		return $count >= 2;
+	}
+
+	/**
+	 * Does TranslatePress serve a second language besides the site's own?
+	 */
+	private static function translatepress_set_up(): bool {
+		$o = get_option( 'trp_settings' );
+		if ( ! is_array( $o ) || ! isset( $o['translation-languages'] ) ) {
+			return true; // Unknown layout: keep the old, careful behaviour.
+		}
+		return count( (array) $o['translation-languages'] ) >= 2;
 	}
 
 	/**

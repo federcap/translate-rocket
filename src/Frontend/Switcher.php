@@ -958,7 +958,11 @@ class Switcher {
 	 * @param string $sel Selector.
 	 */
 	public static function clean_selector( string $sel ): string {
-		$sel = (string) preg_replace( '/[^A-Za-z0-9_\-#.\s>:()]/', '', $sel );
+		// 1.8.96 (19/12/2026, Weglot 6.5.3 fixed the same: «a switcher placed with a CSS selector that contains quotes»):
+		// attribute selectors ([data-menu="main"], nav[aria-label='Main']) and lists (a, b) lost their [ ] = " ' , and
+		// pointed nowhere. They are kept now: the value goes out through esc_attr() and the page's querySelector() sits in
+		// a try, so a wrong selector only puts the switcher back in its floating place.
+		$sel = (string) preg_replace( '/[^A-Za-z0-9_\-#.\s>:()\[\]="\'*^$|~,+\/]/', '', $sel );
 		return trim( substr( (string) preg_replace( '/\s+/', ' ', $sel ), 0, 300 ) );
 	}
 
