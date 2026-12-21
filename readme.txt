@@ -5,7 +5,7 @@ Tags: translate, translation, multilingual, language, woocommerce
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.8.97
+Stable tag: 1.8.98
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -223,6 +223,9 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 
 == Changelog ==
 
+= 1.8.98 =
+* Fix: the Complianz fix of 1.8.97 worked for documents placed with the shortcode. The cookie policy placed with the Complianz block, and the [cmplz-cookies] list, now keep their services on translated pages too.
+
 = 1.8.97 =
 * New: «Keep all the listed ones» in «Check after import», next to «Remove all the listed ones». After importing a large site from WPML, Polylang or another plugin, the translations that are fine leave the list with one click instead of one by one.
 * Fix: a cookie policy made with Complianz could lose its list of services on a translated page, when Complianz has no services saved for that language. The policy now keeps its services, translated with the rest of the page.
@@ -286,12 +289,10 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 = 1.8.84 =
 * Fix: on some sites a translated page address answered 404 (for example /es/sobre-nosotros/), while the original address sent visitors there with a redirect. It happened when the theme or a plugin hides pages from the site search, or changes the site's queries. Translated addresses are now found directly, on every site.
 
-= 1.8.83 =
-* Security hardening of the chat with visitors: what the chat translates now counts in the daily character limit of the AI screen and has a daily limit of its own, so nobody can use the chat to spend a paid translation key. Past the limit, messages still arrive, as they were written.
-* Chat: a visitor can send fewer messages in a short time (the owner's answers are not slowed down).
-* Chat: pages opened with a private link (the owner's «answer from the phone» link, the visitor's link in the e-mail) are not cached, not indexed and do not pass their address on to other sites; the visitor's link leaves the address bar once the browser has kept it.
-
 == Upgrade Notice ==
+
+= 1.8.98 =
+Fix: the cookie policy placed with the Complianz block keeps its services on translated pages.
 
 = 1.8.97 =
 New: keep all the translations listed after an import with one click. Fix: Complianz cookie policy keeps its services on translated pages.

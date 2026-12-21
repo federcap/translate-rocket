@@ -34,6 +34,8 @@ class ConsentBanners {
 		add_filter( 'cmplz_cookie_path', array( __CLASS__, 'complianz_cookie_path' ), 5 );
 		add_filter( 'pre_do_shortcode_tag', array( __CLASS__, 'complianz_document_before' ), 10, 2 );
 		add_filter( 'do_shortcode_tag', array( __CLASS__, 'complianz_document_after' ), 10, 2 );
+		add_filter( 'pre_render_block', array( __CLASS__, 'complianz_block_before' ), 99, 2 );
+		add_filter( 'render_block', array( __CLASS__, 'complianz_block_after' ), 1, 2 );
 	}
 
 	/**
@@ -61,8 +63,8 @@ class ConsentBanners {
 	 * @param string $tag Shortcode name.
 	 */
 	public static function complianz_document_before( $out, $tag ) {
-		if ( 'cmplz-document' === $tag && false === $out && self::complianz_lacks_language() ) {
-			add_filter( 'locale', array( __CLASS__, 'site_locale' ), 99 );
+		if ( false === $out && in_array( $tag, self::COMPLIANZ_TAGS, true ) ) {
+			self::complianz_open();
 		}
 		return $out;
 	}
@@ -74,10 +76,61 @@ class ConsentBanners {
 	 * @param string $tag Shortcode name.
 	 */
 	public static function complianz_document_after( $out, $tag ) {
-		if ( 'cmplz-document' === $tag ) {
-			remove_filter( 'locale', array( __CLASS__, 'site_locale' ), 99 );
+		if ( in_array( $tag, self::COMPLIANZ_TAGS, true ) ) {
+			self::complianz_close();
 		}
 		return $out;
+	}
+
+	/**
+	 * The same for the Complianz block, which does not go through the shortcode.
+	 *
+	 * @param mixed $pre   Output that would replace the block (untouched).
+	 * @param mixed $block Parsed block.
+	 */
+	public static function complianz_block_before( $pre, $block ) {
+		if ( null === $pre && is_array( $block ) && 'complianz/document' === ( $block['blockName'] ?? '' ) ) {
+			self::complianz_open();
+		}
+		return $pre;
+	}
+
+	/**
+	 * After the Complianz block.
+	 *
+	 * @param mixed $out   Block output (untouched).
+	 * @param mixed $block Parsed block.
+	 */
+	public static function complianz_block_after( $out, $block ) {
+		if ( is_array( $block ) && 'complianz/document' === ( $block['blockName'] ?? '' ) ) {
+			self::complianz_close();
+		}
+		return $out;
+	}
+
+	/**
+	 * Shortcodes that write Complianz's list of services.
+	 */
+	const COMPLIANZ_TAGS = array( 'cmplz-document', 'cmplz-cookies' );
+
+	/**
+	 * Documents being written, one inside the other: the language of the page comes back after the outer one.
+	 *
+	 * @var int
+	 */
+	private static $complianz_depth = 0;
+
+	private static function complianz_open(): void {
+		if ( 1 === ++self::$complianz_depth && self::complianz_lacks_language() ) {
+			add_filter( 'locale', array( __CLASS__, 'site_locale' ), 99 );
+		}
+	}
+
+	private static function complianz_close(): void {
+		self::$complianz_depth = max( 0, self::$complianz_depth - 1 );
+		if ( 0 === self::$complianz_depth ) {
+			remove_filter( 'locale', array( __CLASS__, 'site_locale' ), 99 );
+		}
 	}
 
 	/**
