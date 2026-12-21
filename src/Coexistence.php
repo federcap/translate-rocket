@@ -128,6 +128,18 @@ final class Coexistence {
 	}
 
 	/**
+	 * Is there anything to import from the plugins active now? GTranslate's free version translates in the
+	 * visitor's browser and stores nothing: «Import translations» would be a dead end (deactivation 21/12/2026).
+	 */
+	public static function nothing_to_import(): bool {
+		if ( array( 'gtranslate' ) !== array_keys( self::active() ) ) {
+			return false;
+		}
+		$o = get_option( 'GTranslate' );
+		return ! is_array( $o ) || ( empty( $o['pro_version'] ) && empty( $o['enterprise_version'] ) );
+	}
+
+	/**
 	 * Translation plugins active right now.
 	 *
 	 * @return array<string,string> id => name.
@@ -773,10 +785,16 @@ final class Coexistence {
 				esc_html( $names )
 			);
 			echo ' ';
-			esc_html_e( 'Meanwhile you can import its translations, complete them and preview any page. When you deactivate it, you can put TranslateRocket online with one click.', 'translate-rocket' );
-			echo '</p><p><a class="button button-primary" href="' . esc_url( admin_url( 'admin.php?page=translate-rocket-import' ) ) . '">';
-			esc_html_e( 'Import translations', 'translate-rocket' );
-			echo '</a> ';
+			if ( self::nothing_to_import() ) {
+				/* translators: %s: the other translation plugin, e.g. "GTranslate". */
+				echo esc_html( sprintf( __( 'Translate your site and look at the preview, then deactivate %s: you can put TranslateRocket online with one click.', 'translate-rocket' ), $names ) );
+				echo '</p><p>';
+			} else {
+				esc_html_e( 'Meanwhile you can import its translations, complete them and preview any page. When you deactivate it, you can put TranslateRocket online with one click.', 'translate-rocket' );
+				echo '</p><p><a class="button button-primary" href="' . esc_url( admin_url( 'admin.php?page=translate-rocket-import' ) ) . '">';
+				esc_html_e( 'Import translations', 'translate-rocket' );
+				echo '</a> ';
+			}
 			if ( '' !== $target ) {
 				echo '<a class="button" target="_blank" rel="noopener" href="' . esc_url( add_query_arg( self::PARAM, $target, home_url( '/' ) ) ) . '">';
 				esc_html_e( 'Preview the translated site', 'translate-rocket' );
@@ -794,12 +812,18 @@ final class Coexistence {
 		if ( ! empty( $pending ) && is_array( $pending ) ) {
 			$target = self::first_target();
 			echo '<div class="notice notice-warning" data-trrocket="coexist"><p><strong>';
+			// d1054, 21/12/2026: Polylang or TranslatePress still active, but with no second language (see known()): not deactivated.
+			$still = '';
 			if ( ( defined( 'POLYLANG_VERSION' ) || defined( 'POLYLANG_BASENAME' ) ) && in_array( 'Polylang', $pending, true ) ) {
-				// d1054: Polylang still active but with no language (see known()): it was not deactivated.
+				$still = 'Polylang';
+			} elseif ( class_exists( 'TRP_Translate_Press', false ) && in_array( 'TranslatePress', $pending, true ) ) {
+				$still = 'TranslatePress';
+			}
+			if ( '' !== $still ) {
 				printf(
 					/* translators: %s: "Polylang". */
 					esc_html__( '%s has no language set up, so TranslateRocket has taken over the translated pages — visible only to administrators for now.', 'translate-rocket' ),
-					'Polylang'
+					esc_html( $still )
 				);
 			} else {
 				printf(

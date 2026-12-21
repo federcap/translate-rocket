@@ -8259,3 +8259,10 @@ msgstr "サイトの内容："
 
 msgid "Today's free limits of your engines are used up. Translation goes on by itself tomorrow."
 msgstr "本日分の翻訳エンジンの無料枠を使い切りました。翻訳は明日自動的に再開されます。"
+
+msgid "Keep all the listed ones"
+msgstr "一覧のものをすべて残す"
+
+#, php-format
+msgid "Translate your site and look at the preview, then deactivate %s: you can put TranslateRocket online with one click."
+msgstr "サイトを翻訳してプレビューを確認し、そのあと %s を無効にしてください。ワンクリックで TranslateRocket を公開できます。"

@@ -5,7 +5,7 @@ Tags: translate, translation, multilingual, language, woocommerce
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.8.96
+Stable tag: 1.8.97
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -223,6 +223,12 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 
 == Changelog ==
 
+= 1.8.97 =
+* New: «Keep all the listed ones» in «Check after import», next to «Remove all the listed ones». After importing a large site from WPML, Polylang or another plugin, the translations that are fine leave the list with one click instead of one by one.
+* Fix: a cookie policy made with Complianz could lose its list of services on a translated page, when Complianz has no services saved for that language. The policy now keeps its services, translated with the rest of the page.
+* Fix: after an update, on a site where TranslatePress has only your site's own language, a notice said that TranslatePress was deactivated while it was still active.
+* Improved: next to the free version of GTranslate, which stores no translations, TranslateRocket no longer suggests importing them. It tells you the way that works: translate, look at the preview, then deactivate GTranslate.
+
 = 1.8.96 =
 * Fix: next to Polylang or TranslatePress set up with only your site's own language, TranslateRocket no longer stands aside. They translate nothing in that case, so TranslateRocket now publishes its languages for visitors as usual instead of keeping them in preview. With a second language set up in Polylang or TranslatePress, it still runs side by side as before.
 * Fix: the language switcher placed in a spot you pick now accepts CSS selectors with attributes and lists, such as header a[rel="home"], [data-menu='main'] or header, footer. Before, it fell back to the floating switcher.
@@ -285,10 +291,10 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 * Chat: a visitor can send fewer messages in a short time (the owner's answers are not slowed down).
 * Chat: pages opened with a private link (the owner's «answer from the phone» link, the visitor's link in the e-mail) are not cached, not indexed and do not pass their address on to other sites; the visitor's link leaves the address bar once the browser has kept it.
 
-= 1.8.82 =
-* Fixed: in the setup wizard, when the translator built into your browser does not know one of your languages (Catalan, Estonian, Latvian and others), a yellow line suggested asking for Labs or adding a key, as if the site could not be translated. It can: one button translates it for free, with no key, as the line next to it already said. The yellow line is gone.
-
 == Upgrade Notice ==
+
+= 1.8.97 =
+New: keep all the translations listed after an import with one click. Fix: Complianz cookie policy keeps its services on translated pages.
 
 = 1.8.96 =
 Fix: Polylang or TranslatePress with only the site's language no longer keeps TranslateRocket in preview; switcher in a chosen spot with attribute selectors.
@@ -301,7 +307,4 @@ New: SEO titles and descriptions come along when importing from Polylang or WPML
 
 = 1.8.93 =
 Fix: long translation runs no longer stop with «HTTP 403» after about a day with the page open.
-
-= 1.8.92 =
-New: show the languages on the same address when a server or firewall stops /it/, /de/… A box warns you when a language address does not answer.
 

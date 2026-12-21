@@ -9139,3 +9139,10 @@ msgstr "Sitemin konusu:"
 
 msgid "Today's free limits of your engines are used up. Translation goes on by itself tomorrow."
 msgstr "Motorlarınızın bugünkü ücretsiz limitleri doldu. Çeviri yarın kendiliğinden devam edecek."
+
+msgid "Keep all the listed ones"
+msgstr "Listelenenlerin tümünü tut"
+
+#, php-format
+msgid "Translate your site and look at the preview, then deactivate %s: you can put TranslateRocket online with one click."
+msgstr "Sitenizi çevirin ve önizlemeye bakın, ardından %s eklentisini devre dışı bırakın: TranslateRocket’i tek tıklamayla yayına alabilirsiniz."

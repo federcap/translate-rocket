@@ -8329,3 +8329,10 @@ msgstr "O czym jest moja strona:"
 
 msgid "Today's free limits of your engines are used up. Translation goes on by itself tomorrow."
 msgstr "Dzisiejsze darmowe limity Twoich silników zostały wyczerpane. Tłumaczenie wznowi się samo jutro."
+
+msgid "Keep all the listed ones"
+msgstr "Zachowaj wszystkie z listy"
+
+#, php-format
+msgid "Translate your site and look at the preview, then deactivate %s: you can put TranslateRocket online with one click."
+msgstr "Przetłumacz witrynę i obejrzyj podgląd, a potem wyłącz %s: TranslateRocket włączysz dla wszystkich jednym kliknięciem."

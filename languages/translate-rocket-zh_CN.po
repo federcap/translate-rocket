@@ -9104,3 +9104,10 @@ msgstr "我的网站内容："
 
 msgid "Today's free limits of your engines are used up. Translation goes on by itself tomorrow."
 msgstr "您的翻译引擎今天的免费额度已用完。翻译将在明天自动继续。"
+
+msgid "Keep all the listed ones"
+msgstr "保留所有列出的"
+
+#, php-format
+msgid "Translate your site and look at the preview, then deactivate %s: you can put TranslateRocket online with one click."
+msgstr "先翻译您的网站并查看预览，然后停用 %s：只需点击一次即可让 TranslateRocket 上线。"

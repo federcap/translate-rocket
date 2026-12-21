@@ -7179,10 +7179,15 @@ JS;
 							</p>
 							<p style="margin:0">
 							<?php
+							if ( \TranslateRocket\Coexistence::nothing_to_import() ) :
+								/* translators: %s: the other translation plugin, e.g. "GTranslate". */
+								echo esc_html( sprintf( __( 'Translate your site and look at the preview, then deactivate %s: you can put TranslateRocket online with one click.', 'translate-rocket' ), $trr_coex ) );
+							else :
 							/* translators: %s: the other translation plugin, e.g. "Polylang". */
 							echo esc_html( sprintf( __( 'Two ways: import its translations into TranslateRocket, or deactivate %s and let TranslateRocket put your languages online.', 'translate-rocket' ), $trr_coex ) );
 							?>
-							<a href="<?php echo esc_url( admin_url( 'admin.php?page=translate-rocket-import' ) ); ?>"><?php esc_html_e( 'Import translations', 'translate-rocket' ); ?></a></p>
+							<a href="<?php echo esc_url( admin_url( 'admin.php?page=translate-rocket-import' ) ); ?>"><?php esc_html_e( 'Import translations', 'translate-rocket' ); ?></a>
+							<?php endif; ?></p>
 						</div>
 					<?php endif; ?>
 					<?php // 3/11/2026 (Federico: «tutto in 2 colonne, testo a sinistra e select e input a destra»): a form, label | control. ?>

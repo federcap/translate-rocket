@@ -32,6 +32,8 @@ class ConsentBanners {
 	 */
 	public static function boot(): void {
 		add_filter( 'cmplz_cookie_path', array( __CLASS__, 'complianz_cookie_path' ), 5 );
+		add_filter( 'pre_do_shortcode_tag', array( __CLASS__, 'complianz_document_before' ), 10, 2 );
+		add_filter( 'do_shortcode_tag', array( __CLASS__, 'complianz_document_after' ), 10, 2 );
 	}
 
 	/**
@@ -48,6 +50,66 @@ class ConsentBanners {
 		}
 		$home = (string) wp_parse_url( (string) get_option( 'home' ), PHP_URL_PATH );
 		return '' === trim( $home, '/' ) ? '/' : trailingslashit( '/' . trim( $home, '/' ) );
+	}
+
+	/**
+	 * 21/12/2026 (a customer's Polish cookie policy, Complianz 7.5): Complianz keeps its list of services per language, and
+	 * has none for a language it was never scanned in, so the translated cookie policy came out without its services. In that
+	 * case only, the document is written in the site's language, and translated with the rest of the page.
+	 *
+	 * @param mixed  $out Output that would replace the shortcode (untouched).
+	 * @param string $tag Shortcode name.
+	 */
+	public static function complianz_document_before( $out, $tag ) {
+		if ( 'cmplz-document' === $tag && false === $out && self::complianz_lacks_language() ) {
+			add_filter( 'locale', array( __CLASS__, 'site_locale' ), 99 );
+		}
+		return $out;
+	}
+
+	/**
+	 * Back to the language of the page as soon as the document is written.
+	 *
+	 * @param mixed  $out Shortcode output (untouched).
+	 * @param string $tag Shortcode name.
+	 */
+	public static function complianz_document_after( $out, $tag ) {
+		if ( 'cmplz-document' === $tag ) {
+			remove_filter( 'locale', array( __CLASS__, 'site_locale' ), 99 );
+		}
+		return $out;
+	}
+
+	/**
+	 * The language WordPress is set to, whatever the page is being written in.
+	 */
+	public static function site_locale(): string {
+		$l = (string) get_option( 'WPLANG' );
+		return '' !== $l ? $l : 'en_US';
+	}
+
+	/**
+	 * Has Complianz services for the site's language and none for the language of this page?
+	 */
+	private static function complianz_lacks_language(): bool {
+		static $lacks = array();
+		$lang = trrocket_current_language();
+		if ( ! defined( 'cmplz_version' ) && ! defined( 'CMPLZ_VERSION' ) && ! class_exists( 'COMPLIANZ', false ) ) {
+			return false;
+		}
+		if ( '' === $lang || trrocket_default_language() === $lang ) {
+			return false;
+		}
+		if ( ! isset( $lacks[ $lang ] ) ) {
+			global $wpdb;
+			$page = substr( $lang, 0, 2 );
+			$site = substr( self::site_locale(), 0, 2 );
+			$old  = $wpdb->suppress_errors( true ); // the table may not be there yet
+			$has  = (array) $wpdb->get_col( $wpdb->prepare( "SELECT DISTINCT language FROM {$wpdb->prefix}cmplz_cookies WHERE language IN (%s,%s)", $page, $site ) ); // phpcs:ignore WordPress.DB.DirectDatabaseQuery
+			$wpdb->suppress_errors( $old );
+			$lacks[ $lang ] = in_array( $site, $has, true ) && ! in_array( $page, $has, true );
+		}
+		return $lacks[ $lang ];
 	}
 
 	/**

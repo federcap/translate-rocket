@@ -290,6 +290,16 @@ final class Check {
 				return (int) $x['id'] !== $id;
 			} ) );
 			update_option( self::REPORT, $rep, false );
+		} elseif ( 'keep_all' === $do ) {
+			// 21/12/2026 (ticket #47: more than 250 «Keep» on one import): the listed ones at once, then the next batch if there is one.
+			$kept = array_merge( (array) get_option( self::KEPT, array() ), wp_list_pluck( (array) $rep['items'], 'id' ) );
+			update_option( self::KEPT, array_values( array_unique( array_map( 'intval', $kept ) ) ), false );
+			if ( ! empty( $rep['more'] ) ) {
+				self::run();
+			} else {
+				$rep['items'] = array();
+				update_option( self::REPORT, $rep, false );
+			}
 		} elseif ( ( 'remove' === $do && $id > 0 ) || 'remove_all' === $do ) {
 			$ids = 'remove_all' === $do ? array_map( 'intval', wp_list_pluck( (array) $rep['items'], 'id' ) ) : array( $id );
 			if ( $ids ) {
@@ -369,7 +379,7 @@ final class Check {
 				/* translators: %d: suspicious translations not listed */
 				echo '<p class="description">' . esc_html( sprintf( __( '…and %d more: remove or keep these, then check again.', 'translate-rocket' ), (int) $rep['more'] ) ) . '</p>';
 			}
-			echo '<p>' . $form( 'remove_all', __( 'Remove all the listed ones', 'translate-rocket' ), 0, 'button' ) . '</p>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+			echo '<p>' . $form( 'keep_all', __( 'Keep all the listed ones', 'translate-rocket' ), 0, 'button' ) . ' ' . $form( 'remove_all', __( 'Remove all the listed ones', 'translate-rocket' ), 0, 'button' ) . '</p>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 		}
 		echo '<p style="margin-bottom:0">' . $form( 'run', __( 'Check again', 'translate-rocket' ), 0, 'button button-small' ) . '</p>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 		echo '</div>';

@@ -9104,3 +9104,10 @@ msgstr "내 사이트의 주제:"
 
 msgid "Today's free limits of your engines are used up. Translation goes on by itself tomorrow."
 msgstr "오늘 사용할 수 있는 엔진의 무료 한도를 모두 사용했습니다. 번역은 내일 자동으로 이어집니다."
+
+msgid "Keep all the listed ones"
+msgstr "목록의 항목 모두 유지"
+
+#, php-format
+msgid "Translate your site and look at the preview, then deactivate %s: you can put TranslateRocket online with one click."
+msgstr "사이트를 번역하고 미리보기를 확인한 다음 %s 플러그인을 비활성화하세요. 클릭 한 번으로 TranslateRocket을 온라인으로 전환할 수 있습니다."

@@ -9104,3 +9104,10 @@ msgstr "Tentang situs saya:"
 
 msgid "Today's free limits of your engines are used up. Translation goes on by itself tomorrow."
 msgstr "Batas gratis hari ini dari mesin Anda sudah habis. Terjemahan akan berlanjut sendiri besok."
+
+msgid "Keep all the listed ones"
+msgstr "Pertahankan semua yang tercantum"
+
+#, php-format
+msgid "Translate your site and look at the preview, then deactivate %s: you can put TranslateRocket online with one click."
+msgstr "Terjemahkan situs Anda dan lihat pratinjaunya, lalu nonaktifkan %s: Anda bisa mengaktifkan TranslateRocket untuk pengunjung dengan satu klik."

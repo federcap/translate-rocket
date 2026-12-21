@@ -9279,3 +9279,10 @@ msgstr "موضوع موقعي:"
 
 msgid "Today's free limits of your engines are used up. Translation goes on by itself tomorrow."
 msgstr "تم استنفاد الحدود المجانية لمحركاتك لهذا اليوم. ستستمر الترجمة تلقائيًا غدًا."
+
+msgid "Keep all the listed ones"
+msgstr "إبقاء كل المدرجة"
+
+#, php-format
+msgid "Translate your site and look at the preview, then deactivate %s: you can put TranslateRocket online with one click."
+msgstr "ترجم موقعك وشاهد المعاينة، ثم عطّل %s: يمكنك تشغيل TranslateRocket للزوار بنقرة واحدة."
