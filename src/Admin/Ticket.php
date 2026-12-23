@@ -36,6 +36,12 @@ class Ticket {
 	 */
 	const TOKEN = 'trrocket_ticket_token';
 
+	/**
+	 * Pictures in one ticket, and the weight of each (the browser makes them smaller first).
+	 */
+	const SHOTS       = 3;
+	const SHOT_WEIGHT = 1500000;
+
 	public function register(): void {
 		add_action( 'wp_ajax_trrocket_ticket', array( $this, 'ajax_invia' ) );
 		// Public, on purpose: it is how the support site checks this really is a
@@ -132,6 +138,11 @@ class Ticket {
 			wp_send_json_error( array( 'message' => __( 'Tell me a little more — what you did, and what happened instead.', 'translate-rocket' ) ), 400 );
 		}
 
+		$immagini = self::immagini();
+		if ( null === $immagini ) {
+			wp_send_json_error( array( 'message' => __( 'One of the pictures could not be read. Remove it and send again: your text is still here.', 'translate-rocket' ) ), 400 );
+		}
+
 		// Un sito che vive su localhost, su .local o dentro una rete privata non
 		// e' raggiungibile da fuori: la verifica non potrebbe mai riuscire. Meglio
 		// dirlo subito e per bene, invece di far partire una richiesta destinata
@@ -168,13 +179,20 @@ class Ticket {
 			'version' => TRROCKET_VERSION,
 			'website' => '', // Trappola per i robot: un umano non la vede e non la riempie.
 		);
+		$tipo    = 'application/json; charset=utf-8';
+		$inviato = wp_json_encode( $corpo );
+		if ( ! empty( $immagini ) ) {
+			$confine = 'trr-' . wp_generate_password( 32, false );
+			$tipo    = 'multipart/form-data; boundary=' . $confine;
+			$inviato = self::con_immagini( $corpo, $immagini, $confine );
+		}
 
 		$risposta = wp_remote_post(
 			self::ENDPOINT,
 			array(
-				'timeout' => 20,
-				'headers' => array( 'Content-Type' => 'application/json; charset=utf-8' ),
-				'body'    => wp_json_encode( $corpo ),
+				'timeout' => empty( $immagini ) ? 20 : 60,
+				'headers' => array( 'Content-Type' => $tipo ),
+				'body'    => $inviato,
 			)
 		);
 
@@ -194,7 +212,7 @@ class Ticket {
 
 		if ( 200 !== $codice || empty( $dati['ticket'] ) ) {
 			delete_transient( self::TOKEN );
-			$perche = isset( $dati['message'] ) ? (string) $dati['message'] : '';
+			$perche = isset( $dati['message'] ) ? trim( wp_strip_all_tags( (string) $dati['message'] ) ) : '';
 			Logger::error( 'support', 'Ticket refused (' . $codice . '): ' . $perche );
 			wp_send_json_error(
 				array(
@@ -214,8 +232,64 @@ class Ticket {
 			array(
 				'ticket' => (int) $dati['ticket'],
 				'url'    => isset( $dati['url'] ) ? esc_url_raw( (string) $dati['url'] ) : '',
+				'sent'   => count( $immagini ),
+				'saved'  => min( count( $immagini ), (int) ( $dati['shots'] ?? 0 ) ),
 			)
 		);
+	}
+
+	/**
+	 * The message with its pictures, as a normal form with files. Not pictures written as text inside the JSON: their
+	 * random letters now and then look like a command, and a firewall refuses the ticket (23/12/2026, the first real one).
+	 *
+	 * @param array<string,string>                    $campi    Fields.
+	 * @param array<int,array{0:string,1:string}>     $immagini Type and bytes of each picture.
+	 * @param string                                  $confine  Boundary.
+	 */
+	private static function con_immagini( array $campi, array $immagini, string $confine ): string {
+		$fuori = '';
+		foreach ( $campi as $nome => $valore ) {
+			$fuori .= '--' . $confine . "\r\nContent-Disposition: form-data; name=\"" . $nome . "\"\r\n\r\n" . $valore . "\r\n";
+		}
+		foreach ( $immagini as $i => $una ) {
+			$file   = 'screenshot-' . ( $i + 1 ) . '.' . str_replace( array( 'image/', 'jpeg' ), array( '', 'jpg' ), $una[0] );
+			$fuori .= '--' . $confine . "\r\nContent-Disposition: form-data; name=\"shots[]\"; filename=\"" . $file . "\"\r\nContent-Type: " . $una[0] . "\r\n\r\n" . $una[1] . "\r\n";
+		}
+		return $fuori . '--' . $confine . "--\r\n";
+	}
+
+	/**
+	 * The pictures added to the message: type and bytes. They are files in the request (a long text field is refused by the
+	 * firewall of many hosts) and are never saved on this site: PHP drops them at the end of the request.
+	 *
+	 * @return array<int,array{0:string,1:string}>|null Null when one is missing or is not a JPG, PNG or WebP picture.
+	 */
+	private static function immagini() {
+		// phpcs:disable WordPress.Security.NonceVerification -- checked by ajax_invia().
+		$attese = isset( $_POST['shots_n'] ) ? absint( $_POST['shots_n'] ) : 0;
+		if ( 0 === $attese ) {
+			return array();
+		}
+		// phpcs:ignore WordPress.Security.ValidatedSanitizedInput -- paths and errors written by PHP; the content is checked below.
+		$f = isset( $_FILES['shots'] ) && is_array( $_FILES['shots']['tmp_name'] ?? null ) ? $_FILES['shots'] : array( 'tmp_name' => array() );
+		// phpcs:enable WordPress.Security.NonceVerification
+		if ( $attese > self::SHOTS || count( $f['tmp_name'] ) !== $attese ) {
+			return null;
+		}
+		$fuori = array();
+		foreach ( $f['tmp_name'] as $i => $tmp ) {
+			if ( ! is_string( $tmp ) || UPLOAD_ERR_OK !== (int) ( $f['error'][ $i ] ?? -1 ) || ! is_uploaded_file( $tmp ) || filesize( $tmp ) > self::SHOT_WEIGHT ) {
+				return null;
+			}
+			$info = @getimagesize( $tmp ); // phpcs:ignore WordPress.PHP.NoSilencedErrors
+			$mime = is_array( $info ) ? (string) $info['mime'] : '';
+			if ( ! in_array( $mime, array( 'image/jpeg', 'image/png', 'image/webp' ), true ) ) {
+				return null;
+			}
+			// phpcs:ignore WordPress.WP.AlternativeFunctions -- a local temporary file.
+			$fuori[] = array( $mime, (string) file_get_contents( $tmp ) );
+		}
+		return $fuori;
 	}
 
 
@@ -271,7 +345,7 @@ class Ticket {
 		?>
 		<div class="trr-ticket" id="trr-ticket">
 			<p class="description" style="margin:0 0 12px">
-				<?php esc_html_e( 'Or write to me from here. Nothing leaves your site until you press Send, and what gets sent is exactly what you can read on this page — no keys, no page content, no visitor data.', 'translate-rocket' ); ?>
+				<?php esc_html_e( 'Or write to me from here. Nothing leaves your site until you press Send, and what gets sent is exactly what you see on this page: what you write, the report if you leave it ticked, and the pictures you add. No keys and no visitor data, unless they are in a picture: cover them first.', 'translate-rocket' ); ?>
 			</p>
 			<table class="form-table" role="presentation">
 				<tr>
@@ -305,6 +379,10 @@ class Ticket {
 					</td>
 				</tr>
 				<tr>
+					<th scope="row"><?php esc_html_e( 'Screenshots (optional)', 'translate-rocket' ); ?></th>
+					<td><div id="trr-tk-shots"></div></td>
+				</tr>
+				<tr>
 					<th scope="row"><?php esc_html_e( 'Technical report', 'translate-rocket' ); ?></th>
 					<td>
 						<label><input type="checkbox" id="trr-tk-report" checked /> <?php esc_html_e( 'Attach the report above (recommended — it usually saves a round of questions)', 'translate-rocket' ); ?></label>
@@ -324,12 +402,16 @@ class Ticket {
 			<textarea id="trr-tk-report-src" hidden><?php echo esc_textarea( $rapporto ); ?></textarea>
 		</div>
 		<?php
+		wp_enqueue_style( 'trrocket-ticket-shots', TRROCKET_URL . 'assets/css/ticket-shots.css', array(), \TranslateRocket\Plugin::asset_ver( 'assets/css/ticket-shots.css' ) );
+		wp_enqueue_script( 'trrocket-ticket-shots', TRROCKET_URL . 'assets/js/ticket-shots.js', array(), \TranslateRocket\Plugin::asset_ver( 'assets/js/ticket-shots.js' ), true );
 		wp_localize_script(
-			'trrocket-admin-info',
+			'trrocket-ticket-shots',
 			'TRRocketTicket',
 			array(
 				'ajax'  => admin_url( 'admin-ajax.php' ),
 				'nonce' => wp_create_nonce( 'trrocket_ticket' ),
+				'max'   => self::SHOTS,
+				'post'  => (int) wp_convert_hr_to_bytes( (string) ini_get( 'post_max_size' ) ),
 				'i18n'  => array(
 					'sending' => __( 'Sending…', 'translate-rocket' ),
 					'noemail' => __( 'I need an email address to answer you.', 'translate-rocket' ),
@@ -338,6 +420,21 @@ class Ticket {
 					/* translators: %d: ticket number. */
 					'done'    => __( 'Sent — your ticket is #%d. My answer arrives by email.', 'translate-rocket' ),
 					'failed'  => __( 'It did not go through.', 'translate-rocket' ),
+					'heavy'   => __( 'Your hosting does not accept a message this heavy. Remove a picture and send again: your text is still here.', 'translate-rocket' ),
+					/* translators: 1: pictures arrived, 2: pictures sent. */
+					'some'    => __( 'Only %1$d of %2$d pictures arrived: you can add the others from the support page.', 'translate-rocket' ),
+					'add'     => __( 'Add a screenshot', 'translate-rocket' ),
+					'hint'    => __( 'Or paste it, or drop it here. Up to three pictures.', 'translate-rocket' ),
+					'hide'    => __( 'Hide private parts', 'translate-rocket' ),
+					'remove'  => __( 'Remove', 'translate-rocket' ),
+					/* translators: %d: number of the screenshot. */
+					'shot'    => __( 'Screenshot %d', 'translate-rocket' ),
+					'max'     => __( 'Three pictures are enough: remove one to add another.', 'translate-rocket' ),
+					'bad'     => __( 'This file is not a JPG, PNG or WebP picture.', 'translate-rocket' ),
+					'how'     => __( 'Drag over anything you do not want to send.', 'translate-rocket' ),
+					'undo'    => __( 'Undo the last one', 'translate-rocket' ),
+					'cancel'  => __( 'Cancel', 'translate-rocket' ),
+					'done_ed' => __( 'Done', 'translate-rocket' ),
 				),
 			)
 		);

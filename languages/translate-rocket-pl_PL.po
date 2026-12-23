@@ -8336,3 +8336,257 @@ msgstr "Zachowaj wszystkie z listy"
 #, php-format
 msgid "Translate your site and look at the preview, then deactivate %s: you can put TranslateRocket online with one click."
 msgstr "Przetłumacz witrynę i obejrzyj podgląd, a potem wyłącz %s: TranslateRocket włączysz dla wszystkich jednym kliknięciem."
+
+msgid "Pay-as-you-go on the DeepSeek platform (China): needs a little credit. deepseek-flash is cheap and quick."
+msgstr "Płatność za użycie na platformie DeepSeek (Chiny): potrzebne jest niewielkie doładowanie. deepseek-flash jest tani i szybki."
+
+msgid "Pay-as-you-go on Alibaba Cloud Model Studio. A key works only in the region where you created it: choose that region below."
+msgstr "Płatność za użycie w Alibaba Cloud Model Studio. Klucz działa tylko w regionie, w którym został utworzony: wybierz ten region poniżej."
+
+msgid "Region of your key"
+msgstr "Region Twojego klucza"
+
+msgid "International (Singapore)"
+msgstr "Międzynarodowy (Singapur)"
+
+msgid "United States (Virginia)"
+msgstr "Stany Zjednoczone (Wirginia)"
+
+msgid "China (Beijing)"
+msgstr "Chiny (Pekin)"
+
+msgid "A DeepSeek key with credit"
+msgstr "Klucz DeepSeek z doładowanym kontem"
+
+msgid "DeepSeek (China)"
+msgstr "DeepSeek (Chiny)"
+
+msgid "An Alibaba Cloud Model Studio key"
+msgstr "Klucz Alibaba Cloud Model Studio"
+
+msgid "Alibaba Cloud, in the region of your key (Singapore, United States or China)"
+msgstr "Alibaba Cloud, w regionie Twojego klucza (Singapur, Stany Zjednoczone lub Chiny)"
+
+msgid "The check did not finish. Reload the page to try again."
+msgstr "Sprawdzanie nie zostało ukończone. Odśwież stronę, aby spróbować ponownie."
+
+msgid "Checking whether your server reaches this engine…"
+msgstr "Sprawdzanie, czy Twój serwer łączy się z tym silnikiem…"
+
+msgid "Each engine below says whether your hosting can use it: your server asks the engine a small question, with no key and no text. This does not check your account: some engines refuse sign-ups from some countries, and you see that when you create the key."
+msgstr "Przy każdym silniku poniżej widać, czy Twój hosting może go używać: serwer wysyła do silnika małe zapytanie, bez klucza i bez tekstu. To nie sprawdza Twojego konta: niektóre silniki nie przyjmują rejestracji z części krajów, a to widać dopiero przy tworzeniu klucza."
+
+msgid "Some engines ask you to show visitors that a page was machine-translated or to credit them. Check your engine's terms."
+msgstr "Niektóre silniki wymagają poinformowania odwiedzających, że strona została przetłumaczona maszynowo, albo podania ich nazwy. Sprawdź warunki swojego silnika."
+
+#, php-format
+msgid "Your engine (%s) does not follow glossary terms inside a sentence: only AI engines do (OpenAI, Claude, Gemini, Groq, OpenRouter, Cloudflare). The sentences put back to «missing» would come back without your terms. Choose an AI engine first, or correct single sentences in the visual editor. A text that is exactly a glossary term (a button, a menu item) uses your translation with any engine."
+msgstr "Twój silnik (%s) nie stosuje terminów ze słownika wewnątrz zdania: robią to tylko silniki AI (OpenAI, Claude, Gemini, Groq, OpenRouter, Cloudflare). Zdania oznaczone ponownie jako «brakujące» wróciłyby bez Twoich terminów. Najpierw wybierz silnik AI albo popraw pojedyncze zdania w edytorze wizualnym. Tekst, który jest dokładnie terminem ze słownika (przycisk, pozycja menu), używa Twojego tłumaczenia z każdym silnikiem."
+
+msgid "the browser's translator"
+msgstr "tłumacz przeglądarki"
+
+#, php-format
+msgid "Last time (%1$s): %2$d sentences in %3$d languages were put back to «missing»."
+msgstr "Ostatnio (%1$s): zdania oznaczone ponownie jako «brakujące»: %2$d, języki: %3$d."
+
+msgid "Undo: put their translations back"
+msgstr "Cofnij: przywróć ich tłumaczenia"
+
+msgid "Press «Finish & start translating»: your languages are saved and one button translates your whole site for free with MyMemory, with no key, in any browser. For more words a day and better quality, add a free AI key now in «More options», or later in AI Translation."
+msgstr "Naciśnij «Zakończ i zacznij tłumaczyć»: języki zostaną zapisane, a jeden przycisk przetłumaczy całą witrynę za darmo z MyMemory, bez klucza, w dowolnej przeglądarce. Aby mieć więcej słów dziennie i lepszą jakość, dodaj darmowy klucz AI teraz w «Więcej opcji» albo później w Tłumaczenie AI."
+
+#, php-format
+msgid "%1$s: %2$s of %3$s sentences are not translated yet. If you save now, visitors will read them in %4$s."
+msgstr "%1$s: %2$s z %3$s zdań nie jest jeszcze przetłumaczonych. Jeśli zapiszesz teraz, odwiedzający zobaczą je w języku: %4$s."
+
+msgid "Translate them first"
+msgstr "Najpierw przetłumacz"
+
+msgid "Add a language today, publish it when it is ready. While it is offline, nothing half-translated reaches your visitors or Google."
+msgstr "Dodaj język dzisiaj, opublikuj go, gdy będzie gotowy. Dopóki jest offline, odwiedzający ani Google nie zobaczą niczego przetłumaczonego do połowy."
+
+msgid "Serbian alphabet"
+msgstr "Alfabet serbski"
+
+msgid "Serbian is written in Latin and in Cyrillic letters. Without a choice each engine picks its own, and both can end up on the same page. Choose one: the AI is told to use it, every new translation is converted to it when it is saved (whatever engine made it), the Serbian translations already saved are converted in the background, and WordPress's and WooCommerce's own Serbian texts follow too. From Cyrillic to Latin the conversion is exact, letter by letter. From Latin to Cyrillic, words that are also in your original text (brand and model names), codes and short acronyms stay in Latin."
+msgstr "Język serbski zapisuje się alfabetem łacińskim i cyrylicą. Bez wyboru każdy silnik używa własnego i oba mogą trafić na tę samą stronę. Wybierz jeden: AI dostaje polecenie, by go używać, każde nowe tłumaczenie jest zamieniane przy zapisie (z dowolnego silnika), zapisane już tłumaczenia serbskie są zamieniane w tle, a serbskie teksty WordPressa i WooCommerce także się dostosowują. Z cyrylicy na alfabet łaciński zamiana jest dokładna, litera po literze. Z łacińskiego na cyrylicę słowa występujące też w tekście oryginalnym (nazwy marek i modeli), kody i krótkie skróty pozostają w alfabecie łacińskim."
+
+msgid "Latin (latinica) — Srpski"
+msgstr "Łaciński (latinica) — Srpski"
+
+msgid "Cyrillic (ћирилица) — Српски"
+msgstr "Cyrylica (ћирилица) — Српски"
+
+msgid "No choice — as each engine writes it (the two alphabets can mix)"
+msgstr "Bez wyboru — tak, jak pisze każdy silnik (oba alfabety mogą się mieszać)"
+
+#, php-format
+msgid "Converting the Serbian translations already saved, in the background… %s changed so far."
+msgstr "Zamiana zapisanych już tłumaczeń serbskich w tle… dotychczas zmieniono: %s."
+
+#, php-format
+msgid "Done: %s Serbian translations converted."
+msgstr "Gotowe: zamienione tłumaczenia serbskie: %s."
+
+msgid "Flags"
+msgstr "Flagi"
+
+msgid "A language spoken in several countries can show the flag of your country in the language switcher: German with the Austrian or Swiss flag, English with the American one, Spanish with the Mexican one, and so on. Only the flag changes: the language, its address (/de/) and the translations stay the same."
+msgstr "Język używany w kilku krajach może pokazywać w przełączniku języków flagę Twojego kraju: niemiecki z flagą austriacką lub szwajcarską, angielski z amerykańską, hiszpański z meksykańską i tak dalej. Zmienia się tylko flaga: język, jego adres (/de/) i tłumaczenia pozostają takie same."
+
+msgid "Fixed words in addresses"
+msgstr "Stałe słowa w adresach"
+
+msgid "On: the fixed first word of archive and product addresses is translated too, for example /it/prodotto/borsa/ and /de/kategorie/reisen/ instead of /it/product/borsa/ and /de/category/reisen/. Links, hreflang, the language switcher and the sitemap follow, and the address with the original word moves to the translated one with a 301. Common words (category, tag, product, product category, product tag) are built in for 33 languages; you can type your own below. Off: the addresses keep your words, and translated ones already visited move back with a 301."
+msgstr "Włączone: tłumaczone jest też pierwsze, stałe słowo adresów archiwów i produktów, na przykład /it/prodotto/borsa/ i /de/kategorie/reisen/ zamiast /it/product/borsa/ i /de/category/reisen/. Linki, hreflang, przełącznik języków i mapa witryny się dostosowują, a adres z oryginalnym słowem przenosi do przetłumaczonego przez 301. Typowe słowa (category, tag, product, product category, product tag) są gotowe dla 33 języków; poniżej możesz wpisać własne. Wyłączone: adresy zachowują Twoje słowa, a odwiedzone już przetłumaczone adresy wracają przez 301."
+
+msgid "Translate /category/, /tag/, /product/ and the other fixed words"
+msgstr "Tłumacz /category/, /tag/, /product/ i pozostałe stałe słowa"
+
+msgid "See or change the words"
+msgstr "Zobacz lub zmień słowa"
+
+msgid "Leave a box empty to use the suggested word. A word the site already uses elsewhere is skipped."
+msgstr "Zostaw pole puste, aby użyć sugerowanego słowa. Słowo używane już w innym miejscu witryny jest pomijane."
+
+#, php-format
+msgid "%1$s %2$s sentence"
+msgid_plural "%1$s %2$s sentences"
+msgstr[0] "%1$s: %2$s zdanie"
+msgstr[1] "%1$s: %2$s zdania"
+msgstr[2] "%1$s: %2$s zdań"
+
+#, php-format
+msgid "Not translated yet: %1$s. Online, visitors would read them in %2$s: translate them first."
+msgstr "Jeszcze nieprzetłumaczone: %1$s. Po publikacji odwiedzający zobaczyliby je w języku: %2$s. Najpierw je przetłumacz."
+
+msgid "Germany"
+msgstr "Niemcy"
+
+msgid "Austria"
+msgstr "Austria"
+
+msgid "Switzerland"
+msgstr "Szwajcaria"
+
+msgid "United Kingdom"
+msgstr "Wielka Brytania"
+
+msgid "United States"
+msgstr "Stany Zjednoczone"
+
+msgid "Canada"
+msgstr "Kanada"
+
+msgid "Australia"
+msgstr "Australia"
+
+msgid "Ireland"
+msgstr "Irlandia"
+
+msgid "New Zealand"
+msgstr "Nowa Zelandia"
+
+msgid "Spain"
+msgstr "Hiszpania"
+
+msgid "Mexico"
+msgstr "Meksyk"
+
+msgid "Argentina"
+msgstr "Argentyna"
+
+msgid "Colombia"
+msgstr "Kolumbia"
+
+msgid "Chile"
+msgstr "Chile"
+
+msgid "France"
+msgstr "Francja"
+
+msgid "Belgium"
+msgstr "Belgia"
+
+msgid "Italy"
+msgstr "Włochy"
+
+msgid "Netherlands"
+msgstr "Holandia"
+
+msgid "Portugal"
+msgstr "Portugalia"
+
+msgid "Brazil"
+msgstr "Brazylia"
+
+msgid "To translate automatically with no key, press «Translate my site» on the TranslateRocket page (free, with MyMemory), or add a free AI key in AI Translation. Meanwhile, use copy-paste below."
+msgstr "Aby tłumaczyć automatycznie bez klucza, naciśnij «Przetłumacz moją witrynę» na stronie TranslateRocket (za darmo, z MyMemory) albo dodaj darmowy klucz AI w Tłumaczenie AI. Tymczasem skorzystaj z kopiowania i wklejania poniżej."
+
+#, php-format
+msgid "Your server reaches %s: your hosting can use it."
+msgstr "Twój serwer łączy się z %s: Twój hosting może go używać."
+
+#, php-format
+msgid "%s does not serve the country or region where your server is. Use another engine, or ask your host about a server in another region."
+msgstr "%s nie obsługuje kraju lub regionu, w którym jest Twój serwer. Użyj innego silnika albo zapytaj hosting o serwer w innym regionie."
+
+#, php-format
+msgid "Something between your server and %s blocked the request (a firewall or a proxy). Ask your host to allow it, or use another engine."
+msgstr "Coś między Twoim serwerem a %s zablokowało zapytanie (zapora lub proxy). Poproś hosting o jego przepuszczenie albo użyj innego silnika."
+
+#, php-format
+msgid "Your server reaches %1$s, but it answers with an error right now (HTTP %2$d). Try again later."
+msgstr "Twój serwer łączy się z %1$s, ale teraz dostaje w odpowiedzi błąd (HTTP %2$d). Spróbuj później."
+
+#, php-format
+msgid "Your server cannot reach %s. Your host may block outgoing connections to it: ask your host, or use another engine."
+msgstr "Twój serwer nie może połączyć się z %s. Hosting może blokować połączenia wychodzące: zapytaj hosting albo użyj innego silnika."
+
+msgid "Region blocked"
+msgstr "Region zablokowany"
+
+msgid "Unreachable"
+msgstr "Brak połączenia"
+
+msgid "One of the pictures could not be read. Remove it and send again: your text is still here."
+msgstr "Nie udało się odczytać jednego z obrazów. Usuń go i wyślij ponownie: Twój tekst nadal tu jest."
+
+msgid "Or write to me from here. Nothing leaves your site until you press Send, and what gets sent is exactly what you see on this page: what you write, the report if you leave it ticked, and the pictures you add. No keys and no visitor data, unless they are in a picture: cover them first."
+msgstr "Albo napisz do mnie stąd. Nic nie opuszcza Twojej witryny, dopóki nie naciśniesz Wyślij, a wysyłane jest dokładnie to, co widzisz na tej stronie: Twój tekst, raport, jeśli zostawisz go zaznaczonym, i dodane obrazy. Żadnych kluczy ani danych odwiedzających, chyba że są na obrazie: wtedy najpierw je zakryj."
+
+msgid "Screenshots (optional)"
+msgstr "Zrzuty ekranu (opcjonalnie)"
+
+msgid "Your hosting does not accept a message this heavy. Remove a picture and send again: your text is still here."
+msgstr "Twój hosting nie przyjmuje tak dużej wiadomości. Usuń obraz i wyślij ponownie: Twój tekst nadal tu jest."
+
+#, php-format
+msgid "Only %1$d of %2$d pictures arrived: you can add the others from the support page."
+msgstr "Dotarło tylko %1$d z %2$d obrazów: pozostałe możesz dodać na stronie pomocy."
+
+msgid "Add a screenshot"
+msgstr "Dodaj zrzut ekranu"
+
+msgid "Or paste it, or drop it here. Up to three pictures."
+msgstr "Albo wklej go lub upuść tutaj. Najwyżej trzy obrazy."
+
+msgid "Hide private parts"
+msgstr "Zakryj prywatne części"
+
+#, php-format
+msgid "Screenshot %d"
+msgstr "Zrzut ekranu %d"
+
+msgid "Three pictures are enough: remove one to add another."
+msgstr "Trzy obrazy wystarczą: usuń jeden, aby dodać inny."
+
+msgid "This file is not a JPG, PNG or WebP picture."
+msgstr "Ten plik nie jest obrazem JPG, PNG ani WebP."
+
+msgid "Drag over anything you do not want to send."
+msgstr "Przeciągnij po wszystkim, czego nie chcesz wysyłać."
+
+msgid "Undo the last one"
+msgstr "Usuń ostatnie zakrycie"

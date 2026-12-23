@@ -1,0 +1,21 @@
+.trr-shots-zone{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:12px;border:1px dashed #b8b8c8;border-radius:8px;background:#fafaff}
+.trr-shots-zone.is-over{border-color:#5b3df5;background:#f1eeff}
+.trr-shots-zone .button{min-height:40px}
+.trr-shots-hint{color:#50575e;font-size:13px;flex:1 1 180px;min-width:0}
+.trr-shots-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:12px}
+.trr-shots-list:empty{display:none}
+.trr-shot{min-width:0;border:1px solid #dcdce6;border-radius:8px;padding:8px;background:#fff;box-sizing:border-box;display:flex;flex-direction:column}
+.trr-shot img{display:block;width:100%;height:110px;object-fit:contain;background:#f0f0f5;border-radius:4px}
+.trr-shot-row{display:grid;gap:6px;margin-top:8px}
+.trr-shot-row .button{width:100%;min-height:40px;white-space:normal;line-height:1.25;padding:6px 8px;margin:0}
+.trr-shots-say{margin:8px 0 0;color:#b32d2e}
+.trr-shots-say:empty{display:none}
+.trr-shots-veil{position:fixed;inset:0;z-index:160000;background:rgba(15,12,40,.72);display:flex;align-items:center;justify-content:center;padding:12px;box-sizing:border-box}
+.trr-shots-box{background:#fff;border-radius:12px;padding:14px;box-sizing:border-box;width:100%;max-width:1000px;max-height:100%;display:flex;flex-direction:column;gap:10px}
+.trr-shots-tip{margin:0;font-size:14px}
+.trr-shots-canvas{flex:1 1 auto;min-height:0;display:flex;align-items:center;justify-content:center;background:#ececf2;border:1px solid #c9c9d6;border-radius:6px;overflow:hidden}
+.trr-shots-canvas canvas{max-width:100%;max-height:calc(100vh - 190px);display:block;touch-action:none;cursor:crosshair}
+.trr-shots-bar{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
+.trr-shots-bar .button{min-height:44px;margin:0;flex:0 1 auto}
+@media (max-width:600px){.trr-shots-bar .button{flex:1 1 0;white-space:normal;line-height:1.25;padding:6px 8px}.trr-shots-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.trr-shots-canvas canvas{max-height:calc(100dvh - 240px)}}

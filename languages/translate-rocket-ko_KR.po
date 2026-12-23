@@ -9111,3 +9111,255 @@ msgstr "목록의 항목 모두 유지"
 #, php-format
 msgid "Translate your site and look at the preview, then deactivate %s: you can put TranslateRocket online with one click."
 msgstr "사이트를 번역하고 미리보기를 확인한 다음 %s 플러그인을 비활성화하세요. 클릭 한 번으로 TranslateRocket을 온라인으로 전환할 수 있습니다."
+
+msgid "Pay-as-you-go on the DeepSeek platform (China): needs a little credit. deepseek-flash is cheap and quick."
+msgstr "DeepSeek 플랫폼(중국)의 종량제입니다. 약간의 잔액이 필요합니다. deepseek-flash는 저렴하고 빠릅니다."
+
+msgid "Pay-as-you-go on Alibaba Cloud Model Studio. A key works only in the region where you created it: choose that region below."
+msgstr "Alibaba Cloud Model Studio의 종량제입니다. 키는 만든 리전에서만 작동합니다. 아래에서 해당 리전을 선택하세요."
+
+msgid "Region of your key"
+msgstr "키의 리전"
+
+msgid "International (Singapore)"
+msgstr "국제(싱가포르)"
+
+msgid "United States (Virginia)"
+msgstr "미국(버지니아)"
+
+msgid "China (Beijing)"
+msgstr "중국(베이징)"
+
+msgid "A DeepSeek key with credit"
+msgstr "잔액이 있는 DeepSeek 키"
+
+msgid "DeepSeek (China)"
+msgstr "DeepSeek(중국)"
+
+msgid "An Alibaba Cloud Model Studio key"
+msgstr "Alibaba Cloud Model Studio 키"
+
+msgid "Alibaba Cloud, in the region of your key (Singapore, United States or China)"
+msgstr "Alibaba Cloud, 키의 리전(싱가포르, 미국 또는 중국)"
+
+msgid "The check did not finish. Reload the page to try again."
+msgstr "확인이 끝나지 않았습니다. 페이지를 새로고침하여 다시 시도하세요."
+
+msgid "Checking whether your server reaches this engine…"
+msgstr "서버가 이 엔진에 연결되는지 확인하는 중…"
+
+msgid "Each engine below says whether your hosting can use it: your server asks the engine a small question, with no key and no text. This does not check your account: some engines refuse sign-ups from some countries, and you see that when you create the key."
+msgstr "아래 각 엔진에는 사용 중인 호스팅에서 쓸 수 있는지 표시됩니다. 서버가 키나 텍스트 없이 엔진에 작은 요청을 보내 확인합니다. 계정을 확인하는 것은 아닙니다. 일부 엔진은 특정 국가의 가입을 받지 않으며, 이는 키를 만들 때 알 수 있습니다."
+
+msgid "Some engines ask you to show visitors that a page was machine-translated or to credit them. Check your engine's terms."
+msgstr "일부 엔진은 페이지가 기계 번역되었음을 방문자에게 알리거나 엔진 이름을 표기하도록 요구합니다. 사용하는 엔진의 약관을 확인하세요."
+
+#, php-format
+msgid "Your engine (%s) does not follow glossary terms inside a sentence: only AI engines do (OpenAI, Claude, Gemini, Groq, OpenRouter, Cloudflare). The sentences put back to «missing» would come back without your terms. Choose an AI engine first, or correct single sentences in the visual editor. A text that is exactly a glossary term (a button, a menu item) uses your translation with any engine."
+msgstr "사용 중인 엔진(%s)은 문장 안의 용어집 용어를 따르지 않습니다. AI 엔진(OpenAI, Claude, Gemini, Groq, OpenRouter, Cloudflare)만 따릅니다. «미번역»으로 되돌린 문장은 용어가 반영되지 않은 채 돌아옵니다. 먼저 AI 엔진을 선택하거나 비주얼 편집기에서 문장을 하나씩 고치세요. 용어집 용어와 정확히 같은 텍스트(버튼, 메뉴 항목)는 어떤 엔진에서도 내 번역을 사용합니다."
+
+msgid "the browser's translator"
+msgstr "브라우저의 번역기"
+
+#, php-format
+msgid "Last time (%1$s): %2$d sentences in %3$d languages were put back to «missing»."
+msgstr "지난번(%1$s): %3$d개 언어의 문장 %2$d개를 «미번역»으로 되돌렸습니다."
+
+msgid "Undo: put their translations back"
+msgstr "실행 취소: 번역 복원"
+
+msgid "Press «Finish & start translating»: your languages are saved and one button translates your whole site for free with MyMemory, with no key, in any browser. For more words a day and better quality, add a free AI key now in «More options», or later in AI Translation."
+msgstr "«완료하고 번역 시작»을 누르면 언어가 저장되고, 버튼 하나로 사이트 전체를 MyMemory로 무료 번역합니다. 키가 필요 없고 어떤 브라우저에서도 됩니다. 하루에 더 많은 단어와 더 나은 품질을 원하면 지금 «추가 옵션»에서, 또는 나중에 AI 번역에서 무료 AI 키를 추가하세요."
+
+#, php-format
+msgid "%1$s: %2$s of %3$s sentences are not translated yet. If you save now, visitors will read them in %4$s."
+msgstr "%1$s: 문장 %3$s개 중 %2$s개가 아직 번역되지 않았습니다. 지금 저장하면 방문자에게 다음 언어로 표시됩니다: %4$s."
+
+msgid "Translate them first"
+msgstr "먼저 번역하기"
+
+msgid "Add a language today, publish it when it is ready. While it is offline, nothing half-translated reaches your visitors or Google."
+msgstr "오늘 언어를 추가하고 준비되면 공개하세요. 오프라인인 동안에는 반쯤 번역된 내용이 방문자나 Google에 보이지 않습니다."
+
+msgid "Serbian alphabet"
+msgstr "세르비아어 문자"
+
+msgid "Serbian is written in Latin and in Cyrillic letters. Without a choice each engine picks its own, and both can end up on the same page. Choose one: the AI is told to use it, every new translation is converted to it when it is saved (whatever engine made it), the Serbian translations already saved are converted in the background, and WordPress's and WooCommerce's own Serbian texts follow too. From Cyrillic to Latin the conversion is exact, letter by letter. From Latin to Cyrillic, words that are also in your original text (brand and model names), codes and short acronyms stay in Latin."
+msgstr "세르비아어는 라틴 문자와 키릴 문자로 씁니다. 선택하지 않으면 엔진마다 다른 문자를 써서 한 페이지에 둘이 섞일 수 있습니다. 하나를 선택하면 AI에 그 문자를 쓰도록 지시하고, 새 번역은 저장할 때 변환되며(엔진과 무관), 이미 저장된 세르비아어 번역은 백그라운드에서 변환되고, WordPress와 WooCommerce의 세르비아어 텍스트도 함께 바뀝니다. 키릴 문자에서 라틴 문자로의 변환은 글자 단위로 정확합니다. 라틴 문자에서 키릴 문자로 바꿀 때는 원문에도 있는 단어(브랜드와 모델 이름), 코드, 짧은 약어가 라틴 문자로 남습니다."
+
+msgid "Latin (latinica) — Srpski"
+msgstr "라틴 문자(latinica) — Srpski"
+
+msgid "Cyrillic (ћирилица) — Српски"
+msgstr "키릴 문자(ћирилица) — Српски"
+
+msgid "No choice — as each engine writes it (the two alphabets can mix)"
+msgstr "선택 안 함 — 각 엔진이 쓰는 대로(두 문자가 섞일 수 있음)"
+
+#, php-format
+msgid "Converting the Serbian translations already saved, in the background… %s changed so far."
+msgstr "이미 저장된 세르비아어 번역을 백그라운드에서 변환하는 중… 지금까지 %s개 변경됨."
+
+#, php-format
+msgid "Done: %s Serbian translations converted."
+msgstr "완료: 세르비아어 번역 %s개를 변환했습니다."
+
+msgid "Flags"
+msgstr "국기"
+
+msgid "A language spoken in several countries can show the flag of your country in the language switcher: German with the Austrian or Swiss flag, English with the American one, Spanish with the Mexican one, and so on. Only the flag changes: the language, its address (/de/) and the translations stay the same."
+msgstr "여러 나라에서 쓰는 언어는 언어 전환기에 내 나라의 국기를 표시할 수 있습니다. 독일어에 오스트리아나 스위스 국기, 영어에 미국 국기, 스페인어에 멕시코 국기 등입니다. 국기만 바뀌며 언어, 주소(/de/), 번역은 그대로입니다."
+
+msgid "Fixed words in addresses"
+msgstr "주소의 고정 단어"
+
+msgid "On: the fixed first word of archive and product addresses is translated too, for example /it/prodotto/borsa/ and /de/kategorie/reisen/ instead of /it/product/borsa/ and /de/category/reisen/. Links, hreflang, the language switcher and the sitemap follow, and the address with the original word moves to the translated one with a 301. Common words (category, tag, product, product category, product tag) are built in for 33 languages; you can type your own below. Off: the addresses keep your words, and translated ones already visited move back with a 301."
+msgstr "켜짐: 아카이브와 상품 주소의 고정된 첫 단어도 번역합니다. 예를 들어 /it/product/borsa/와 /de/category/reisen/ 대신 /it/prodotto/borsa/와 /de/kategorie/reisen/이 됩니다. 링크, hreflang, 언어 전환기, 사이트맵도 함께 바뀌고, 원래 단어의 주소는 301로 번역된 주소로 이동합니다. 흔한 단어(category, tag, product, product category, product tag)는 33개 언어로 내장되어 있으며 아래에 직접 입력할 수도 있습니다. 꺼짐: 주소는 원래 단어를 유지하고, 이미 방문된 번역 주소는 301로 되돌아갑니다."
+
+msgid "Translate /category/, /tag/, /product/ and the other fixed words"
+msgstr "/category/, /tag/, /product/ 및 기타 고정 단어 번역"
+
+msgid "See or change the words"
+msgstr "단어 보기 또는 변경"
+
+msgid "Leave a box empty to use the suggested word. A word the site already uses elsewhere is skipped."
+msgstr "제안된 단어를 쓰려면 칸을 비워 두세요. 사이트의 다른 곳에서 이미 쓰는 단어는 건너뜁니다."
+
+#, php-format
+msgid "%1$s %2$s sentence"
+msgid_plural "%1$s %2$s sentences"
+msgstr[0] "%1$s 문장 %2$s개"
+
+#, php-format
+msgid "Not translated yet: %1$s. Online, visitors would read them in %2$s: translate them first."
+msgstr "아직 번역되지 않음: %1$s. 공개하면 방문자에게 다음 언어로 표시됩니다: %2$s. 먼저 번역하세요."
+
+msgid "Germany"
+msgstr "독일"
+
+msgid "Austria"
+msgstr "오스트리아"
+
+msgid "Switzerland"
+msgstr "스위스"
+
+msgid "United Kingdom"
+msgstr "영국"
+
+msgid "United States"
+msgstr "미국"
+
+msgid "Canada"
+msgstr "캐나다"
+
+msgid "Australia"
+msgstr "오스트레일리아"
+
+msgid "Ireland"
+msgstr "아일랜드"
+
+msgid "New Zealand"
+msgstr "뉴질랜드"
+
+msgid "Spain"
+msgstr "스페인"
+
+msgid "Mexico"
+msgstr "멕시코"
+
+msgid "Argentina"
+msgstr "아르헨티나"
+
+msgid "Colombia"
+msgstr "콜롬비아"
+
+msgid "Chile"
+msgstr "칠레"
+
+msgid "France"
+msgstr "프랑스"
+
+msgid "Belgium"
+msgstr "벨기에"
+
+msgid "Italy"
+msgstr "이탈리아"
+
+msgid "Netherlands"
+msgstr "네덜란드"
+
+msgid "Portugal"
+msgstr "포르투갈"
+
+msgid "Brazil"
+msgstr "브라질"
+
+msgid "To translate automatically with no key, press «Translate my site» on the TranslateRocket page (free, with MyMemory), or add a free AI key in AI Translation. Meanwhile, use copy-paste below."
+msgstr "키 없이 자동으로 번역하려면 TranslateRocket 페이지에서 «내 사이트 번역»을 누르거나(MyMemory로 무료), AI 번역에서 무료 AI 키를 추가하세요. 그동안에는 아래의 복사-붙여넣기를 사용하세요."
+
+#, php-format
+msgid "Your server reaches %s: your hosting can use it."
+msgstr "서버가 %s에 연결됩니다. 사용 중인 호스팅에서 쓸 수 있습니다."
+
+#, php-format
+msgid "%s does not serve the country or region where your server is. Use another engine, or ask your host about a server in another region."
+msgstr "%s은(는) 서버가 있는 국가나 지역에 서비스를 제공하지 않습니다. 다른 엔진을 쓰거나 호스팅 업체에 다른 지역의 서버를 문의하세요."
+
+#, php-format
+msgid "Something between your server and %s blocked the request (a firewall or a proxy). Ask your host to allow it, or use another engine."
+msgstr "서버와 %s 사이의 무언가(방화벽이나 프록시)가 요청을 차단했습니다. 호스팅 업체에 허용을 요청하거나 다른 엔진을 사용하세요."
+
+#, php-format
+msgid "Your server reaches %1$s, but it answers with an error right now (HTTP %2$d). Try again later."
+msgstr "서버가 %1$s에 연결되지만 지금은 오류로 응답합니다(HTTP %2$d). 나중에 다시 시도하세요."
+
+#, php-format
+msgid "Your server cannot reach %s. Your host may block outgoing connections to it: ask your host, or use another engine."
+msgstr "서버가 %s에 연결할 수 없습니다. 호스팅 업체가 외부 연결을 차단할 수 있습니다. 업체에 문의하거나 다른 엔진을 사용하세요."
+
+msgid "Region blocked"
+msgstr "지역 차단됨"
+
+msgid "Unreachable"
+msgstr "연결 불가"
+
+msgid "One of the pictures could not be read. Remove it and send again: your text is still here."
+msgstr "이미지 하나를 읽을 수 없습니다. 제거하고 다시 보내세요. 작성한 글은 그대로 있습니다."
+
+msgid "Or write to me from here. Nothing leaves your site until you press Send, and what gets sent is exactly what you see on this page: what you write, the report if you leave it ticked, and the pictures you add. No keys and no visitor data, unless they are in a picture: cover them first."
+msgstr "또는 여기서 저에게 쓰세요. 보내기를 누르기 전까지 사이트에서 아무것도 나가지 않으며, 전송되는 것은 이 페이지에 보이는 그대로입니다. 작성한 글, 선택해 둔 경우 보고서, 그리고 추가한 이미지입니다. 이미지에 들어 있지 않은 한 키나 방문자 데이터는 전송되지 않습니다. 이미지에 있다면 먼저 가리세요."
+
+msgid "Screenshots (optional)"
+msgstr "스크린샷(선택 사항)"
+
+msgid "Your hosting does not accept a message this heavy. Remove a picture and send again: your text is still here."
+msgstr "사용 중인 호스팅은 이렇게 큰 메시지를 받지 않습니다. 이미지를 하나 제거하고 다시 보내세요. 작성한 글은 그대로 있습니다."
+
+#, php-format
+msgid "Only %1$d of %2$d pictures arrived: you can add the others from the support page."
+msgstr "이미지 %2$d개 중 %1$d개만 도착했습니다. 나머지는 지원 페이지에서 추가할 수 있습니다."
+
+msgid "Add a screenshot"
+msgstr "스크린샷 추가"
+
+msgid "Or paste it, or drop it here. Up to three pictures."
+msgstr "또는 붙여넣거나 여기에 끌어다 놓으세요. 이미지는 최대 3개입니다."
+
+msgid "Hide private parts"
+msgstr "개인 정보 가리기"
+
+#, php-format
+msgid "Screenshot %d"
+msgstr "스크린샷 %d"
+
+msgid "Three pictures are enough: remove one to add another."
+msgstr "이미지는 3개면 충분합니다. 다른 이미지를 추가하려면 하나를 제거하세요."
+
+msgid "This file is not a JPG, PNG or WebP picture."
+msgstr "이 파일은 JPG, PNG 또는 WebP 이미지가 아닙니다."
+
+msgid "Drag over anything you do not want to send."
+msgstr "보내고 싶지 않은 부분 위로 드래그하세요."
+
+msgid "Undo the last one"
+msgstr "마지막 가림 취소"

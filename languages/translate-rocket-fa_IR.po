@@ -9146,3 +9146,256 @@ msgstr "نگه‌داشتن همهٔ موارد فهرست‌شده"
 #, php-format
 msgid "Translate your site and look at the preview, then deactivate %s: you can put TranslateRocket online with one click."
 msgstr "سایتتان را ترجمه کنید و پیش‌نمایش را ببینید، سپس %s را غیرفعال کنید: می‌توانید TranslateRocket را با یک کلیک آنلاین کنید."
+
+msgid "Pay-as-you-go on the DeepSeek platform (China): needs a little credit. deepseek-flash is cheap and quick."
+msgstr "پرداخت به‌ازای مصرف در پلتفرم DeepSeek (چین): کمی اعتبار لازم دارد. deepseek-flash ارزان و سریع است."
+
+msgid "Pay-as-you-go on Alibaba Cloud Model Studio. A key works only in the region where you created it: choose that region below."
+msgstr "پرداخت به‌ازای مصرف در Alibaba Cloud Model Studio. کلید فقط در منطقه‌ای کار می‌کند که آن را ساخته‌اید: همان منطقه را در پایین انتخاب کنید."
+
+msgid "Region of your key"
+msgstr "منطقهٔ کلید شما"
+
+msgid "International (Singapore)"
+msgstr "بین‌المللی (سنگاپور)"
+
+msgid "United States (Virginia)"
+msgstr "ایالات متحده (ویرجینیا)"
+
+msgid "China (Beijing)"
+msgstr "چین (پکن)"
+
+msgid "A DeepSeek key with credit"
+msgstr "یک کلید DeepSeek با اعتبار"
+
+msgid "DeepSeek (China)"
+msgstr "DeepSeek (چین)"
+
+msgid "An Alibaba Cloud Model Studio key"
+msgstr "یک کلید Alibaba Cloud Model Studio"
+
+msgid "Alibaba Cloud, in the region of your key (Singapore, United States or China)"
+msgstr "Alibaba Cloud، در منطقهٔ کلید شما (سنگاپور، ایالات متحده یا چین)"
+
+msgid "The check did not finish. Reload the page to try again."
+msgstr "بررسی تمام نشد. برای تلاش دوباره صفحه را بازخوانی کنید."
+
+msgid "Checking whether your server reaches this engine…"
+msgstr "در حال بررسی دسترسی سرور شما به این موتور…"
+
+msgid "Each engine below says whether your hosting can use it: your server asks the engine a small question, with no key and no text. This does not check your account: some engines refuse sign-ups from some countries, and you see that when you create the key."
+msgstr "هر موتور در پایین نشان می‌دهد که آیا هاست شما می‌تواند از آن استفاده کند: سرور شما یک پرسش کوچک، بدون کلید و بدون متن، از موتور می‌پرسد. این حساب شما را بررسی نمی‌کند: بعضی موتورها ثبت‌نام از برخی کشورها را نمی‌پذیرند و این را هنگام ساخت کلید می‌بینید."
+
+msgid "Some engines ask you to show visitors that a page was machine-translated or to credit them. Check your engine's terms."
+msgstr "بعضی موتورها می‌خواهند به بازدیدکنندگان بگویید که صفحه با ماشین ترجمه شده است یا از آن‌ها نام ببرید. شرایط موتور خود را ببینید."
+
+#, php-format
+msgid "Your engine (%s) does not follow glossary terms inside a sentence: only AI engines do (OpenAI, Claude, Gemini, Groq, OpenRouter, Cloudflare). The sentences put back to «missing» would come back without your terms. Choose an AI engine first, or correct single sentences in the visual editor. A text that is exactly a glossary term (a button, a menu item) uses your translation with any engine."
+msgstr "موتور شما (%s) اصطلاحات واژه‌نامه را درون جمله رعایت نمی‌کند: فقط موتورهای هوش مصنوعی این کار را می‌کنند (OpenAI، Claude، Gemini، Groq، OpenRouter، Cloudflare). جمله‌هایی که به «ترجمه‌نشده» برگردانده شوند بدون اصطلاحات شما برمی‌گردند. ابتدا یک موتور هوش مصنوعی انتخاب کنید یا جمله‌ها را تک‌تک در ویرایشگر دیداری اصلاح کنید. متنی که دقیقاً یک اصطلاح واژه‌نامه باشد (یک دکمه، یک مورد منو) با هر موتوری از ترجمهٔ شما استفاده می‌کند."
+
+msgid "the browser's translator"
+msgstr "مترجم مرورگر"
+
+#, php-format
+msgid "Last time (%1$s): %2$d sentences in %3$d languages were put back to «missing»."
+msgstr "آخرین بار (%1$s): %2$d جمله در %3$d زبان به «ترجمه‌نشده» برگردانده شد."
+
+msgid "Undo: put their translations back"
+msgstr "واگرد: بازگرداندن ترجمه‌هایشان"
+
+msgid "Press «Finish & start translating»: your languages are saved and one button translates your whole site for free with MyMemory, with no key, in any browser. For more words a day and better quality, add a free AI key now in «More options», or later in AI Translation."
+msgstr "«پایان و شروع ترجمه» را بزنید: زبان‌های شما ذخیره می‌شوند و یک دکمه کل سایت را رایگان با MyMemory، بدون کلید و در هر مرورگری ترجمه می‌کند. برای کلمات بیشتر در روز و کیفیت بهتر، همین حالا در «گزینه‌های بیشتر» یا بعداً در «ترجمه با هوش مصنوعی» یک کلید رایگان هوش مصنوعی اضافه کنید."
+
+#, php-format
+msgid "%1$s: %2$s of %3$s sentences are not translated yet. If you save now, visitors will read them in %4$s."
+msgstr "%1$s: %2$s از %3$s جمله هنوز ترجمه نشده است. اگر اکنون ذخیره کنید، بازدیدکنندگان آن‌ها را به این زبان می‌خوانند: %4$s."
+
+msgid "Translate them first"
+msgstr "اول آن‌ها را ترجمه کنید"
+
+msgid "Add a language today, publish it when it is ready. While it is offline, nothing half-translated reaches your visitors or Google."
+msgstr "امروز یک زبان اضافه کنید و وقتی آماده شد منتشرش کنید. تا وقتی آفلاین است، هیچ چیز نیمه‌ترجمه‌ای به بازدیدکنندگان یا Google نمی‌رسد."
+
+msgid "Serbian alphabet"
+msgstr "الفبای صربی"
+
+msgid "Serbian is written in Latin and in Cyrillic letters. Without a choice each engine picks its own, and both can end up on the same page. Choose one: the AI is told to use it, every new translation is converted to it when it is saved (whatever engine made it), the Serbian translations already saved are converted in the background, and WordPress's and WooCommerce's own Serbian texts follow too. From Cyrillic to Latin the conversion is exact, letter by letter. From Latin to Cyrillic, words that are also in your original text (brand and model names), codes and short acronyms stay in Latin."
+msgstr "زبان صربی با حروف لاتین و سیریلیک نوشته می‌شود. بدون انتخاب، هر موتور حروف خودش را به کار می‌برد و ممکن است هر دو در یک صفحه بیایند. یکی را انتخاب کنید: به هوش مصنوعی گفته می‌شود از آن استفاده کند، هر ترجمهٔ تازه هنگام ذخیره تبدیل می‌شود (از هر موتوری که باشد)، ترجمه‌های صربیِ ذخیره‌شده در پس‌زمینه تبدیل می‌شوند و متن‌های صربی WordPress و WooCommerce هم پیروی می‌کنند. تبدیل از سیریلیک به لاتین حرف‌به‌حرف دقیق است. از لاتین به سیریلیک، واژه‌هایی که در متن اصلی شما هم هستند (نام برندها و مدل‌ها)، کدها و سرنام‌های کوتاه لاتین می‌مانند."
+
+msgid "Latin (latinica) — Srpski"
+msgstr "لاتین (latinica) — Srpski"
+
+msgid "Cyrillic (ћирилица) — Српски"
+msgstr "سیریلیک (ћирилица) — Српски"
+
+msgid "No choice — as each engine writes it (the two alphabets can mix)"
+msgstr "بدون انتخاب — همان‌طور که هر موتور می‌نویسد (ممکن است دو الفبا با هم مخلوط شوند)"
+
+#, php-format
+msgid "Converting the Serbian translations already saved, in the background… %s changed so far."
+msgstr "در حال تبدیل ترجمه‌های صربیِ ذخیره‌شده در پس‌زمینه… تاکنون %s مورد تغییر کرده است."
+
+#, php-format
+msgid "Done: %s Serbian translations converted."
+msgstr "انجام شد: %s ترجمهٔ صربی تبدیل شد."
+
+msgid "Flags"
+msgstr "پرچم‌ها"
+
+msgid "A language spoken in several countries can show the flag of your country in the language switcher: German with the Austrian or Swiss flag, English with the American one, Spanish with the Mexican one, and so on. Only the flag changes: the language, its address (/de/) and the translations stay the same."
+msgstr "زبانی که در چند کشور صحبت می‌شود می‌تواند در انتخابگر زبان پرچم کشور شما را نشان دهد: آلمانی با پرچم اتریش یا سوئیس، انگلیسی با پرچم آمریکا، اسپانیایی با پرچم مکزیک و مانند آن. فقط پرچم تغییر می‌کند: زبان، نشانی آن (/de/) و ترجمه‌ها همان می‌مانند."
+
+msgid "Fixed words in addresses"
+msgstr "واژه‌های ثابت در نشانی‌ها"
+
+msgid "On: the fixed first word of archive and product addresses is translated too, for example /it/prodotto/borsa/ and /de/kategorie/reisen/ instead of /it/product/borsa/ and /de/category/reisen/. Links, hreflang, the language switcher and the sitemap follow, and the address with the original word moves to the translated one with a 301. Common words (category, tag, product, product category, product tag) are built in for 33 languages; you can type your own below. Off: the addresses keep your words, and translated ones already visited move back with a 301."
+msgstr "روشن: نخستین واژهٔ ثابت نشانی‌های بایگانی و محصول هم ترجمه می‌شود، مثلاً /it/prodotto/borsa/ و /de/kategorie/reisen/ به‌جای /it/product/borsa/ و /de/category/reisen/. پیوندها، hreflang، انتخابگر زبان و نقشهٔ سایت هم پیروی می‌کنند و نشانی دارای واژهٔ اصلی با 301 به نشانی ترجمه‌شده می‌رود. واژه‌های رایج (category، tag، product، product category، product tag) برای ۳۳ زبان آماده‌اند؛ می‌توانید واژه‌های خودتان را در پایین بنویسید. خاموش: نشانی‌ها واژه‌های شما را نگه می‌دارند و نشانی‌های ترجمه‌شده‌ای که قبلاً بازدید شده‌اند با 301 برمی‌گردند."
+
+msgid "Translate /category/, /tag/, /product/ and the other fixed words"
+msgstr "ترجمهٔ /category/، /tag/، /product/ و دیگر واژه‌های ثابت"
+
+msgid "See or change the words"
+msgstr "دیدن یا تغییر واژه‌ها"
+
+msgid "Leave a box empty to use the suggested word. A word the site already uses elsewhere is skipped."
+msgstr "برای استفاده از واژهٔ پیشنهادی، کادر را خالی بگذارید. واژه‌ای که سایت در جای دیگری به کار می‌برد نادیده گرفته می‌شود."
+
+#, php-format
+msgid "%1$s %2$s sentence"
+msgid_plural "%1$s %2$s sentences"
+msgstr[0] "%1$s: %2$s جمله"
+msgstr[1] "%1$s: %2$s جمله"
+
+#, php-format
+msgid "Not translated yet: %1$s. Online, visitors would read them in %2$s: translate them first."
+msgstr "هنوز ترجمه نشده: %1$s. در حالت آنلاین، بازدیدکنندگان آن‌ها را به این زبان می‌خوانند: %2$s. اول آن‌ها را ترجمه کنید."
+
+msgid "Germany"
+msgstr "آلمان"
+
+msgid "Austria"
+msgstr "اتریش"
+
+msgid "Switzerland"
+msgstr "سوئیس"
+
+msgid "United Kingdom"
+msgstr "بریتانیا"
+
+msgid "United States"
+msgstr "ایالات متحده"
+
+msgid "Canada"
+msgstr "کانادا"
+
+msgid "Australia"
+msgstr "استرالیا"
+
+msgid "Ireland"
+msgstr "ایرلند"
+
+msgid "New Zealand"
+msgstr "نیوزیلند"
+
+msgid "Spain"
+msgstr "اسپانیا"
+
+msgid "Mexico"
+msgstr "مکزیک"
+
+msgid "Argentina"
+msgstr "آرژانتین"
+
+msgid "Colombia"
+msgstr "کلمبیا"
+
+msgid "Chile"
+msgstr "شیلی"
+
+msgid "France"
+msgstr "فرانسه"
+
+msgid "Belgium"
+msgstr "بلژیک"
+
+msgid "Italy"
+msgstr "ایتالیا"
+
+msgid "Netherlands"
+msgstr "هلند"
+
+msgid "Portugal"
+msgstr "پرتغال"
+
+msgid "Brazil"
+msgstr "برزیل"
+
+msgid "To translate automatically with no key, press «Translate my site» on the TranslateRocket page (free, with MyMemory), or add a free AI key in AI Translation. Meanwhile, use copy-paste below."
+msgstr "برای ترجمهٔ خودکار بدون کلید، در صفحهٔ TranslateRocket دکمهٔ «ترجمهٔ سایت من» را بزنید (رایگان، با MyMemory) یا در «ترجمه با هوش مصنوعی» یک کلید رایگان هوش مصنوعی اضافه کنید. تا آن زمان از کپی و چسباندن در پایین استفاده کنید."
+
+#, php-format
+msgid "Your server reaches %s: your hosting can use it."
+msgstr "سرور شما به %s دسترسی دارد: هاست شما می‌تواند از آن استفاده کند."
+
+#, php-format
+msgid "%s does not serve the country or region where your server is. Use another engine, or ask your host about a server in another region."
+msgstr "%s در کشور یا منطقهٔ سرور شما خدمات نمی‌دهد. از موتور دیگری استفاده کنید یا از شرکت هاست دربارهٔ سروری در منطقهٔ دیگر بپرسید."
+
+#, php-format
+msgid "Something between your server and %s blocked the request (a firewall or a proxy). Ask your host to allow it, or use another engine."
+msgstr "چیزی میان سرور شما و %s درخواست را مسدود کرد (دیوار آتش یا پراکسی). از شرکت هاست بخواهید آن را مجاز کند یا از موتور دیگری استفاده کنید."
+
+#, php-format
+msgid "Your server reaches %1$s, but it answers with an error right now (HTTP %2$d). Try again later."
+msgstr "سرور شما به %1$s دسترسی دارد، اما اکنون با خطا پاسخ می‌دهد (HTTP %2$d). بعداً دوباره امتحان کنید."
+
+#, php-format
+msgid "Your server cannot reach %s. Your host may block outgoing connections to it: ask your host, or use another engine."
+msgstr "سرور شما نمی‌تواند به %s دسترسی پیدا کند. شاید شرکت هاست اتصال‌های خروجی را مسدود می‌کند: از آن‌ها بپرسید یا از موتور دیگری استفاده کنید."
+
+msgid "Region blocked"
+msgstr "منطقه مسدود است"
+
+msgid "Unreachable"
+msgstr "در دسترس نیست"
+
+msgid "One of the pictures could not be read. Remove it and send again: your text is still here."
+msgstr "یکی از تصویرها خوانده نشد. آن را حذف کنید و دوباره بفرستید: متن شما هنوز اینجاست."
+
+msgid "Or write to me from here. Nothing leaves your site until you press Send, and what gets sent is exactly what you see on this page: what you write, the report if you leave it ticked, and the pictures you add. No keys and no visitor data, unless they are in a picture: cover them first."
+msgstr "یا از همین‌جا برایم بنویسید. تا وقتی «ارسال» را نزنید چیزی از سایت شما بیرون نمی‌رود و آنچه فرستاده می‌شود دقیقاً همان است که در این صفحه می‌بینید: نوشتهٔ شما، گزارش اگر تیکش را نگه دارید، و تصویرهایی که اضافه می‌کنید. هیچ کلید یا دادهٔ بازدیدکنندگان فرستاده نمی‌شود، مگر آنکه در تصویر باشد: اول آن را بپوشانید."
+
+msgid "Screenshots (optional)"
+msgstr "نماگرفت‌ها (اختیاری)"
+
+msgid "Your hosting does not accept a message this heavy. Remove a picture and send again: your text is still here."
+msgstr "هاست شما پیامی به این بزرگی را نمی‌پذیرد. یک تصویر را حذف کنید و دوباره بفرستید: متن شما هنوز اینجاست."
+
+#, php-format
+msgid "Only %1$d of %2$d pictures arrived: you can add the others from the support page."
+msgstr "فقط %1$d تصویر از %2$d تصویر رسید: بقیه را می‌توانید از صفحهٔ پشتیبانی اضافه کنید."
+
+msgid "Add a screenshot"
+msgstr "افزودن نماگرفت"
+
+msgid "Or paste it, or drop it here. Up to three pictures."
+msgstr "یا آن را بچسبانید یا اینجا رها کنید. حداکثر سه تصویر."
+
+msgid "Hide private parts"
+msgstr "پوشاندن بخش‌های خصوصی"
+
+#, php-format
+msgid "Screenshot %d"
+msgstr "نماگرفت %d"
+
+msgid "Three pictures are enough: remove one to add another."
+msgstr "سه تصویر کافی است: برای افزودن تصویری دیگر یکی را حذف کنید."
+
+msgid "This file is not a JPG, PNG or WebP picture."
+msgstr "این پرونده تصویر JPG، PNG یا WebP نیست."
+
+msgid "Drag over anything you do not want to send."
+msgstr "روی هر چیزی که نمی‌خواهید بفرستید بکشید."
+
+msgid "Undo the last one"
+msgstr "برداشتن آخرین پوشش"

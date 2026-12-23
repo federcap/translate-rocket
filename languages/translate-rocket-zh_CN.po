@@ -9111,3 +9111,255 @@ msgstr "保留所有列出的"
 #, php-format
 msgid "Translate your site and look at the preview, then deactivate %s: you can put TranslateRocket online with one click."
 msgstr "先翻译您的网站并查看预览，然后停用 %s：只需点击一次即可让 TranslateRocket 上线。"
+
+msgid "Pay-as-you-go on the DeepSeek platform (China): needs a little credit. deepseek-flash is cheap and quick."
+msgstr "DeepSeek 平台（中国）按量付费：需要少量余额。deepseek-flash 便宜又快。"
+
+msgid "Pay-as-you-go on Alibaba Cloud Model Studio. A key works only in the region where you created it: choose that region below."
+msgstr "阿里云 Model Studio 按量付费。密钥只能在创建它的地域使用：请在下方选择该地域。"
+
+msgid "Region of your key"
+msgstr "密钥所在地域"
+
+msgid "International (Singapore)"
+msgstr "国际（新加坡）"
+
+msgid "United States (Virginia)"
+msgstr "美国（弗吉尼亚）"
+
+msgid "China (Beijing)"
+msgstr "中国（北京）"
+
+msgid "A DeepSeek key with credit"
+msgstr "有余额的 DeepSeek 密钥"
+
+msgid "DeepSeek (China)"
+msgstr "DeepSeek（中国）"
+
+msgid "An Alibaba Cloud Model Studio key"
+msgstr "阿里云 Model Studio 密钥"
+
+msgid "Alibaba Cloud, in the region of your key (Singapore, United States or China)"
+msgstr "阿里云，位于您密钥所在的地域（新加坡、美国或中国）"
+
+msgid "The check did not finish. Reload the page to try again."
+msgstr "检查未完成。请重新加载页面再试一次。"
+
+msgid "Checking whether your server reaches this engine…"
+msgstr "正在检查您的服务器能否连接此引擎…"
+
+msgid "Each engine below says whether your hosting can use it: your server asks the engine a small question, with no key and no text. This does not check your account: some engines refuse sign-ups from some countries, and you see that when you create the key."
+msgstr "下面每个引擎都会显示您的主机能否使用它：您的服务器会向引擎发送一个小请求，不含密钥，也不含文本。这不会检查您的账户：有些引擎不接受某些国家的注册，您在创建密钥时才会看到。"
+
+msgid "Some engines ask you to show visitors that a page was machine-translated or to credit them. Check your engine's terms."
+msgstr "有些引擎要求您告知访客页面由机器翻译，或注明引擎名称。请查看您所用引擎的条款。"
+
+#, php-format
+msgid "Your engine (%s) does not follow glossary terms inside a sentence: only AI engines do (OpenAI, Claude, Gemini, Groq, OpenRouter, Cloudflare). The sentences put back to «missing» would come back without your terms. Choose an AI engine first, or correct single sentences in the visual editor. A text that is exactly a glossary term (a button, a menu item) uses your translation with any engine."
+msgstr "您的引擎（%s）不会在句子中遵循术语表：只有 AI 引擎会（OpenAI、Claude、Gemini、Groq、OpenRouter、Cloudflare）。退回到“未翻译”的句子重新翻译后不会包含您的术语。请先选择 AI 引擎，或在可视化编辑器中逐句修改。与术语表中的术语完全一致的文本（按钮、菜单项）使用任何引擎时都会采用您的译文。"
+
+msgid "the browser's translator"
+msgstr "浏览器自带的翻译"
+
+#, php-format
+msgid "Last time (%1$s): %2$d sentences in %3$d languages were put back to «missing»."
+msgstr "上次（%1$s）：%3$d 种语言中的 %2$d 个句子已退回到“未翻译”。"
+
+msgid "Undo: put their translations back"
+msgstr "撤销：恢复它们的译文"
+
+msgid "Press «Finish & start translating»: your languages are saved and one button translates your whole site for free with MyMemory, with no key, in any browser. For more words a day and better quality, add a free AI key now in «More options», or later in AI Translation."
+msgstr "按下“完成并开始翻译”：您的语言会被保存，一个按钮即可通过 MyMemory 免费翻译整个网站，无需密钥，任何浏览器都可以。想要每天更多字数和更好的质量，请现在在“更多选项”中，或以后在“AI 翻译”中添加免费的 AI 密钥。"
+
+#, php-format
+msgid "%1$s: %2$s of %3$s sentences are not translated yet. If you save now, visitors will read them in %4$s."
+msgstr "%1$s：%3$s 个句子中有 %2$s 个尚未翻译。如果现在保存，访客看到的将是%4$s。"
+
+msgid "Translate them first"
+msgstr "先翻译它们"
+
+msgid "Add a language today, publish it when it is ready. While it is offline, nothing half-translated reaches your visitors or Google."
+msgstr "今天添加语言，准备好后再发布。在它离线期间，访客和 Google 都不会看到翻译了一半的内容。"
+
+msgid "Serbian alphabet"
+msgstr "塞尔维亚语字母"
+
+msgid "Serbian is written in Latin and in Cyrillic letters. Without a choice each engine picks its own, and both can end up on the same page. Choose one: the AI is told to use it, every new translation is converted to it when it is saved (whatever engine made it), the Serbian translations already saved are converted in the background, and WordPress's and WooCommerce's own Serbian texts follow too. From Cyrillic to Latin the conversion is exact, letter by letter. From Latin to Cyrillic, words that are also in your original text (brand and model names), codes and short acronyms stay in Latin."
+msgstr "塞尔维亚语可用拉丁字母和西里尔字母书写。如果不选择，每个引擎会使用自己的字母，两种可能出现在同一页面。请选择一种：AI 会被要求使用它，每条新译文保存时都会转换（无论来自哪个引擎），已保存的塞尔维亚语译文会在后台转换，WordPress 和 WooCommerce 自带的塞尔维亚语文本也会随之改变。从西里尔字母到拉丁字母的转换逐字母精确。从拉丁字母到西里尔字母时，原文中也有的词（品牌和型号名称）、代码和简短缩写保留拉丁字母。"
+
+msgid "Latin (latinica) — Srpski"
+msgstr "拉丁字母（latinica）— Srpski"
+
+msgid "Cyrillic (ћирилица) — Српски"
+msgstr "西里尔字母（ћирилица）— Српски"
+
+msgid "No choice — as each engine writes it (the two alphabets can mix)"
+msgstr "不选择 — 按各引擎的写法（两种字母可能混用）"
+
+#, php-format
+msgid "Converting the Serbian translations already saved, in the background… %s changed so far."
+msgstr "正在后台转换已保存的塞尔维亚语译文… 目前已更改 %s 条。"
+
+#, php-format
+msgid "Done: %s Serbian translations converted."
+msgstr "完成：已转换 %s 条塞尔维亚语译文。"
+
+msgid "Flags"
+msgstr "旗帜"
+
+msgid "A language spoken in several countries can show the flag of your country in the language switcher: German with the Austrian or Swiss flag, English with the American one, Spanish with the Mexican one, and so on. Only the flag changes: the language, its address (/de/) and the translations stay the same."
+msgstr "在多个国家使用的语言可以在语言切换器中显示您所在国家的旗帜：德语配奥地利或瑞士国旗，英语配美国国旗，西班牙语配墨西哥国旗，等等。只有旗帜改变：语言、其地址（/de/）和译文保持不变。"
+
+msgid "Fixed words in addresses"
+msgstr "网址中的固定词"
+
+msgid "On: the fixed first word of archive and product addresses is translated too, for example /it/prodotto/borsa/ and /de/kategorie/reisen/ instead of /it/product/borsa/ and /de/category/reisen/. Links, hreflang, the language switcher and the sitemap follow, and the address with the original word moves to the translated one with a 301. Common words (category, tag, product, product category, product tag) are built in for 33 languages; you can type your own below. Off: the addresses keep your words, and translated ones already visited move back with a 301."
+msgstr "开启：归档和产品网址开头的固定词也会翻译，例如用 /it/prodotto/borsa/ 和 /de/kategorie/reisen/ 代替 /it/product/borsa/ 和 /de/category/reisen/。链接、hreflang、语言切换器和站点地图会随之改变，含原词的网址会通过 301 跳转到翻译后的网址。常用词（category、tag、product、product category、product tag）已内置 33 种语言；您也可以在下方输入自己的词。关闭：网址保留您的词，已被访问过的翻译网址会通过 301 跳回。"
+
+msgid "Translate /category/, /tag/, /product/ and the other fixed words"
+msgstr "翻译 /category/、/tag/、/product/ 和其他固定词"
+
+msgid "See or change the words"
+msgstr "查看或更改这些词"
+
+msgid "Leave a box empty to use the suggested word. A word the site already uses elsewhere is skipped."
+msgstr "留空则使用建议的词。网站其他地方已使用的词会被跳过。"
+
+#, php-format
+msgid "%1$s %2$s sentence"
+msgid_plural "%1$s %2$s sentences"
+msgstr[0] "%1$s %2$s 个句子"
+
+#, php-format
+msgid "Not translated yet: %1$s. Online, visitors would read them in %2$s: translate them first."
+msgstr "尚未翻译：%1$s。上线后访客看到的将是%2$s：请先翻译它们。"
+
+msgid "Germany"
+msgstr "德国"
+
+msgid "Austria"
+msgstr "奥地利"
+
+msgid "Switzerland"
+msgstr "瑞士"
+
+msgid "United Kingdom"
+msgstr "英国"
+
+msgid "United States"
+msgstr "美国"
+
+msgid "Canada"
+msgstr "加拿大"
+
+msgid "Australia"
+msgstr "澳大利亚"
+
+msgid "Ireland"
+msgstr "爱尔兰"
+
+msgid "New Zealand"
+msgstr "新西兰"
+
+msgid "Spain"
+msgstr "西班牙"
+
+msgid "Mexico"
+msgstr "墨西哥"
+
+msgid "Argentina"
+msgstr "阿根廷"
+
+msgid "Colombia"
+msgstr "哥伦比亚"
+
+msgid "Chile"
+msgstr "智利"
+
+msgid "France"
+msgstr "法国"
+
+msgid "Belgium"
+msgstr "比利时"
+
+msgid "Italy"
+msgstr "意大利"
+
+msgid "Netherlands"
+msgstr "荷兰"
+
+msgid "Portugal"
+msgstr "葡萄牙"
+
+msgid "Brazil"
+msgstr "巴西"
+
+msgid "To translate automatically with no key, press «Translate my site» on the TranslateRocket page (free, with MyMemory), or add a free AI key in AI Translation. Meanwhile, use copy-paste below."
+msgstr "要在没有密钥的情况下自动翻译，请在 TranslateRocket 页面按“翻译我的网站”（通过 MyMemory 免费），或在“AI 翻译”中添加免费的 AI 密钥。在此之前，请使用下方的复制粘贴。"
+
+#, php-format
+msgid "Your server reaches %s: your hosting can use it."
+msgstr "您的服务器可以连接 %s：您的主机可以使用它。"
+
+#, php-format
+msgid "%s does not serve the country or region where your server is. Use another engine, or ask your host about a server in another region."
+msgstr "%s 不为您服务器所在的国家或地区提供服务。请使用其他引擎，或向主机商咨询其他地区的服务器。"
+
+#, php-format
+msgid "Something between your server and %s blocked the request (a firewall or a proxy). Ask your host to allow it, or use another engine."
+msgstr "您的服务器与 %s 之间的某个环节（防火墙或代理）拦截了请求。请让主机商放行，或使用其他引擎。"
+
+#, php-format
+msgid "Your server reaches %1$s, but it answers with an error right now (HTTP %2$d). Try again later."
+msgstr "您的服务器可以连接 %1$s，但它目前返回错误（HTTP %2$d）。请稍后再试。"
+
+#, php-format
+msgid "Your server cannot reach %s. Your host may block outgoing connections to it: ask your host, or use another engine."
+msgstr "您的服务器无法连接 %s。主机商可能屏蔽了对外连接：请咨询主机商，或使用其他引擎。"
+
+msgid "Region blocked"
+msgstr "地区受限"
+
+msgid "Unreachable"
+msgstr "无法连接"
+
+msgid "One of the pictures could not be read. Remove it and send again: your text is still here."
+msgstr "有一张图片无法读取。请移除它后重新发送：您的文字仍在这里。"
+
+msgid "Or write to me from here. Nothing leaves your site until you press Send, and what gets sent is exactly what you see on this page: what you write, the report if you leave it ticked, and the pictures you add. No keys and no visitor data, unless they are in a picture: cover them first."
+msgstr "或者从这里写信给我。在您按下发送之前，没有任何内容离开您的网站，发送的内容就是您在此页面上看到的：您写的文字、保持勾选时的报告，以及您添加的图片。不含密钥和访客数据，除非它们出现在图片中：请先将其遮盖。"
+
+msgid "Screenshots (optional)"
+msgstr "截图（可选）"
+
+msgid "Your hosting does not accept a message this heavy. Remove a picture and send again: your text is still here."
+msgstr "您的主机不接受这么大的消息。请移除一张图片后重新发送：您的文字仍在这里。"
+
+#, php-format
+msgid "Only %1$d of %2$d pictures arrived: you can add the others from the support page."
+msgstr "%2$d 张图片中只收到 %1$d 张：其余的可以在支持页面添加。"
+
+msgid "Add a screenshot"
+msgstr "添加截图"
+
+msgid "Or paste it, or drop it here. Up to three pictures."
+msgstr "也可以粘贴，或拖放到这里。最多三张图片。"
+
+msgid "Hide private parts"
+msgstr "遮盖隐私部分"
+
+#, php-format
+msgid "Screenshot %d"
+msgstr "截图 %d"
+
+msgid "Three pictures are enough: remove one to add another."
+msgstr "三张图片就够了：移除一张才能添加另一张。"
+
+msgid "This file is not a JPG, PNG or WebP picture."
+msgstr "此文件不是 JPG、PNG 或 WebP 图片。"
+
+msgid "Drag over anything you do not want to send."
+msgstr "在不想发送的内容上拖动即可遮盖。"
+
+msgid "Undo the last one"
+msgstr "撤销上一个遮盖"

@@ -6709,7 +6709,8 @@ JS
 			'testing' => __( 'Testing…', 'translate-rocket' ),
 			'copied'  => __( 'Copied — now paste it into your message.', 'translate-rocket' ),
 		) ) . ';';
-		wp_add_inline_script( 'trrocket-admin-info', $diag_data . self::diagnostics_js() . self::ticket_js() );
+		wp_add_inline_script( 'trrocket-admin-info', $diag_data . self::diagnostics_js() );
+		wp_add_inline_script( 'trrocket-ticket-shots', self::ticket_js() ); // printed only with the form
 	}
 
 	/**
@@ -6806,6 +6807,14 @@ JS
 	var fonte   = document.getElementById( 'trr-tk-report-src' );
 	var trappola = document.getElementById( 'trr-tk-hp' );
 	var stato   = document.getElementById( 'trr-tk-status' );
+	var posto   = document.getElementById( 'trr-tk-shots' );
+	var foto    = posto && window.TRRocketShots ? window.TRRocketShots.init( posto, { max: C.max, i18n: Object.assign( {}, C.i18n, { done: C.i18n.done_ed } ) } ) : null;
+
+	function blob( dato ) {
+		var b = atob( dato.split( ',' )[ 1 ] ), a = new Uint8Array( b.length ), i;
+		for ( i = 0; i < b.length; i++ ) { a[ i ] = b.charCodeAt( i ); }
+		return new Blob( [ a ], { type: dato.slice( 5, dato.indexOf( ';' ) ) } );
+	}
 
 	function di( t, classe ) {
 		stato.textContent = t;
@@ -6820,11 +6829,18 @@ JS
 		if ( oggetto.value.trim().length < 3 ) { di( C.i18n.nosubj, 'bad' ); oggetto.focus(); return; }
 		if ( testo.value.trim().length < 20 ) { di( C.i18n.nomsg, 'bad' ); testo.focus(); return; }
 
+		var immagini = foto ? foto.list().map( blob ) : [];
+		var peso = immagini.reduce( function ( n, b ) { return n + b.size; }, 0 );
+		// Oltre post_max_size PHP butta via tutto il messaggio senza dire perche': meglio dirlo prima.
+		if ( peso && C.post > 0 && peso + 60000 > C.post ) { di( C.i18n.heavy, 'bad' ); return; }
+
 		invia.disabled = true;
 		di( C.i18n.sending );
 
-		var body = new FormData();
+		var body = new FormData(), codice = 0;
 		body.append( 'action', 'trrocket_ticket' );
+		body.append( 'shots_n', immagini.length );
+		immagini.forEach( function ( b, i ) { body.append( 'shots[]', b, 'screenshot-' + ( i + 1 ) + ( 'image/png' === b.type ? '.png' : '.jpg' ) ); } );
 		body.append( 'nonce', C.nonce );
 		body.append( 'name', nome ? nome.value : '' );
 		body.append( 'email', email.value );
@@ -6833,19 +6849,22 @@ JS
 		body.append( 'report', ( allega && allega.checked && fonte ) ? fonte.value : '' );
 
 		fetch( C.ajax, { method: 'POST', credentials: 'same-origin', body: body } )
-			.then( function ( r ) { return r.json(); } )
+			.then( function ( r ) { codice = r.status; return r.json(); } )
 			.then( function ( j ) {
 				invia.disabled = false;
 				if ( j && j.success ) {
-					di( String( C.i18n.done ).replace( '%d', j.data.ticket ), 'ok' );
+					var m1 = String( C.i18n.done ).replace( '%d', j.data.ticket );
+					if ( j.data.saved < j.data.sent ) { m1 += ' ' + String( C.i18n.some ).replace( '%1$d', j.data.saved ).replace( '%2$d', j.data.sent ); }
+					di( m1, 'ok' );
 					testo.value = '';
 					oggetto.value = '';
+					if ( foto ) { foto.clear(); }
 					return;
 				}
 				var m = ( j && j.data && j.data.message ) || C.i18n.failed;
 				di( m, 'bad' );
 			} )
-			.catch( function () { invia.disabled = false; di( C.i18n.failed, 'bad' ); } );
+			.catch( function () { invia.disabled = false; di( 413 === codice && peso ? C.i18n.heavy : C.i18n.failed, 'bad' ); } );
 	} );
 }() );
 JS;

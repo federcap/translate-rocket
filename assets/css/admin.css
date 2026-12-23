@@ -1480,7 +1480,7 @@ textarea.trr-etr { width: 100%; box-sizing: border-box; resize: vertical; overfl
    qualche robot salta apposta quello che è dichiarato nascosto. */
 .trr-hp {
 	position: absolute;
-	left: -9999px;
+	clip-path: inset(50%); /* not left:-9999px: in Arabic and Persian it makes the page scroll sideways */
 	top: auto;
 	width: 1px;
 	height: 1px;

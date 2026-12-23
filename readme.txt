@@ -5,7 +5,7 @@ Tags: translate, translation, multilingual, language, woocommerce
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.8.99
+Stable tag: 1.9.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -106,7 +106,7 @@ This plugin can connect to third-party services, but only with your involvement:
 * **Google Translate (manual, always available).** Every editor offers a per-phrase link and a copy-paste box that open Google Translate (translate.google.com) prefilled, so you translate on Google's own site and paste the result back. This is just a convenience link — your browser, not the plugin, contacts Google. Service: https://translate.google.com , terms: https://policies.google.com/terms , privacy: https://policies.google.com/privacy
 * **Optional one-click Google auto-fill (off by default).** A site owner can opt in (the `TRROCKET_AUTO_GOOGLE` constant / the `trrocket_auto_google` filter) to let the server fetch a translation from Google's free endpoint with one click. This uses an undocumented endpoint and is best-effort, so it is disabled out of the box and the plugin never calls it on its own. For dependable automatic translation use the official AI providers below.
 * **translaterocket.com error report (optional, only if you press «Send the error»).** When «Translate my site» fails, a button offers to send the error to https://translaterocket.com/wp-json/translaterocket/v1/report : the kind of failure and its message (your site's address and any e-mail address are removed from it), whether your server reached the free translation service, your browser type, and the same plugin details as the deactivation box (plugin, WordPress and PHP versions, number of languages and of detected and translated sentences, the provider in use and which providers have a key — never the keys themselves —, minutes and days since install, your admin language, the active theme and the folder names of the other active plugins). No site address, no name, no page or translation content; the IP address is not stored. Nothing is sent unless you press the button, and the `trrocket_report_send` filter turns it off entirely. Service: https://translaterocket.com , privacy: https://translaterocket.com/privacy-policy/
-* **translaterocket.com support ticket (optional, on request).** The Diagnostics screen has a form that opens a support ticket for you. It sends nothing until you fill it in and press Send, and what it sends is exactly what the page shows you: your name, your email address (so the answer can reach you), your subject and message, your site address and the plugin version, plus the technical report if you leave that box ticked. The report never contains API keys. To prove the request really comes from your site and not from a spam robot, the support site then makes one request back to your site's home URL with a one-time token. Nothing else is transmitted, nothing is stored on your site, and if you would rather not use it the same page still offers the copy-and-paste route. Service: https://translaterocket.com , privacy: https://translaterocket.com/privacy-policy/
+* **translaterocket.com support ticket (optional, on request).** The Diagnostics screen has a form that opens a support ticket for you. It sends nothing until you fill it in and press Send, and what it sends is exactly what the page shows you: your name, your email address (so the answer can reach you), your subject and message, your site address and the plugin version, plus the technical report if you leave that box ticked, and up to three pictures (screenshots) if you add them. The report never contains API keys. Pictures are optional: you choose them, you can cover private parts before sending (the covered part is erased from the picture itself), and they are made smaller and redrawn in your browser, which also removes the hidden data of a photo. On the support site they are not public, and they are deleted 90 days after they arrive. To prove the request really comes from your site and not from a spam robot, the support site then makes one request back to your site's home URL with a one-time token. Nothing else is transmitted, nothing is stored on your site, and if you would rather not use it the same page still offers the copy-and-paste route. Service: https://translaterocket.com , privacy: https://translaterocket.com/privacy-policy/
 * **translaterocket.com deactivation feedback (optional, only if you press Send).** When you deactivate the plugin, a box asks why. The answer is saved on your own site. Only if you press «Send and deactivate» is it sent to https://translaterocket.com/wp-json/translaterocket/v1/farewell : the reason and the quick answers you picked, what you typed, your e-mail only if you typed it to get a reply, your browser type, and the details shown in the box (plugin, WordPress and PHP versions, number of languages and of detected and translated sentences, the translation provider in use and which providers have a key — never the keys themselves —, where the language switcher is placed, whether the setup wizard was completed, minutes and days since install, your admin language, the active theme and the folder names of the other active plugins). No site address, no name, no page or translation content; the IP address is not stored. «Skip and deactivate» sends nothing, and the `trrocket_farewell_send` filter turns sending off entirely. Service: https://translaterocket.com , privacy: https://translaterocket.com/privacy-policy/
 * **translaterocket.com (optional).** The "Help & Feedback", "Request customization", "Send feedback" and "Get tips & updates" links open translaterocket.com in your browser with your site's domain in the URL. Nothing is sent automatically — these are links you choose to click. Service: https://translaterocket.com , privacy: https://translaterocket.com/privacy-policy/
 
@@ -223,6 +223,11 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 
 == Changelog ==
 
+= 1.9.0 =
+* New: in TranslateRocket → Diagnostics, a support message can carry up to three screenshots. Add, paste or drop them, cover the parts you do not want to send, and look at them before you press Send. Nothing leaves your site until then.
+* Improved: some sentences of the dashboard were still in English in the 15 languages of the plugin. They are now translated.
+* Fix: in Arabic and Persian the Diagnostics screen could scroll sideways into an empty area.
+
 = 1.8.99 =
 * OpenAI closes gpt-4o, gpt-4o-mini, gpt-4.1 and gpt-4.1-mini on 14 January 2027. The recommended OpenAI model is now gpt-6-luna. If you saved one of the old models it keeps working until OpenAI turns it off; then TranslateRocket moves to gpt-6-luna by itself and tells you.
 * Suggested models updated: Gemini 3.5 Flash-Lite in place of Gemini 2.5 Flash, and Claude Haiku 5.5 as a choice.
@@ -295,6 +300,9 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 * Fix: «Translate my site» could stop with «HTTP 500» on hosts that give PHP 30 seconds and do not let plugins ask for more, when the free engine answered slowly. Each step now stays inside the time the host allows, and the free engine stops between one sentence and the next when the step is over. The error report also says which step failed.
 
 == Upgrade Notice ==
+
+= 1.9.0 =
+A support message sent from the Diagnostics screen can carry up to three screenshots, with private parts covered.
 
 = 1.8.99 =
 OpenAI closes the gpt-4o and gpt-4.1 models on 14 January 2027: the recommended model is now gpt-6-luna. Fix: «Failed to fetch» in «Translate my site».
