@@ -1102,8 +1102,8 @@ msgid "Free keys end in “:fx”. Use “Check usage” below for your live mon
 msgstr "免费密钥以“:fx”结尾。使用下方的“检查用量”查看您当前的月度配额。"
 
 #: src/Admin/Admin.php:2494
-msgid "Pay-as-you-go (needs a few dollars of credit). gpt-4o-mini is cheap and good."
-msgstr "按量付费（需要几美元余额）。gpt-4o-mini 便宜且好用。"
+msgid "Pay-as-you-go (needs a few dollars of credit). gpt-6-luna is cheap and good."
+msgstr "按量付费（需要几美元余额）。gpt-6-luna 便宜且好用。"
 
 #: src/Admin/Admin.php:2501
 msgid "Google Cloud Translation API key (requires a Google Cloud project with billing)."
@@ -1196,8 +1196,8 @@ msgid "Model"
 msgstr "模型"
 
 #: src/Admin/Admin.php:2624
-msgid "Optional. The specific AI model to use (e.g. gpt-4o-mini). Leave empty for a sensible default."
-msgstr "可选。要使用的具体 AI 模型（例如 gpt-4o-mini）。留空则使用合理的默认值。"
+msgid "Optional. The specific AI model to use (e.g. gpt-6-luna). Leave empty for a sensible default."
+msgstr "可选。要使用的具体 AI 模型（例如 gpt-6-luna）。留空则使用合理的默认值。"
 
 #: src/Admin/Admin.php:2635
 msgid "Pick a suggested model or type your own."

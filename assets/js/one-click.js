@@ -124,6 +124,10 @@
 		if ( x && x.stopped ) { stopped = true; throw new Error( STOP ); }
 	}
 	function wait( s ) { return new Promise( function ( ok ) { setTimeout( ok, s * 1000 ); } ); }
+	// 22/12/2026 (error report 1323: «Failed to fetch» after days of «Translate my site», Cloudflare key, 12 languages):
+	// the browser lost the connection to its own site for a few minutes (Wi-Fi, sleep, a host restart) and a run of
+	// 108,000 translations ended on «Something went wrong». A network error (not an answer of the server) is waited out.
+	function isNet( e ) { return !! e && 'TypeError' === e.name; }
 	// 1.8.63 (28/11/2026, the 88,695-sentence shop: 10 hours and no word on how long it would take): the time left at the
 	// pace of this run, once it is known (after a minute and a few steps). Days are said as hours with the tab open.
 	function eta( left, done, since, reading ) {
@@ -486,7 +490,7 @@
 				return { left: left };
 			}, function ( e ) {
 				if ( e && STOP === e.message ) { throw e; }
-				if ( retry < 5 ) { retry++; return wait( 10 * retry ).then( lap ); }
+				if ( retry < 5 || ( isNet( e ) && retry < 15 ) ) { retry++; return wait( Math.min( 60, 10 * retry ) ).then( lap ); } // network: about 12 minutes
 				throw e;
 			} );
 			} );
@@ -579,7 +583,14 @@
 
 	function finish( left, limited, unreach ) {
 		say( T.finishing );
-		return post( { action: 'trrocket_oneclick_done', nonce: C.nonce } ).then( function ( j ) {
+		var tries = 0;
+		function ask() {
+			return post( { action: 'trrocket_oneclick_done', nonce: C.nonce } ).catch( function ( e ) {
+				if ( isNet( e ) && tries < 6 ) { tries++; return wait( 10 * tries ).then( ask ); }
+				throw e;
+			} );
+		}
+		return ask().then( function ( j ) {
 			var d = ( j && j.data ) || {};
 			var langs = d.langs || [];
 			var missing = 0;

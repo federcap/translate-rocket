@@ -2904,3 +2904,29 @@ textarea.trr-etr { width: 100%; box-sizing: border-box; resize: vertical; overfl
 @media ( max-width: 600px ) {
 	.trr-morebar .trr-more-btn { flex: 1 1 100%; min-height: 40px; }
 }
+
+/* 23/12/2026 (1.8.99, every screen looked at on a phone, in German and in Arabic) */
+@media (max-width:782px){
+	/* a small button on two lines had 38 px between them, and a link button had its words 3 px too high */
+	.wp-core-ui .trrocket-wrap .button:not(.button-hero){line-height:1.4;padding-top:9px;padding-bottom:9px}
+	/* the round «i» is 20 px: the finger gets 40, the drawing stays the same */
+	.trr-info{position:relative}
+	.trr-info::after{content:"";position:absolute;inset:-10px}
+	.trrocket-wrap .trr-reach-again{padding:8px 0;margin:-8px 0}
+	/* the open drawer kept the room of «see what is left», and the title went on two lines */
+	.trr-cassetto>summary{flex-wrap:wrap;row-gap:2px}
+	.trr-cassetto-apri{flex:1 1 100%;margin:0;margin-inline-start:28px}
+	.trr-cassetto[open] .trr-cassetto-apri{display:none}
+	/* one flag per line: the buttons stuck to the name of the country before */
+	.trrocket-wrap .trr-flag-row label{display:flex !important;margin:0 0 8px !important}
+	.trrocket-wrap .trr-flag-row input[type="radio"]{margin:0}
+	/* «Send the error» on its own line, not at the end of a centred sentence */
+	.trr-oneclick-report p .button{display:table;margin:8px auto 0}
+}
+@media (min-width:783px){.trrocket-wrap .trr-flag-row label{margin:0 0 6px !important;margin-inline-end:18px !important}}
+[dir="rtl"] .trr-plugin-lang select{padding:0 8px 0 24px;background-position:left 5px center}
+[dir="rtl"] .trr-ai-provider .form-table th{padding-left:10px}
+/* right to left: the preview of the search box went out of the screen, and the ticks of the Premium cards were on the far side */
+[dir="rtl"] .trr-sbp-frame .trrocket-search--icon .trrocket-search-panel{left:auto!important;right:0!important}
+[dir="rtl"] .trr-prem-card li{padding-left:0;padding-right:24px}
+[dir="rtl"] .trr-prem-card li:before{left:auto;right:2px}

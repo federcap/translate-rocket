@@ -233,8 +233,8 @@ msgstr "Apri editor"
 msgid "Open Google Translate ↗"
 msgstr "Apri Google Translate ↗"
 
-msgid "Optional. The specific AI model to use (e.g. gpt-4o-mini). Leave empty for a sensible default."
-msgstr "Facoltativo. Il modello AI specifico da usare (es. gpt-4o-mini). Lascia vuoto per un valore predefinito."
+msgid "Optional. The specific AI model to use (e.g. gpt-6-luna). Leave empty for a sensible default."
+msgstr "Facoltativo. Il modello AI specifico da usare (es. gpt-6-luna). Lascia vuoto per un valore predefinito."
 
 msgid "Original"
 msgstr "Originale"
@@ -1103,8 +1103,8 @@ msgstr "Ottieni una chiave API %s ↗"
 msgid "Free keys end in “:fx”. The free tier covers 500,000 characters/month."
 msgstr "Le chiavi free finiscono in “:fx”. Il piano gratuito copre 500.000 caratteri/mese."
 
-msgid "Pay-as-you-go (needs a few dollars of credit). gpt-4o-mini is cheap and good."
-msgstr "A consumo (servono pochi dollari di credito). gpt-4o-mini è economico e valido."
+msgid "Pay-as-you-go (needs a few dollars of credit). gpt-6-luna is cheap and good."
+msgstr "A consumo (servono pochi dollari di credito). gpt-6-luna è economico e valido."
 
 msgid "Google Cloud Translation API key (requires a Google Cloud project with billing)."
 msgstr "Chiave API Google Cloud Translation (richiede un progetto Google Cloud con fatturazione)."

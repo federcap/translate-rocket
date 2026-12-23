@@ -1117,8 +1117,8 @@ msgid "Free keys end in “:fx”. Use “Check usage” below for your live mon
 msgstr "تنتهي المفاتيح المجانية بـ “:fx”. استخدم “التحقق من الاستخدام” أدناه لمعرفة حصتك الشهرية الحالية."
 
 #: src/Admin/Admin.php:2494
-msgid "Pay-as-you-go (needs a few dollars of credit). gpt-4o-mini is cheap and good."
-msgstr "الدفع حسب الاستخدام (يحتاج إلى رصيد ببضعة دولارات). gpt-4o-mini رخيص وجيد."
+msgid "Pay-as-you-go (needs a few dollars of credit). gpt-6-luna is cheap and good."
+msgstr "الدفع حسب الاستخدام (يحتاج إلى رصيد ببضعة دولارات). gpt-6-luna رخيص وجيد."
 
 #: src/Admin/Admin.php:2501
 msgid "Google Cloud Translation API key (requires a Google Cloud project with billing)."
@@ -1211,8 +1211,8 @@ msgid "Model"
 msgstr "النموذج"
 
 #: src/Admin/Admin.php:2624
-msgid "Optional. The specific AI model to use (e.g. gpt-4o-mini). Leave empty for a sensible default."
-msgstr "اختياري. نموذج الذكاء الاصطناعي المحدد المراد استخدامه (مثلًا gpt-4o-mini). اتركه فارغًا لاختيار افتراضي مناسب."
+msgid "Optional. The specific AI model to use (e.g. gpt-6-luna). Leave empty for a sensible default."
+msgstr "اختياري. نموذج الذكاء الاصطناعي المحدد المراد استخدامه (مثلًا gpt-6-luna). اتركه فارغًا لاختيار افتراضي مناسب."
 
 #: src/Admin/Admin.php:2635
 msgid "Pick a suggested model or type your own."

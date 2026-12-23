@@ -14,6 +14,13 @@ defined( 'ABSPATH' ) || exit;
  */
 class OpenAIProvider extends LlmProvider {
 
+	/**
+	 * Models that refused «reasoning_effort» in this request: asked without it from then on.
+	 *
+	 * @var array<string,bool>
+	 */
+	private static $no_effort = array();
+
 	public function id(): string {
 		return 'openai';
 	}
@@ -23,7 +30,7 @@ class OpenAIProvider extends LlmProvider {
 	}
 
 	protected function chat( string $prompt ): TranslationResult {
-		$model = $this->model() ?: 'gpt-4o-mini';
+		$model = $this->model() ?: 'gpt-6-luna';
 		// temperature 0 keeps the translation steady from one call to the next, but
 		// the reasoning models (o1, o3, o4-mini, gpt-5…) refuse any value but the
 		// default and answer 400 «Unsupported value: 'temperature'»: whoever picked
@@ -31,7 +38,14 @@ class OpenAIProvider extends LlmProvider {
 		// known to take it; and if a model we do not know yet refuses it too, one
 		// more try without it.
 		$temperatura = (bool) preg_match( '/^(gpt-4|gpt-3\.5|chatgpt)/i', $model );
-		$result      = $this->post_chat( $model, $prompt, $temperatura );
+		// 23/12/2026: gpt-6 models think before answering unless told not to: slower and dearer, and a translation does
+		// not need it. Not every gpt-6 model takes «none»: one that refuses it is asked again without the setting.
+		$effort = (bool) preg_match( '/^gpt-6/i', $model ) && ! isset( self::$no_effort[ $model ] );
+		$result = $this->post_chat( $model, $prompt, $temperatura, $effort );
+		if ( $effort && isset( $result['error'] ) && preg_match( '/reasoning[_. ]?effort/i', $result['error'] ) ) {
+			self::$no_effort[ $model ] = true;
+			$result                    = $this->post_chat( $model, $prompt, $temperatura );
+		}
 		if ( $temperatura && isset( $result['error'] ) && false !== stripos( $result['error'], 'temperature' ) ) {
 			$result = $this->post_chat( $model, $prompt, false );
 		}
@@ -55,7 +69,7 @@ class OpenAIProvider extends LlmProvider {
 	 *
 	 * @return array{body?:string,error?:string}
 	 */
-	private function post_chat( string $model, string $prompt, bool $temperatura ): array {
+	private function post_chat( string $model, string $prompt, bool $temperatura, bool $effort = false ): array {
 		$req = array(
 			'model'    => $model,
 			'messages' => array(
@@ -67,6 +81,9 @@ class OpenAIProvider extends LlmProvider {
 		);
 		if ( $temperatura ) {
 			$req['temperature'] = 0;
+		}
+		if ( $effort ) {
+			$req['reasoning_effort'] = 'none';
 		}
 		return $this->post(
 			'https://api.openai.com/v1/chat/completions',

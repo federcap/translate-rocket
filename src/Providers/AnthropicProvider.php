@@ -24,18 +24,22 @@ class AnthropicProvider extends LlmProvider {
 
 	protected function chat( string $prompt ): TranslationResult {
 		$model = $this->model() ?: 'claude-haiku-4-5';
-		$body  = wp_json_encode(
-			array(
-				'model'      => $model,
-				'max_tokens' => 4096,
-				'messages'   => array(
-					array(
-						'role'    => 'user',
-						'content' => $prompt,
-					),
+		$req   = array(
+			'model'      => $model,
+			'max_tokens' => 4096,
+			'messages'   => array(
+				array(
+					'role'    => 'user',
+					'content' => $prompt,
 				),
-			)
+			),
 		);
+		// 23/12/2026: Haiku 5.5 thinks by default, and what it thinks is paid and counts in max_tokens: off, a
+		// translation does not need it.
+		if ( preg_match( '/^claude-haiku-5/i', $model ) ) {
+			$req['thinking'] = array( 'type' => 'disabled' );
+		}
+		$body = wp_json_encode( $req );
 
 		$result = $this->post(
 			'https://api.anthropic.com/v1/messages',
@@ -52,7 +56,14 @@ class AnthropicProvider extends LlmProvider {
 		}
 
 		$data = json_decode( $result['body'] ?? '', true );
-		$text = $data['content'][0]['text'] ?? '';
+		// The newer models can put a «thinking» block before the answer: the text is the first block of type «text».
+		$text = '';
+		foreach ( (array) ( $data['content'] ?? array() ) as $block ) {
+			if ( is_array( $block ) && isset( $block['text'] ) && 'text' === ( $block['type'] ?? 'text' ) ) {
+				$text = (string) $block['text'];
+				break;
+			}
+		}
 		if ( '' === $text ) {
 			if ( 'refusal' === ( $data['stop_reason'] ?? '' ) ) {
 				return TranslationResult::fail( 'Anthropic: blocked by the safety filter (refusal).' );

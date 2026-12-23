@@ -1105,8 +1105,8 @@ msgid "Free keys end in “:fx”. Use “Check usage” below for your live mon
 msgstr "Ücretsiz anahtarlar “:fx” ile biter. Aylık güncel kotanız için aşağıdaki “Kullanımı kontrol et”i kullanın."
 
 #: src/Admin/Admin.php:2494
-msgid "Pay-as-you-go (needs a few dollars of credit). gpt-4o-mini is cheap and good."
-msgstr "Kullandıkça öde (birkaç dolarlık bakiye gerekir). gpt-4o-mini ucuz ve iyidir."
+msgid "Pay-as-you-go (needs a few dollars of credit). gpt-6-luna is cheap and good."
+msgstr "Kullandıkça öde (birkaç dolarlık bakiye gerekir). gpt-6-luna ucuz ve iyidir."
 
 #: src/Admin/Admin.php:2501
 msgid "Google Cloud Translation API key (requires a Google Cloud project with billing)."
@@ -1199,8 +1199,8 @@ msgid "Model"
 msgstr "Model"
 
 #: src/Admin/Admin.php:2624
-msgid "Optional. The specific AI model to use (e.g. gpt-4o-mini). Leave empty for a sensible default."
-msgstr "İsteğe bağlı. Kullanılacak belirli yapay zekâ modeli (ör. gpt-4o-mini). Makul bir varsayılan için boş bırakın."
+msgid "Optional. The specific AI model to use (e.g. gpt-6-luna). Leave empty for a sensible default."
+msgstr "İsteğe bağlı. Kullanılacak belirli yapay zekâ modeli (ör. gpt-6-luna). Makul bir varsayılan için boş bırakın."
 
 #: src/Admin/Admin.php:2635
 msgid "Pick a suggested model or type your own."

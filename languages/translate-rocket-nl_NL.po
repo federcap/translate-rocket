@@ -744,8 +744,8 @@ msgstr "Tekstvertaling"
 msgid "Free keys end in “:fx”. Use “Check usage” below for your live monthly quota."
 msgstr "Gratis sleutels eindigen op \":fx\". Gebruik hieronder \"Verbruik bekijken\" voor je actuele maandquotum."
 
-msgid "Pay-as-you-go (needs a few dollars of credit). gpt-4o-mini is cheap and good."
-msgstr "Betalen naar gebruik (een paar dollar tegoed nodig). gpt-4o-mini is goedkoop en goed."
+msgid "Pay-as-you-go (needs a few dollars of credit). gpt-6-luna is cheap and good."
+msgstr "Betalen naar gebruik (een paar dollar tegoed nodig). gpt-6-luna is goedkoop en goed."
 
 msgid "Google Cloud Translation API key (requires a Google Cloud project with billing)."
 msgstr "API-sleutel van Google Cloud Translation (vereist een Google Cloud-project met facturering)."
@@ -816,8 +816,8 @@ msgstr "1 = als eerste proberen. Aanbieders zonder prioriteit worden alleen gebr
 msgid "Model"
 msgstr "Model"
 
-msgid "Optional. The specific AI model to use (e.g. gpt-4o-mini). Leave empty for a sensible default."
-msgstr "Optioneel. Het te gebruiken AI-model (bijv. gpt-4o-mini). Laat leeg voor een verstandige standaard."
+msgid "Optional. The specific AI model to use (e.g. gpt-6-luna). Leave empty for a sensible default."
+msgstr "Optioneel. Het te gebruiken AI-model (bijv. gpt-6-luna). Laat leeg voor een verstandige standaard."
 
 msgid "Pick a suggested model or type your own."
 msgstr "Kies een voorgesteld model of typ je eigen model."

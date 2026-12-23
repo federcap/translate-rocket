@@ -1103,7 +1103,7 @@ msgid "Free keys end in “:fx”. Use “Check usage” below for your live mon
 msgstr ""
 
 #: src/Admin/Admin.php:2494
-msgid "Pay-as-you-go (needs a few dollars of credit). gpt-4o-mini is cheap and good."
+msgid "Pay-as-you-go (needs a few dollars of credit). gpt-6-luna is cheap and good."
 msgstr ""
 
 #: src/Admin/Admin.php:2501
@@ -1197,7 +1197,7 @@ msgid "Model"
 msgstr ""
 
 #: src/Admin/Admin.php:2624
-msgid "Optional. The specific AI model to use (e.g. gpt-4o-mini). Leave empty for a sensible default."
+msgid "Optional. The specific AI model to use (e.g. gpt-6-luna). Leave empty for a sensible default."
 msgstr ""
 
 #: src/Admin/Admin.php:2635

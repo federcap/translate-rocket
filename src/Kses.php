@@ -200,23 +200,31 @@ class Kses {
 		// engine escapes text itself). A comment could swallow what follows it: dropped.
 		$masked = \TranslateRocket\Frontend\InlineText::mask_parts( $translation );
 		$masked = (string) preg_replace( '/<!--[\s\S]*?(?:-->|$)/', '', $masked );
-		$masked = (string) preg_replace_callback(
-			'/<\/?[a-zA-Z][^<>]*>/',
-			static function ( $m ) use ( $rules, $original ) {
-				// 4/11/2026 (translaterocket.com stuck at 99,9%): a tag written letter for letter in the
-				// original is not new markup: it is the text of a code example («<link rel="alternate"
-				// hreflang="it" …>» in an article about hreflang, and in its meta description), shown on
-				// the page as it is. Stripping it emptied the translation, refused forever. Not for the
-				// tags whose CONTENT runs or loads (script, style…): there the danger is what a
-				// translation puts between the two tags, and copying the tags would let it through.
-				if ( false !== strpos( (string) $original, $m[0] )
-					&& ! preg_match( '/^<\/?(?:script|style|iframe|frame|frameset|object|embed|applet|noscript|template|textarea|svg|math)\b/i', $m[0] ) ) {
-					return $m[0];
-				}
-				return wp_kses( $m[0], $rules );
-			},
-			$masked
-		);
+		$clean  = static function ( $m ) use ( $rules, $original ) {
+			// 4/11/2026 (translaterocket.com stuck at 99,9%): a tag written letter for letter in the
+			// original is not new markup: it is the text of a code example («<link rel="alternate"
+			// hreflang="it" …>» in an article about hreflang, and in its meta description), shown on
+			// the page as it is. Stripping it emptied the translation, refused forever. Not for the
+			// tags whose CONTENT runs or loads (script, style…): there the danger is what a
+			// translation puts between the two tags, and copying the tags would let it through.
+			if ( false !== strpos( (string) $original, $m[0] )
+				&& ! preg_match( '/^<\/?(?:script|style|iframe|frame|frameset|object|embed|applet|noscript|template|textarea|svg|math)\b/i', $m[0] ) ) {
+				return $m[0];
+			}
+			return wp_kses( $m[0], $rules );
+		};
+		// 23/12/2026 (security review): «<img onerror=… a="<x>">» — the inner tag went away and what was left around it
+		// became a whole tag nobody had looked at. So: again, until a pass changes nothing; never more than a few.
+		for ( $i = 0; $i < 10; $i++ ) {
+			$before = $masked;
+			$masked = (string) preg_replace_callback( '/<\/?[a-zA-Z][^<>]*>/', $clean, $masked );
+			if ( $before === $masked ) {
+				break;
+			}
+		}
+		if ( 10 === $i ) {
+			$masked = str_replace( '<', '&lt;', $masked ); // nested on purpose, deeper than any real text: shown as text
+		}
 		// 14/10/2026 (security inventory): a tag left open («<img src=x onerror=…» with no «>») was
 		// not a tag for the line above, so it stayed as it was, and on the page the browser closed it
 		// with the «>» of the next tag, «onerror» included. A «<» that does not open a whole tag is text.

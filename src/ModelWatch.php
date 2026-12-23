@@ -70,7 +70,7 @@ class ModelWatch {
 		$all = array(
 			'groq'       => 'openai/gpt-oss-120b',
 			'openrouter' => \TranslateRocket\Providers\OpenRouterProvider::FREE_MODELS[0],
-			'openai'     => 'gpt-4o-mini',
+			'openai'     => 'gpt-6-luna',
 			'gemini'     => 'gemini-flash-lite-latest',
 			'anthropic'  => 'claude-haiku-4-5',
 			'deepseek'   => \TranslateRocket\Providers\DeepSeekProvider::MODELS[0],
@@ -136,7 +136,10 @@ class ModelWatch {
 
 		// A fresh list: yesterday's would still show a model retired this morning.
 		$lists = self::lists( $provider, true );
-		if ( ! empty( $lists['all'] ) && self::present( $old, $lists['all'] ) ) {
+		// 23/12/2026: OpenAI lists the short names too. A key that lists only a dated copy (gpt-4o-2024-05-13) has lost
+		// «gpt-4o», and the provider has just said so: there, the name must be in the list as it is.
+		$there = 'openai' === $id ? in_array( $old, (array) $lists['all'], true ) : self::present( $old, (array) $lists['all'] );
+		if ( ! empty( $lists['all'] ) && $there ) {
 			// The provider still lists it: the 400 was about something else, and a model that exists is never replaced.
 			return $result;
 		}
@@ -276,6 +279,31 @@ class ModelWatch {
 		// Without a list (the provider did not answer) only the recommended model is worth one try.
 		if ( '' !== $rec && $rec !== $old && ( empty( $all ) || self::present( $rec, $all ) ) ) {
 			$out[] = $rec;
+		}
+		// 23/12/2026: OpenAI closes the gpt-4o and gpt-4.1 families on 14/1/2027. A key that does not list the
+		// recommended model must not land, by likeness of name, on another model of a closing family or on one made for
+		// something else (search, code): the small models first, the newest version first.
+		if ( 'openai' === $id ) {
+			$fit = array_values(
+				array_filter(
+					$offer,
+					static function ( $one ) {
+						return ! preg_match( '/^(gpt-3|gpt-4|chatgpt|ft:)|search|codex|instruct|research|-pro\b/i', (string) $one );
+					}
+				)
+			);
+			if ( ! empty( $fit ) ) {
+				usort(
+					$fit,
+					static function ( $a, $b ) {
+						$small = static function ( $m ) {
+							return preg_match( '/luna|nano|mini/i', (string) $m ) ? 1 : 0;
+						};
+						return $small( $b ) <=> $small( $a ) ?: strnatcmp( (string) $b, (string) $a );
+					}
+				);
+				$offer = $fit;
+			}
 		}
 		$best = '';
 		$long = 5; // at least six characters in common: «gpt-4o», «gemini», «qwen3.»
@@ -578,7 +606,7 @@ class ModelWatch {
 		$ai_page = admin_url( 'admin.php?page=translate-rocket-ai' );
 		$code    = static function ( string $model ): string {
 			// A model id can be 40 characters with no space: on a phone it breaks instead of widening the page.
-			return '<code style="word-break:break-all">' . esc_html( $model ) . '</code>';
+			return '<code style="overflow-wrap:anywhere">' . esc_html( $model ) . '</code>';
 		};
 		$button  = static function ( string $url, string $label, bool $primary = false ): string {
 			return '<a class="button button-small' . ( $primary ? ' button-primary' : '' ) . '" href="' . esc_url( $url ) . '">' . esc_html( $label ) . '</a>';

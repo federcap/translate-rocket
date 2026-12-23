@@ -741,8 +741,8 @@ msgstr "文字列の翻訳"
 msgid "Free keys end in “:fx”. Use “Check usage” below for your live monthly quota."
 msgstr "無料のキーは「:fx」で終わります。今月の残量は下の「使用量を確認」で見られます。"
 
-msgid "Pay-as-you-go (needs a few dollars of credit). gpt-4o-mini is cheap and good."
-msgstr "従量課金です (数ドルのクレジットが必要)。gpt-4o-miniは安価で品質も十分です。"
+msgid "Pay-as-you-go (needs a few dollars of credit). gpt-6-luna is cheap and good."
+msgstr "従量課金です (数ドルのクレジットが必要)。gpt-6-lunaは安価で品質も十分です。"
 
 msgid "Google Cloud Translation API key (requires a Google Cloud project with billing)."
 msgstr "Google Cloud Translation APIのキーです (課金を有効にしたGoogle Cloudプロジェクトが必要)。"
@@ -813,8 +813,8 @@ msgstr "1が最優先です。優先順位のないプロバイダーは、上�
 msgid "Model"
 msgstr "モデル"
 
-msgid "Optional. The specific AI model to use (e.g. gpt-4o-mini). Leave empty for a sensible default."
-msgstr "任意です。使用するAIモデルを指定します (例: gpt-4o-mini)。空欄にすると適切な既定値が使われます。"
+msgid "Optional. The specific AI model to use (e.g. gpt-6-luna). Leave empty for a sensible default."
+msgstr "任意です。使用するAIモデルを指定します (例: gpt-6-luna)。空欄にすると適切な既定値が使われます。"
 
 msgid "Pick a suggested model or type your own."
 msgstr "候補からモデルを選ぶか、自分で入力してください。"

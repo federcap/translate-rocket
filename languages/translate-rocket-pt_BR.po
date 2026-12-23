@@ -694,8 +694,8 @@ msgstr "Tradução de strings"
 msgid "Free keys end in “:fx”. Use “Check usage” below for your live monthly quota."
 msgstr "As chaves gratuitas terminam em “:fx”. Use “Verificar uso” abaixo para sua cota mensal ativa."
 
-msgid "Pay-as-you-go (needs a few dollars of credit). gpt-4o-mini is cheap and good."
-msgstr "Pré-pago (precisa de alguns dólares de crédito). gpt-4o-mini é barato e bom."
+msgid "Pay-as-you-go (needs a few dollars of credit). gpt-6-luna is cheap and good."
+msgstr "Pré-pago (precisa de alguns dólares de crédito). gpt-6-luna é barato e bom."
 
 msgid "Google Cloud Translation API key (requires a Google Cloud project with billing)."
 msgstr "Chave do Google Cloud Translation API (requer um projeto do Google Cloud com faturamento)."
@@ -757,8 +757,8 @@ msgstr "1 = tente primeiro. Provedores sem prioridade são utilizados apenas com
 msgid "Model"
 msgstr "Modelo"
 
-msgid "Optional. The specific AI model to use (e.g. gpt-4o-mini). Leave empty for a sensible default."
-msgstr "Opcional. O modelo de IA específico a ser usado (por exemplo, gpt-4o-mini). Deixe em branco para um padrão sensato."
+msgid "Optional. The specific AI model to use (e.g. gpt-6-luna). Leave empty for a sensible default."
+msgstr "Opcional. O modelo de IA específico a ser usado (por exemplo, gpt-6-luna). Deixe em branco para um padrão sensato."
 
 msgid "Pick a suggested model or type your own."
 msgstr "Escolha um modelo sugerido ou digite o seu próprio."

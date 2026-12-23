@@ -5,7 +5,7 @@ Tags: translate, translation, multilingual, language, woocommerce
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.8.98
+Stable tag: 1.8.99
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -223,6 +223,14 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 
 == Changelog ==
 
+= 1.8.99 =
+* OpenAI closes gpt-4o, gpt-4o-mini, gpt-4.1 and gpt-4.1-mini on 14 January 2027. The recommended OpenAI model is now gpt-6-luna. If you saved one of the old models it keeps working until OpenAI turns it off; then TranslateRocket moves to gpt-6-luna by itself and tells you.
+* Suggested models updated: Gemini 3.5 Flash-Lite in place of Gemini 2.5 Flash, and Claude Haiku 5.5 as a choice.
+* Fix: «Translate my site» no longer ends with «Failed to fetch» when the connection with your site drops for a few minutes.
+* Fix: when two AI engines retired a model, only one of the two notices was shown.
+* Improved: on a phone, buttons on two lines, notices and flags line up better, also in German and in languages written from right to left.
+* Security: stricter cleaning of the markup inside a translation.
+
 = 1.8.98 =
 * Fix: the Complianz fix of 1.8.97 worked for documents placed with the shortcode. The cookie policy placed with the Complianz block, and the [cmplz-cookies] list, now keep their services on translated pages too.
 
@@ -286,10 +294,10 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 = 1.8.85 =
 * Fix: «Translate my site» could stop with «HTTP 500» on hosts that give PHP 30 seconds and do not let plugins ask for more, when the free engine answered slowly. Each step now stays inside the time the host allows, and the free engine stops between one sentence and the next when the step is over. The error report also says which step failed.
 
-= 1.8.84 =
-* Fix: on some sites a translated page address answered 404 (for example /es/sobre-nosotros/), while the original address sent visitors there with a redirect. It happened when the theme or a plugin hides pages from the site search, or changes the site's queries. Translated addresses are now found directly, on every site.
-
 == Upgrade Notice ==
+
+= 1.8.99 =
+OpenAI closes the gpt-4o and gpt-4.1 models on 14 January 2027: the recommended model is now gpt-6-luna. Fix: «Failed to fetch» in «Translate my site».
 
 = 1.8.98 =
 Fix: the cookie policy placed with the Complianz block keeps its services on translated pages.

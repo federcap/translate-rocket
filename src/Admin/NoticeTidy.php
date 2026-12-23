@@ -24,7 +24,7 @@ class NoticeTidy {
 	/**
 	 * Our notices, most important first (data-trrocket values).
 	 */
-	const ORDER = array( 'coexist-live', 'coexist', 'provider-down', 'preview', 'copy', 'copy-cleanup', 'changed', 'welcome', 'review', 'donate' );
+	const ORDER = array( 'coexist-live', 'coexist', 'provider-down', 'preview', 'copy', 'copy-cleanup', 'changed', 'model-watch', 'welcome', 'review', 'donate' );
 
 	/**
 	 * Whether output is being captured.
@@ -117,7 +117,14 @@ class NoticeTidy {
 				continue;
 			}
 			if ( $node->hasAttribute( 'data-trrocket' ) ) {
-				$own[ $node->getAttribute( 'data-trrocket' ) ] = $doc->saveHTML( $node );
+				$chiave = $node->getAttribute( 'data-trrocket' );
+				// 23/12/2026: one notice per engine. With two of them only the last was left, and «a newer model is available»
+				// for one engine hid «retired the model» of another. The retired ones come first; the news wait their turn.
+				if ( 'model-watch' === $chiave && isset( $own[ $chiave ] ) ) {
+					$own[ $chiave ] .= 'newer' === $node->getAttribute( 'data-state' ) ? '' : $doc->saveHTML( $node );
+					continue;
+				}
+				$own[ $chiave ] = $doc->saveHTML( $node );
 				continue;
 			}
 			$class = ' ' . $node->getAttribute( 'class' ) . ' ';

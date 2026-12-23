@@ -3877,9 +3877,10 @@ JS;
 			'openai'    => array(
 				'label'  => 'OpenAI',
 				'model'  => true,
-				'help'   => __( 'Pay-as-you-go (needs a few dollars of credit). gpt-4o-mini is cheap and good.', 'translate-rocket' ),
-				'models' => array( 'gpt-4o-mini', 'gpt-4o', 'gpt-4.1-mini', 'gpt-4.1' ),
-				'recommended' => 'gpt-4o-mini',
+				'help'   => __( 'Pay-as-you-go (needs a few dollars of credit). gpt-6-luna is cheap and good.', 'translate-rocket' ),
+				// 23/12/2026: gpt-4o, gpt-4o-mini, gpt-4.1 and gpt-4.1-mini leave the OpenAI API on 14/1/2027.
+				'models' => array( 'gpt-6-luna' ),
+				'recommended' => 'gpt-6-luna',
 				'signup' => 'https://platform.openai.com/api-keys',
 			),
 			'google'    => array(
@@ -3892,7 +3893,7 @@ JS;
 				'label'  => 'Google Gemini',
 				'model'  => true,
 				'help'   => __( 'Has a free tier — create a key in Google AI Studio at no cost.', 'translate-rocket' ),
-				'models' => array( 'gemini-flash-lite-latest', 'gemini-flash-latest', 'gemini-2.5-flash', 'gemini-2.5-flash-lite' ),
+				'models' => array( 'gemini-flash-lite-latest', 'gemini-flash-latest', 'gemini-3.5-flash-lite', 'gemini-2.5-flash-lite' ),
 				'recommended' => 'gemini-flash-lite-latest',
 				'signup' => 'https://aistudio.google.com/apikey',
 			),
@@ -3900,7 +3901,7 @@ JS;
 				'label'  => 'Anthropic (Claude)',
 				'model'  => true,
 				'help'   => __( 'Pay-as-you-go on the Anthropic API (separate from a Claude.ai subscription).', 'translate-rocket' ),
-				'models' => array( 'claude-haiku-4-5', 'claude-sonnet-4-6', 'claude-opus-4-8' ),
+				'models' => array( 'claude-haiku-4-5', 'claude-haiku-5-5', 'claude-sonnet-4-6', 'claude-opus-4-8' ),
 				'recommended' => 'claude-haiku-4-5',
 				'signup' => 'https://console.anthropic.com/settings/keys',
 			),
@@ -5102,7 +5103,7 @@ JS;
 		echo View::toggle( $current ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in toggle().
 		echo '</nav>';
 		// On a phone the buttons are one row that scrolls sideways: bring the current one into view.
-		echo '<script>(function(){var n=document.querySelector(".trr-nav"),a=n&&n.querySelector(":scope > a.is-active:not(.trr-nav-phone),:scope > a.trr-nav-phone.is-active");if(a&&n.scrollWidth>n.clientWidth){n.scrollLeft=Math.max(0,a.offsetLeft-n.offsetLeft-16);}'
+		echo '<script>(function(){var n=document.querySelector(".trr-nav"),a=n&&n.querySelector(":scope > a.is-active:not(.trr-nav-phone),:scope > a.trr-nav-phone.is-active");if(a&&n.scrollWidth>n.clientWidth){var q=a.getBoundingClientRect(),w=n.getBoundingClientRect();n.scrollLeft+="rtl"===getComputedStyle(n).direction?q.right-w.right+16:q.left-w.left-16;}'
 			. 'var m=n&&n.querySelector(".trr-nav-more");if(m){document.addEventListener("click",function(e){if(m.open&&!m.contains(e.target)){m.open=false;}});document.addEventListener("keydown",function(e){if("Escape"===e.key){m.open=false;}});}})();</script>';
 
 		// Gli avvisi (nostri e di altri plugin) WordPress li stampa SOPRA la schermata, e il
@@ -5514,7 +5515,7 @@ JS
 									<?php if ( ! empty( $def['guide'] ) ) : ?>
 										<details class="trr-ai-guide" style="margin:8px 0;padding:6px 10px;background:#f6f7f7;border:1px solid #dcdcde;border-radius:6px"<?php echo $has_key ? '' : ' open'; ?>>
 											<summary style="cursor:pointer;font-weight:600">&#128273; <?php esc_html_e( 'Get your free key in 2 minutes', 'translate-rocket' ); ?></summary>
-											<ol style="margin:6px 0 4px 20px">
+											<ol style="margin:6px 0 4px;margin-inline-start:20px">
 												<?php foreach ( (array) $def['guide'] as $passo ) : ?>
 													<li><?php echo wp_kses( (string) $passo, array( 'a' => array( 'href' => array(), 'target' => array(), 'rel' => array() ), 'strong' => array(), 'code' => array() ) ); ?></li>
 												<?php endforeach; ?>
@@ -5610,7 +5611,7 @@ JS
 								</tr>
 							<?php if ( $def['model'] ) : ?>
 								<tr>
-									<th scope="row"><?php esc_html_e( 'Model', 'translate-rocket' ); ?> <?php $this->info( __( 'Optional. The specific AI model to use (e.g. gpt-4o-mini). Leave empty for a sensible default.', 'translate-rocket' ) ); ?></th>
+									<th scope="row"><?php esc_html_e( 'Model', 'translate-rocket' ); ?> <?php $this->info( __( 'Optional. The specific AI model to use (e.g. gpt-6-luna). Leave empty for a sensible default.', 'translate-rocket' ) ); ?></th>
 									<td>
 										<input type="text" class="regular-text" list="trrocket-models-<?php echo esc_attr( $pid ); ?>"
 											name="providers[<?php echo esc_attr( $pid ); ?>][model]"
@@ -6676,7 +6677,7 @@ JS
 					<p class="description" style="margin-top:8px">
 						<?php esc_html_e( 'The report above says what your site is running. It cannot say what you are seeing. Send what you can, a screenshot on its own is already a lot, but when a message has these, the answer is usually a fix instead of a question.', 'translate-rocket' ); ?>
 					</p>
-					<ol class="description" style="margin-left:18px">
+					<ol class="description" style="margin-inline-start:18px">
 						<li><?php esc_html_e( 'The address of a page where it happens. A test or staging site is perfect. If the site is not public, a screenshot instead.', 'translate-rocket' ); ?></li>
 						<li><?php esc_html_e( 'The exact words that stay untranslated or come back wrong, copied and pasted. Two words are enough to find them.', 'translate-rocket' ); ?></li>
 						<li>
@@ -6687,11 +6688,11 @@ JS
 						<?php esc_html_e( 'If a "Fatal error" line appeared anywhere, copy that whole line too, with the file name and the number at the end.', 'translate-rocket' ); ?>
 					</p>
 				</details>
-				<p style="margin:12px 0 0">
+				<p style="margin:12px 0 0;display:flex;flex-wrap:wrap;gap:6px">
 					<a class="button" href="https://wordpress.org/support/plugin/translate-rocket/" target="_blank" rel="noopener">
 						<?php esc_html_e( 'Open a topic on WordPress.org', 'translate-rocket' ); ?> &#8599;
 					</a>
-					<a class="button" href="https://translaterocket.com/support/" target="_blank" rel="noopener" style="margin-left:6px">
+					<a class="button" href="https://translaterocket.com/support/" target="_blank" rel="noopener">
 						<?php esc_html_e( 'Or open the support site', 'translate-rocket' ); ?> &#8599;
 					</a>
 				</p>
@@ -7269,7 +7270,7 @@ JS;
 						<span><strong><?php esc_html_e( 'Free AI, with your own free account (recommended)', 'translate-rocket' ); ?></strong><br><?php esc_html_e( 'A Groq key: 2 minutes with a Google account, no card. About 1,000 translations a day, good quality, in any browser — phones and Firefox included.', 'translate-rocket' ); ?></span>
 					</label>
 					<div class="trr-wiz-free">
-						<ol style="margin:6px 0 8px 22px">
+						<ol style="margin:6px 0 8px;margin-inline-start:22px">
 							<li><?php echo wp_kses( sprintf( /* translators: %s: link to the Groq console */ __( 'Open %s and sign in with Google.', 'translate-rocket' ), '<a href="https://console.groq.com/keys" target="_blank" rel="noopener">console.groq.com/keys ↗</a>' ), array( 'a' => array( 'href' => array(), 'target' => array(), 'rel' => array() ) ) ); ?></li>
 							<li><?php echo wp_kses( __( 'Press <strong>Create API Key</strong>, give it any name, and copy the key (it starts with <code>gsk_</code>).', 'translate-rocket' ), array( 'strong' => array(), 'code' => array() ) ); ?></li>
 							<li><?php esc_html_e( 'Paste it here:', 'translate-rocket' ); ?></li>
@@ -7619,7 +7620,7 @@ JS;
 			<?php if ( empty( $targets ) && ! View::simple() ) : ?>
 				<div class="trrocket-card" style="border-left:4px solid #4f46e5">
 					<h2>🚀 <?php esc_html_e( 'Quick start', 'translate-rocket' ); ?></h2>
-					<ol style="margin:0 0 4px 18px;line-height:1.9">
+					<ol style="margin:0 0 4px;margin-inline-start:18px;line-height:1.9">
 						<li><?php esc_html_e( 'Choose your site language and the languages to translate into — right below.', 'translate-rocket' ); ?></li>
 						<li>
 							<?php
@@ -7950,14 +7951,14 @@ JS;
 							<th scope="row"><?php esc_html_e( 'Flags', 'translate-rocket' ); ?> <?php $this->info( __( 'A language spoken in several countries can show the flag of your country in the language switcher: German with the Austrian or Swiss flag, English with the American one, Spanish with the Mexican one, and so on. Only the flag changes: the language, its address (/de/) and the translations stay the same.', 'translate-rocket' ) ); ?></th>
 							<td>
 								<?php foreach ( $trr_flang as $trr_l ) : ?>
-									<fieldset class="trr-flag-row" style="margin-bottom:10px;text-align:left;">
-										<legend style="font-weight:600;margin-bottom:4px;text-align:left;"><?php echo esc_html( Languages::label( $trr_l ) ); ?></legend>
+									<fieldset class="trr-flag-row" style="margin-bottom:10px;text-align:start;">
+										<legend style="font-weight:600;margin-bottom:4px;text-align:start;"><?php echo esc_html( Languages::label( $trr_l ) ); ?></legend>
 										<?php
 										$trr_ora = (string) ( $trr_fsel[ $trr_l ] ?? '' );
 										$trr_ora = isset( $trr_va[ $trr_l ][ $trr_ora ] ) ? $trr_ora : (string) array_key_first( $trr_va[ $trr_l ] );
 										foreach ( $trr_va[ $trr_l ] as $trr_c => $trr_nome ) :
 											?>
-											<label style="display:inline-flex;align-items:center;gap:5px;margin:0 14px 6px 0;">
+											<label style="display:inline-flex;align-items:center;gap:5px;margin:0 0 6px;margin-inline-end:14px;">
 												<input type="radio" name="flag_choice[<?php echo esc_attr( $trr_l ); ?>]" value="<?php echo esc_attr( $trr_c ); ?>" <?php checked( $trr_ora, $trr_c ); ?> />
 												<span class="trrocket-flag"><?php echo wp_kses( \TranslateRocket\Flags::country( $trr_c ), \TranslateRocket\Kses::html_rules() ); ?></span>
 												<?php echo esc_html( $trr_nome ); ?>

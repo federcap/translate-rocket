@@ -74,7 +74,7 @@ class Settings {
 			'providers'                => array(
 				'openai'    => array(
 					'api_key' => '',
-					'model'   => 'gpt-4o-mini',
+					'model'   => 'gpt-6-luna',
 				),
 				'anthropic' => array(
 					'api_key' => '',

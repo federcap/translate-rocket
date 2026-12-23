@@ -1102,8 +1102,8 @@ msgid "Free keys end in “:fx”. Use “Check usage” below for your live mon
 msgstr "Kunci gratis berakhiran “:fx”. Gunakan “Periksa pemakaian” di bawah untuk kuota bulanan Anda saat ini."
 
 #: src/Admin/Admin.php:2494
-msgid "Pay-as-you-go (needs a few dollars of credit). gpt-4o-mini is cheap and good."
-msgstr "Bayar sesuai pemakaian (perlu saldo beberapa dolar). gpt-4o-mini murah dan bagus."
+msgid "Pay-as-you-go (needs a few dollars of credit). gpt-6-luna is cheap and good."
+msgstr "Bayar sesuai pemakaian (perlu saldo beberapa dolar). gpt-6-luna murah dan bagus."
 
 #: src/Admin/Admin.php:2501
 msgid "Google Cloud Translation API key (requires a Google Cloud project with billing)."
@@ -1196,8 +1196,8 @@ msgid "Model"
 msgstr "Model"
 
 #: src/Admin/Admin.php:2624
-msgid "Optional. The specific AI model to use (e.g. gpt-4o-mini). Leave empty for a sensible default."
-msgstr "Opsional. Model AI tertentu yang dipakai (mis. gpt-4o-mini). Kosongkan untuk bawaan yang wajar."
+msgid "Optional. The specific AI model to use (e.g. gpt-6-luna). Leave empty for a sensible default."
+msgstr "Opsional. Model AI tertentu yang dipakai (mis. gpt-6-luna). Kosongkan untuk bawaan yang wajar."
 
 #: src/Admin/Admin.php:2635
 msgid "Pick a suggested model or type your own."
