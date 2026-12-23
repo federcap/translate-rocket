@@ -8590,3 +8590,77 @@ msgstr "Przeciągnij po wszystkim, czego nie chcesz wysyłać."
 
 msgid "Undo the last one"
 msgstr "Usuń ostatnie zakrycie"
+
+msgid "No key ready to use was found in WordPress. Add one in Settings → Connectors."
+msgstr "W WordPressie nie znaleziono klucza gotowego do użycia. Dodaj go w Ustawienia → Łączniki."
+
+msgid "Translates through WordPress, with the key saved in Settings → Connectors."
+msgstr "Tłumaczy przez WordPressa, kluczem zapisanym w Ustawienia → Łączniki."
+
+msgid "The key stays in WordPress: TranslateRocket never reads, copies or shows it."
+msgstr "Klucz zostaje w WordPressie: TranslateRocket nigdy go nie odczytuje, nie kopiuje ani nie pokazuje."
+
+msgid "A key saved in WordPress, in Settings → Connectors"
+msgstr "Klucz zapisany w WordPressie, w Ustawienia → Łączniki"
+
+#, php-format
+msgid "Use the %s key already saved in WordPress"
+msgstr "Użyj klucza %s zapisanego już w WordPressie"
+
+#, php-format
+msgid "Your texts go to %1$s, only when a translation is made, and your account at %1$s pays for them."
+msgstr "Teksty trafiają do %1$s tylko podczas tłumaczenia, a płaci za nie Twoje konto %1$s."
+
+msgid "Done: TranslateRocket now translates with the key saved in WordPress. Press «Test this text» below to try it."
+msgstr "Gotowe: TranslateRocket tłumaczy teraz kluczem zapisanym w WordPressie. Kliknij poniżej «Przetestuj ten tekst», aby go wypróbować."
+
+msgid "TranslateRocket no longer uses the WordPress key. The key is still saved in WordPress."
+msgstr "TranslateRocket nie używa już klucza z WordPressa. Klucz pozostaje zapisany w WordPressie."
+
+msgid "You already have an AI key in WordPress"
+msgstr "Masz już klucz AI w WordPressie"
+
+#, php-format
+msgid "TranslateRocket can translate with the %s key saved in Settings → Connectors. There is nothing to copy."
+msgstr "TranslateRocket może tłumaczyć kluczem %s zapisanym w Ustawienia → Łączniki. Nie trzeba niczego kopiować."
+
+msgid "Use the WordPress key"
+msgstr "Użyj klucza z WordPressa"
+
+msgid "Or use another key saved in WordPress. Your texts then go to that provider, and your account there pays."
+msgstr "Możesz też użyć innego klucza zapisanego w WordPressie. Teksty trafią wtedy do tego dostawcy, a zapłaci Twoje konto u niego."
+
+msgid "This version of WordPress has no saved AI keys: they need WordPress 7.0 or later."
+msgstr "Ta wersja WordPressa nie ma zapisanych kluczy AI: potrzebny jest WordPress 7.0 lub nowszy."
+
+msgid "The AI features of WordPress are switched off on this site."
+msgstr "Funkcje AI WordPressa są w tej witrynie wyłączone."
+
+msgid "The plugin that connects WordPress to this provider is switched off or was removed."
+msgstr "Wtyczka łącząca WordPressa z tym dostawcą jest wyłączona lub została usunięta."
+
+msgid "The key is no longer in Settings → Connectors."
+msgstr "Klucza nie ma już w Ustawienia → Łączniki."
+
+#, php-format
+msgid "TranslateRocket cannot use the %s key of WordPress."
+msgstr "TranslateRocket nie może użyć klucza %s z WordPressa."
+
+msgid "Your other engines carry on, if you have any."
+msgstr "Pozostałe silniki działają dalej, jeśli jakieś masz."
+
+msgid "Open Connectors"
+msgstr "Otwórz Łączniki"
+
+msgid "Stop using the WordPress key"
+msgstr "Przestań używać klucza z WordPressa"
+
+msgid "Key to use"
+msgstr "Klucz do użycia"
+
+#, php-format
+msgid "WordPress key (%s)"
+msgstr "Klucz z WordPressa (%s)"
+
+msgid "WordPress blocked this AI request: its AI features are switched off, or another plugin does not allow it."
+msgstr "WordPress zablokował to żądanie AI: jego funkcje AI są wyłączone albo nie pozwala na nie inna wtyczka."

@@ -9363,3 +9363,77 @@ msgstr "在不想发送的内容上拖动即可遮盖。"
 
 msgid "Undo the last one"
 msgstr "撤销上一个遮盖"
+
+msgid "No key ready to use was found in WordPress. Add one in Settings → Connectors."
+msgstr "在 WordPress 中没有找到可用的密钥。请在“设置 → 连接”中添加。"
+
+msgid "Translates through WordPress, with the key saved in Settings → Connectors."
+msgstr "通过 WordPress 翻译，使用保存在“设置 → 连接”中的密钥。"
+
+msgid "The key stays in WordPress: TranslateRocket never reads, copies or shows it."
+msgstr "密钥保留在 WordPress 中：TranslateRocket 从不读取、复制或显示它。"
+
+msgid "A key saved in WordPress, in Settings → Connectors"
+msgstr "保存在 WordPress“设置 → 连接”中的密钥"
+
+#, php-format
+msgid "Use the %s key already saved in WordPress"
+msgstr "使用已保存在 WordPress 中的 %s 密钥"
+
+#, php-format
+msgid "Your texts go to %1$s, only when a translation is made, and your account at %1$s pays for them."
+msgstr "您的文本只在翻译时发送给 %1$s，费用由您的 %1$s 账户支付。"
+
+msgid "Done: TranslateRocket now translates with the key saved in WordPress. Press «Test this text» below to try it."
+msgstr "完成：TranslateRocket 现在使用保存在 WordPress 中的密钥翻译。点击下方的「测试此文本」试一试。"
+
+msgid "TranslateRocket no longer uses the WordPress key. The key is still saved in WordPress."
+msgstr "TranslateRocket 不再使用 WordPress 的密钥。密钥仍保存在 WordPress 中。"
+
+msgid "You already have an AI key in WordPress"
+msgstr "您在 WordPress 中已有 AI 密钥"
+
+#, php-format
+msgid "TranslateRocket can translate with the %s key saved in Settings → Connectors. There is nothing to copy."
+msgstr "TranslateRocket 可以使用保存在“设置 → 连接”中的 %s 密钥翻译，无需复制任何内容。"
+
+msgid "Use the WordPress key"
+msgstr "使用 WordPress 的密钥"
+
+msgid "Or use another key saved in WordPress. Your texts then go to that provider, and your account there pays."
+msgstr "或者使用保存在 WordPress 中的另一个密钥。您的文本将发送给该提供商，费用由您在那里的账户支付。"
+
+msgid "This version of WordPress has no saved AI keys: they need WordPress 7.0 or later."
+msgstr "此版本的 WordPress 没有保存的 AI 密钥：需要 WordPress 7.0 或更高版本。"
+
+msgid "The AI features of WordPress are switched off on this site."
+msgstr "此网站上 WordPress 的 AI 功能已关闭。"
+
+msgid "The plugin that connects WordPress to this provider is switched off or was removed."
+msgstr "将 WordPress 连接到此提供商的插件已停用或已被删除。"
+
+msgid "The key is no longer in Settings → Connectors."
+msgstr "密钥已不在“设置 → 连接”中。"
+
+#, php-format
+msgid "TranslateRocket cannot use the %s key of WordPress."
+msgstr "TranslateRocket 无法使用 WordPress 中的 %s 密钥。"
+
+msgid "Your other engines carry on, if you have any."
+msgstr "如果您有其他翻译引擎，它们会继续工作。"
+
+msgid "Open Connectors"
+msgstr "打开“连接”"
+
+msgid "Stop using the WordPress key"
+msgstr "停止使用 WordPress 的密钥"
+
+msgid "Key to use"
+msgstr "要使用的密钥"
+
+#, php-format
+msgid "WordPress key (%s)"
+msgstr "WordPress 密钥（%s）"
+
+msgid "WordPress blocked this AI request: its AI features are switched off, or another plugin does not allow it."
+msgstr "WordPress 阻止了此 AI 请求：其 AI 功能已关闭，或其他插件不允许。"

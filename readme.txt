@@ -5,7 +5,7 @@ Tags: translate, translation, multilingual, language, woocommerce
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.9.0
+Stable tag: 1.9.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -98,6 +98,7 @@ This plugin can connect to third-party services, but only with your involvement:
   * Groq — service: https://console.groq.com , privacy: https://groq.com/privacy-policy/
   * OpenRouter (and the provider of the model you pick there) — service: https://openrouter.ai , privacy: https://openrouter.ai/privacy . With an OpenRouter key saved, the dashboard also asks https://openrouter.ai/api/v1/key, at most twice a day, how many free-model requests a day your account has (50, or 1,000 after you bought credit); only the key is sent, no text.
   * Model watch: for each AI engine you use with your own key, once a day (and when a translation is refused because of the model) your server asks the provider for its list of models, with your key and no text, to know whether the model you chose still exists. The list is kept on your site for a day.
+  * An AI key already saved in WordPress (WordPress 7.0 or later, Settings → Connectors): if there is one, the AI Translation screen and the first setup offer to use it. Nothing is sent until you choose it. After that, the texts to translate, with your extra instruction and the words you protect, go through WordPress to the provider that key belongs to (for example OpenAI, Anthropic or Google), and your account there pays. Your server also asks that provider for its list of models. The provider and its terms and privacy policy are those of the plugin that connects WordPress to it; for OpenAI, Anthropic and Google they are the ones linked above. TranslateRocket never reads, copies or shows the key, and you can stop at any time from the same screen.
   * Chat with visitors (only if you turn it on in TranslateRocket → Chat): the messages written in the chat by a visitor and by you, between your language and the foreign language you chose, are sent to the translation engine you use, like the text of your pages, to be translated. Messages are kept on your site; nothing is sent to translaterocket.com.
   * DeepSeek — service: https://platform.deepseek.com , terms: https://cdn.deepseek.com/policies/en-US/deepseek-open-platform-terms-of-service.html , privacy: https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html
   * Qwen, on Alibaba Cloud Model Studio (in the region of your key: Singapore, United States or China) — service: https://www.alibabacloud.com/product/modelstudio , privacy: https://www.alibabacloud.com/help/en/legal/latest/alibaba-cloud-international-website-privacy-policy
@@ -223,6 +224,10 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 
 == Changelog ==
 
+= 1.9.1 =
+* New: if you already saved an AI key in WordPress (WordPress 7.0 or later, Settings → Connectors), TranslateRocket can translate with it. One button in TranslateRocket → AI Translation, nothing to copy. It is never switched on by itself, and the screen says who receives your texts and who pays. The key stays in WordPress: TranslateRocket never reads, copies or shows it.
+* If that key is removed later, or the AI features of WordPress are switched off, a notice tells you and your other engines carry on.
+
 = 1.9.0 =
 * New: in TranslateRocket → Diagnostics, a support message can carry up to three screenshots. Add, paste or drop them, cover the parts you do not want to send, and look at them before you press Send. Nothing leaves your site until then.
 * Improved: some sentences of the dashboard were still in English in the 15 languages of the plugin. They are now translated.
@@ -300,6 +305,9 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 * Fix: «Translate my site» could stop with «HTTP 500» on hosts that give PHP 30 seconds and do not let plugins ask for more, when the free engine answered slowly. Each step now stays inside the time the host allows, and the free engine stops between one sentence and the next when the step is over. The error report also says which step failed.
 
 == Upgrade Notice ==
+
+= 1.9.1 =
+An AI key already saved in WordPress 7.0 or later (Settings → Connectors) can be used for translating with one button, without copying it.
 
 = 1.9.0 =
 A support message sent from the Diagnostics screen can carry up to three screenshots, with private parts covered.

@@ -9363,3 +9363,77 @@ msgstr "보내고 싶지 않은 부분 위로 드래그하세요."
 
 msgid "Undo the last one"
 msgstr "마지막 가림 취소"
+
+msgid "No key ready to use was found in WordPress. Add one in Settings → Connectors."
+msgstr "WordPress에서 사용할 수 있는 키를 찾지 못했습니다. 설정 → 커넥터에서 추가하세요."
+
+msgid "Translates through WordPress, with the key saved in Settings → Connectors."
+msgstr "설정 → 커넥터에 저장된 키로 WordPress를 통해 번역합니다."
+
+msgid "The key stays in WordPress: TranslateRocket never reads, copies or shows it."
+msgstr "키는 WordPress에 그대로 있습니다. TranslateRocket은 키를 읽거나 복사하거나 표시하지 않습니다."
+
+msgid "A key saved in WordPress, in Settings → Connectors"
+msgstr "WordPress의 설정 → 커넥터에 저장된 키"
+
+#, php-format
+msgid "Use the %s key already saved in WordPress"
+msgstr "WordPress에 이미 저장된 %s 키 사용"
+
+#, php-format
+msgid "Your texts go to %1$s, only when a translation is made, and your account at %1$s pays for them."
+msgstr "텍스트는 번역할 때만 %1$s(으)로 전송되며, 비용은 회원님의 %1$s 계정에서 지불됩니다."
+
+msgid "Done: TranslateRocket now translates with the key saved in WordPress. Press «Test this text» below to try it."
+msgstr "완료: 이제 TranslateRocket이 WordPress에 저장된 키로 번역합니다. 아래의 「이 텍스트로 테스트」를 눌러 확인해 보세요."
+
+msgid "TranslateRocket no longer uses the WordPress key. The key is still saved in WordPress."
+msgstr "TranslateRocket이 더 이상 WordPress 키를 사용하지 않습니다. 키는 WordPress에 그대로 저장되어 있습니다."
+
+msgid "You already have an AI key in WordPress"
+msgstr "WordPress에 이미 AI 키가 있습니다"
+
+#, php-format
+msgid "TranslateRocket can translate with the %s key saved in Settings → Connectors. There is nothing to copy."
+msgstr "TranslateRocket은 설정 → 커넥터에 저장된 %s 키로 번역할 수 있습니다. 복사할 것이 없습니다."
+
+msgid "Use the WordPress key"
+msgstr "WordPress 키 사용"
+
+msgid "Or use another key saved in WordPress. Your texts then go to that provider, and your account there pays."
+msgstr "또는 WordPress에 저장된 다른 키를 사용하세요. 그러면 텍스트는 그 제공자에게 전송되고, 비용은 그곳의 계정에서 지불됩니다."
+
+msgid "This version of WordPress has no saved AI keys: they need WordPress 7.0 or later."
+msgstr "이 버전의 WordPress에는 저장된 AI 키가 없습니다. WordPress 7.0 이상이 필요합니다."
+
+msgid "The AI features of WordPress are switched off on this site."
+msgstr "이 사이트에서 WordPress의 AI 기능이 꺼져 있습니다."
+
+msgid "The plugin that connects WordPress to this provider is switched off or was removed."
+msgstr "WordPress를 이 제공자에 연결하는 플러그인이 꺼져 있거나 삭제되었습니다."
+
+msgid "The key is no longer in Settings → Connectors."
+msgstr "키가 더 이상 설정 → 커넥터에 없습니다."
+
+#, php-format
+msgid "TranslateRocket cannot use the %s key of WordPress."
+msgstr "TranslateRocket이 WordPress의 %s 키를 사용할 수 없습니다."
+
+msgid "Your other engines carry on, if you have any."
+msgstr "다른 번역 엔진이 있으면 계속 작동합니다."
+
+msgid "Open Connectors"
+msgstr "커넥터 열기"
+
+msgid "Stop using the WordPress key"
+msgstr "WordPress 키 사용 중지"
+
+msgid "Key to use"
+msgstr "사용할 키"
+
+#, php-format
+msgid "WordPress key (%s)"
+msgstr "WordPress 키(%s)"
+
+msgid "WordPress blocked this AI request: its AI features are switched off, or another plugin does not allow it."
+msgstr "WordPress가 이 AI 요청을 차단했습니다. AI 기능이 꺼져 있거나 다른 플러그인이 허용하지 않습니다."

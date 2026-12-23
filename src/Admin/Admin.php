@@ -72,6 +72,7 @@ class Admin {
 		// Standing reminder while translations are in admin-only preview mode.
 		add_action( 'admin_notices', array( $this, 'preview_mode_notice' ) );
 		add_action( 'admin_notices', array( $this, 'provider_down_notice' ) );
+		( new WordPressKey() )->register(); // 23/12/2026: the AI key saved in WordPress 7.0+
 		add_action( 'admin_notices', array( $this, 'changed_pages_notice' ) );
 		add_action( 'in_admin_header', array( $this, 'quiet_wizard' ) );
 		add_action( 'admin_init', array( $this, 'maybe_dismiss_provider_notice' ) );
@@ -1065,6 +1066,9 @@ class Admin {
 			// used up, and the test said «Add the API key first».
 			if ( '' !== (string) ( Settings::get()['providers'][ $id ]['api_key'] ?? '' ) && \TranslateRocket\Providers\FreeUsage::exhausted( $id ) ) {
 				wp_send_json_error( array( 'error' => __( 'The key is there, but today\'s free requests are used up. It works again tomorrow; meanwhile the next engine in the order takes over.', 'translate-rocket' ) ) );
+			}
+			if ( 'wpai' === $id ) {
+				wp_send_json_error( array( 'error' => __( 'No key ready to use was found in WordPress. Add one in Settings → Connectors.', 'translate-rocket' ) ) );
 			}
 			wp_send_json_error( array( 'error' => __( 'Add the API key first.', 'translate-rocket' ) ) );
 		}
@@ -3945,6 +3949,18 @@ JS;
 				'no_terms'  => true,
 			),
 		);
+		// 23/12/2026: the key saved in WordPress, only after its button was pressed.
+		$wpai = (array) ( Settings::get()['providers']['wpai'] ?? array() );
+		if ( ! empty( $wpai['on'] ) ) {
+			$defs = array(
+				'wpai' => array(
+					'label' => \TranslateRocket\Providers\WordPressAiProvider::title( (string) ( $wpai['connector'] ?? '' ) ),
+					'model' => true,
+					'nokey' => true,
+					'help'  => __( 'Translates through WordPress, with the key saved in Settings → Connectors.', 'translate-rocket' ) . ' ' . WordPressKey::terms( (string) ( $wpai['connector'] ?? '' ) ) . ' ' . __( 'The key stays in WordPress: TranslateRocket never reads, copies or shows it.', 'translate-rocket' ),
+				),
+			) + $defs;
+		}
 		/**
 		 * Extra providers for the AI Translation screen.
 		 *
@@ -4019,6 +4035,10 @@ JS;
 				} else {
 					unset( $settings['providers'][ $pid ]['off'] );
 				}
+			}
+			if ( 'wpai' === $pid ) {
+				$settings['providers'][ $pid ] = WordPressKey::save( $settings['providers'][ $pid ], (array) ( $posted[ $pid ] ?? array() ) );
+				continue; // No key of its own to save: it stays in WordPress.
 			}
 			if ( ! empty( self::provider_defs()[ $pid ]['nokey'] ) ) {
 				continue; // A provider without a key (added by another plugin) has none to save.
@@ -4445,6 +4465,7 @@ JS;
 			'gemini'        => array( 'paid', 'excellent', __( 'Free tier with limits (not for sites aimed at the EU, Switzerland or the UK), then paid per use', 'translate-rocket' ), __( 'A Gemini key', 'translate-rocket' ), $srv, __( 'Google', 'translate-rocket' ) ),
 			'google'        => array( 'paid', 'very-good', __( 'About 500,000 characters a month free, then paid per use', 'translate-rocket' ), __( 'A Google Cloud key', 'translate-rocket' ), $srv, __( 'Google Cloud', 'translate-rocket' ) ),
 		);
+		$meta['wpai'] = array( 'paid', \TranslateRocket\Providers\WordPressAiProvider::quality(), __( 'Paid per use', 'translate-rocket' ), __( 'A key saved in WordPress, in Settings → Connectors', 'translate-rocket' ), $srv, \TranslateRocket\Providers\WordPressAiProvider::name( (string) ( Settings::get()['providers']['wpai']['connector'] ?? '' ) ) );
 		$ordine = array( 'free' => 1, 'limit' => 2, 'paid' => 3 );
 		foreach ( $out as $k => $c ) {
 			$m = $meta[ $c['value'] ] ?? array( 'paid', '', __( 'Paid per use', 'translate-rocket' ), __( 'A key', 'translate-rocket' ), $srv, '' );
@@ -4497,8 +4518,9 @@ JS;
 			'qwen'          => 'very-good',
 			'gemini'        => 'excellent',
 			'google'        => 'very-good',
+			'wpai'          => \TranslateRocket\Providers\WordPressAiProvider::quality(),
 		);
-		if ( ! isset( $map[ $id ] ) ) {
+		if ( empty( $map[ $id ] ) ) {
 			return array();
 		}
 		$words = array(
@@ -4737,6 +4759,7 @@ JS;
 			'external'          => __( 'Chat AI, through a file', 'translate-rocket' ), // 1.8.21: ChatGPT, Gemini, Claude… (ExternalAi)
 			'glossary'          => __( 'Glossary', 'translate-rocket' ),
 			'unknown'           => __( 'Not recorded', 'translate-rocket' ),
+			'wpai'              => \TranslateRocket\Providers\WordPressAiProvider::title( (string) ( Settings::get()['providers']['wpai']['connector'] ?? '' ) ),
 			'mymemory'          => 'MyMemory (Labs)',
 			'edge-unofficial'   => 'Microsoft Edge (Labs)',
 			'yandex-unofficial' => 'Yandex (Labs)',
@@ -5427,6 +5450,8 @@ JS
 			<?php \TranslateRocket\Admin\LabsPromo::banner( 'ai' ); ?>
 			<?php \TranslateRocket\Admin\PremiumNote::render( 'ai' ); // 24/11/2026: what Premium is, where one chooses how to translate. ?>
 
+			<?php WordPressKey::box(); // 23/12/2026: «Use the WordPress key», when there is one ?>
+
 			<form method="post" action="">
 				<?php wp_nonce_field( 'trrocket_save_ai', 'trrocket_ai_nonce' ); ?>
 				<div class="trrocket-card">
@@ -5493,6 +5518,11 @@ JS
 									<?php if ( ! empty( $def['settings_url'] ) ) : ?>
 										<p><a class="button button-small" href="<?php echo esc_url( (string) $def['settings_url'] ); ?>"><?php esc_html_e( 'Settings', 'translate-rocket' ); ?></a></p>
 									<?php endif; ?>
+									<?php
+									if ( 'wpai' === $pid ) {
+										WordPressKey::card_rows( (array) ( $providers[ $pid ] ?? array() ) );
+									}
+									?>
 								</td>
 							</tr>
 							<?php else : ?>
@@ -5610,7 +5640,7 @@ JS
 									</td>
 								</tr>
 							<?php if ( $def['model'] ) : ?>
-								<tr>
+								<tr<?php echo 'wpai' === $pid ? ' class="trr-adv"' : ''; ?>>
 									<th scope="row"><?php esc_html_e( 'Model', 'translate-rocket' ); ?> <?php $this->info( __( 'Optional. The specific AI model to use (e.g. gpt-6-luna). Leave empty for a sensible default.', 'translate-rocket' ) ); ?></th>
 									<td>
 										<input type="text" class="regular-text" list="trrocket-models-<?php echo esc_attr( $pid ); ?>"
@@ -6740,6 +6770,10 @@ JS
 		$r[] = '';
 		$r[] = 'Providers (keys are never included):';
 		foreach ( (array) ( $s['providers'] ?? array() ) as $id => $cfg ) {
+			if ( 'wpai' === $id ) {
+				$r[] = '  wpai (key saved in WordPress): ' . ( empty( $cfg['on'] ) ? 'off' : ( $cfg['connector'] ?? '?' ) . ', ' . ( \TranslateRocket\Providers\WordPressAiProvider::problem( (string) ( $cfg['connector'] ?? '' ) ) ?: 'ready' ) );
+				continue;
+			}
 			$r[] = '  ' . $id . ': ' . ( '' !== (string) ( $cfg['api_key'] ?? '' ) ? 'key present' : 'no key' );
 		}
 		$attivo = Registry::active();
@@ -7010,6 +7044,14 @@ JS;
 				}
 				$settings['providers'][ $pid ]['api_key'] = $key;
 				$settings['active_provider']               = $pid;
+			}
+		}
+
+		// 23/12/2026: the key already saved in WordPress, chosen here by name.
+		if ( 'wpai' === ( isset( $_POST['trr_method'] ) ? sanitize_key( $_POST['trr_method'] ) : '' ) ) {
+			$wpk = (string) array_key_first( WordPressKey::offers() );
+			if ( '' !== $wpk ) {
+				$settings = WordPressKey::switch_on( $settings, $wpk );
 			}
 		}
 
@@ -7299,6 +7341,13 @@ JS;
 						<span id="trr-wiz-free-out" aria-live="polite" style="margin-left:6px"></span>
 						<p class="description" style="margin:6px 0 0"><?php esc_html_e( 'More translations a day with Cloudflare Workers AI, also free: set it up later in AI Translation.', 'translate-rocket' ); ?></p>
 					</div>
+					<?php $trr_wpk = WordPressKey::offers(); ?>
+					<?php if ( $trr_wpk ) : ?>
+					<label class="trr-wiz-radio">
+						<input type="radio" name="trr_method" value="wpai" />
+						<span><strong><?php echo esc_html( sprintf( /* translators: %s: AI provider name, e.g. OpenAI. */ __( 'Use the %s key already saved in WordPress', 'translate-rocket' ), reset( $trr_wpk ) ) ); ?></strong><br><?php echo esc_html( WordPressKey::terms( (string) array_key_first( $trr_wpk ) ) ); ?></span>
+					</label>
+					<?php endif; ?>
 					<label class="trr-wiz-radio">
 						<input type="radio" name="trr_method" value="ai" />
 						<span><strong><?php esc_html_e( 'Use an AI provider', 'translate-rocket' ); ?></strong><br><?php esc_html_e( 'Paste your own API key. You pay the provider directly — TranslateRocket takes nothing.', 'translate-rocket' ); ?></span>

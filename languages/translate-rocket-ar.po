@@ -9543,3 +9543,77 @@ msgstr "اسحب فوق كل ما لا تريد إرساله."
 
 msgid "Undo the last one"
 msgstr "إزالة آخر إخفاء"
+
+msgid "No key ready to use was found in WordPress. Add one in Settings → Connectors."
+msgstr "لم يُعثر في ووردبريس على مفتاح جاهز للاستخدام. أضف مفتاحًا من الإعدادات ← الموصلات."
+
+msgid "Translates through WordPress, with the key saved in Settings → Connectors."
+msgstr "يترجم عبر ووردبريس، بالمفتاح المحفوظ في الإعدادات ← الموصلات."
+
+msgid "The key stays in WordPress: TranslateRocket never reads, copies or shows it."
+msgstr "يبقى المفتاح في ووردبريس: لا يقرؤه TranslateRocket ولا ينسخه ولا يعرضه أبدًا."
+
+msgid "A key saved in WordPress, in Settings → Connectors"
+msgstr "مفتاح محفوظ في ووردبريس، في الإعدادات ← الموصلات"
+
+#, php-format
+msgid "Use the %s key already saved in WordPress"
+msgstr "استخدم مفتاح %s المحفوظ بالفعل في ووردبريس"
+
+#, php-format
+msgid "Your texts go to %1$s, only when a translation is made, and your account at %1$s pays for them."
+msgstr "تُرسل نصوصك إلى %1$s عند الترجمة فقط، ويدفع حسابك لدى %1$s تكلفتها."
+
+msgid "Done: TranslateRocket now translates with the key saved in WordPress. Press «Test this text» below to try it."
+msgstr "تم: يترجم TranslateRocket الآن بالمفتاح المحفوظ في ووردبريس. اضغط «اختبار هذا النص» أدناه لتجربته."
+
+msgid "TranslateRocket no longer uses the WordPress key. The key is still saved in WordPress."
+msgstr "لم يعد TranslateRocket يستخدم مفتاح ووردبريس. ما زال المفتاح محفوظًا في ووردبريس."
+
+msgid "You already have an AI key in WordPress"
+msgstr "لديك بالفعل مفتاح ذكاء اصطناعي في ووردبريس"
+
+#, php-format
+msgid "TranslateRocket can translate with the %s key saved in Settings → Connectors. There is nothing to copy."
+msgstr "يمكن لـ TranslateRocket أن يترجم بمفتاح %s المحفوظ في الإعدادات ← الموصلات. لا حاجة إلى نسخ أي شيء."
+
+msgid "Use the WordPress key"
+msgstr "استخدم مفتاح ووردبريس"
+
+msgid "Or use another key saved in WordPress. Your texts then go to that provider, and your account there pays."
+msgstr "أو استخدم مفتاحًا آخر محفوظًا في ووردبريس. عندها تُرسل نصوصك إلى ذلك المزوّد، ويدفع حسابك لديه."
+
+msgid "This version of WordPress has no saved AI keys: they need WordPress 7.0 or later."
+msgstr "لا توجد في هذا الإصدار من ووردبريس مفاتيح ذكاء اصطناعي محفوظة: يلزم ووردبريس 7.0 أو أحدث."
+
+msgid "The AI features of WordPress are switched off on this site."
+msgstr "ميزات الذكاء الاصطناعي في ووردبريس متوقفة على هذا الموقع."
+
+msgid "The plugin that connects WordPress to this provider is switched off or was removed."
+msgstr "الإضافة التي تربط ووردبريس بهذا المزوّد متوقفة أو أُزيلت."
+
+msgid "The key is no longer in Settings → Connectors."
+msgstr "لم يعد المفتاح موجودًا في الإعدادات ← الموصلات."
+
+#, php-format
+msgid "TranslateRocket cannot use the %s key of WordPress."
+msgstr "لا يستطيع TranslateRocket استخدام مفتاح %s الموجود في ووردبريس."
+
+msgid "Your other engines carry on, if you have any."
+msgstr "تستمر محركاتك الأخرى في العمل، إن وُجدت."
+
+msgid "Open Connectors"
+msgstr "افتح الموصلات"
+
+msgid "Stop using the WordPress key"
+msgstr "أوقف استخدام مفتاح ووردبريس"
+
+msgid "Key to use"
+msgstr "المفتاح المستخدم"
+
+#, php-format
+msgid "WordPress key (%s)"
+msgstr "مفتاح ووردبريس (%s)"
+
+msgid "WordPress blocked this AI request: its AI features are switched off, or another plugin does not allow it."
+msgstr "حظر ووردبريس طلب الذكاء الاصطناعي هذا: ميزات الذكاء الاصطناعي متوقفة، أو لا تسمح به إضافة أخرى."

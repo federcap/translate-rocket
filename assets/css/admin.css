@@ -2930,3 +2930,18 @@ textarea.trr-etr { width: 100%; box-sizing: border-box; resize: vertical; overfl
 [dir="rtl"] .trr-sbp-frame .trrocket-search--icon .trrocket-search-panel{left:auto!important;right:0!important}
 [dir="rtl"] .trr-prem-card li{padding-left:0;padding-right:24px}
 [dir="rtl"] .trr-prem-card li:before{left:auto;right:2px}
+
+/* 23/12/2026 (1.9.1): «Use the WordPress key» — the offer on AI Translation and the notice when the key goes away. */
+.trr-wpai { border-inline-start: 4px solid #2271b1; }
+.trr-wpai p { margin: 0 0 10px; max-width: 760px; }
+.trr-wpai form > p:last-child { margin-bottom: 0; }
+.trr-wpai-others, .trr-wpai-ways { display: flex; flex-wrap: wrap; gap: 8px; }
+.trr-wpai-notice .trr-wpai-ways { margin: 0 0 12px; }
+.trr-wpai-stop, .trr-ai-provider .form-table td .trr-wpai-key { margin: 10px 0 0; }
+.trr-wpai-key select { margin-top: 6px; }
+/* 1.9.1: in German the label «Use this engine» touched its tick; on a phone the round choices of the first setup were squeezed into ovals. */
+@media (min-width: 783px) { .trr-ai-provider .form-table th { padding-inline-end: 12px; } }
+.trr-wiz-step input[type="radio"] { flex: none; }
+@media screen and ( max-width: 782px ) {
+	.trrocket-wrap .trr-wpai .button, .trr-wpai-notice .button { width: 100%; box-sizing: border-box; min-height: 44px; height: auto; white-space: normal; line-height: 1.4; padding: 10px 14px; text-align: center; margin: 0; }
+}

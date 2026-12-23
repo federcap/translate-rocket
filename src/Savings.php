@@ -74,6 +74,9 @@ class Savings {
 	public static function estimate( int $chars ): array {
 		$provider = Registry::active();
 		$pid      = null !== $provider ? $provider->id() : 'deepl';
+		if ( $provider instanceof \TranslateRocket\Providers\WordPressAiProvider ) {
+			$pid = \TranslateRocket\Providers\WordPressAiProvider::SAME_AS[ $provider->connector() ] ?? $pid;
+		}
 		if ( ! isset( self::COST_PER_MILLION[ $pid ] ) ) {
 			$pid = 'deepl';
 		}

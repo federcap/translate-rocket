@@ -573,7 +573,7 @@ class AutoPage {
 		$chiavi     = array();
 		$incompleti = array();
 		foreach ( (array) ( $s['providers'] ?? array() ) as $pid => $conf ) {
-			if ( is_array( $conf ) && ! empty( $conf['api_key'] ) ) {
+			if ( is_array( $conf ) && ( ! empty( $conf['api_key'] ) || ( 'wpai' === $pid && ! empty( $conf['on'] ) ) ) ) {
 				$prov = \TranslateRocket\Providers\Registry::get( (string) $pid );
 				if ( $prov && $prov->is_configured() ) {
 					$chiavi[] = (string) $pid;

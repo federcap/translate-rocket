@@ -189,7 +189,7 @@ class Farewell {
 		$provider = (string) ( $settings['active_provider'] ?? '' );
 		$con_chiave = array();
 		foreach ( (array) ( $settings['providers'] ?? array() ) as $pid => $conf ) {
-			if ( is_array( $conf ) && ! empty( $conf['api_key'] ) ) {
+			if ( is_array( $conf ) && ( ! empty( $conf['api_key'] ) || ( 'wpai' === $pid && ! empty( $conf['on'] ) ) ) ) {
 				$con_chiave[] = sanitize_key( (string) $pid );
 			}
 		}

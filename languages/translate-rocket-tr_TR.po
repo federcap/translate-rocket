@@ -9399,3 +9399,77 @@ msgstr "Göndermek istemediğiniz her şeyin üzerinden sürükleyin."
 
 msgid "Undo the last one"
 msgstr "Son kapatmayı kaldır"
+
+msgid "No key ready to use was found in WordPress. Add one in Settings → Connectors."
+msgstr "WordPress'te kullanıma hazır bir anahtar bulunamadı. Ayarlar → Bağlayıcılar bölümünden ekleyin."
+
+msgid "Translates through WordPress, with the key saved in Settings → Connectors."
+msgstr "WordPress üzerinden, Ayarlar → Bağlayıcılar bölümünde kayıtlı anahtarla çevirir."
+
+msgid "The key stays in WordPress: TranslateRocket never reads, copies or shows it."
+msgstr "Anahtar WordPress'te kalır: TranslateRocket onu asla okumaz, kopyalamaz veya göstermez."
+
+msgid "A key saved in WordPress, in Settings → Connectors"
+msgstr "WordPress'te, Ayarlar → Bağlayıcılar bölümünde kayıtlı bir anahtar"
+
+#, php-format
+msgid "Use the %s key already saved in WordPress"
+msgstr "WordPress'te zaten kayıtlı olan %s anahtarını kullan"
+
+#, php-format
+msgid "Your texts go to %1$s, only when a translation is made, and your account at %1$s pays for them."
+msgstr "Metinleriniz yalnızca çeviri yapılırken %1$s hizmetine gider ve ücretini %1$s hesabınız öder."
+
+msgid "Done: TranslateRocket now translates with the key saved in WordPress. Press «Test this text» below to try it."
+msgstr "Tamam: TranslateRocket artık WordPress'te kayıtlı anahtarla çeviriyor. Denemek için aşağıdaki «Bu metni dene» düğmesine basın."
+
+msgid "TranslateRocket no longer uses the WordPress key. The key is still saved in WordPress."
+msgstr "TranslateRocket artık WordPress anahtarını kullanmıyor. Anahtar WordPress'te kayıtlı kalır."
+
+msgid "You already have an AI key in WordPress"
+msgstr "WordPress'te zaten bir yapay zekâ anahtarınız var"
+
+#, php-format
+msgid "TranslateRocket can translate with the %s key saved in Settings → Connectors. There is nothing to copy."
+msgstr "TranslateRocket, Ayarlar → Bağlayıcılar bölümünde kayıtlı %s anahtarıyla çeviri yapabilir. Kopyalanacak bir şey yok."
+
+msgid "Use the WordPress key"
+msgstr "WordPress anahtarını kullan"
+
+msgid "Or use another key saved in WordPress. Your texts then go to that provider, and your account there pays."
+msgstr "Ya da WordPress'te kayıtlı başka bir anahtarı kullanın. Metinleriniz o sağlayıcıya gider ve ücreti oradaki hesabınız öder."
+
+msgid "This version of WordPress has no saved AI keys: they need WordPress 7.0 or later."
+msgstr "Bu WordPress sürümünde kayıtlı yapay zekâ anahtarları yok: WordPress 7.0 veya üstü gerekir."
+
+msgid "The AI features of WordPress are switched off on this site."
+msgstr "WordPress'in yapay zekâ özellikleri bu sitede kapalı."
+
+msgid "The plugin that connects WordPress to this provider is switched off or was removed."
+msgstr "WordPress'i bu sağlayıcıya bağlayan eklenti kapalı veya kaldırılmış."
+
+msgid "The key is no longer in Settings → Connectors."
+msgstr "Anahtar artık Ayarlar → Bağlayıcılar bölümünde yok."
+
+#, php-format
+msgid "TranslateRocket cannot use the %s key of WordPress."
+msgstr "TranslateRocket, WordPress'teki %s anahtarını kullanamıyor."
+
+msgid "Your other engines carry on, if you have any."
+msgstr "Varsa diğer motorlarınız çalışmaya devam eder."
+
+msgid "Open Connectors"
+msgstr "Bağlayıcılar sayfasını aç"
+
+msgid "Stop using the WordPress key"
+msgstr "WordPress anahtarını kullanmayı bırak"
+
+msgid "Key to use"
+msgstr "Kullanılacak anahtar"
+
+#, php-format
+msgid "WordPress key (%s)"
+msgstr "WordPress anahtarı (%s)"
+
+msgid "WordPress blocked this AI request: its AI features are switched off, or another plugin does not allow it."
+msgstr "WordPress bu yapay zekâ isteğini engelledi: yapay zekâ özellikleri kapalı veya başka bir eklenti izin vermiyor."
