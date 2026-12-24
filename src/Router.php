@@ -173,7 +173,13 @@ class Router {
 		// Priority 0: Redirection hooks the same filter at 1 and, on nginx + php-cgi, sends the Location
 		// header and exits right there — whoever comes later never runs.
 		add_filter( 'wp_redirect', array( $this, 'keep_language_on_redirect' ), 0 );
+		// 23/12/2026 (301 Redirects by WebFactory, CMP): a redirect sent with a bare header() passes no filter at all.
+		add_filter( 'wp_redirect', array( $this, 'note_redirect' ), -1 );
+		add_action( 'shutdown', array( $this, 'keep_language_on_bare_redirect' ), 0 );
 		add_filter( 'rank_math/redirection/add_query_string', array( $this, 'watch_rank_math' ) );
+		if ( ! $this->is_default( $this->current_language() ) ) {
+			add_filter( 'pre_get_ready_cron_jobs', array( $this, 'leave_for_cron' ) );
+		}
 
 		if ( ! is_admin() ) {
 			add_action( 'wp_head', array( $this, 'hreflang_tags' ) );
@@ -346,6 +352,41 @@ class Router {
 		return \TranslateRocket\Frontend\Engine::localize_link( $location, $host, $path, $lang, $this->secondary_languages() );
 	}
 
+	/** @var bool This request's redirect is settled: it went through wp_redirect(), or it must leave as it was written. */
+	private $redirect_settled = false;
+
+	/**
+	 * The redirect of this request is not to be touched at the end.
+	 *
+	 * @param mixed $location Target, returned as it is.
+	 * @return mixed
+	 */
+	public function note_redirect( $location = '' ) {
+		$this->redirect_settled = true;
+		return $location;
+	}
+
+	/**
+	 * A Location header written by hand (header() + exit, headers still to be sent): the same rule as wp_redirect().
+	 * Left as it is when the language would lead to the very address being served.
+	 */
+	public function keep_language_on_bare_redirect(): void {
+		$code = (int) http_response_code();
+		if ( $this->redirect_settled || headers_sent() || $code < 300 || $code > 399 ) {
+			return;
+		}
+		$to = '';
+		foreach ( headers_list() as $line ) {
+			if ( 0 === stripos( $line, 'Location:' ) ) {
+				$to = trim( substr( $line, 9 ) );
+			}
+		}
+		$new = '' !== $to ? $this->keep_language_on_redirect( $to ) : '';
+		if ( is_string( $new ) && '' !== $new && $new !== $to && false === strpbrk( $new, "\r\n" ) && false !== $this->stop_redirect_to_itself( $new ) ) {
+			header( 'Location: ' . $new, true, $code );
+		}
+	}
+
 	/**
 	 * 30/11/2026 (compatibility pass, reproduced): Rank Math's Redirections read the address without its language, so
 	 * the rule «about-us → /it/about-us/» also matched /it/about-us/ and sent it to itself for ever. Rank Math calls
@@ -411,6 +452,26 @@ class Router {
 
 	public function current_language(): string {
 		return '' !== $this->current ? $this->current : $this->default_language();
+	}
+
+	/**
+	 * 24/12/2026 (ALTERNATE_WP_CRON, reproduced): there WordPress runs the scheduled jobs inside a visitor's page. On
+	 * /de/ they worked in German: product feeds, e-mails and sitemaps written with /de/ addresses and German words. They are
+	 * the site's jobs: as soon as they start, the request goes back to the site's language.
+	 *
+	 * @param array|null $jobs Left as it is.
+	 * @return array|null
+	 */
+	public function leave_for_cron( $jobs ) {
+		if ( wp_doing_cron() && ! $this->is_default( $this->current_language() ) ) {
+			$visited       = $this->current;
+			$this->current = $this->default_language();
+			$locale        = determine_locale();
+			$this->current = $visited; // switch_to_locale() does nothing when the locale already looks like the right one.
+			switch_to_locale( $locale );
+			$this->current = $this->default_language();
+		}
+		return $jobs;
 	}
 
 	/**

@@ -124,6 +124,9 @@ if(!a){return;}
 for(var code in urls){if(urls[code]===a.href){try{window.localStorage.setItem(store,code);}catch(e){}return;}}
 },true);
 
+/* A printed QR code «in German» was read: this language is the choice. */
+if(window.location.hash==='#trr-qr'){try{window.localStorage.setItem(store,cur);window.history.replaceState(null,'',window.location.pathname+window.location.search);}catch(e){}return;}
+
 if(scelto){return;}/* already decided, on this visit or an earlier one */
 
 /* Best match between what the browser asks for and what the site offers. */

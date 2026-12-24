@@ -52,6 +52,25 @@
 		} catch ( e ) {}
 	}
 
+	// A word marked by «Word explanations», its box, or a piece of the sentence around a marked word.
+	function marked( el, node ) {
+		if ( ! el.classList ) {
+			return false;
+		}
+		if ( el.classList.contains( 'trrocket-we' ) || el.classList.contains( 'trrocket-we-box' ) ) {
+			return true;
+		}
+		if ( node.nodeType !== 3 || node.parentNode !== el ) {
+			return false;
+		}
+		for ( var c = el.firstElementChild; c; c = c.nextElementSibling ) {
+			if ( c.classList && c.classList.contains( 'trrocket-we' ) ) {
+				return true;
+			}
+		}
+		return false;
+	}
+
 	// Whether a node lives inside something we must never touch.
 	function skip( node ) {
 		var el = node.nodeType === 3 ? node.parentNode : node;
@@ -87,6 +106,11 @@
 			}
 			// Cookie banners (16/10/2026): legal text the provider already has in each language, set by the server.
 			if ( el.id && /^(iubenda-cs-banner|iubenda-iframe|CybotCookiebotDialog|CookieDeclaration|usercentrics-root|usercentrics-cmp-ui)/.test( el.id ) ) {
+				return true;
+			}
+			// Word explanations: a sentence with a marked word is already in the page's language (a slider that
+			// clones its slides must not have its pieces looked up one by one).
+			if ( marked( el, node ) ) {
 				return true;
 			}
 			// The «do not translate» marks of other tools (Google's class, TranslatePress, Weglot),
@@ -132,10 +156,23 @@
 		schedule();
 	}
 
-	function queueAttr( el, attr ) {
+	// How many times each element asked the server about a rewritten attribute: a player that writes «0:01 of 3:20»
+	// every second must not become a request a second. Texts already known are still applied after the ceiling.
+	var asked = window.WeakMap ? new window.WeakMap() : null;
+
+	function queueAttr( el, attr, rewritten ) {
 		var orig = want( el.getAttribute( attr ) );
 		if ( ! orig ) {
 			return;
+		}
+		if ( rewritten && asked ) {
+			// A text not known yet weighs 25, a known one 1: 20 questions at most, and an end to it if another script
+			// keeps putting its own words back.
+			var n = ( asked.get( el ) || 0 ) + ( Object.prototype.hasOwnProperty.call( cache, orig ) ? 1 : 25 );
+			if ( n > 500 ) {
+				return;
+			}
+			asked.set( el, n );
 		}
 		if ( Object.prototype.hasOwnProperty.call( cache, orig ) ) {
 			if ( cache[ orig ] ) {
@@ -194,7 +231,10 @@
 	// Shadow DOMs (open ones): a consent banner built as a web component keeps its text there,
 	// out of sight of an observer on <body>. Each one found is read and watched like the page.
 	var roots = [];
-	var OPTS  = { childList: true, subtree: true, characterData: true };
+	// 23/12/2026 (Table of Contents Plus: «show» / «hide» on the arrow of the index; WordPress' own search button
+	// «Expand search field»): a script that rewrites an attribute of an element already there adds no node, so its
+	// words stayed in the source language. Only the attributes a person reads are watched.
+	var OPTS  = { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ATTRS };
 	function adopt( node ) {
 		if ( ! node || ! node.querySelectorAll ) {
 			return;
@@ -347,6 +387,8 @@
 				}
 			} else if ( m.type === 'characterData' ) {
 				queueText( m.target );
+			} else if ( m.type === 'attributes' && ! skip( m.target ) ) {
+				queueAttr( m.target, m.attributeName, true );
 			}
 		}
 		observe();

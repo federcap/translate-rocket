@@ -1883,6 +1883,19 @@ textarea.trr-etr { width: 100%; box-sizing: border-box; resize: vertical; overfl
 	.trrocket-wrap table.trr-mem textarea { width: 100%; }
 	.trrocket-wrap .trr-mem .trr-emissing td:first-child { box-shadow: none; }
 	.trrocket-wrap .trr-mem .trr-emissing { box-shadow: inset 3px 0 0 #b32d2e; }
+
+	/* 24/12/2026 (pictures of the guides): the editor of one page did the same as the memory once did, a translation
+	   column 75 px wide with one word per line. One card per sentence, as in the memory. */
+	.trrocket-wrap .trr-eblockwrap table.widefat { display: block; overflow: visible; }
+	.trrocket-wrap .trr-eblockwrap table.widefat tbody { display: block; }
+	.trrocket-wrap .trr-eblockwrap table.widefat tr { display: grid; grid-template-columns: minmax( 0, 1fr ) auto; gap: 6px; padding: 10px 0; border-bottom: 1px solid #e6e6ec; }
+	.trrocket-wrap .trr-eblockwrap table.widefat tr[hidden] { display: none; }
+	.trrocket-wrap .trr-eblockwrap table.widefat td { display: block; width: auto !important; min-width: 0; padding: 0 10px; overflow-wrap: anywhere; }
+	.trrocket-wrap .trr-eblockwrap table.widefat td:first-child { grid-column: 1 / -1; box-shadow: none; }
+	.trrocket-wrap .trr-eblockwrap table.widefat td:last-child { grid-column: 1; grid-row: 2; }
+	.trrocket-wrap .trr-eblockwrap table.widefat td.trr-gt-cell { grid-column: 2; grid-row: 2; align-self: start; padding: 4px 10px 0 0; }
+	.trrocket-wrap .trr-eblockwrap textarea, .trrocket-wrap .trr-eblockwrap input.large-text { width: 100%; min-width: 0; }
+	.trrocket-wrap .trr-eblockwrap .trr-emissing { box-shadow: inset 3px 0 0 #b32d2e; }
 }
 
 /* «Load available models»: why it failed (or how many were found), next to the button. */
@@ -2945,3 +2958,31 @@ textarea.trr-etr { width: 100%; box-sizing: border-box; resize: vertical; overfl
 @media screen and ( max-width: 782px ) {
 	.trrocket-wrap .trr-wpai .button, .trr-wpai-notice .button { width: 100%; box-sizing: border-box; min-height: 44px; height: auto; white-space: normal; line-height: 1.4; padding: 10px 14px; text-align: center; margin: 0; }
 }
+
+/* 23/12/2026: free or paid on every engine card, and the «All · Free · Paid» filter. */
+.trr-ai-phead .trr-etier{white-space:nowrap}
+.trr-ecosto-riga{margin:4px 0 6px;color:#50575e;font-size:12.5px;line-height:1.45;overflow-wrap:anywhere}
+.trr-ecosto{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 10px}
+.trr-ecosto-b{min-height:36px;padding:4px 14px;border:1px solid #c3c4c7;border-radius:999px;background:#fff;color:#1d2327;font-weight:600;cursor:pointer}
+.trr-ecosto-b span{color:#646970;font-weight:400}
+.trr-ecosto-b[aria-pressed=true]{background:#4f46e5;border-color:#4f46e5;color:#fff}
+.trr-ecosto-b[aria-pressed=true] span{color:#fff}
+.trr-ecosto-b:focus-visible{outline:2px solid #4f46e5;outline-offset:2px}
+.trr-ecosto-no{display:none!important}
+@media (max-width:782px){.trr-ecosto-b{min-height:44px;flex:1 1 0}.trr-ai-phead{flex-wrap:wrap}}
+
+/* 23/12/2026: the guide of every screen. */
+.trr-guida{margin:8px 0 4px;display:flex;flex-wrap:wrap;gap:4px 20px;justify-content:flex-end}
+.trr-guida a{display:inline-flex;align-items:center;gap:6px;min-height:32px;text-decoration:none;font-weight:600}
+.trr-guida a:hover{text-decoration:underline}
+@media (max-width:782px){.trr-guida{justify-content:flex-start}.trr-guida a,.trr-guida-motore a{min-height:44px;display:inline-flex;align-items:center}}
+
+/* 24/12/2026: «Your own AI server» */
+.trr-ai-provider .form-table td .trr-own-msg { margin: 0 0 10px; }
+.trr-own-msg { max-width: 640px; font-weight: 600; color: #50575e; }
+.trr-own-msg.is-ok { color: #047857; }
+.trr-own-msg.is-bad { color: #b32d2e; }
+.trr-own-msg details { margin-top: 4px; font-weight: 400; color: #50575e; }
+.trr-own-msg code { display: block; margin-top: 4px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.trr-ai-provider .form-table td .trr-own-try { margin: 0 0 8px; }
+.trr-ai-provider .form-table td #trr-own-model, .trr-ai-provider .form-table td #trr-own-wait { max-width: 100%; }

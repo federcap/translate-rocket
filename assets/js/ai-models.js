@@ -100,19 +100,74 @@
 					models.forEach( function ( m ) {
 						var o = document.createElement( 'option' );
 						o.value       = m;
-						o.textContent = m === rec ? m + ' — ' + ( CFG.i18n.rec || 'recommended' ) + ' ★' : m;
+						var nota = r.data.notes && r.data.notes[ m ] ? ' · ' + r.data.notes[ m ] : '';
+						o.textContent = m + nota + ( m === rec ? ' — ' + ( CFG.i18n.rec || 'recommended' ) + ' ★' : '' );
 						if ( m === modelEl.value || ( ! modelEl.value && m === rec ) ) {
 							o.selected = true;
 						}
 						sel.appendChild( o );
 					} );
 					sel.style.display = '';
-					say( CFG.i18n.found.replace( '%d', r.data.models.length ), false );
+					say( CFG.i18n.found.replace( '%d', r.data.models.length ) + ( r.data.warn ? ' ' + r.data.warn : '' ), !! r.data.warn );
 				} )
 				.catch( function ( err ) {
 					btn.disabled    = false;
 					btn.textContent = label;
 					say( ( CFG.i18n.site || CFG.i18n.net ).replace( '%s', err && err.message ? err.message : '?' ), true );
+				} );
+		} );
+	} );
+
+	// 24/12/2026, «Your own AI server»: ask the saved address for its models and fill the menu with them.
+	Array.prototype.forEach.call( document.querySelectorAll( '.trr-own-test' ), function ( btn ) {
+		var msg = btn.parentNode.nextElementSibling;
+		var sel = document.getElementById( 'trr-own-model' );
+		function say( text, state, detail ) {
+			msg.className   = 'trr-own-msg' + ( state ? ' is-' + state : '' );
+			msg.textContent = text;
+			msg.hidden      = false;
+			if ( detail ) {
+				var d = document.createElement( 'details' ), s = document.createElement( 'summary' ), c = document.createElement( 'code' );
+				s.textContent = btn.getAttribute( 'data-details' );
+				c.textContent = detail;
+				d.appendChild( s );
+				d.appendChild( c );
+				msg.appendChild( d );
+			}
+		}
+		btn.addEventListener( 'click', function () {
+			var a = document.getElementById( 'trr-own-address' ), k = document.getElementById( 'trr-own-key' );
+			if ( a.value !== a.defaultValue || k.value !== k.defaultValue ) {
+				say( btn.getAttribute( 'data-save' ), 'bad' );
+				return;
+			}
+			btn.disabled = true;
+			say( btn.getAttribute( 'data-wait' ), '' );
+			var fd = new FormData();
+			fd.append( 'action', 'trrocket_own_test' );
+			fd.append( '_ajax_nonce', btn.getAttribute( 'data-nonce' ) );
+			fetch( CFG.ajaxurl, { method: 'POST', credentials: 'same-origin', body: fd } )
+				.then( function ( r ) { return r.json(); } )
+				.then( function ( r ) {
+					btn.disabled = false;
+					if ( ! r || ! r.success ) {
+						say( r.data.message, 'bad', r.data.detail );
+						return;
+					}
+					var now = sel.value;
+					sel.innerHTML = '';
+					[ '' ].concat( r.data.models ).forEach( function ( m ) {
+						var o = document.createElement( 'option' );
+						o.value       = m;
+						o.textContent = m || sel.getAttribute( 'data-pick' );
+						o.selected    = m === now;
+						sel.appendChild( o );
+					} );
+					say( r.data.message + ( r.data.warn ? ' ' + r.data.warn : '' ), r.data.warn ? 'bad' : 'ok' );
+				} )
+				.catch( function () {
+					btn.disabled = false;
+					say( btn.getAttribute( 'data-fail' ), 'bad' );
 				} );
 		} );
 	} );

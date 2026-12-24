@@ -5,7 +5,7 @@ Tags: translate, translation, multilingual, language, woocommerce
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.9.1
+Stable tag: 1.10.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -33,7 +33,7 @@ You translate however you like:
 * ✍️ **By hand**, in a clear per-page editor (also inside the post/page screen) with red highlighting for what's still missing — plus a copy & paste box for bulk Google translation.
 * 💬 **With ChatGPT or Gemini, no key** — one button copies the whole page with a translation prompt written for your site; paste the answer back and every line goes to its place.
 * 🆓 **With free AI, on your own free account** — Cloudflare Workers AI (about 1,900 sentences a day with Llama 3.3 70B, or 11,000 with a plain translation model), Groq (gpt-oss-120b) or OpenRouter's free models. A two-minute guide gets you the key, no card needed; a counter shows today's free share, and when it runs out the next provider in your chain carries on.
-* 🤖 **With AI** — bring your own key for DeepL, OpenAI, Google Gemini, Anthropic (Claude), Google Cloud Translate, DeepSeek or Qwen (Alibaba Cloud). Text is sent only to the provider you choose, only when you ask.
+* 🤖 **With AI** — bring your own key for DeepL, OpenAI, Google Gemini, Anthropic (Claude), Google Cloud Translate, Microsoft Translator, DeepSeek or Qwen (Alibaba Cloud), or your own AI server (Ollama, LM Studio). Text is sent only to the provider you choose, only when you ask.
 
 = Highlights =
 
@@ -43,6 +43,10 @@ You translate however you like:
 * 📊 **Visits per language, without cookies** — how many visits each language gets, its most read pages and the languages your visitors' browsers ask for, so you know which language to translate next.
 * 🍪 **Cookie banners in the visitor's language** — Complianz, CookieYes, iubenda, Cookiebot and Usercentrics show their banner in the language of the page, and their legal texts are never machine-translated.
 * 💳 **Checkout and e-mails in the customer's language** — the WooCommerce checkout (Stripe tested), the order e-mails and the e-mails of form plugins (WPForms, Contact Form 7, Fluent Forms, Ninja Forms, Gravity Forms) reach each visitor in the language they used. WooCommerce lists TranslateRocket as compatible with High-Performance Order Storage and with the Cart and Checkout blocks.
+* 📖 **Word explanations** — point at a difficult word, or tap it, and its explanation opens in the language of the page; an A-Z page of all your words is included.
+* 🔁 **Find and replace** — change a word in all your translations at once, or put bold, a link or simple HTML around words on your pages, with a preview first.
+* ⏳ **Publish when translated** — the page goes online by itself when every language is ready. With a countdown in every language, if you like.
+* 📱 **QR code of a page** — one printed code that opens the page in the language of the phone.
 * 🌍 **Unlimited languages** (36 built in), 100% free.
 * ⚡ **Built for huge sites**: past ~20,000 strings the engine switches by itself to indexed per-page lookups — flat memory and the same render time at 500 or 500,000 strings (load-tested), where map-loading translation plugins hit the PHP memory limit.
 * 🧩 **Interface too**: translates theme & plugin interface strings, not just page content.
@@ -95,6 +99,8 @@ This plugin can connect to third-party services, but only with your involvement:
   * Google Cloud Translation / Gemini — service: https://cloud.google.com/translate , privacy: https://policies.google.com/privacy
   * Anthropic (Claude) — service: https://www.anthropic.com , privacy: https://www.anthropic.com/legal/privacy
   * Cloudflare Workers AI — service: https://developers.cloudflare.com/workers-ai/ , privacy: https://www.cloudflare.com/privacypolicy/
+  * Microsoft Translator (Azure) — service: https://azure.microsoft.com/products/ai-services/ai-translator , terms: https://www.microsoft.com/licensing/terms , privacy: https://privacy.microsoft.com/privacystatement
+  * Your own AI server (optional): if you write the address of an AI program you run yourself (Ollama, LM Studio, vLLM, llama.cpp), the texts to translate go from your website to that address and nowhere else, with the key you set, if any. Your website also asks it for its list of models when you press «Test the connection». Nothing is sent until you save an address and choose a model.
   * Groq — service: https://console.groq.com , privacy: https://groq.com/privacy-policy/
   * OpenRouter (and the provider of the model you pick there) — service: https://openrouter.ai , privacy: https://openrouter.ai/privacy . With an OpenRouter key saved, the dashboard also asks https://openrouter.ai/api/v1/key, at most twice a day, how many free-model requests a day your account has (50, or 1,000 after you bought credit); only the key is sent, no text.
   * Model watch: for each AI engine you use with your own key, once a day (and when a translation is refused because of the model) your server asks the provider for its list of models, with your key and no text, to know whether the model you chose still exists. The list is kept on your site for a day.
@@ -224,6 +230,24 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 
 == Changelog ==
 
+= 1.10.0 =
+* New: Word explanations. Pick a word, write what it means, and visitors see the explanation in their own language when they point at it or tap it. An A-Z page of all your words is included.
+* New: Find and replace, in your translations or on the pages visitors see, with a preview before anything changes. It can also add bold, a link or simple HTML.
+* New: Publish when translated. A button next to Publish keeps a page back until its translations are ready.
+* New: more designs for the language switcher, with separate choices for phone and computer, and a place inside the mobile menu. The switcher you have now does not change by itself.
+* New: Countdown in every language, with a block or a shortcode, in eight designs.
+* New: QR code of a page, which opens it in the language of the phone or in one you choose, in eight designs, ready to print.
+* New: Visitor suggestions. Visitors can propose a better translation; nothing changes until you approve it. Off by default.
+* New: Microsoft Translator with your own key, and «Your own AI server» for programs such as Ollama or LM Studio.
+* New: each engine says if it is free, free up to a limit, or paid. Every screen has a link to its guide and «Report a problem».
+* Fix: with SpeedyCache, and any page cache that keeps one copy for each address, visitors could receive a page in the wrong language.
+* Fix: a page copied with a duplicator plugin took the translated address and the independent copy of the original.
+* Fix: with «Translate without changing addresses», going back to the original language could show a page still translated.
+* Fix: saving the Translations screen marked automatic translations you had not touched as made by a person.
+* Fix: translated pages were missing from the sitemap index of SiteSEO and XML Sitemap Generator for Google; pages under construction or behind a password stayed in the original language; some texts of the WooCommerce cart were not collected.
+* Fix: «Delete copy» for several pages now asks before deleting.
+* Improved: compatibility tried with about fifty more popular plugins.
+
 = 1.9.1 =
 * New: if you already saved an AI key in WordPress (WordPress 7.0 or later, Settings → Connectors), TranslateRocket can translate with it. One button in TranslateRocket → AI Translation, nothing to copy. It is never switched on by itself, and the screen says who receives your texts and who pays. The key stays in WordPress: TranslateRocket never reads, copies or shows it.
 * If that key is removed later, or the AI features of WordPress are switched off, a notice tells you and your other engines carry on.
@@ -305,6 +329,9 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 * Fix: «Translate my site» could stop with «HTTP 500» on hosts that give PHP 30 seconds and do not let plugins ask for more, when the free engine answered slowly. Each step now stays inside the time the host allows, and the free engine stops between one sentence and the next when the step is over. The error report also says which step failed.
 
 == Upgrade Notice ==
+
+= 1.10.0 =
+Word explanations, find and replace, publish when translated, new switcher designs, countdown, QR codes and visitor suggestions. Fixes pages in the wrong language with some caches.
 
 = 1.9.1 =
 An AI key already saved in WordPress 7.0 or later (Settings → Connectors) can be used for translating with one button, without copying it.

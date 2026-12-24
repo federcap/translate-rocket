@@ -630,6 +630,13 @@ class Engine {
 	private $buffer_level = 0;
 
 	/**
+	 * The buffer of catch_early_page() is open and maybe_start() has not run yet.
+	 *
+	 * @var bool
+	 */
+	private $early = false;
+
+	/**
 	 * Verbatim <script>/<style>/<textarea> bodies, keyed by the placeholder that
 	 * stands in for them while the page goes through DOMDocument.
 	 *
@@ -901,6 +908,11 @@ class Engine {
 		if ( preg_match( '/^[\d.,\s]+(px|em|rem|pt|ex|ch|vh|vw|vmin|vmax|fr|%)$/i', $text ) ) {
 			return true;
 		}
+		// 23/12/2026 (Royal Elementor Addons' price table, and most price tables): «/Month», «/night» is the unit of a
+		// price, not a path.
+		if ( preg_match( '#^/(month|mo|year|yr|week|wk|day|night|hour|hr|person|user|seat|guest|room|unit|item|piece|session|mese|anno|settimana|giorno|notte|ora|persona|utente|monat|jahr|woche|tag|nacht|stunde|nutzer|mois|année|semaine|jour|nuit|heure|personne|mes|año|semana|día|noche|hora|mês|ano|dia|noite|maand|jaar|dag|nacht|uur)\.?$#iu', $text ) ) {
+			return false;
+		}
 		// 18/10/2026 (translaterocket.com, Federico: «the count must reach 100%, or whoever runs a bulk translation
 		// thinks the plugin does not work»): an address, a path, a domain, a bare tag, a language code are not
 		// sentences — no engine can translate them and they stayed «missing» for ever: «https://…», «/de/»,
@@ -982,6 +994,9 @@ class Engine {
 		if ( is_admin() ) {
 			return;
 		}
+		// 24/12/2026 (Password Protected, Under Construction, reproduced): their page is printed at `wp` 0 or `template_redirect`
+		// -10, before the old place of this buffer (`template_redirect` 0): on /de/ it stayed in the source language.
+		add_action( 'wp', array( $this, 'catch_early_page' ), -1000 );
 		add_action( 'template_redirect', array( $this, 'maybe_start' ), 1 );
 		add_action( 'wp_print_footer_scripts', array( self::class, 'note_visitor_scripts' ), PHP_INT_MAX );
 	}
@@ -1025,13 +1040,88 @@ class Engine {
 	}
 
 	/**
+	 * 23/12/2026 (CMP – Coming Soon & Maintenance, reproduced): a plugin may print a whole page of its own at
+	 * template_redirect 1 and stop there; loaded before us, it left /de/ in the source language. This buffer only
+	 * catches such a page: when the request goes on, maybe_start() throws it away empty and nothing changes.
+	 */
+	public function catch_early_page(): void {
+		if ( ! $this->wanted() ) {
+			return;
+		}
+		$this->early = true;
+		ob_start( array( $this, 'early_page' ) );
+		$this->buffer_level = ob_get_level();
+		add_action( 'shutdown', array( $this, 'close_buffer' ), 0 );
+	}
+
+	/**
+	 * Callback of the early buffer: translates only when the request ended before maybe_start().
+	 *
+	 * @param string $html What was printed.
+	 * @return string
+	 */
+	public function early_page( $html ) {
+		return $this->early ? $this->process( $html ) : $html;
+	}
+
+	/**
+	 * The request went on: the early buffer steps aside (it stays, inert, if another plugin opened one inside it).
+	 */
+	private function drop_early_buffer(): void {
+		if ( ! $this->early ) {
+			return;
+		}
+		$this->early = false;
+		if ( ob_get_level() === $this->buffer_level && 0 === (int) ob_get_length() ) {
+			ob_end_clean();
+		}
+		$this->buffer_level = 0;
+		remove_action( 'shutdown', array( $this, 'close_buffer' ), 0 );
+	}
+
+	/** @var bool The page of this request is in our page cache: what is worked out from it can be kept too. */
+	public static $kept = false;
+
+	/**
 	 * Decide whether to buffer this request and start it.
 	 */
 	public function maybe_start(): void {
+		$this->drop_early_buffer();
+		if ( ! $this->wanted() ) {
+			return;
+		}
+
+		// Page cache: serve a stored translated page to anonymous visitors, or mark
+		// this request to be stored once it has been built.
+		if ( $this->is_secondary && ! $this->do_collect && Cache::enabled() && $this->cacheable_request() ) {
+			$cached = Cache::get( $this->request_uri(), $this->current );
+			if ( false !== $cached ) {
+				// The cached value is a complete, already-rendered HTML document (the whole
+				// page response), not an output fragment — there is nothing to escape and
+				// escaping it would corrupt the page.
+				self::$kept = true;
+				\TranslateRocket\Integrations\PageCacheAddress::address_back();
+				echo $cached; // phpcs:ignore WordPress.Security.EscapeOutput -- complete pre-rendered page document served from cache.
+				exit;
+			}
+			$this->serve_cache = true;
+		}
+
+		// The engine must transform the whole page, so it buffers the entire render
+		// with a callback and closes it explicitly on shutdown (see close_buffer()).
+		ob_start( array( $this, 'process' ) );
+		$this->buffer_level = ob_get_level();
+		add_action( 'shutdown', array( $this, 'close_buffer' ), 0 );
+	}
+
+	/**
+	 * Whether this request is one to translate or to collect; notes its language on the way.
+	 */
+	private function wanted(): bool {
 		// A page builder editing this page (Elementor, Beaver Builder, Divi...): the
 		// page is its canvas, full of its own tools. Leave it exactly as it is.
 		if ( \TranslateRocket\BuilderMode::active() ) {
-			return;
+			return false;
 		}
 		$router             = Plugin::instance()->router();
 		$this->current      = $router->current_language();
@@ -1068,39 +1158,20 @@ class Engine {
 		// An independent copy is being served for this page: it's already a real,
 		// target-language post, so the engine must not translate or collect it.
 		if ( CopyServer::is_serving_copy() ) {
-			return;
+			return false;
 		}
 
 		if ( ! $this->is_secondary && ! $this->do_collect ) {
-			return;
+			return false;
 		}
 		// Leave excluded paths entirely untouched (no translating, no collecting).
 		if ( NoTranslate::path_excluded( $router->current_clean_path() ) ) {
-			return;
+			return false;
 		}
 		// Only on source pages: on a translated page the observer would see our own
 		// translations being written in, and file them as source text.
 		self::$collect_injected = $this->do_collect && ! $this->is_secondary;
-
-		// Page cache: serve a stored translated page to anonymous visitors, or mark
-		// this request to be stored once it has been built.
-		if ( $this->is_secondary && ! $this->do_collect && Cache::enabled() && $this->cacheable_request() ) {
-			$cached = Cache::get( $this->request_uri(), $this->current );
-			if ( false !== $cached ) {
-				// The cached value is a complete, already-rendered HTML document (the whole
-				// page response), not an output fragment — there is nothing to escape and
-				// escaping it would corrupt the page.
-				echo $cached; // phpcs:ignore WordPress.Security.EscapeOutput -- complete pre-rendered page document served from cache.
-				exit;
-			}
-			$this->serve_cache = true;
-		}
-
-		// The engine must transform the whole page, so it buffers the entire render
-		// with a callback and closes it explicitly on shutdown (see close_buffer()).
-		ob_start( array( $this, 'process' ) );
-		$this->buffer_level = ob_get_level();
-		add_action( 'shutdown', array( $this, 'close_buffer' ), 0 );
+		return true;
 	}
 
 	/**
@@ -1123,6 +1194,7 @@ class Engine {
 				break;
 			}
 		}
+		\TranslateRocket\Integrations\PageCacheAddress::address_back();
 	}
 
 	/**
@@ -2306,7 +2378,7 @@ class Engine {
 		// Persist everything found on this page in one batch — but never record
 		// 404 pages (browsing a stale/non-existent translated URL would otherwise
 		// create a phantom "Page not found" entry in the list).
-		if ( $this->do_collect && ! empty( $collected ) && ! ( function_exists( 'is_404' ) && is_404() ) ) {
+		if ( $this->do_collect && ! empty( $collected ) && ! ( function_exists( 'is_404' ) && is_404() ) && ! \TranslateRocket\Publish\Door::shown() ) {
 			$router = Plugin::instance()->router();
 			$qid    = ( function_exists( 'is_singular' ) && is_singular() ) ? (int) get_queried_object_id() : 0;
 			// 23/11/2026 (lungomare.ee: the SEO box of the Home showed the title and description of another page;
@@ -2327,7 +2399,7 @@ class Engine {
 			if ( ! $this->is_secondary ) {
 				GuestScan::schedule( $router->current_clean_path() );
 			}
-		} elseif ( $this->is_secondary && ! $this->do_collect && function_exists( 'current_user_can' ) && current_user_can( 'manage_options' ) && ! ( function_exists( 'is_404' ) && is_404() ) ) {
+		} elseif ( $this->is_secondary && ! $this->do_collect && function_exists( 'current_user_can' ) && current_user_can( 'manage_options' ) && ! ( function_exists( 'is_404' ) && is_404() ) && ! \TranslateRocket\Publish\Door::shown() ) {
 			// 25/10/2026 (sito di prova su Cloudways: procedura guidata → «Translate my homepage now» → /it/, poi Traduzioni:
 			// «0 strings out of 0 detected», «Everything is translated»): on a translated page nothing is collected (its
 			// interface is already in that language), and a new site's owner may never open the source page. The site
@@ -2388,8 +2460,12 @@ class Engine {
 		}
 
 		// Store the finished translated page for the next anonymous visitor.
-		if ( $this->serve_cache && $this->is_secondary ) {
+		// 23/12/2026 (LightStart, reproduced): not a «503, back soon» page, and not one that a plugin marked «don't
+		// cache» while it was being built — the maintenance page stayed on /de/ for hours after it was switched off.
+		if ( $this->serve_cache && $this->is_secondary && in_array( http_response_code(), array( 200, false, true ), true )
+			&& ! ( defined( 'DONOTCACHEPAGE' ) && DONOTCACHEPAGE ) ) {
 			Cache::set( $this->request_uri(), $this->current, $out );
+			self::$kept = true;
 		}
 
 		return $out;

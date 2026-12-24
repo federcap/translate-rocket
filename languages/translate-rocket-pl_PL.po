@@ -8664,3 +8664,2465 @@ msgstr "Klucz z WordPressa (%s)"
 
 msgid "WordPress blocked this AI request: its AI features are switched off, or another plugin does not allow it."
 msgstr "WordPress zablokował to żądanie AI: jego funkcje AI są wyłączone albo nie pozwala na nie inna wtyczka."
+
+msgid "Choose your language"
+msgstr "Wybierz język"
+
+msgid "Search a language"
+msgstr "Szukaj języka"
+
+msgid "No language found"
+msgstr "Nie znaleziono języka"
+
+msgid "Square"
+msgstr "Kwadrat"
+
+msgid "TranslateRocket A-Z glossary"
+msgstr "TranslateRocket: słownik od A do Z"
+
+msgid "Every word you explain, from A to Z, in the language of the page."
+msgstr "Wszystkie słowa, które objaśniasz, od A do Z, w języku strony."
+
+msgid "What it shows"
+msgstr "Co pokazuje"
+
+msgid "Search field"
+msgstr "Pole wyszukiwania"
+
+msgid "Letters to jump to"
+msgstr "Litery do przeskakiwania"
+
+msgid "Pictures"
+msgstr "Obrazki"
+
+msgid "Word explanations"
+msgstr "Objaśnienia słów"
+
+msgid "half board"
+msgstr "niepełne wyżywienie"
+
+msgid "half-board, HB"
+msgstr "niepełnym wyżywieniem, HB"
+
+msgid "Breakfast and one main meal, usually dinner, are included in the price of the room."
+msgstr "Śniadanie i jeden główny posiłek, zwykle kolacja, są wliczone w cenę pokoju."
+
+msgid "A sentence of your page with «%s» in it, as your visitors see it."
+msgstr "Zdanie z Twojej strony ze słowem «%s», tak jak widzą je odwiedzający."
+
+msgid "Choose a picture"
+msgstr "Wybierz obrazek"
+
+msgid "Use this picture"
+msgstr "Użyj tego obrazka"
+
+msgid "Copied"
+msgstr "Skopiowano"
+
+msgid "Delete this word and its explanation?"
+msgstr "Usunąć to słowo i jego objaśnienie?"
+
+msgid "%d characters left"
+msgstr "Pozostało znaków: %d"
+
+msgid "«%s» is in the list. Open a page that contains it to see it underlined."
+msgstr "«%s» jest na liście. Otwórz stronę, która zawiera to słowo, aby zobaczyć je podkreślone."
+
+msgid "«%s» is saved."
+msgstr "Zapisano «%s»."
+
+msgid "Word deleted."
+msgstr "Słowo usunięte."
+
+msgid "Saved. Your pages show the words this way from now on."
+msgstr "Zapisano. Od teraz Twoje strony pokazują słowa w ten sposób."
+
+msgid "File read: %1$d words added, %2$d updated, %3$d rows left out (no word or no explanation)."
+msgstr "Plik odczytany: dodane słowa: %1$d, zaktualizowane: %2$d, pominięte wiersze: %3$d (bez słowa lub bez objaśnienia)."
+
+msgid "That word is no longer in the list."
+msgstr "Tego słowa nie ma już na liście."
+
+msgid "The page could not be created. Create it by hand and paste the shortcode in it."
+msgstr "Nie udało się utworzyć strony. Utwórz ją ręcznie i wklej na niej shortcode."
+
+msgid "Choose a CSV file first."
+msgstr "Najpierw wybierz plik CSV."
+
+msgid "The file is too big: 2 MB at most. Split it in two and import both."
+msgstr "Plik jest za duży: maksymalnie 2 MB. Podziel go na dwa i zaimportuj oba."
+
+msgid "This file is not a list of words: the first row must have at least «word» and «explanation». Export your list to see the right columns."
+msgstr "Ten plik nie jest listą słów: pierwszy wiersz musi zawierać co najmniej «word» i «explanation». Wyeksportuj swoją listę, aby zobaczyć właściwe kolumny."
+
+msgid "Technical words, abbreviations, terms of your trade: write the word and a short explanation once, and on every page the word gets a light underline that opens the explanation with the mouse, a tap or the keyboard. It works in every language of your site. Your pages and your translations are not changed: the underline is added when the page is shown, and disappears if you delete the word. Not to be confused with the «Glossary», which decides how a term is translated."
+msgstr "Słowa techniczne, skróty, terminy z Twojej branży: raz wpisujesz słowo i krótkie objaśnienie, a na każdej stronie słowo dostaje delikatne podkreślenie, które otwiera objaśnienie myszą, dotknięciem lub klawiaturą. Działa w każdym języku witryny. Twoje strony i tłumaczenia się nie zmieniają: podkreślenie jest dodawane przy wyświetlaniu strony i znika, gdy usuniesz słowo. Nie mylić ze «Słownikiem», który decyduje, jak tłumaczyć dany termin."
+
+msgid "Explain a word once: your visitors can open its meaning on every page, in their language."
+msgstr "Objaśniasz słowo raz: odwiedzający mogą otworzyć jego znaczenie na każdej stronie, w swoim języku."
+
+msgid "Our winter offer includes %s for two people."
+msgstr "Nasza zimowa oferta obejmuje %s dla dwóch osób."
+
+msgid "How it works: an example"
+msgstr "Jak to działa: przykład"
+
+msgid "Nothing changes on your site until you add the first word."
+msgstr "Dopóki nie dodasz pierwszego słowa, na witrynie nic się nie zmienia."
+
+msgid "Start from this example"
+msgstr "Zacznij od tego przykładu"
+
+msgid "Add a word"
+msgstr "Dodaj słowo"
+
+msgid "Change «%s»"
+msgstr "Zmień «%s»"
+
+msgid "Word or expression"
+msgstr "Słowo lub wyrażenie"
+
+msgid "In %s, the language your site is written in."
+msgstr "%s — język, w którym napisana jest Twoja witryna."
+
+msgid "Other forms (optional)"
+msgstr "Inne formy (opcjonalnie)"
+
+msgid "The same word written another way: the plural, a synonym, the abbreviation. All of them open the same explanation. An abbreviation in capitals (VAT) is recognised only in capitals, so «IT» is not confused with «it»."
+msgstr "To samo słowo zapisane inaczej: liczba mnoga, synonim, skrót. Wszystkie otwierają to samo objaśnienie. Skrót pisany wielkimi literami (VAT) jest rozpoznawany tylko wielkimi literami, więc «DO» nie pomyli się z «do»."
+
+msgid "plural, synonym, abbreviation"
+msgstr "liczba mnoga, synonim, skrót"
+
+msgid "Separated by commas."
+msgstr "Oddzielone przecinkami."
+
+msgid "Short explanation"
+msgstr "Krótkie objaśnienie"
+
+msgid "One or two sentences, in plain words."
+msgstr "Jedno lub dwa zdania, prostymi słowami."
+
+msgid "Picture and link (optional)"
+msgstr "Obrazek i link (opcjonalnie)"
+
+msgid "Picture"
+msgstr "Obrazek"
+
+msgid "Choose from the media library"
+msgstr "Wybierz z biblioteki mediów"
+
+msgid "«Read more» address"
+msgstr "Adres dla «Czytaj więcej»"
+
+msgid "A page of your site that says more. In each language it leads to that page in the same language."
+msgstr "Strona Twojej witryny, która mówi o tym więcej. W każdym języku link prowadzi do tej strony w tym samym języku."
+
+msgid "In your languages (optional)"
+msgstr "W Twoich językach (opcjonalnie)"
+
+msgid "The word and its explanation are translated together with the rest of your site: leave these fields empty to use that translation. Write here what you want to correct, above all the other forms a language needs: German and Polish change the end of the word."
+msgstr "Słowo i jego objaśnienie są tłumaczone razem z resztą witryny: zostaw te pola puste, aby użyć tego tłumaczenia. Wpisz tutaj to, co chcesz poprawić, przede wszystkim inne formy potrzebne w danym języku: w niemieckim i polskim zmienia się końcówka słowa."
+
+msgid "Read more"
+msgstr "Czytaj więcej"
+
+msgid "Add this word"
+msgstr "Dodaj to słowo"
+
+msgid "Word"
+msgstr "Słowo"
+
+msgid "Other forms"
+msgstr "Inne formy"
+
+msgid "Reading in kana"
+msgstr "Czytanie w kanie"
+
+msgid "How the word is read. It puts the word under the right letter of the A-Z page; it is not shown on the pages."
+msgstr "Jak czyta się to słowo. Dzięki temu trafia ono pod właściwą literę na stronie od A do Z; na stronach nie jest widoczne."
+
+msgid "Explanation"
+msgstr "Objaśnienie"
+
+msgid "Your words"
+msgstr "Twoje słowa"
+
+msgid "Search your words"
+msgstr "Szukaj w swoich słowach"
+
+msgid "No word matches your search."
+msgstr "Żadne słowo nie pasuje do wyszukiwania."
+
+msgid "%s: shown"
+msgstr "%s: widoczne"
+
+msgid "%s: waiting for its translation"
+msgstr "%s: czeka na tłumaczenie"
+
+msgid "Pages of the list"
+msgstr "Strony listy"
+
+msgid "The words and the explanations are among the texts of your site, on the Translations screen, under «Word explanations»: translate them there with the engine you already use, or by hand. In a language where an explanation is not translated yet the word is simply not underlined: nobody finds a box in the wrong language."
+msgstr "Słowa i objaśnienia są wśród tekstów Twojej witryny, na ekranie Tłumaczenia, w pozycji «Objaśnienia słów»: przetłumacz je tam silnikiem, którego już używasz, albo ręcznie. W języku, w którym objaśnienie nie jest jeszcze przetłumaczone, słowo po prostu nie jest podkreślone: nikt nie trafi na ramkę w niewłaściwym języku."
+
+msgid "%1$d of %2$d ready"
+msgstr "Gotowe: %1$d z %2$d"
+
+msgid "Dotted underline"
+msgstr "Podkreślenie kropkowane"
+
+msgid "Thin underline"
+msgstr "Cienkie podkreślenie"
+
+msgid "Soft background"
+msgstr "Delikatne tło"
+
+msgid "How they show"
+msgstr "Jak je widać"
+
+msgid "Look of the word"
+msgstr "Wygląd słowa"
+
+msgid "How often on a page"
+msgstr "Ile razy na stronie"
+
+msgid "Only the first time"
+msgstr "Tylko za pierwszym razem"
+
+msgid "Every time"
+msgstr "Za każdym razem"
+
+msgid "only the first time, the page stays easy to read"
+msgstr "tylko za pierwszym razem, strona pozostaje czytelna"
+
+msgid "Pages without explanations (optional)"
+msgstr "Strony bez objaśnień (opcjonalnie)"
+
+msgid "One address per line, without the language: /contact/ counts in every language. An asterisk stands for anything: /shop/* is the shop and all its pages. Titles, menus, links, buttons, forms and code are always left alone, and so are the cart, the checkout and what you exclude from translation."
+msgstr "Jeden adres w wierszu, bez języka: /contact/ działa w każdym języku. Gwiazdka oznacza cokolwiek: /shop/* to sklep ze wszystkimi jego stronami. Tytuły, menu, linki, przyciski, formularze i kod zawsze pozostają nietknięte, podobnie jak koszyk, kasa i to, co wykluczasz z tłumaczenia."
+
+msgid "Glossary page from A to Z"
+msgstr "Strona słownika od A do Z"
+
+msgid "A page with all your words under their letter, with a search field. In each language it shows that language's words, with the letters of its alphabet. Create it here, or add the block «TranslateRocket A-Z glossary» or the shortcode to a page you already have."
+msgstr "Strona ze wszystkimi Twoimi słowami pod ich literą i z polem wyszukiwania. W każdym języku pokazuje słowa tego języka, z literami jego alfabetu. Utwórz ją tutaj albo dodaj blok «TranslateRocket: słownik od A do Z» lub shortcode do strony, którą już masz."
+
+msgid "All your words on one page, with letters and a search, in every language."
+msgstr "Wszystkie Twoje słowa na jednej stronie, z literami i wyszukiwarką, w każdym języku."
+
+msgid "Create the page (as a draft)"
+msgstr "Utwórz stronę (jako szkic)"
+
+msgid "Copy the shortcode"
+msgstr "Skopiuj shortcode"
+
+msgid "Many words at once"
+msgstr "Wiele słów naraz"
+
+msgid "A CSV file, made with Excel, Google Sheets or LibreOffice. The first row names the columns: word, other_forms, explanation, picture, link; for a language add its code, as in word_de, other_forms_de, explanation_de. More forms in a cell are separated by a bar |. A word already in your list is updated, an empty cell changes nothing. A picture is the address of one already in your media library. 2 MB and 2,000 rows at most."
+msgstr "Plik CSV utworzony w Excelu, Arkuszach Google lub LibreOffice. Pierwszy wiersz nazywa kolumny: word, other_forms, explanation, picture, link; dla języka dodaj jego kod, jak w word_de, other_forms_de, explanation_de. Kilka form w jednej komórce oddziela się pionową kreską |. Słowo, które już jest na liście, zostanie zaktualizowane, a pusta komórka niczego nie zmienia. Obrazek to adres obrazka, który już jest w Twojej bibliotece mediów. Maksymalnie 2 MB i 2000 wierszy."
+
+msgid "CSV file"
+msgstr "Plik CSV"
+
+msgid "Import the file"
+msgstr "Importuj plik"
+
+msgid "Export your words"
+msgstr "Eksportuj swoje słowa"
+
+msgid "The first row must be: word,other_forms,explanation"
+msgstr "Pierwszy wiersz musi brzmieć: word,other_forms,explanation"
+
+msgid "Explain a word to your visitors"
+msgstr "Objaśnij słowo odwiedzającym"
+
+msgid "Write a word of your trade and a short explanation: on every page the word gets a light underline that opens its meaning, with the mouse, a tap or the keyboard, in the visitor's language. An A-Z page with all your words is included."
+msgstr "Wpisz słowo ze swojej branży i krótkie objaśnienie: na każdej stronie słowo dostaje delikatne podkreślenie, które otwiera jego znaczenie myszą, dotknięciem lub klawiaturą, w języku odwiedzającego. W zestawie jest strona od A do Z ze wszystkimi Twoimi słowami."
+
+msgid "Words explained: %d"
+msgstr "Objaśnione słowa: %d"
+
+msgid "Add your first word when you like"
+msgstr "Dodaj pierwsze słowo, kiedy zechcesz"
+
+msgid "Write the word to explain."
+msgstr "Wpisz słowo do objaśnienia."
+
+msgid "Write a short explanation of the word."
+msgstr "Wpisz krótkie objaśnienie słowa."
+
+msgid "«%s» is already in the list: open it and change it there."
+msgstr "«%s» już jest na liście: otwórz to słowo i zmień je tam."
+
+msgid "The list is full (%d words). Delete one you no longer need."
+msgstr "Lista jest pełna (liczba słów: %d). Usuń słowo, którego już nie potrzebujesz."
+
+msgid "The list is empty for now: add the words on TranslateRocket → Word explanations and they appear here, in every language."
+msgstr "Lista jest na razie pusta: dodaj słowa w TranslateRocket → Objaśnienia słów, a pojawią się tutaj, w każdym języku."
+
+msgid "No words found."
+msgstr "Nie znaleziono słów."
+
+msgid "Guide"
+msgstr "Poradnik"
+
+msgid "(opens in a new tab)"
+msgstr "(otwiera się w nowej karcie)"
+
+msgid "Find and replace"
+msgstr "Znajdź i zamień"
+
+msgid "Simple: change the words"
+msgstr "Prosto: zmień słowa"
+
+msgid "Changes the translations already saved."
+msgstr "Zmienia już zapisane tłumaczenia."
+
+msgid "Find and replace on this page"
+msgstr "Znajdź i zamień na tej stronie"
+
+msgid "Replace in the ticked sentences (%s)"
+msgstr "Zamień w zaznaczonych zdaniach (%s)"
+
+msgid "Tick at least one sentence"
+msgstr "Zaznacz co najmniej jedno zdanie"
+
+msgid "Looking through your translations…"
+msgstr "Przeszukuję Twoje tłumaczenia…"
+
+msgid "Replacing…"
+msgstr "Zamieniam…"
+
+msgid "Putting the translations back…"
+msgstr "Przywracam tłumaczenia…"
+
+msgid "No page with this name."
+msgstr "Nie ma strony o tej nazwie."
+
+msgid "For a name that changed, a word translated the wrong way, a phone number: one search instead of opening every page. Links, bold words, codes such as %s and web addresses are never altered. Page addresses do not change either. Each sentence keeps the name of who translated it. The last five replacements can be undone."
+msgstr "Gdy zmieniła się nazwa, słowo przetłumaczono źle albo jest nowy numer telefonu: jedno wyszukiwanie zamiast otwierania każdej strony. Linki, pogrubione słowa, kody takie jak %s i adresy internetowe nigdy nie są naruszane. Adresy stron też się nie zmieniają. Przy każdym zdaniu pozostaje informacja, kto je przetłumaczył. Pięć ostatnich zamian można cofnąć."
+
+msgid "Kind of replacement"
+msgstr "Rodzaj zamiany"
+
+msgid "Find"
+msgstr "Znajdź"
+
+msgid "The words as they are now in the translation."
+msgstr "Słowa w takiej postaci, w jakiej są teraz w tłumaczeniu."
+
+msgid "Replace with"
+msgstr "Zamień na"
+
+msgid "Leave it empty to take the words out."
+msgstr "Zostaw puste, aby usunąć te słowa."
+
+msgid "All the languages"
+msgstr "Wszystkie języki"
+
+msgid "More options"
+msgstr "Więcej opcji"
+
+msgid "Only on one page"
+msgstr "Tylko na jednej stronie"
+
+msgid "The whole site: type here to choose a page"
+msgstr "Cała witryna: pisz tutaj, aby wybrać stronę"
+
+msgid "Back to the whole site"
+msgstr "Wróć do całej witryny"
+
+msgid "A sentence that is also on other pages changes there too."
+msgstr "Zdanie, które jest też na innych stronach, zmieni się również tam."
+
+msgid "Whole words only"
+msgstr "Tylko całe słowa"
+
+msgid "«art» does not change «party». In Chinese, Japanese and Thai, where words are not separated, it makes no difference."
+msgstr "«dom» nie zmienia słowa «domowy». W chińskim, japońskim i tajskim, gdzie słowa nie są rozdzielane, nie ma to znaczenia."
+
+msgid "Same capital letters"
+msgstr "Ta sama wielkość liter"
+
+msgid "Without this, «hotel» also finds «Hotel» and «HOTEL», and the new word takes the same capitals."
+msgstr "Bez tej opcji «hotel» znajdzie też «Hotel» i «HOTEL», a nowe słowo przejmie tę samą wielkość liter."
+
+msgid "Also the translations corrected by hand"
+msgstr "Także tłumaczenia poprawione ręcznie"
+
+msgid "Without this they stay as they are, and you are told how many there are."
+msgstr "Bez tej opcji pozostają bez zmian, a Ty widzisz, ile ich jest."
+
+msgid "Show me the changes"
+msgstr "Pokaż zmiany"
+
+msgid "Nothing changes yet."
+msgstr "Na razie nic się nie zmienia."
+
+msgid "This screen needs JavaScript in your browser."
+msgstr "Ten ekran wymaga JavaScriptu w przeglądarce."
+
+msgid "You can close this page: the work goes on by itself, or waits for you to come back."
+msgstr "Możesz zamknąć tę stronę: praca toczy się sama albo poczeka na Twój powrót."
+
+msgid "This page has been open for too long: reload it and try again."
+msgstr "Ta strona jest otwarta zbyt długo: odśwież ją i spróbuj ponownie."
+
+msgid "The database refused this step, and nothing of it was changed. Reload the page to go on from here."
+msgstr "Baza danych odrzuciła ten krok i nic w nim nie zostało zmienione. Odśwież stronę, aby kontynuować od tego miejsca."
+
+msgid "Write the words to find."
+msgstr "Wpisz słowa do znalezienia."
+
+msgid "This text is too long: use a shorter one."
+msgstr "Ten tekst jest za długi: użyj krótszego."
+
+msgid "Only plain words here, no HTML tags: the links and the bold of a sentence stay as they are."
+msgstr "Tutaj tylko zwykłe słowa, bez znaczników HTML: linki i pogrubienia w zdaniu pozostają bez zmian."
+
+msgid "The new words are the same as the old ones."
+msgstr "Nowe słowa są takie same jak stare."
+
+msgid "Choose one of the site's languages."
+msgstr "Wybierz jeden z języków witryny."
+
+msgid "Another replacement is in progress on this site: wait for it to end."
+msgstr "Na tej witrynie trwa już inna zamiana: poczekaj, aż się skończy."
+
+msgid "This list is no longer the latest one: look again."
+msgstr "Ta lista nie jest już najnowsza: wyszukaj ponownie."
+
+msgid "Sentences found so far"
+msgstr "Znalezione dotąd zdania"
+
+msgid "Sentences changed so far"
+msgstr "Zmienione dotąd zdania"
+
+msgid "Sentences put back so far"
+msgstr "Przywrócone dotąd zdania"
+
+msgid "taken out"
+msgstr "usunięto"
+
+msgid "One page"
+msgstr "Jedna strona"
+
+msgid "Sentences that change"
+msgstr "Zdania do zmiany"
+
+msgid "Corrected by hand, left as they are"
+msgstr "Poprawione ręcznie, zostawione bez zmian"
+
+msgid "Include them"
+msgstr "Uwzględnij je"
+
+msgid "The words are cut by a link or a bold word: to change by hand"
+msgstr "Słowa są przedzielone linkiem lub pogrubieniem: do zmiany ręcznie"
+
+msgid "A code or an address in the sentence would be altered: left as they are"
+msgstr "Naruszony zostałby kod lub adres w zdaniu: zostawione bez zmian"
+
+msgid "Nothing would be left of the sentence: left as they are"
+msgstr "Ze zdania nic by nie zostało: zostawione bez zmian"
+
+msgid "The words are only inside an address or a code: left as they are"
+msgstr "Słowa są tylko w adresie lub kodzie: zostawione bez zmian"
+
+msgid "Nothing to change."
+msgstr "Nie ma nic do zmiany."
+
+msgid "Try again without «Whole words only» in «More options»: the word may be written with a different ending."
+msgstr "Spróbuj ponownie bez «Tylko całe słowa» w «Więcej opcji»: słowo może mieć inną końcówkę."
+
+msgid "Untick all"
+msgstr "Odznacz wszystkie"
+
+msgid "Tick all"
+msgstr "Zaznacz wszystkie"
+
+msgid "Take the tick off the sentences you want to leave as they are."
+msgstr "Odznacz zdania, które chcesz zostawić bez zmian."
+
+msgid "Show more sentences"
+msgstr "Pokaż więcej zdań"
+
+msgid "The ones not shown are ticked too."
+msgstr "Te niewidoczne też są zaznaczone."
+
+msgid "Corrected by hand"
+msgstr "Poprawione ręcznie"
+
+msgid "Changed since the search: it will be left as it is"
+msgstr "Zmienione po wyszukiwaniu: pozostanie bez zmian"
+
+msgid "Before:"
+msgstr "Przed:"
+
+msgid "After:"
+msgstr "Po:"
+
+msgid "Open its page"
+msgstr "Otwórz jego stronę"
+
+msgid "These are the first ones."
+msgstr "To są pierwsze z nich."
+
+msgid "Undone. Sentences back as they were"
+msgstr "Cofnięto. Przywrócone zdania"
+
+msgid "Done. Sentences changed"
+msgstr "Gotowe. Zmienione zdania"
+
+msgid "You stopped it: the other sentences were not changed."
+msgstr "Zamiana zatrzymana: pozostałe zdania nie zostały zmienione."
+
+msgid "Someone had changed these sentences in the meantime, so they were left as they are"
+msgstr "Ktoś w międzyczasie zmienił te zdania, więc zostały bez zmian"
+
+msgid "Sentences changed"
+msgstr "Zmienione zdania"
+
+msgid "Latest replacements"
+msgstr "Ostatnie zamiany"
+
+msgid "Change a word or a phrase everywhere. You see every change first, and you can undo it."
+msgstr "Zmień słowo lub wyrażenie wszędzie. Najpierw widzisz każdą zmianę i możesz ją cofnąć."
+
+msgid "Advanced: formatting and HTML"
+msgstr "Zaawansowane: formatowanie i HTML"
+
+msgid "Bold, colour, links or HTML in place of some words, on the page. Articles and saved translations do not change."
+msgstr "Pogrubienie, kolor, linki lub HTML w miejscu wybranych słów na stronie. Artykuły i zapisane tłumaczenia się nie zmieniają."
+
+msgid "«Advanced» works in another way: a rule changes the finished page while it is on, and nothing stays when you switch it off."
+msgstr "«Zaawansowane» działa inaczej: reguła zmienia gotową stronę, dopóki jest włączona, a po wyłączeniu nic po niej nie zostaje."
+
+msgid "Delete this rule? The page goes back to how it was without it."
+msgstr "Usunąć tę regułę? Strona wróci do wyglądu bez niej."
+
+msgid "New rule"
+msgstr "Nowa reguła"
+
+msgid "Change the rule"
+msgstr "Zmień regułę"
+
+msgid "The words as a visitor reads them on the page. Whole words only."
+msgstr "Słowa tak, jak czyta je odwiedzający na stronie. Tylko całe słowa."
+
+msgid "Put this in their place"
+msgstr "Wstaw to w ich miejsce"
+
+msgid "Formatting"
+msgstr "Formatowanie"
+
+msgid "The words found"
+msgstr "Znalezione słowa"
+
+msgid "Address of the link"
+msgstr "Adres linku"
+
+msgid "Add the link"
+msgstr "Dodaj link"
+
+msgid "Colour of the text"
+msgstr "Kolor tekstu"
+
+msgid "Use this colour"
+msgstr "Użyj tego koloru"
+
+msgid "%s stands for the words found, as they are written on the page."
+msgstr "%s oznacza znalezione słowa, tak jak są napisane na stronie."
+
+msgid "You can also write HTML: scripts and forms are taken out."
+msgstr "Możesz też wpisać HTML: skrypty i formularze są usuwane."
+
+msgid "You can use bold, italic, links and line breaks. The other HTML tags are for administrators allowed to write HTML."
+msgstr "Możesz użyć pogrubienia, kursywy, linków i podziałów wiersza. Pozostałe znaczniki HTML są dla administratorów, którzy mogą pisać HTML."
+
+msgid "How many times on a page"
+msgstr "Ile razy na stronie"
+
+msgid "Every time the words appear"
+msgstr "Za każdym razem, gdy słowa się pojawią"
+
+msgid "With no tick, the rule works in all of them, the original one included."
+msgstr "Bez zaznaczenia reguła działa we wszystkich językach, także w oryginalnym."
+
+msgid "Only on these pages"
+msgstr "Tylko na tych stronach"
+
+msgid "You can also type an address and press Enter: /shop/* means every page under /shop/."
+msgstr "Możesz też wpisać adres i nacisnąć Enter: /shop/* oznacza każdą stronę pod /shop/."
+
+msgid "Without this, «hotel» also finds «Hotel» and «HOTEL»."
+msgstr "Bez tej opcji «hotel» znajdzie też «Hotel» i «HOTEL»."
+
+msgid "Show before and after"
+msgstr "Pokaż przed i po"
+
+msgid "Save and switch on"
+msgstr "Zapisz i włącz"
+
+msgid "Save switched off"
+msgstr "Zapisz wyłączoną"
+
+msgid "You use «Translate without changing addresses»: on those pages only the rules without formatting work."
+msgstr "Używasz opcji «Tłumaczenie bez zmiany adresów»: na tych stronach działają tylko reguły bez formatowania."
+
+msgid "Your rules"
+msgstr "Twoje reguły"
+
+msgid "No rules yet."
+msgstr "Nie ma jeszcze reguł."
+
+msgid "They are applied from the first to the last. When two rules look for the same words, the first one wins."
+msgstr "Są stosowane od pierwszej do ostatniej. Gdy dwie reguły szukają tych samych słów, wygrywa pierwsza."
+
+msgid "See it on a page"
+msgstr "Zobacz ją na stronie"
+
+msgid "Saved: the rule is on."
+msgstr "Zapisano: reguła jest włączona."
+
+msgid "Saved, switched off: see it on a page before you switch it on."
+msgstr "Zapisano, wyłączona: zobacz ją na stronie, zanim ją włączysz."
+
+msgid "In «Find» write only plain words, no HTML tags."
+msgstr "W polu «Znajdź» wpisz tylko zwykłe słowa, bez znaczników HTML."
+
+msgid "Write at least one letter or number to find."
+msgstr "Wpisz co najmniej jedną literę lub cyfrę do znalezienia."
+
+msgid "There are already 100 rules: delete one that you no longer use."
+msgstr "Jest już 100 reguł: usuń jedną, której już nie używasz."
+
+msgid "This rule is no longer there: reload the page."
+msgstr "Tej reguły już nie ma: odśwież stronę."
+
+msgid "Some of the HTML is not allowed here and was taken out. The result is the one shown on this page."
+msgstr "Część kodu HTML nie jest tu dozwolona i została usunięta. Wynik to ten widoczny na tej stronie."
+
+msgid "Before and after"
+msgstr "Przed i po"
+
+msgid "No sentence of your site has these words."
+msgstr "Żadne zdanie Twojej witryny nie zawiera tych słów."
+
+msgid "Check how they are written on the page, and the languages and pages you chose."
+msgstr "Sprawdź, jak są napisane na stronie oraz jakie języki i strony wybrano."
+
+msgid "Some sentences of your site. Nothing is saved and nothing changes yet. The colours and sizes of your theme are seen on the page itself."
+msgstr "Kilka zdań z Twojej witryny. Nic nie jest zapisywane i nic się jeszcze nie zmienia. Kolory i rozmiary z motywu zobaczysz na samej stronie."
+
+msgid "Preview of a rule: only you see it."
+msgstr "Podgląd reguły: widzisz go tylko Ty."
+
+msgid "Changes on this page"
+msgstr "Zmiany na tej stronie"
+
+msgid "Italic"
+msgstr "Kursywa"
+
+msgid "Link"
+msgstr "Link"
+
+msgid "original"
+msgstr "oryginał"
+
+msgid "Off"
+msgstr "Wyłączona"
+
+msgid "Switch on"
+msgstr "Włącz"
+
+msgid "Switch off"
+msgstr "Wyłącz"
+
+msgid "Move up"
+msgstr "W górę"
+
+msgid "Move down"
+msgstr "W dół"
+
+msgid "One of the page addresses is not written correctly: remove it and choose the page again."
+msgstr "Jeden z adresów stron jest napisany nieprawidłowo: usuń go i wybierz stronę ponownie."
+
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] "%d godzina"
+msgstr[1] "%d godziny"
+msgstr[2] "%d godzin"
+
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] "%d dzień"
+msgstr[1] "%d dni"
+msgstr[2] "%d dni"
+
+msgid "Publish when translated"
+msgstr "Opublikuj po przetłumaczeniu"
+
+msgid "The page stays unpublished until every language is ready, then it goes online by itself."
+msgstr "Strona pozostaje nieopublikowana, aż wszystkie języki będą gotowe, a potem sama trafia online."
+
+msgid "TranslateRocket reads the page as a visitor will see it, translates it in the background and publishes it only when every language is complete. Until then nobody can open it, in any language. Sentences marked «keep as they are» and images without a translated version never hold it back. If something stops the work you are told why and what to do; the page is never published half translated unless you press «Publish now anyway»."
+msgstr "TranslateRocket czyta stronę tak, jak zobaczy ją odwiedzający, tłumaczy ją w tle i publikuje dopiero, gdy każdy język jest kompletny. Do tego czasu nikt nie może jej otworzyć, w żadnym języku. Zdania oznaczone «zostaw bez zmian» i obrazki bez przetłumaczonej wersji nigdy jej nie wstrzymują. Jeśli coś zatrzyma pracę, dowiesz się dlaczego i co zrobić; strona nigdy nie jest publikowana w połowie przetłumaczona, chyba że klikniesz «Opublikuj mimo to»."
+
+msgid "Options"
+msgstr "Opcje"
+
+msgid "Languages to wait for"
+msgstr "Języki, na które czekamy"
+
+msgid "not online yet"
+msgstr "jeszcze nie online"
+
+msgid "Not before (optional)"
+msgstr "Nie wcześniej niż (opcjonalnie)"
+
+msgid "Time of the site: %s"
+msgstr "Czas witryny: %s"
+
+msgid "Wait for my review"
+msgstr "Czekaj na moje sprawdzenie"
+
+msgid "Machine translations must be approved, language by language, before the page goes online."
+msgstr "Tłumaczenia maszynowe muszą zostać zatwierdzone, język po języku, zanim strona trafi online."
+
+msgid "If it is still waiting after"
+msgstr "Najdłuższy czas czekania"
+
+msgid "What to do then"
+msgstr "Co zrobić potem"
+
+msgid "Tell me, keep waiting"
+msgstr "Powiadom mnie i czekaj dalej"
+
+msgid "Tell me, stop waiting"
+msgstr "Powiadom mnie i przestań czekać"
+
+msgid "Choose at least one language."
+msgstr "Wybierz co najmniej jeden język."
+
+msgid "Saving the page…"
+msgstr "Zapisuję stronę…"
+
+msgid "The page could not be saved, so nothing was started. Save it first, then try again."
+msgstr "Nie udało się zapisać strony, więc nic nie zostało uruchomione. Najpierw ją zapisz, a potem spróbuj ponownie."
+
+msgid "One moment…"
+msgstr "Chwileczkę…"
+
+msgid "The site did not answer. Try again; if it goes on, reload the page."
+msgstr "Witryna nie odpowiedziała. Spróbuj ponownie; jeśli to się powtarza, odśwież stronę."
+
+msgid "Publish now anyway"
+msgstr "Opublikuj mimo to"
+
+msgid "Publish now? Visitors will see the original text where a translation is missing."
+msgstr "Opublikować teraz? Tam, gdzie brakuje tłumaczenia, odwiedzający zobaczą tekst oryginalny."
+
+msgid "Yes, publish"
+msgstr "Tak, opublikuj"
+
+msgid "No, keep waiting"
+msgstr "Nie, czekaj dalej"
+
+msgid "«Cancel» stops waiting: the page stays unpublished and the translations made so far are kept."
+msgstr "«Anuluj» kończy czekanie: strona pozostaje nieopublikowana, a dotychczasowe tłumaczenia zostają zachowane."
+
+msgid "Keep waiting"
+msgstr "Czekaj dalej"
+
+msgid "Read the translations"
+msgstr "Przeczytaj tłumaczenia"
+
+msgid "Correct them"
+msgstr "Popraw je"
+
+msgid "Approve"
+msgstr "Zatwierdź"
+
+msgid "Still missing"
+msgstr "Wciąż brakuje"
+
+msgid "View the page"
+msgstr "Zobacz stronę"
+
+msgid "Waiting: %1$s of %2$s"
+msgstr "Czeka: %1$s z %2$s"
+
+msgid "Stop waiting"
+msgstr "Przestań czekać"
+
+msgid "Needs you"
+msgstr "Potrzebna Twoja decyzja"
+
+msgid "The translations changed while you were reading them: look at them once more, then approve."
+msgstr "Tłumaczenia zmieniły się podczas czytania: przejrzyj je jeszcze raz, a potem zatwierdź."
+
+msgid "Published on %1$s, with %2$d of %3$d languages ready."
+msgstr "Opublikowano %1$s, gotowe języki: %2$d z %3$d."
+
+msgid "This page stopped waiting: its time ran out before the translations were ready. It is still unpublished."
+msgstr "Ta strona przestała czekać: czas minął, zanim tłumaczenia były gotowe. Nadal jest nieopublikowana."
+
+msgid "Asked by %1$s on %2$s."
+msgstr "Zlecone przez: %1$s, %2$s."
+
+msgid "Not before %s."
+msgstr "Nie wcześniej niż %s."
+
+msgid "This page is not translated into this language"
+msgstr "Ta strona nie jest tłumaczona na ten język"
+
+msgid "%1$d of %2$d sentences"
+msgstr "Zdania: %1$d z %2$d"
+
+msgid "Not read yet"
+msgstr "Jeszcze nieprzeczytana"
+
+msgid "Open the page"
+msgstr "Otwórz stronę"
+
+msgid "stopped waiting: its time ran out before the translations were ready. It is still unpublished."
+msgstr "przestała czekać: czas minął, zanim tłumaczenia były gotowe. Nadal jest nieopublikowana."
+
+msgid "Pages waiting for their translations:"
+msgstr "Strony czekające na tłumaczenia:"
+
+msgid "%d page is waiting for its translations: if you deactivate the plugin, it simply stays unpublished"
+msgid_plural "%d pages are waiting for their translations: if you deactivate the plugin, they simply stay unpublished"
+msgstr[0] "%d strona czeka na tłumaczenia: jeśli wyłączysz wtyczkę, po prostu pozostanie nieopublikowana"
+msgstr[1] "%d strony czekają na tłumaczenia: jeśli wyłączysz wtyczkę, po prostu pozostaną nieopublikowane"
+msgstr[2] "%d stron czeka na tłumaczenia: jeśli wyłączysz wtyczkę, po prostu pozostaną nieopublikowane"
+
+msgid "Waiting for translations: %1$d of %2$d languages ready"
+msgstr "Czeka na tłumaczenia: gotowe języki: %1$d z %2$d"
+
+msgid "No engine on this site can translate by itself yet. The translator inside Chrome and Edge needs an open page, so the publication would wait for you."
+msgstr "Żaden silnik na tej witrynie nie potrafi jeszcze tłumaczyć sam. Tłumacz w Chrome i Edge potrzebuje otwartej strony, więc publikacja czekałaby na Ciebie."
+
+msgid "Your unpublished text is sent only to the engine you already use: %s."
+msgstr "Twój nieopublikowany tekst jest wysyłany tylko do silnika, którego już używasz: %s."
+
+msgid "MyMemory is a public service and may keep the sentences it translates."
+msgstr "MyMemory to usługa publiczna i może przechowywać tłumaczone zdania."
+
+msgid "This page is already online, so there is nothing to hold back. Nothing was changed: new or edited sentences are translated as usual."
+msgstr "Ta strona jest już online, więc nie ma czego wstrzymywać. Nic nie zostało zmienione: nowe lub edytowane zdania są tłumaczone jak zwykle."
+
+msgid "This page is private: visitors never see it, so there is nothing to wait for."
+msgstr "Ta strona jest prywatna: odwiedzający nigdy jej nie widzą, więc nie ma na co czekać."
+
+msgid "Write something and save the page first."
+msgstr "Najpierw napisz coś i zapisz stronę."
+
+msgid "This page is in the Trash."
+msgstr "Ta strona jest w Koszu."
+
+msgid "Only someone who may publish this page can do this. Send it for review: the editor who approves it finds this button too."
+msgstr "Może to zrobić tylko ktoś, kto może opublikować tę stronę. Prześlij ją do przeglądu: osoba, która ją zatwierdza, też znajdzie ten przycisk."
+
+msgid "No language is online yet: choose at least one language to wait for."
+msgstr "Żaden język nie jest jeszcze online: wybierz co najmniej jeden język, na który strona ma czekać."
+
+msgid "This kind of page cannot wait for its translations."
+msgstr "Ten rodzaj strony nie może czekać na tłumaczenia."
+
+msgid "Add a free AI key"
+msgstr "Dodaj darmowy klucz AI"
+
+msgid "Ask the administrator of the site."
+msgstr "Zapytaj administratora witryny."
+
+msgid "TranslateRocket was switched off while this page was waiting, so nothing was published. Press «Keep waiting» to go on."
+msgstr "TranslateRocket został wyłączony, gdy ta strona czekała, więc nic nie opublikowano. Kliknij «Czekaj dalej», aby kontynuować."
+
+msgid "The person who pressed the button can no longer publish this page. Someone who can must press «Keep waiting»."
+msgstr "Osoba, która kliknęła przycisk, nie może już opublikować tej strony. Ktoś, kto może, musi kliknąć «Czekaj dalej»."
+
+msgid "The page was changed by someone who may not publish it. Read it again, then press «Keep waiting» to accept the changes."
+msgstr "Stronę zmienił ktoś, kto nie może jej opublikować. Przeczytaj ją ponownie, a potem kliknij «Czekaj dalej», aby zaakceptować zmiany."
+
+msgid "The languages this page was waiting for are no longer on the site, or none is online. Choose the languages again."
+msgstr "Języków, na które czekała ta strona, nie ma już na witrynie albo żaden nie jest online. Wybierz języki ponownie."
+
+msgid "The page could not be read as a visitor sees it%s. It is tried again by itself."
+msgstr "Nie udało się odczytać strony tak, jak widzi ją odwiedzający%s. Kolejna próba nastąpi sama."
+
+msgid "Everything is ready, but WordPress did not publish the page: another plugin may have stopped it. It is tried again by itself; you can also press «Publish now anyway»."
+msgstr "Wszystko jest gotowe, ale WordPress nie opublikował strony: mogła to zablokować inna wtyczka. Kolejna próba nastąpi sama; możesz też kliknąć «Opublikuj mimo to»."
+
+msgid "No engine on this site can translate without an open browser. Translate this page yourself in Chrome or Edge, or add a free AI key: then it goes on by itself."
+msgstr "Żaden silnik na tej witrynie nie potrafi tłumaczyć bez otwartej przeglądarki. Przetłumacz tę stronę samodzielnie w Chrome lub Edge albo dodaj darmowy klucz AI: wtedy praca ruszy dalej sama."
+
+msgid "Today's limit of your engine is used up. It goes on by itself after %s. To finish sooner, add another engine."
+msgstr "Dzisiejszy limit Twojego silnika został wyczerpany. Praca wznowi się sama po %s. Aby skończyć szybciej, dodaj kolejny silnik."
+
+msgid "Today's limit of your engine is used up. It goes on by itself tomorrow. To finish sooner, add another engine."
+msgstr "Dzisiejszy limit Twojego silnika został wyczerpany. Praca wznowi się sama jutro. Aby skończyć szybciej, dodaj kolejny silnik."
+
+msgid "Your engine is not answering%s. It is tried again every ten minutes. Check the engine, or add another one."
+msgstr "Twój silnik nie odpowiada%s. Kolejna próba co dziesięć minut. Sprawdź silnik albo dodaj inny."
+
+msgid "Check the engines"
+msgstr "Sprawdź silniki"
+
+msgid "Your engine could not translate the sentences below. Write them by hand, or mark them «keep as they are»: then it goes on by itself."
+msgstr "Twój silnik nie zdołał przetłumaczyć poniższych zdań. Wpisz tłumaczenie ręcznie albo oznacz je «zostaw bez zmian»: wtedy praca ruszy dalej sama."
+
+msgid "Everything is translated. Read the translations and approve each language: the page is published after the last one."
+msgstr "Wszystko jest przetłumaczone. Przeczytaj tłumaczenia i zatwierdź każdy język: po ostatnim strona zostanie opublikowana."
+
+msgid "Everything is ready. The page goes online on %s, as you asked."
+msgstr "Wszystko jest gotowe. Strona trafi online %s, zgodnie z Twoim życzeniem."
+
+msgid "Another translation is running on this site: this page is next."
+msgstr "Na tej witrynie trwa inne tłumaczenie: ta strona jest następna w kolejce."
+
+msgid "Translating in the background. You can close this page: it is published by itself when the last language is ready."
+msgstr "Tłumaczenie trwa w tle. Możesz zamknąć tę stronę: zostanie opublikowana sama, gdy ostatni język będzie gotowy."
+
+msgid "Reading the page and preparing the translations. You can close this page."
+msgstr "Odczytuję stronę i przygotowuję tłumaczenia. Możesz zamknąć tę stronę."
+
+msgid "The scheduled tasks of WordPress are not running on this site, so the work goes on only while this page is open. Keep it open, or ask your hosting to call wp-cron.php every few minutes."
+msgstr "Zaplanowane zadania WordPressa nie działają na tej witrynie, więc praca postępuje tylko wtedy, gdy ta strona jest otwarta. Zostaw ją otwartą albo poproś swój hosting o wywoływanie wp-cron.php co kilka minut."
+
+msgid "Translate into %s"
+msgstr "Przetłumacz na język: %s"
+
+msgid "%1$s: %2$d of %3$d sentences"
+msgstr "%1$s: zdania: %2$d z %3$d"
+
+msgid "[%1$s] «%2$s» was not published: its translations are not ready"
+msgstr "[%1$s] Strona «%2$s» nie została opublikowana: tłumaczenia nie są gotowe"
+
+msgid "[%1$s] «%2$s» is still waiting for its translations"
+msgstr "[%1$s] Strona «%2$s» wciąż czeka na tłumaczenia"
+
+msgid "As you asked, the page stopped waiting. It is still unpublished and nothing was lost: you can press «Publish when translated» again."
+msgstr "Zgodnie z Twoim życzeniem strona przestała czekać. Nadal jest nieopublikowana i nic nie przepadło: możesz ponownie kliknąć «Opublikuj po przetłumaczeniu»."
+
+msgid "The page is still unpublished and keeps waiting. Open it to see what is missing, publish it anyway or stop waiting:"
+msgstr "Strona nadal jest nieopublikowana i czeka dalej. Otwórz ją, aby zobaczyć, czego brakuje, opublikować ją mimo to albo przestać czekać:"
+
+msgid "your site showed another page in its place (a «coming soon» or maintenance page?)"
+msgstr "Twoja witryna pokazała w jej miejscu inną stronę («wkrótce» albo stronę przerwy technicznej?)"
+
+msgid "no text was found on it (HTTP %d)"
+msgstr "nie znaleziono na niej tekstu (HTTP %d)"
+
+msgid "your server answered HTTP %d"
+msgstr "Twój serwer odpowiedział HTTP %d"
+
+msgid "%s (waiting to be published)"
+msgstr "%s (czeka na publikację)"
+
+msgid "Next to WordPress' «Publish» there is a second button, «Publish when translated»: the new page stays unpublished, is translated in the background and goes online by itself only when every language is ready. You find it in the editor and in the quick actions of the Posts and Pages lists."
+msgstr "Obok przycisku «Opublikuj» WordPressa jest drugi: «Opublikuj po przetłumaczeniu». Nowa strona pozostaje nieopublikowana, jest tłumaczona w tle i sama trafia online dopiero, gdy każdy język jest gotowy. Znajdziesz go w edytorze i w szybkich akcjach na listach Wpisy i Strony."
+
+msgid "Ready: next to «Publish» in the editor"
+msgstr "Gotowe: obok «Opublikuj» w edytorze"
+
+msgid "You get one e-mail, and a notice in WordPress. The page is never published only because time ran out."
+msgstr "Dostajesz jeden e-mail i powiadomienie w WordPressie. Strona nigdy nie jest publikowana tylko dlatego, że minął czas."
+
+msgid "On this site only administrators can use this button. You can still publish as usual."
+msgstr "Na tej witrynie tego przycisku mogą używać tylko administratorzy. Nadal możesz publikować jak zwykle."
+
+msgid "This button is now for administrators only. An administrator can press «Keep waiting» to go on."
+msgstr "Ten przycisk jest teraz tylko dla administratorów. Administrator może kliknąć «Czekaj dalej», aby kontynuować."
+
+msgid "Only administrators can use «Publish when translated»"
+msgstr "Tylko administratorzy mogą używać «Opublikuj po przetłumaczeniu»"
+
+msgid "Off: everyone who may publish a page can use it, with your translation engine and its credit."
+msgstr "Wyłączone: może go używać każdy, kto może publikować strony, z Twoim silnikiem tłumaczeń i jego środkami."
+
+msgid "Pills"
+msgstr "Pigułki"
+
+msgid "A rounded button for each language."
+msgstr "Zaokrąglony przycisk dla każdego języka."
+
+msgid "Segmented buttons"
+msgstr "Pasek przycisków"
+
+msgid "One bar, the current language stands out."
+msgstr "Jeden pasek, bieżący język się wyróżnia."
+
+msgid "Tabs"
+msgstr "Karty"
+
+msgid "A line under the current language."
+msgstr "Linia pod bieżącym językiem."
+
+msgid "Plain text"
+msgstr "Sam tekst"
+
+msgid "Only the names, like the links of your menu."
+msgstr "Tylko nazwy, jak linki w menu."
+
+msgid "Codes"
+msgstr "Kody"
+
+msgid "EN / IT / DE: very little space."
+msgstr "EN / IT / DE: bardzo mało miejsca."
+
+msgid "Round flags"
+msgstr "Okrągłe flagi"
+
+msgid "Only flags, a ring around the current one."
+msgstr "Tylko flagi, z obwódką wokół bieżącej."
+
+msgid "Two-language switch"
+msgstr "Przełącznik dwóch języków"
+
+msgid "One tap to the other language."
+msgstr "Jedno dotknięcie i jest drugi język."
+
+msgid "Cards"
+msgstr "Kafelki"
+
+msgid "A tile for each language, for a page."
+msgstr "Kafelek dla każdego języka, na stronę."
+
+msgid "Many languages under each other, for a footer."
+msgstr "Wiele języków jeden pod drugim, do stopki."
+
+msgid "List"
+msgstr "Lista"
+
+msgid "One language per line, for a sidebar."
+msgstr "Jeden język w wierszu, do paska bocznego."
+
+msgid "Drop-down"
+msgstr "Lista rozwijana"
+
+msgid "The current language, the others in a list."
+msgstr "Bieżący język, pozostałe na liście."
+
+msgid "Flag and code"
+msgstr "Flaga i kod"
+
+msgid "A small button that opens the full names."
+msgstr "Mały przycisk, który otwiera pełne nazwy."
+
+msgid "Globe"
+msgstr "Globus"
+
+msgid "Only an icon: the smallest of all."
+msgstr "Tylko ikona: najmniejszy ze wszystkich."
+
+msgid "Tab at the edge"
+msgstr "Zakładka przy krawędzi"
+
+msgid "Always at hand on the side of the screen."
+msgstr "Zawsze pod ręką z boku ekranu."
+
+msgid "Accordion"
+msgstr "Harmonijka"
+
+msgid "Opens in place, for phone menus and sidebars."
+msgstr "Rozwija się w miejscu, do menu na telefonie i pasków bocznych."
+
+msgid "Full-screen window"
+msgstr "Okno pełnoekranowe"
+
+msgid "All the languages on one page, with a search."
+msgstr "Wszystkie języki na jednej stronie, z wyszukiwarką."
+
+msgid "Side panel"
+msgstr "Panel boczny"
+
+msgid "Slides in from the side."
+msgstr "Wysuwa się z boku."
+
+msgid "Bottom sheet"
+msgstr "Panel od dołu"
+
+msgid "Rises from the bottom on phones, a small window on computers."
+msgstr "Na telefonie wysuwa się od dołu, na komputerze to małe okno."
+
+msgid "Reset this group"
+msgstr "Zresetuj tę grupę"
+
+msgid "With your languages this design opens from a button in this place: there would be no room for all of them in a row."
+msgstr "Przy Twoich językach ten projekt otwiera się w tym miejscu z przycisku: nie zmieściłyby się wszystkie w jednym rzędzie."
+
+msgid "This switch is for two languages. You have more, so «Segmented buttons» is used instead."
+msgstr "Ten przełącznik jest dla dwóch języków. Masz ich więcej, więc zamiast niego używany jest «Pasek przycisków»."
+
+msgid "The tab lives at the edge of the screen: choose a «Floating» place. In any other place it becomes a drop-down."
+msgstr "Zakładka jest przy krawędzi ekranu: wybierz miejsce z opcją «Pływający». W każdym innym miejscu staje się listą rozwijaną."
+
+msgid "Every language is one tap away. It works without JavaScript."
+msgstr "Każdy język jest o jedno dotknięcie. Działa bez JavaScriptu."
+
+msgid "The languages open from a button. Without JavaScript the list opens all the same."
+msgstr "Języki otwierają się z przycisku. Bez JavaScriptu lista i tak się otwiera."
+
+msgid "Opening your home page as on a phone…"
+msgstr "Otwieram Twoją stronę główną jak na telefonie…"
+
+msgid "Good: the languages are in your phone menu. We opened it on your home page and saw them."
+msgstr "Dobrze: języki są w menu na telefonie. Otworzyliśmy je na Twojej stronie głównej i je zobaczyliśmy."
+
+msgid "Good: on a phone the languages are already in view, without opening the menu."
+msgstr "Dobrze: na telefonie języki są widoczne od razu, bez otwierania menu."
+
+msgid "Your phone menu opens, but the languages are not in it: your theme shows another menu there."
+msgstr "Menu na telefonie się otwiera, ale nie ma w nim języków: Twój motyw pokazuje tam inne menu."
+
+msgid "We could not find or open the phone menu of your theme on the home page, so we cannot say if the languages are in it. Look at the page on your phone."
+msgstr "Nie udało nam się znaleźć ani otworzyć menu na telefonie z Twojego motywu na stronie głównej, więc nie możemy powiedzieć, czy są w nim języki. Zobacz stronę na swoim telefonie."
+
+msgid "The home page did not load in the check. Look at the page on your phone."
+msgstr "Strona główna nie wczytała się podczas sprawdzania. Zobacz stronę na swoim telefonie."
+
+msgid "What you can do:"
+msgstr "Co możesz zrobić:"
+
+msgid "Under «Also in these menus», above, tick the menu your theme shows on phones."
+msgstr "Powyżej, w «Także w tych menu», zaznacz menu, które Twój motyw pokazuje na telefonach."
+
+msgid "In Appearance → Menus, add the «Language switcher» item to that menu."
+msgstr "W Wygląd → Menu dodaj do tego menu pozycję «Przełącznik języków»."
+
+msgid "In the Site Editor, look at which Navigation block the phone menu uses, and choose it under «Which menu»."
+msgstr "W edytorze witryny sprawdź, którego bloku nawigacji używa menu na telefonie, i wybierz go w «Które menu»."
+
+msgid "Or let the switcher float on phones: it is always there, whatever the theme does."
+msgstr "Albo pozwól przełącznikowi unosić się na telefonach: jest zawsze na miejscu, cokolwiek robi motyw."
+
+msgid "Float on phones"
+msgstr "Pływający na telefonach"
+
+msgid "Done: on phones the switcher floats too. Save to keep it."
+msgstr "Gotowe: na telefonach przełącznik jest też pływający. Zapisz, aby to zachować."
+
+msgid "All the languages in view"
+msgstr "Wszystkie języki na widoku"
+
+msgid "They open from a button"
+msgstr "Otwierają się z przycisku"
+
+msgid "They open in a window"
+msgstr "Otwierają się w oknie"
+
+msgid "Design"
+msgstr "Projekt"
+
+msgid "Pick a design, choose the place below, save: done. The live preview shows it before you save."
+msgstr "Wybierz projekt, poniżej wybierz miejsce, zapisz: gotowe. Podgląd na żywo pokazuje go przed zapisaniem."
+
+msgid "Every design is made of real links that visitors and search engines can follow, works with the keyboard and with screen readers, and takes the font of your theme. «Classic» is the switcher as it has always been: choose it to go back."
+msgstr "Każdy projekt składa się z prawdziwych linków, za którymi mogą podążać odwiedzający i wyszukiwarki, działa z klawiaturą i czytnikami ekranu i przejmuje czcionkę Twojego motywu. «Klasyczny» to przełącznik taki jak zawsze: wybierz go, aby wrócić."
+
+msgid "Classic"
+msgstr "Klasyczny"
+
+msgid "The layouts of the «Style» card below."
+msgstr "Układy z karty «Styl» poniżej."
+
+msgid "Phone menu (☰)"
+msgstr "Menu na telefonie (☰)"
+
+msgid "On phones most themes hide the menu behind the ☰ button. The languages go in there too, with a form made for fingers. The check opens your real home page as a phone does, presses ☰ and looks for the languages: it says honestly what it sees."
+msgstr "Na telefonach większość motywów chowa menu za przyciskiem ☰. Języki trafiają też tam, w formie wygodnej dla palców. Sprawdzenie otwiera Twoją prawdziwą stronę główną tak jak telefon, naciska ☰ i szuka języków: uczciwie mówi, co widzi."
+
+msgid "Check my phone menu"
+msgstr "Sprawdź menu na telefonie"
+
+msgid "Form in the phone menu"
+msgstr "Forma w menu na telefonie"
+
+msgid "Automatic, from the design"
+msgstr "Automatycznie, według projektu"
+
+msgid "Row of flags"
+msgstr "Rząd flag"
+
+msgid "Where in the phone menu"
+msgstr "Gdzie w menu na telefonie"
+
+msgid "As in the header"
+msgstr "Jak w nagłówku"
+
+msgid "At the top"
+msgstr "Na górze"
+
+msgid "At the bottom"
+msgstr "Na dole"
+
+msgid "After an item…"
+msgstr "Po pozycji…"
+
+msgid "After this item"
+msgstr "Po tej pozycji"
+
+msgid "Float on phones too"
+msgstr "Pływający także na telefonach"
+
+msgid "The way out when the theme keeps its phone menu for itself: on phones the switcher also floats in the bottom corner. On computers it stays only in the header."
+msgstr "Wyjście, gdy motyw zachowuje menu na telefonie dla siebie: na telefonach przełącznik unosi się też w dolnym rogu. Na komputerach pozostaje tylko w nagłówku."
+
+msgid "What each language shows"
+msgstr "Co pokazuje każdy język"
+
+msgid "names, code, flag"
+msgstr "nazwy, kod, flaga"
+
+msgid "Tick what you want to see, in any combination. With nothing ticked, each design shows what suits it."
+msgstr "Zaznacz, co chcesz widzieć, w dowolnym połączeniu. Bez zaznaczenia każdy projekt pokazuje to, co do niego pasuje."
+
+msgid "Its own name (Deutsch)"
+msgstr "Nazwa własna (Deutsch)"
+
+msgid "Name in the language of the page (German, Tedesco…)"
+msgstr "Nazwa w języku strony (German, Tedesco…)"
+
+msgid "English name (German)"
+msgstr "Nazwa angielska (German)"
+
+msgid "Code (DE)"
+msgstr "Kod (DE)"
+
+msgid "Your server has no «intl» extension of PHP, so the name in the language of the page is not available: the language’s own name is shown instead."
+msgstr "Twój serwer nie ma rozszerzenia PHP «intl», więc nazwa w języku strony nie jest dostępna: zamiast niej widać własną nazwę języka."
+
+msgid "Order and hidden languages"
+msgstr "Kolejność i ukryte języki"
+
+msgid "which come first, which stay out"
+msgstr "które są pierwsze, których nie widać"
+
+msgid "Drag a language, or use the arrows. Untick one to keep it out of the switcher: its pages stay online and in search engines. The language being read is always shown."
+msgstr "Przeciągnij język albo użyj strzałek. Odznacz go, aby nie było go w przełączniku: jego strony pozostają online i w wyszukiwarkach. Aktualnie czytany język jest zawsze widoczny."
+
+msgid "shape and size"
+msgstr "kształt i rozmiar"
+
+msgid "For every flag of this switcher. Your own flags, chosen in «Languages», take the same shape."
+msgstr "Dla każdej flagi tego przełącznika. Twoje własne flagi, wybrane w «Języki», mają ten sam kształt."
+
+msgid "Shape"
+msgstr "Kształt"
+
+msgid "As in the design"
+msgstr "Jak w projekcie"
+
+msgid "Rectangle"
+msgstr "Prostokąt"
+
+msgid "Rounded rectangle"
+msgstr "Zaokrąglony prostokąt"
+
+msgid "Circle"
+msgstr "Koło"
+
+msgid "Width in pixels"
+msgstr "Szerokość w pikselach"
+
+msgid "Button and search"
+msgstr "Przycisk i wyszukiwanie"
+
+msgid "for the designs that open"
+msgstr "dla projektów, które się otwierają"
+
+msgid "What the button says before it is opened, and when a search field helps to find a language."
+msgstr "Co pokazuje przycisk przed otwarciem i kiedy pole wyszukiwania pomaga znaleźć język."
+
+msgid "The button shows"
+msgstr "Przycisk pokazuje"
+
+msgid "Flag and current language"
+msgstr "Flaga i bieżący język"
+
+msgid "Globe only"
+msgstr "Tylko globus"
+
+msgid "Globe and code"
+msgstr "Globus i kod"
+
+msgid "Globe and current language"
+msgstr "Globus i bieżący język"
+
+msgid "Globe and a word"
+msgstr "Globus i słowo"
+
+msgid "A word"
+msgstr "Słowo"
+
+msgid "The word"
+msgstr "Słowo do pokazania"
+
+msgid "Automatic: from 10 languages"
+msgstr "Automatycznie: od 10 języków"
+
+msgid "Always"
+msgstr "Zawsze"
+
+msgid "Never"
+msgstr "Nigdy"
+
+msgid "Same as on the computer"
+msgstr "Tak jak na komputerze"
+
+msgid "Another design on phones"
+msgstr "Inny projekt na telefonach"
+
+msgid "below 783 pixels"
+msgstr "poniżej 783 pikseli"
+
+msgid "For example a row of names on the computer and a bottom sheet on the phone. In the header the phone has the ☰ menu, with its own form in «Placement»."
+msgstr "Na przykład rząd nazw na komputerze i panel od dołu na telefonie. W nagłówku telefon ma menu ☰, z własną formą w «Umiejscowienie»."
+
+msgid "Design on phones"
+msgstr "Projekt na telefonach"
+
+msgid "its own colours"
+msgstr "jego własne kolory"
+
+msgid "The language being read stands out by itself. Give it your colours here; if you choose only the background, the text is made readable for you."
+msgstr "Aktualnie czytany język wyróżnia się sam. Nadaj mu tutaj swoje kolory; jeśli wybierzesz tylko tło, tekst sam stanie się czytelny."
+
+msgid "Dark colours"
+msgstr "Ciemne kolory"
+
+msgid "for dark sites and dark devices"
+msgstr "dla ciemnych witryn i ciemnych urządzeń"
+
+msgid "«Follow the device» uses these colours when the visitor’s phone or computer is in dark mode: choose it only if your theme turns dark too."
+msgstr "«Jak na urządzeniu» używa tych kolorów, gdy telefon lub komputer odwiedzającego jest w trybie ciemnym: wybierz to tylko wtedy, gdy Twój motyw też robi się ciemny."
+
+msgid "Use dark colours"
+msgstr "Użyj ciemnych kolorów"
+
+msgid "Follow the device"
+msgstr "Jak na urządzeniu"
+
+msgid "Space"
+msgstr "Odstępy"
+
+msgid "between and inside the languages"
+msgstr "między językami i wewnątrz każdego języka"
+
+msgid "On phones every language stays at least 44 pixels tall, so it is easy to touch."
+msgstr "Na telefonach każdy język ma co najmniej 44 piksele wysokości, więc łatwo go dotknąć."
+
+msgid "Between the languages (pixels)"
+msgstr "Między językami (piksele)"
+
+msgid "Inside each language"
+msgstr "Wewnątrz każdego języka"
+
+msgid "Normal"
+msgstr "Normalne"
+
+msgid "Compact"
+msgstr "Zwarte"
+
+msgid "Roomy"
+msgstr "Przestronne"
+
+msgid "As on the Switcher screen"
+msgstr "Jak na ekranie Przełącznik"
+
+msgid "%1$s of %2$s free characters this month"
+msgstr "%1$s z %2$s darmowych znaków w tym miesiącu"
+
+msgid "%s characters this month"
+msgstr "%s znaków w tym miesiącu"
+
+msgid "1,000,000 characters free, once, then paid (older «API Free» keys: 500,000 a month)"
+msgstr "1 000 000 znaków za darmo, jednorazowo, potem płatne (starsze klucze «API Free»: 500 000 miesięcznie)"
+
+msgid "2,000,000 characters a month with the free Azure plan «F0», then it stops until the next month"
+msgstr "2 000 000 znaków miesięcznie w darmowym planie Azure «F0», potem przerwa do następnego miesiąca"
+
+msgid "A free Azure account and the key of its Translator"
+msgstr "Darmowe konto Azure i klucz jego usługi Translator"
+
+msgid "A new DeepL developer key gives 1,000,000 characters free, once. Free keys end in “:fx”. With the key saved, the characters used and left show below."
+msgstr "Nowy klucz deweloperski DeepL daje jednorazowo 1 000 000 darmowych znaków. Darmowe klucze kończą się na „:fx”. Po zapisaniu klucza poniżej widać znaki wykorzystane i pozostałe."
+
+msgid "Add a free AI key (Groq, Cloudflare or OpenRouter): it translates many sentences at once."
+msgstr "Dodaj darmowy klucz AI (Groq, Cloudflare lub OpenRouter): tłumaczy wiele zdań naraz."
+
+msgid "As pricing tier choose <strong>Free F0</strong>."
+msgstr "Jako warstwę cenową wybierz <strong>Free F0</strong>."
+
+msgid "Azure plan"
+msgstr "Plan Azure"
+
+msgid "Delete the selected copies for good? This cannot be undone. The original pages stay."
+msgstr "Usunąć zaznaczone kopie na dobre? Tego nie można cofnąć. Oryginalne strony zostają."
+
+msgid "Every step with pictures: %s."
+msgstr "Każdy krok z obrazkami: %s."
+
+msgid "FREE · with a limit"
+msgstr "ZA DARMO · z limitem"
+
+msgid "Free (F0)"
+msgstr "Za darmo (F0)"
+
+msgid "Guide to this screen, with pictures"
+msgstr "Poradnik do tego ekranu, z obrazkami"
+
+msgid "Has a free tier with limits: create a key in Google AI Studio. Google does not allow the free tier for sites aimed at the EU, Switzerland or the UK."
+msgstr "Ma darmowy poziom z limitami: utwórz klucz w Google AI Studio. Google nie zezwala na darmowy poziom dla witryn skierowanych do UE, Szwajcarii lub Wielkiej Brytanii."
+
+msgid "How to get this key, step by step"
+msgstr "Jak zdobyć ten klucz, krok po kroku"
+
+msgid "Microsoft (Azure)"
+msgstr "Microsoft (Azure)"
+
+msgid "Open %s, sign in with a Microsoft account and create a «Translator» resource."
+msgstr "Otwórz %s, zaloguj się kontem Microsoft i utwórz zasób «Translator»."
+
+msgid "Open <strong>Keys and Endpoint</strong> and copy <strong>KEY 1</strong> and the <strong>Location/Region</strong> into the two fields here."
+msgstr "Otwórz <strong>Keys and Endpoint</strong> i skopiuj <strong>KEY 1</strong> oraz <strong>Location/Region</strong> do dwóch pól tutaj."
+
+msgid "PAID"
+msgstr "PŁATNE"
+
+msgid "Paid"
+msgstr "Płatne"
+
+msgid "Paid (S1 or higher)"
+msgstr "Płatne (S1 lub wyższy)"
+
+msgid "Region of your resource (for example swedencentral)"
+msgstr "Region Twojego zasobu (na przykład swedencentral)"
+
+msgid "Report a problem"
+msgstr "Zgłoś problem"
+
+msgid "Show the engines by cost"
+msgstr "Pokaż silniki według kosztu"
+
+msgid "The official translator of Microsoft, with your own Azure key. The free plan «F0» gives 2 million characters a month and then stops by itself. Azure asks for a card to check who you are."
+msgstr "Oficjalny tłumacz Microsoftu, z Twoim własnym kluczem Azure. Darmowy plan «F0» daje 2 miliony znaków miesięcznie, a potem sam się zatrzymuje. Azure prosi o kartę, aby potwierdzić Twoją tożsamość."
+
+msgid "TranslateRocket stops a little before 2 million characters a month"
+msgstr "TranslateRocket zatrzymuje się tuż przed 2 milionami znaków miesięcznie"
+
+msgid "Without a key the free engine (MyMemory) translates about %s characters a day for the whole site, all languages together: many languages or many pages take long. Faster and still free: start with 1–2 languages, or add a free AI key (Groq, Cloudflare or OpenRouter) in AI Translation. The time is an estimate from the sentences read on your pages so far, for what is still to translate — not a promise."
+msgstr "Bez klucza darmowy silnik (MyMemory) tłumaczy około %s znaków dziennie dla całej witryny, wszystkie języki razem: wiele języków lub wiele stron zajmuje dużo czasu. Szybciej i wciąż za darmo: zacznij od 1–2 języków albo dodaj darmowy klucz AI (Groq, Cloudflare lub OpenRouter) w Tłumaczenie AI. Czas to szacunek na podstawie zdań odczytanych dotąd na Twoich stronach, dla tego, co zostało do przetłumaczenia — nie obietnica."
+
+msgid "no monthly stop: Microsoft bills what you use"
+msgstr "bez miesięcznej blokady: Microsoft nalicza opłaty za to, co zużyjesz"
+
+msgid "the Microsoft key guide"
+msgstr "poradnik o kluczu Microsoft"
+
+msgid "the key or the region is not right. Copy both from «Keys and Endpoint» in Azure."
+msgstr "klucz lub region jest nieprawidłowy. Skopiuj oba z «Keys and Endpoint» w Azure."
+
+msgid "this month's free share is used: the next provider in your chain carries on"
+msgstr "darmowy limit na ten miesiąc jest wykorzystany: działa następny dostawca w łańcuchu"
+
+msgid "Profile"
+msgstr "Profil"
+
+msgid "Automation"
+msgstr "Automatyzacja"
+
+msgid "Pro"
+msgstr "Pro"
+
+msgid "Background"
+msgstr "Tło"
+
+msgid "Bottom left"
+msgstr "Lewy dolny róg"
+
+msgid "Bottom right"
+msgstr "Prawy dolny róg"
+
+msgid "Floating switcher"
+msgstr "Pływający przełącznik"
+
+msgid "Hover"
+msgstr "Po najechaniu"
+
+msgid "Position"
+msgstr "Położenie"
+
+msgid "Rounded"
+msgstr "Zaokrąglone"
+
+msgid "Top left"
+msgstr "Lewy górny róg"
+
+msgid "missing"
+msgstr "brakuje"
+
+msgid "Menu background"
+msgstr "Tło menu"
+
+msgid "Open this phrase in Google Translate"
+msgstr "Otwórz to zdanie w Tłumaczu Google"
+
+msgid "Results"
+msgstr "Wyniki"
+
+msgid "The other models of Z.ai are paid, so none was chosen for you."
+msgstr "Pozostałe modele Z.ai są płatne, dlatego żaden nie został wybrany za Ciebie."
+
+msgid "free"
+msgstr "darmowy"
+
+msgid "paid"
+msgstr "płatny"
+
+msgid "The free model %s is not in this list. Press «Test this text» to see whether it still answers: every model listed here is paid."
+msgstr "Darmowego modelu %s nie ma na tej liście. Kliknij «Przetestuj ten tekst», aby sprawdzić, czy nadal odpowiada: wszystkie modele na tej liście są płatne."
+
+msgid "Save the address of the server and choose a model first."
+msgstr "Najpierw zapisz adres serwera i wybierz model."
+
+msgid "With your own Z.ai key. Its model GLM-4.7-Flash is free and takes one request at a time, so a large site needs patience. The other GLM models are paid: TranslateRocket uses one only if you choose it."
+msgstr "Z Twoim własnym kluczem Z.ai. Model GLM-4.7-Flash jest darmowy i przyjmuje jedno zapytanie naraz, więc duża witryna wymaga cierpliwości. Pozostałe modele GLM są płatne: TranslateRocket użyje któregoś z nich tylko wtedy, gdy go wybierzesz."
+
+msgid "Who receives your texts: JINGSHENG HENGXING TECHNOLOGY PTE. LTD., Singapore, which says it generally processes the data in Singapore and does not train its models on texts sent through the API, except to prevent abuse and for safety."
+msgstr "Kto otrzymuje Twoje teksty: JINGSHENG HENGXING TECHNOLOGY PTE. LTD., Singapur. Firma podaje, że zazwyczaj przetwarza dane w Singapurze i nie trenuje swoich modeli na tekstach wysyłanych przez API, z wyjątkiem zapobiegania nadużyciom i względów bezpieczeństwa."
+
+msgid "Open %s and sign in."
+msgstr "Otwórz %s i zaloguj się."
+
+msgid "Create an API key and copy it into «API key». Not the key of a «Coding Plan»: that one works only in coding programs."
+msgstr "Utwórz klucz API i skopiuj go do pola «Klucz API». Nie klucz z planu «Coding Plan»: ten działa tylko w programach do pisania kodu."
+
+msgid "Save, then press <strong>Test this text</strong>."
+msgstr "Zapisz, a potem kliknij <strong>Przetestuj ten tekst</strong>."
+
+msgid "Before you start, read their %1$s and %2$s."
+msgstr "Zanim zaczniesz, przeczytaj dokumenty tego dostawcy: %1$s i %2$s."
+
+msgid "terms"
+msgstr "warunki"
+
+msgid "Your own AI server"
+msgstr "Twój własny serwer AI"
+
+msgid "not set up yet"
+msgstr "jeszcze nieskonfigurowany"
+
+msgid "A Z.ai key"
+msgstr "Klucz Z.ai"
+
+msgid "Z.ai (Singapore)"
+msgstr "Z.ai (Singapur)"
+
+msgid "An AI program such as Ollama or LM Studio, on a computer your website can reach"
+msgstr "Program AI, taki jak Ollama lub LM Studio, na komputerze, z którym Twoja witryna może się połączyć"
+
+msgid "Your own computer"
+msgstr "Twój własny komputer"
+
+msgid "Free models GLM-4.7-Flash and GLM-4.5-Flash, one request at a time; the other GLM models are paid"
+msgstr "Darmowe modele GLM-4.7-Flash i GLM-4.5-Flash, jedno zapytanie naraz; pozostałe modele GLM są płatne"
+
+msgid "Runs on your own computer: no bill and no daily limit"
+msgstr "Działa na Twoim komputerze: bez rachunków i bez dziennego limitu"
+
+msgid "You chose a paid model: Z.ai bills what you use"
+msgstr "Wybrano płatny model: Z.ai nalicza opłaty za to, czego używasz"
+
+msgid "How to set it up, step by step"
+msgstr "Jak to skonfigurować, krok po kroku"
+
+msgid "Write the address of the server and save first."
+msgstr "Najpierw wpisz adres serwera i zapisz."
+
+msgid "The server answers, but it has no model for text yet. Download one in the AI program (Ollama: «ollama pull» and the name; LM Studio: the search page), then test again."
+msgstr "Serwer odpowiada, ale nie ma jeszcze modelu do tekstu. Pobierz go w programie AI (Ollama: «ollama pull» i nazwa; LM Studio: strona wyszukiwania), a potem przetestuj ponownie."
+
+msgid "The server answers and has %d model. Choose it below and save."
+msgid_plural "The server answers and has %d models. Choose one below and save."
+msgstr[0] "Serwer odpowiada i ma %d model. Wybierz go poniżej i zapisz."
+msgstr[1] "Serwer odpowiada i ma %d modele. Wybierz jeden poniżej i zapisz."
+msgstr[2] "Serwer odpowiada i ma %d modeli. Wybierz jeden poniżej i zapisz."
+
+msgid "The server answers, but it does not have the model %s any more. Choose another one below and save."
+msgstr "Serwer odpowiada, ale nie ma już modelu %s. Wybierz inny poniżej i zapisz."
+
+msgid "The server answers and has the model %s. Press «Test this text» to try a translation: the first one can take a minute, while the model is loaded."
+msgstr "Serwer odpowiada i ma model %s. Kliknij «Przetestuj ten tekst», aby wypróbować tłumaczenie: pierwsze może potrwać minutę, bo model musi się wczytać."
+
+msgid "Careful: this address is on the Internet and starts with http, so your texts and your key travel without encryption. Use https."
+msgstr "Uwaga: ten adres jest w internecie i zaczyna się od http, więc Twoje teksty i klucz są przesyłane bez szyfrowania. Użyj https."
+
+msgid "Translates with an AI program on a computer of yours: Ollama, LM Studio, vLLM, llama.cpp or another one that speaks the OpenAI format. Your texts go to that computer and nowhere else."
+msgstr "Tłumaczy za pomocą programu AI na Twoim komputerze: Ollama, LM Studio, vLLM, llama.cpp lub innego, który obsługuje format OpenAI. Twoje teksty trafiają na ten komputer i nigdzie indziej."
+
+msgid "Your website must be able to reach that computer."
+msgstr "Twoja witryna musi mieć połączenie z tym komputerem."
+
+msgid "It works when both are on the same machine or on the same network. If your website is at a hosting company and the AI is on your computer at home, it does not work without extra setup."
+msgstr "To działa, gdy oba są na tej samej maszynie lub w tej samej sieci. Jeśli witryna jest w firmie hostingowej, a AI na komputerze w domu, nie zadziała to bez dodatkowej konfiguracji."
+
+msgid "Address of the server"
+msgstr "Adres serwera"
+
+msgid "Set by the administrator of the network. Only they can change it."
+msgstr "Ustawiony przez administratora sieci. Tylko on może go zmienić."
+
+msgid "Not set. On a network of sites only the administrator of the network can set it."
+msgstr "Nie ustawiono. W sieci witryn może to zrobić tylko administrator sieci."
+
+msgid "The address was not saved."
+msgstr "Adres nie został zapisany."
+
+msgid "On the same machine as the website:"
+msgstr "Na tej samej maszynie co witryna:"
+
+msgid "On another computer of the same network, its address in place of «localhost»:"
+msgstr "Na innym komputerze w tej samej sieci: jego adres zamiast «localhost»:"
+
+msgid "Key (only if the server asks for one)"
+msgstr "Klucz (tylko jeśli serwer go wymaga)"
+
+msgid "Ollama and LM Studio normally have none: leave it empty."
+msgstr "Ollama i LM Studio zwykle go nie mają: zostaw puste."
+
+msgid "Asking the server…"
+msgstr "Odpytywanie serwera…"
+
+msgid "The address or the key changed: save first, the test uses what is saved."
+msgstr "Adres lub klucz się zmienił: najpierw zapisz, test korzysta z zapisanych danych."
+
+msgid "The test did not finish. Reload the page and try again."
+msgstr "Test nie został ukończony. Odśwież stronę i spróbuj ponownie."
+
+msgid "Test the connection"
+msgstr "Przetestuj połączenie"
+
+msgid "The list comes from the server: save the address, press «Test the connection», choose a model and save again."
+msgstr "Lista pochodzi z serwera: zapisz adres, kliknij «Przetestuj połączenie», wybierz model i zapisz ponownie."
+
+msgid "Longest wait for an answer"
+msgstr "Maksymalny czas oczekiwania na odpowiedź"
+
+msgid "%d minute"
+msgid_plural "%d minutes"
+msgstr[0] "%d minuta"
+msgstr[1] "%d minuty"
+msgstr[2] "%d minut"
+
+msgid "A computer without a powerful graphics card needs time. TranslateRocket sends five sentences at a time."
+msgstr "Komputer bez wydajnej karty graficznej potrzebuje czasu. TranslateRocket wysyła po pięć zdań naraz."
+
+msgid "Requests today: %1$s (sentences: %2$s)"
+msgstr "Zapytania dzisiaj: %1$s (zdania: %2$s)"
+
+msgid "The address is not right. Write it like this: http://192.168.1.20:11434/v1 — http or https, no user name, no question mark."
+msgstr "Adres jest nieprawidłowy. Wpisz go tak: http://192.168.1.20:11434/v1 — http lub https, bez nazwy użytkownika i bez znaku zapytania."
+
+msgid "This address is not allowed: it is one of those where cloud servers keep their own secrets, or not the address of a computer. For this same machine write localhost."
+msgstr "Ten adres jest niedozwolony: to jeden z tych, pod którymi serwery w chmurze trzymają swoje tajne dane, albo nie jest to adres komputera. Dla tej samej maszyny wpisz localhost."
+
+msgid "Your website does not know this computer name. Write its IP address instead, for example 192.168.1.20."
+msgstr "Twoja witryna nie zna tej nazwy komputera. Wpisz zamiast niej adres IP, na przykład 192.168.1.20."
+
+msgid "This WordPress does not allow requests to other addresses (WP_HTTP_BLOCK_EXTERNAL in wp-config.php). Add the server to WP_ACCESSIBLE_HOSTS."
+msgstr "Ten WordPress nie pozwala na zapytania do innych adresów (WP_HTTP_BLOCK_EXTERNAL w wp-config.php). Dodaj serwer do WP_ACCESSIBLE_HOSTS."
+
+msgid "The secure connection failed: the certificate of the server is not valid for your website. On your own network you can use http instead of https."
+msgstr "Bezpieczne połączenie nie powiodło się: certyfikat serwera nie jest ważny dla Twojej witryny. We własnej sieci możesz użyć http zamiast https."
+
+msgid "Your website cannot reach this server. Check that the AI program is running and that its server is switched on, that the address and the port are right, and that no firewall is in between. If your website is at a hosting company, it cannot see a computer at your home or office without extra setup: see the guide."
+msgstr "Twoja witryna nie może połączyć się z tym serwerem. Sprawdź, czy program AI działa i czy jego serwer jest włączony, czy adres i port są prawidłowe i czy nie blokuje go zapora sieciowa. Jeśli witryna jest w firmie hostingowej, nie zobaczy komputera w domu ani w biurze bez dodatkowej konfiguracji: zobacz poradnik."
+
+msgid "The server is there, but the model did not finish in time. The next request will be smaller. You can also choose a longer wait, or a smaller model."
+msgstr "Serwer jest dostępny, ale model nie skończył na czas. Następne zapytanie będzie mniejsze. Możesz też wybrać dłuższy czas oczekiwania lub mniejszy model."
+
+msgid "This address sends to another one, and TranslateRocket does not follow it. Write the final address of the server."
+msgstr "Ten adres przekierowuje na inny, a TranslateRocket za nim nie podąża. Wpisz ostateczny adres serwera."
+
+msgid "The server asks for a key, or refuses this one. Write the key you set when you started the server."
+msgstr "Serwer wymaga klucza albo odrzuca ten. Wpisz klucz ustawiony przy uruchamianiu serwera."
+
+msgid "The server does not have this model. Press «Test the connection» and choose one from its list."
+msgstr "Serwer nie ma tego modelu. Kliknij «Przetestuj połączenie» i wybierz jeden z jego listy."
+
+msgid "Something answers at this address, but not where an AI server should. The address usually ends with /v1."
+msgstr "Pod tym adresem coś odpowiada, ale nie tam, gdzie powinien odpowiadać serwer AI. Adres zwykle kończy się na /v1."
+
+msgid "Something answers at this address, but it is not an AI server of the expected type (OpenAI-compatible). Check the address and the port."
+msgstr "Pod tym adresem coś odpowiada, ale nie jest to serwer AI oczekiwanego typu (zgodny z OpenAI). Sprawdź adres i port."
+
+msgid "The server answered without a translation. Some models only «think» and never get to the answer: choose another model, or a longer wait."
+msgstr "Serwer odpowiedział bez tłumaczenia. Niektóre modele tylko «myślą» i nigdy nie dochodzą do odpowiedzi: wybierz inny model lub dłuższy czas oczekiwania."
+
+msgid "The answer of the server was far too long and was dropped."
+msgstr "Odpowiedź serwera była o wiele za długa i została odrzucona."
+
+msgid "The AI server answered with an error. Look at the window of the AI program: it says why. Often the model is too large for the memory of that computer."
+msgstr "Serwer AI odpowiedział błędem. Zajrzyj do okna programu AI: tam jest podana przyczyna. Często model jest za duży na pamięć tego komputera."
+
+msgid "Z.ai takes one request at a time, and another translation of this site is using it now. Wait a minute and try again."
+msgstr "Z.ai przyjmuje jedno zapytanie naraz, a teraz korzysta z niego inne tłumaczenie tej witryny. Odczekaj minutę i spróbuj ponownie."
+
+msgid "This Z.ai model is paid and your account has no balance. Choose the free model %s, or add credit on Z.ai."
+msgstr "Ten model Z.ai jest płatny, a na Twoim koncie nie ma środków. Wybierz darmowy model %s albo doładuj konto w Z.ai."
+
+msgid "Z.ai does not offer this model any more, or your key cannot use it. TranslateRocket never moves you to a paid model by itself: choose a model on AI Translation."
+msgstr "Z.ai nie oferuje już tego modelu albo Twój klucz nie może go używać. TranslateRocket nigdy sam nie przełącza na płatny model: wybierz model w sekcji Tłumaczenie AI."
+
+msgid "Z.ai does not accept this key for this model. Use a normal API key, not one of a coding plan, and check your account on Z.ai."
+msgstr "Z.ai nie przyjmuje tego klucza dla tego modelu. Użyj zwykłego klucza API, a nie klucza z planu «Coding Plan», i sprawdź swoje konto w Z.ai."
+
+msgid "The usage limit of your Z.ai account is reached. TranslateRocket asks again in an hour; meanwhile the next engine in your chain carries on, if there is one."
+msgstr "Limit użycia Twojego konta Z.ai został osiągnięty. TranslateRocket spróbuje ponownie za godzinę; w tym czasie pracę przejmuje następny silnik w łańcuchu, jeśli jest."
+
+msgid "Z.ai asks to slow down: its free models take one request at a time, and at busy hours it can be full. Try again in a minute; a translation already running goes on by itself after a short pause."
+msgstr "Z.ai prosi o zwolnienie: jego darmowe modele przyjmują jedno zapytanie naraz, a w godzinach szczytu może brakować miejsca. Spróbuj ponownie za minutę; tłumaczenie, które już trwa, po krótkiej przerwie samo ruszy dalej."
+
+msgid "The countdown needs a date that exists, written like this: %s. Only people who write on this site see this message."
+msgstr "Odliczanie potrzebuje istniejącej daty, zapisanej tak: %s. Ten komunikat widzą tylko osoby, które piszą w tej witrynie."
+
+msgid "Countdown"
+msgstr "Odliczanie"
+
+msgid "Boxes"
+msgstr "Kafelki"
+
+msgid "Large numbers"
+msgstr "Duże cyfry"
+
+msgid "Inside a sentence"
+msgstr "W zdaniu"
+
+msgid "Flip cards"
+msgstr "Obracane karty"
+
+msgid "Rings"
+msgstr "Pierścienie"
+
+msgid "Strip at the top"
+msgstr "Pasek u góry"
+
+msgid "Card with picture"
+msgstr "Karta z obrazem"
+
+msgid "Small label"
+msgstr "Mała etykieta"
+
+msgid "Choose a day and a time."
+msgstr "Wybierz dzień i godzinę."
+
+msgid "This moment has already passed: visitors see only the message for when the time is up."
+msgstr "Ten moment już minął: odwiedzający widzą tylko komunikat wyświetlany po upływie czasu."
+
+msgid "A countdown to a sale, an event, an opening. The words «days, hours, minutes» and their plurals follow the language of the page by themselves; your sentences are translated with the rest of the page. The date is one, the same for every visitor: it never starts again for each person. With a page cache it stays right."
+msgstr "Odliczanie do wyprzedaży, wydarzenia, otwarcia. Słowa «dni, godziny, minuty» i ich odmiana same dopasowują się do języka strony; Twoje zdania są tłumaczone razem z resztą strony. Data jest jedna, taka sama dla wszystkich: odliczanie nigdy nie zaczyna się od nowa dla każdej osoby. Także przy pamięci podręcznej stron pozostaje dokładne."
+
+msgid "Choose a style, a date and a sentence. Copy the shortcode and paste it in any page: it speaks every language of your site."
+msgstr "Wybierz styl, datę i zdanie. Skopiuj shortcode i wklej go na dowolnej stronie: mówi we wszystkich językach Twojej witryny."
+
+msgid "Date and time"
+msgstr "Data i godzina"
+
+msgid "The sale starts in"
+msgstr "Do wyprzedaży zostało"
+
+msgid "Write {count} where the time goes: «The new menu opens in {count}.»"
+msgstr "Wpisz {count} tam, gdzie ma być czas: «Do nowego menu zostało: {count}.»"
+
+msgid "Message when the time is up"
+msgstr "Komunikat po upływie czasu"
+
+msgid "The sale is on!"
+msgstr "Wyprzedaż trwa!"
+
+msgid "Leave it empty and the countdown disappears."
+msgstr "Zostaw puste, a odliczanie zniknie."
+
+msgid "Size"
+msgstr "Rozmiar"
+
+msgid "The colours of the site"
+msgstr "Kolory witryny"
+
+msgid "As the style"
+msgstr "Zgodnie ze stylem"
+
+msgid "Start of the line"
+msgstr "Początek wiersza"
+
+msgid "End of the line"
+msgstr "Koniec wiersza"
+
+msgid "Where the strip goes"
+msgstr "Gdzie umieścić pasek"
+
+msgid "Top of the page"
+msgstr "Góra strony"
+
+msgid "Where it is written"
+msgstr "Tam, gdzie go wstawiono"
+
+msgid "Pick a colour"
+msgstr "Wybierz kolor"
+
+msgid "Empty: the colour of the style."
+msgstr "Puste: kolor stylu."
+
+msgid "Rounded corners (0 to 40)"
+msgstr "Zaokrąglone rogi (od 0 do 40)"
+
+msgid "Show the seconds"
+msgstr "Pokaż sekundy"
+
+msgid "Show the date below"
+msgstr "Pokaż datę poniżej"
+
+msgid "Text of the button"
+msgstr "Tekst przycisku"
+
+msgid "Address of the button"
+msgstr "Adres przycisku"
+
+msgid "Picture: its address, or its number in the media library"
+msgstr "Obraz: jego adres albo numer w bibliotece mediów"
+
+msgid "See it on a page in"
+msgstr "Zobacz na stronie w języku"
+
+msgid "Your sentences are translated later, with the page."
+msgstr "Twoje zdania zostaną przetłumaczone później, razem ze stroną."
+
+msgid "Shortcode"
+msgstr "Shortcode"
+
+msgid "In the block editor you can also add the block «TranslateRocket countdown»."
+msgstr "W edytorze blokowym możesz też dodać blok «Odliczanie TranslateRocket»."
+
+msgid "Open a whole page at a set time"
+msgstr "Otwórz całą stronę o wybranej godzinie"
+
+msgid "Until that moment nobody can read the page, in any language: it is still an unpublished page of WordPress, so it is not in the site search, in the feeds, in the sitemap or in the source of the countdown page. Your server opens it at the first visit after the hour."
+msgstr "Do tego momentu nikt nie może przeczytać strony, w żadnym języku: dla WordPressa jest nadal nieopublikowana, więc nie ma jej w wyszukiwarce witryny, w kanałach RSS, w mapie witryny ani w kodzie strony z odliczaniem. Twój serwer otworzy ją przy pierwszej wizycie po wybranej godzinie."
+
+msgid "A page can show only its title and a countdown until the hour you choose, then open in all your languages together. Write the page, open «Publish when translated» in its editor, choose the date under «Options» and tick «Until then, show the title and a countdown»."
+msgstr "Strona może pokazywać tylko tytuł i odliczanie do wybranej godziny, a potem otworzyć się we wszystkich językach jednocześnie. Napisz stronę, otwórz «Opublikuj po przetłumaczeniu» w jej edytorze, wybierz datę w sekcji «Opcje» i zaznacz «Do tego czasu pokazuj tytuł i odliczanie»."
+
+msgid "Write a new page"
+msgstr "Napisz nową stronę"
+
+msgid "Until then, show the title and a countdown"
+msgstr "Do tego czasu pokazuj tytuł i odliczanie"
+
+msgid "The countdown starts when every translation is ready. At the hour the page opens in all the languages together; until then nobody can read it."
+msgstr "Odliczanie zaczyna się, gdy wszystkie tłumaczenia są gotowe. O wybranej godzinie strona otwiera się we wszystkich językach jednocześnie; do tego czasu nikt nie może jej przeczytać."
+
+msgid "Sentence above the countdown (optional)"
+msgstr "Zdanie nad odliczaniem (opcjonalnie)"
+
+msgid "Style of the countdown"
+msgstr "Styl odliczania"
+
+msgid "Choose the day and the time under «Not before»: the countdown needs them."
+msgstr "Wybierz dzień i godzinę w polu «Nie wcześniej niż»: odliczanie ich potrzebuje."
+
+msgid "See what visitors see now"
+msgstr "Zobacz, co teraz widzą odwiedzający"
+
+msgid "Address to share"
+msgstr "Adres do udostępnienia"
+
+msgid "To open the page with a countdown, choose a day and a time still to come under «Not before»."
+msgstr "Aby otworzyć stronę z odliczaniem, wybierz w polu «Nie wcześniej niż» dzień i godzinę, które dopiero nadejdą."
+
+msgid "Everything is ready. Visitors see the title and the countdown; the page opens in every language on %s."
+msgstr "Wszystko gotowe. Odwiedzający widzą tytuł i odliczanie; strona otworzy się we wszystkich językach: %s."
+
+msgid "The countdown is online, but the page has changed and is not complete in every language."
+msgstr "Odliczanie jest online, ale strona się zmieniła i nie jest kompletna we wszystkich językach."
+
+msgid "The countdown has ended, but the page is not complete in every language, so it has not opened."
+msgstr "Odliczanie się skończyło, ale strona nie jest kompletna we wszystkich językach, więc się nie otworzyła."
+
+msgid "TranslateRocket countdown"
+msgstr "Odliczanie TranslateRocket"
+
+msgid "Counts down to a date, in the language of each page."
+msgstr "Odlicza czas do daty, w języku każdej strony."
+
+msgid "In the time of your site."
+msgstr "Według czasu Twojej witryny."
+
+msgid "Button and picture"
+msgstr "Przycisk i obraz"
+
+msgid "Choose the date and time in the panel on the side."
+msgstr "Wybierz datę i godzinę w panelu bocznym."
+
+#. translators: 1: name of the site, 2: how many.
+msgid "[%1$s] Translation suggestions waiting: %2$d"
+msgstr "[%1$s] Oczekujące sugestie tłumaczeń: %2$d"
+
+msgid "Your visitors have suggested better translations. Nothing changes on your site until you approve them."
+msgstr "Odwiedzający zasugerowali lepsze tłumaczenia. Nic się nie zmieni w Twojej witrynie, dopóki ich nie zatwierdzisz."
+
+msgid "You asked for this e-mail in TranslateRocket → Visitor suggestions, where you can switch it off."
+msgstr "Ten e-mail został zamówiony w TranslateRocket → Sugestie odwiedzających. Tam możesz go wyłączyć."
+
+msgid "Suggest a better translation"
+msgstr "Zaproponuj lepsze tłumaczenie"
+
+msgid "Choose on the page the sentence you would improve."
+msgstr "Wybierz na stronie zdanie, które chcesz poprawić."
+
+msgid "Previous sentence"
+msgstr "Poprzednie zdanie"
+
+msgid "Next sentence"
+msgstr "Następne zdanie"
+
+msgid "Choose this sentence"
+msgstr "Wybierz to zdanie"
+
+msgid "On this page there is no sentence you can improve here."
+msgstr "Na tej stronie nie ma zdania, które można tu poprawić."
+
+msgid "You cannot suggest anything for this text. Choose one of the marked sentences."
+msgstr "Dla tego tekstu nie można nic zaproponować. Wybierz jedno z zaznaczonych zdań."
+
+msgid "Original text"
+msgstr "Tekst oryginalny"
+
+msgid "Translation now"
+msgstr "Obecne tłumaczenie"
+
+msgid "Not translated yet"
+msgstr "Jeszcze nieprzetłumaczone"
+
+msgid "Your translation"
+msgstr "Twoje tłumaczenie"
+
+msgid "Keep the numbers in brackets, like [1]: they hold the place of a link or of a formatted word. You can move them."
+msgstr "Zachowaj liczby w nawiasach, takie jak [1]: zajmują miejsce linku lub sformatowanego słowa. Możesz je przesuwać."
+
+msgid "A note for the site (optional)"
+msgstr "Uwaga dla witryny (opcjonalnie)"
+
+msgid "Please do not write personal data. You are not asked who you are, and nothing about you is kept with the suggestion."
+msgstr "Prosimy nie podawać danych osobowych. Nie pytamy, kim jesteś, a razem z sugestią nie zapisujemy żadnych informacji o Tobie."
+
+msgid "Send the suggestion"
+msgstr "Wyślij sugestię"
+
+msgid "Another sentence"
+msgstr "Inne zdanie"
+
+msgid "Thank you! Whoever runs this site will read your suggestion. The page stays as it is until they approve it."
+msgstr "Dziękujemy! Osoba prowadząca tę witrynę przeczyta Twoją sugestię. Strona pozostanie bez zmian, dopóki sugestia nie zostanie zatwierdzona."
+
+msgid "Write your translation first."
+msgstr "Najpierw wpisz swoje tłumaczenie."
+
+msgid "This is much longer than the original. Please shorten it."
+msgstr "To znacznie dłuższe niż oryginał. Prosimy o skrócenie."
+
+msgid "Only plain text, please: no HTML, no code."
+msgstr "Prosimy tylko o zwykły tekst: bez HTML i bez kodu."
+
+msgid "Please do not add links or e-mail addresses."
+msgstr "Prosimy nie dodawać linków ani adresów e-mail."
+
+msgid "A number in brackets is missing or repeated. Each one must be there exactly as in the original, like [1]…[/1]."
+msgstr "Brakuje liczby w nawiasie albo się powtarza. Każda musi występować dokładnie tak jak w oryginale, na przykład [1]…[/1]."
+
+#. translators: %s and {name} are examples to be left as they are.
+msgid "Keep the parts like %s or {name} exactly as they are in the original: the site fills them in."
+msgstr "Fragmenty takie jak %s lub {name} zostaw dokładnie tak jak w oryginale: witryna sama je uzupełnia."
+
+msgid "This is the same as the translation now. Write what you would change."
+msgstr "To jest takie samo jak obecne tłumaczenie. Napisz, co chcesz zmienić."
+
+msgid "The note is too long."
+msgstr "Uwaga jest za długa."
+
+msgid "That was very quick. Wait a few seconds and send it again."
+msgstr "To było bardzo szybkie. Odczekaj kilka sekund i wyślij ponownie."
+
+msgid "This sentence has changed, or the page has been open for a long time. Choose the sentence again."
+msgstr "To zdanie się zmieniło albo strona jest otwarta od dawna. Wybierz zdanie jeszcze raz."
+
+msgid "You have sent many suggestions, thank you. Please go on a little later."
+msgstr "Dziękujemy za tak wiele sugestii. Kolejne prosimy wysłać trochę później."
+
+msgid "The site has many suggestions to read for now. Please try again another day."
+msgstr "Na razie witryna ma dużo sugestii do przeczytania. Spróbuj ponownie innego dnia."
+
+msgid "It did not work. Please try again."
+msgstr "Nie udało się. Spróbuj ponownie."
+
+msgid "Visitor suggestions"
+msgstr "Sugestie odwiedzających"
+
+#. translators: %d: number of suggestions
+msgid "Waiting for you: %d"
+msgstr "Czekają na Ciebie: %d"
+
+msgid "That suggestion is no longer in the list: perhaps somebody already answered it."
+msgstr "Tej sugestii nie ma już na liście: może ktoś już na nią odpowiedział."
+
+msgid "The original sentence is no longer on your site, so there is nothing to translate. You can discard this suggestion."
+msgstr "Oryginalnego zdania nie ma już w Twojej witrynie, więc nie ma czego tłumaczyć. Możesz odrzucić tę sugestię."
+
+msgid "This language is no longer on your site."
+msgstr "Tego języka nie ma już w Twojej witrynie."
+
+msgid "You excluded this text from translation, or fixed it in the glossary. Change it there, or discard this suggestion."
+msgstr "Ten tekst jest wykluczony z tłumaczenia albo ustalony w słowniku. Zmień go tam albo odrzuć tę sugestię."
+
+msgid "The translation changed while you were deciding. It is shown again below as it is now: look at it before approving."
+msgstr "Tłumaczenie zmieniło się, zanim podjęto decyzję. Poniżej widzisz je w obecnej postaci: przeczytaj je przed zatwierdzeniem."
+
+msgid "Not saved: every mark such as <1>…</1> must be there once, as in the original, because it holds the place of a link or a formatted word."
+msgstr "Nie zapisano: każdy znacznik, taki jak <1>…</1>, musi wystąpić raz, jak w oryginale, bo zajmuje miejsce linku lub sformatowanego słowa."
+
+msgid "Approved: your visitors read it from now on."
+msgstr "Zatwierdzono: od teraz odwiedzający czytają to tłumaczenie."
+
+msgid "Discarded. Your translation stays as it was."
+msgstr "Odrzucono. Twoje tłumaczenie pozostaje bez zmian."
+
+msgid "Saved. The button is on your translated pages."
+msgstr "Zapisano. Przycisk jest na Twoich przetłumaczonych stronach."
+
+msgid "Saved. The button is not shown on your site."
+msgstr "Zapisano. Przycisk nie jest wyświetlany w Twojej witrynie."
+
+#. translators: %d: how many.
+msgid "Approved: %d."
+msgstr "Zatwierdzono: %d."
+
+#. translators: %d: how many.
+msgid "Left in the list: %d. Their translation changed after the suggestion, or something else needs your eyes: look at them one by one."
+msgstr "Pozostało na liście: %d. Ich tłumaczenie zmieniło się po przesłaniu sugestii albo coś innego wymaga Twojej uwagi: przejrzyj je po kolei."
+
+#. translators: %d: how many.
+msgid "Discarded: %d."
+msgstr "Odrzucono: %d."
+
+msgid "Tick at least one suggestion first."
+msgstr "Najpierw zaznacz co najmniej jedną sugestię."
+
+msgid "Choose at least one language: until then the button is not shown."
+msgstr "Wybierz co najmniej jeden język: do tego czasu przycisk nie jest wyświetlany."
+
+msgid "This screen had been open for too long. Nothing was changed: please do it again."
+msgstr "Ten ekran był otwarty zbyt długo. Nic nie zostało zmienione: zrób to jeszcze raz."
+
+msgid "On your translated pages a small button lets a visitor choose a sentence and write a better translation. No account is needed. The proposals arrive here, and nothing changes on your site until you approve them. Visitors never see what others proposed. No name, e-mail or IP address is kept."
+msgstr "Na przetłumaczonych stronach mały przycisk pozwala odwiedzającemu wybrać zdanie i napisać lepsze tłumaczenie. Konto nie jest potrzebne. Propozycje trafiają tutaj i nic się nie zmienia w Twojej witrynie, dopóki ich nie zatwierdzisz. Odwiedzający nigdy nie widzą propozycji innych osób. Nie zapisujemy imienia, adresu e-mail ani adresu IP."
+
+msgid "Your readers often know their language better than a machine: let them tell you, and decide yourself."
+msgstr "Czytelnicy często znają swój język lepiej niż maszyna: pozwól im się wypowiedzieć i decyduj samodzielnie."
+
+msgid "Another translation plugin is active, so visitors do not see your TranslateRocket pages yet, nor this button."
+msgstr "Aktywna jest inna wtyczka tłumaczeniowa, więc odwiedzający nie widzą jeszcze Twoich stron TranslateRocket ani tego przycisku."
+
+msgid "The button on your site"
+msgstr "Przycisk w Twojej witrynie"
+
+msgid "Choose the languages of your site first: the button is shown only on translated pages."
+msgstr "Najpierw wybierz języki witryny: przycisk jest wyświetlany tylko na przetłumaczonych stronach."
+
+msgid "Let visitors suggest a better translation"
+msgstr "Pozwól odwiedzającym proponować lepsze tłumaczenie"
+
+msgid "In these languages"
+msgstr "W tych językach"
+
+msgid "(offline: visitors do not see it yet)"
+msgstr "(offline: odwiedzający jeszcze go nie widzą)"
+
+msgid "Corner of the page"
+msgstr "Róg strony"
+
+msgid "In a language read from right to left the corners are swapped by themselves. If the language switcher or the chat is in the same corner, the button moves above it."
+msgstr "W językach czytanych od prawej do lewej rogi zamieniają się same. Jeśli przełącznik języków lub czat jest w tym samym rogu, przycisk przesuwa się nad niego."
+
+msgid "Pages without the button (optional)"
+msgstr "Strony bez przycisku (opcjonalnie)"
+
+msgid "One address per line, without the language: /contact/ counts in every language. An asterisk stands for anything: /shop/* is the shop and all its pages. The cart, the checkout, the account, private pages and pages with a password never have it."
+msgstr "Jeden adres w wierszu, bez języka: /contact/ obowiązuje we wszystkich językach. Gwiazdka zastępuje dowolny tekst: /shop/* to sklep i wszystkie jego strony. Koszyk, kasa, konto, strony prywatne i strony z hasłem nigdy go nie mają."
+
+msgid "Send me an e-mail when new suggestions arrive, once a day at most"
+msgstr "Wysyłaj mi e-mail, gdy pojawią się nowe sugestie, najwyżej raz dziennie"
+
+msgid "To this address"
+msgstr "Na ten adres"
+
+msgid "Empty: the address of the site in Settings → General."
+msgstr "Puste: adres witryny z Ustawienia → Ogólne."
+
+#. translators: 1: days, 2: days.
+msgid "Suggestions without an answer are deleted after %1$d days, the answered ones after %2$d."
+msgstr "Sugestie bez odpowiedzi są usuwane po tylu dniach: %1$d, a rozpatrzone po tylu: %2$d."
+
+msgid "Waiting for you"
+msgstr "Czekają na Ciebie"
+
+msgid "Nothing to read for now. When a visitor suggests a translation you find it here."
+msgstr "Na razie nie ma nic do przeczytania. Gdy odwiedzający zaproponuje tłumaczenie, znajdziesz je tutaj."
+
+msgid "Filter by language"
+msgstr "Filtruj według języka"
+
+msgid "Select all on this page"
+msgstr "Zaznacz wszystkie na tej stronie"
+
+msgid "Approve selected"
+msgstr "Zatwierdź zaznaczone"
+
+msgid "Discard selected"
+msgstr "Odrzuć zaznaczone"
+
+#. translators: %d: how many visitors wrote the same words.
+msgid "Proposed %d times"
+msgstr "Liczba zgłoszeń: %d"
+
+msgid "See the page"
+msgstr "Zobacz stronę"
+
+msgid "The translation has changed since the visitor wrote this. Compare the proposal with the one of today."
+msgstr "Tłumaczenie zmieniło się, odkąd odwiedzający to napisał. Porównaj propozycję z dzisiejszym tłumaczeniem."
+
+msgid "Today"
+msgstr "Dzisiaj"
+
+msgid "When proposed"
+msgstr "W chwili propozycji"
+
+msgid "Proposed"
+msgstr "Propozycja"
+
+msgid "Correct it first"
+msgstr "Najpierw popraw"
+
+msgid "Your version"
+msgstr "Twoja wersja"
+
+msgid "Keep the marks such as <1>…</1>: they hold the place of a link or a formatted word. You can move them."
+msgstr "Zachowaj znaczniki takie jak <1>…</1>: zajmują miejsce linku lub sformatowanego słowa. Możesz je przesuwać."
+
+msgid "Save my version"
+msgstr "Zapisz moją wersję"
+
+msgid "Visitors suggest a better translation"
+msgstr "Odwiedzający proponują lepsze tłumaczenie"
+
+msgid "A small button on your translated pages: a visitor who finds a clumsy sentence chooses it and writes a better one, with no account. You find the proposals in a list and approve, correct or discard them. Nothing changes on your site until you approve."
+msgstr "Mały przycisk na przetłumaczonych stronach: odwiedzający, który trafi na niezgrabne zdanie, wybiera je i pisze lepsze, bez zakładania konta. Propozycje znajdziesz na liście: możesz je zatwierdzić, poprawić lub odrzucić. Nic się nie zmienia w Twojej witrynie, dopóki ich nie zatwierdzisz."
+
+msgid "On, nothing waiting"
+msgstr "Włączone, nic nie czeka"
+
+msgid "Off: turn it on when you like"
+msgstr "Wyłączone: włącz, kiedy zechcesz"
+
+msgid "Dots"
+msgstr "Kropki"
+
+msgid "Your colours"
+msgstr "Twoje kolory"
+
+msgid "With your logo"
+msgstr "Z Twoim logo"
+
+msgid "Framed"
+msgstr "W ramce"
+
+msgid "Card to print"
+msgstr "Karta do druku"
+
+msgid "With the languages"
+msgstr "Z językami"
+
+msgid "The colours are too close to each other: phones cannot read this code. Choose a darker colour, or a lighter background."
+msgstr "Kolory są zbyt podobne: telefony nie odczytają tego kodu. Wybierz ciemniejszy kolor albo jaśniejsze tło."
+
+msgid "Low contrast: some phones may struggle, above all in poor light. A darker colour is safer."
+msgstr "Niski kontrast: niektóre telefony mogą mieć trudności, zwłaszcza przy słabym świetle. Ciemniejszy kolor jest bezpieczniejszy."
+
+msgid "Light code on a dark background: recent phones read it, older ones and many scanner apps do not. Dark on light is safer."
+msgstr "Jasny kod na ciemnym tle: nowe telefony go odczytają, starsze i wiele aplikacji do skanowania nie. Ciemny na jasnym jest bezpieczniejszy."
+
+msgid "The empty margin is smaller than the standard asks (4 squares). It works only if what is printed around the code is plain and of the same colour as its background."
+msgstr "Pusty margines jest mniejszy, niż wymaga standard (4 kwadraty). Zadziała tylko wtedy, gdy obszar wokół kodu jest jednolity i ma ten sam kolor co jego tło."
+
+#. translators: %s: a width in centimetres, e.g. 2.5.
+msgid "At this size the squares are very small. Print it at least %s cm wide."
+msgstr "W tym rozmiarze kwadraty są bardzo małe. Wydrukuj kod o szerokości co najmniej %s cm."
+
+#. translators: %s: title of a page.
+msgid "QR code: %s"
+msgstr "Kod QR: %s"
+
+msgid "QR code"
+msgstr "Kod QR"
+
+msgid "Checked: the code has been read back and it is right."
+msgstr "Sprawdzono: kod został odczytany i jest prawidłowy."
+
+msgid "This picture could not be read back, so it is not offered. Change the colours or the style."
+msgstr "Tego obrazu nie udało się odczytać, dlatego nie jest dostępny. Zmień kolory lub styl."
+
+msgid "Something went wrong. Reload the page and try again."
+msgstr "Coś poszło nie tak. Odśwież stronę i spróbuj ponownie."
+
+msgid "No page found."
+msgstr "Nie znaleziono żadnej strony."
+
+msgid "The code could not be made."
+msgstr "Nie udało się utworzyć kodu."
+
+#. translators: 1: width, 2: height in centimetres, 3: a distance in centimetres.
+msgid "%1$s × %2$s cm on paper, read from up to about %3$s cm away."
+msgstr "%1$s × %2$s cm na papierze, odczyt z odległości do około %3$s cm."
+
+#. translators: %d: number of a page.
+msgid "Page %d (no title)"
+msgstr "Strona %d (bez tytułu)"
+
+#. translators: %s: name of a language.
+msgid "It opens the page in: %s."
+msgstr "Otwiera stronę w języku: %s."
+
+#. translators: %s: name of a language.
+msgid "Today it opens the page in %s only: no translation of this page is online yet. The code needs no change when they are."
+msgstr "Dziś otwiera stronę tylko w języku: %s. Żadne tłumaczenie tej strony nie jest jeszcze online. Gdy się pojawią, kodu nie trzeba będzie zmieniać."
+
+#. translators: 1: names of languages, 2: the language of the site.
+msgid "It opens the page in: %1$s. A phone in any other language gets %2$s."
+msgstr "Otwiera stronę w językach: %1$s. Telefon w innym języku otrzyma: %2$s."
+
+#. translators: %s: address of the site.
+msgid "This is a test address (%s): do not print this code, make it again on the real site."
+msgstr "To jest adres testowy (%s): nie drukuj tego kodu, utwórz go ponownie w prawdziwej witrynie."
+
+msgid "This page is not online yet. The code is already the final one: it will work as soon as you publish the page."
+msgstr "Ta strona nie jest jeszcze online. Kod jest już ostateczny: zadziała, gdy tylko opublikujesz stronę."
+
+#. translators: %s: name of a language.
+msgid "This page is not online in %s yet: until it is, the code opens the original. No need to print it again later."
+msgstr "Ta strona nie jest jeszcze online w języku: %s. Do tego czasu kod otwiera oryginał. Nie trzeba go będzie później drukować ponownie."
+
+msgid "There is no picture to put in the middle: choose one under Advanced, or set the site icon in Settings → General. PNG, JPG or WebP, up to 300 KB."
+msgstr "Nie ma obrazu do umieszczenia na środku: wybierz go w sekcji Zaawansowane albo ustaw ikonę witryny w Ustawienia → Ogólne. PNG, JPG lub WebP, do 300 KB."
+
+msgid "A code to print on menus, signs, packaging or business cards. One code is enough for every language: whoever scans it gets the page in the language of their phone. The code is made on your site: no outside service, no expiry, no limit."
+msgstr "Kod do wydrukowania na menu, tablicach, opakowaniach lub wizytówkach. Jeden kod wystarczy dla wszystkich języków: kto go zeskanuje, dostanie stronę w języku swojego telefonu. Kod powstaje w Twojej witrynie: bez zewnętrznych usług, bez daty ważności, bez limitu."
+
+msgid "One code to print, and everybody reads the page in their own language."
+msgstr "Jeden kod do wydrukowania, a każdy czyta stronę w swoim języku."
+
+msgid "Publish a page first: its code will be here."
+msgstr "Najpierw opublikuj stronę: jej kod pojawi się tutaj."
+
+msgid "1. The page"
+msgstr "1. Strona"
+
+msgid "Pages found"
+msgstr "Znalezione strony"
+
+msgid "Write a few letters of its title."
+msgstr "Wpisz kilka liter tytułu."
+
+msgid "2. The language it opens"
+msgstr "2. Język otwierania"
+
+msgid "«The phone's language» is one code for everybody: it opens the best translation there is for each phone, and the original when there is none. A code for one language always opens that one: useful on a sheet already written in that language."
+msgstr "«Język telefonu» to jeden kod dla wszystkich: otwiera najlepsze dostępne tłumaczenie dla każdego telefonu, a gdy go nie ma, oryginał. Kod dla jednego języka zawsze otwiera właśnie ten język: przydatne na kartce napisanej już w tym języku."
+
+msgid "The phone's language"
+msgstr "Język telefonu"
+
+msgid "the phone's language, one code for everybody"
+msgstr "język telefonu, jeden kod dla wszystkich"
+
+msgid "3. The style"
+msgstr "3. Styl"
+
+msgid "4. Download"
+msgstr "4. Pobieranie"
+
+msgid "Before you print many of them"
+msgstr "Zanim wydrukujesz ich wiele"
+
+msgid "The code keeps working if you"
+msgstr "Kod nadal działa, jeśli"
+
+msgid "change the title, the text or the address (slug) of the page;"
+msgstr "zmienisz tytuł, tekst lub adres (slug) strony;"
+
+msgid "change a translation, or add a language: old codes open the new language too;"
+msgstr "zmienisz tłumaczenie lub dodasz język: stare kody otwierają też nowy język;"
+
+msgid "deactivate TranslateRocket: the page still opens, but only in the original language."
+msgstr "wyłączysz TranslateRocket: strona nadal się otwiera, ale tylko w języku oryginału."
+
+msgid "The code stops working if you"
+msgstr "Kod przestaje działać, jeśli"
+
+msgid "change the domain without sending the old one to the new one;"
+msgstr "zmienisz domenę bez przekierowania starej na nową;"
+
+msgid "delete the page, or make it again as a new page: change the one you have instead;"
+msgstr "usuniesz stronę lub utworzysz ją od nowa: zamiast tego zmień tę, którą masz;"
+
+msgid "move the content to a new WordPress where the pages get new numbers."
+msgstr "przeniesiesz treść do nowego WordPressa, w którym strony dostają nowe numery."
+
+msgid "Always print one copy first and scan it with two different phones."
+msgstr "Zawsze wydrukuj najpierw jeden egzemplarz i zeskanuj go dwoma różnymi telefonami."
+
+msgid "As in the style"
+msgstr "Jak w stylu"
+
+msgid "Low (about 7% can be damaged)"
+msgstr "Niska (około 7% może być uszkodzone)"
+
+msgid "Medium (about 15%)"
+msgstr "Średnia (około 15%)"
+
+msgid "High (about 25%)"
+msgstr "Wysoka (około 25%)"
+
+msgid "Highest (about 30%)"
+msgstr "Najwyższa (około 30%)"
+
+msgid "The language of the code"
+msgstr "Język kodu"
+
+msgid "Advanced: colours, shapes, words, logo"
+msgstr "Zaawansowane: kolory, kształty, napisy, logo"
+
+msgid "The code"
+msgstr "Kod"
+
+msgid "Corners and frame"
+msgstr "Rogi i ramka"
+
+msgid "Back to the colours of the style"
+msgstr "Wróć do kolorów stylu"
+
+msgid "Shapes"
+msgstr "Kształty"
+
+msgid "Squares"
+msgstr "Kwadraty"
+
+msgid "Corners"
+msgstr "Rogi"
+
+msgid "Round centre"
+msgstr "Okrągły środek"
+
+msgid "Error correction"
+msgstr "Korekcja błędów"
+
+msgid "How much of the code can be dirty, scratched or covered and still be read. More correction means more and smaller squares. With a logo it is always the highest."
+msgstr "Jaka część kodu może być brudna, porysowana lub zakryta, a kod nadal da się odczytać. Większa korekcja oznacza więcej mniejszych kwadratów. Z logo zawsze jest najwyższa."
+
+msgid "Empty margin (squares)"
+msgstr "Pusty margines (kwadraty)"
+
+msgid "The empty space around the code tells the phone where it begins. The standard asks for 4 squares: less only on a plain background of the same colour."
+msgstr "Pusta przestrzeń wokół kodu pokazuje telefonowi, gdzie się on zaczyna. Standard wymaga 4 kwadratów: mniej tylko na jednolitym tle tego samego koloru."
+
+msgid "Words"
+msgstr "Napisy"
+
+msgid "Words under the code"
+msgstr "Napis pod kodem"
+
+msgid "«Scan me» and the like. Written in the language of your site, they come out translated when your site already has their translation; otherwise write them here in the language you need. A dash (-) means no words."
+msgstr "«Zeskanuj mnie» i podobne. Napis w języku witryny pojawi się przetłumaczony, jeśli witryna ma już jego tłumaczenie; w przeciwnym razie wpisz go tutaj w potrzebnym języku. Myślnik (-) oznacza brak napisu."
+
+msgid "Language of the words"
+msgstr "Język napisów"
+
+msgid "Title on the card"
+msgstr "Tytuł na karcie"
+
+msgid "Text on the card"
+msgstr "Tekst na karcie"
+
+msgid "Logo in the middle"
+msgstr "Logo na środku"
+
+msgid "The style «With your logo» uses the icon of your site. Any style can have a picture: it stays small enough for the code to be read."
+msgstr "Styl «Z Twoim logo» używa ikony Twojej witryny. Każdy styl może mieć obraz: pozostaje on na tyle mały, że kod da się odczytać."
+
+msgid "Printed width (cm)"
+msgstr "Szerokość wydruku (cm)"
+
+msgid "Download PNG"
+msgstr "Pobierz PNG"
+
+msgid "Download SVG"
+msgstr "Pobierz SVG"
+
+msgid "PNG for Word, e-mail and most printers. SVG for a graphic designer or a print shop: sharp at any size."
+msgstr "PNG do Worda, e-maila i większości drukarek. SVG dla grafika lub drukarni: ostry w każdym rozmiarze."
+
+msgid "Show it on a page of the site"
+msgstr "Pokaż go na stronie witryny"
+
+msgid "In the block editor add «TranslateRocket QR code», or paste this shortcode:"
+msgstr "W edytorze blokowym dodaj «Kod QR TranslateRocket» albo wklej ten shortcode:"
+
+msgid "The address inside the code:"
+msgstr "Adres w kodzie:"
+
+msgid "Copy the address"
+msgstr "Skopiuj adres"
+
+msgid "QR code of this page"
+msgstr "Kod QR tej strony"
+
+msgid "The language it opens"
+msgstr "Język otwierania"
+
+msgid "Colours, words, logo and everything else"
+msgstr "Kolory, napisy, logo i cała reszta"
+
+msgid "TranslateRocket QR code"
+msgstr "Kod QR TranslateRocket"
+
+msgid "A QR code of the page: whoever scans it reads the page in their own language."
+msgstr "Kod QR strony: kto go zeskanuje, przeczyta ją w swoim języku."
+
+msgid "The language of the page it is on"
+msgstr "Język strony, na której się znajduje"
+
+msgid "A dash (-) means no words."
+msgstr "Myślnik (-) oznacza brak napisu."
+
+msgid "Number of another page (ID)"
+msgstr "Numer innej strony (ID)"
+
+msgid "Empty: the page this block is on."
+msgstr "Puste: strona, na której jest ten blok."
+
+msgid "Colour of the code"
+msgstr "Kolor kodu"
+
+msgid "DeepL: the characters of your plan are used up (quota exceeded). A monthly plan starts again with its next period; the free characters of newer accounts are given once and do not renew."
+msgstr "DeepL: znaki w Twoim planie zostały wykorzystane (quota exceeded). Plan miesięczny odnawia się w kolejnym okresie; darmowe znaki na nowszych kontach są przyznawane tylko raz i się nie odnawiają."

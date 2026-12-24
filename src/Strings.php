@@ -128,6 +128,9 @@ class Strings {
 	 */
 	public static function remember_batch( array $items, array $secondary, string $url = '', string $title = '', bool $whole_page = false ): void {
 		global $wpdb;
+		if ( Publish\Reader::active() ) { // «Publish when translated» reading an unpublished page: it has no address of its own yet
+			list( $url, $title ) = Publish\Reader::file_under( $url, $title, $whole_page );
+		}
 		self::forget_counts();
 
 		// De-duplicate within this page by hash.
@@ -591,6 +594,7 @@ class Strings {
 		// for an administrator who reads English. They are named here, in the reader's language.
 		$names = array(
 			self::INTERFACE_URL          => __( 'Site interface (themes & plugins)', 'translate-rocket' ),
+			Explanations::PAGE           => __( 'Word explanations', 'translate-rocket' ),
 			'[forms]'                    => __( 'Forms: messages and e-mails', 'translate-rocket' ),
 			'[woocommerce emails]'       => __( 'WooCommerce emails', 'translate-rocket' ),
 			'[woocommerce pdf]'          => __( 'WooCommerce PDF documents', 'translate-rocket' ),
@@ -1748,6 +1752,39 @@ class Strings {
 	}
 
 	/**
+	 * Of the boxes of a screen, the ones the person really changed, sanitized (23/12/2026: saving a page or a slice of
+	 * the memory rewrote every box shown, and the machine's translations became «human», with their engine forgotten).
+	 *
+	 * @param mixed  $posted string id => text, as posted (unslashed).
+	 * @param string $lang   Language.
+	 * @return array<int,string>
+	 */
+	public static function changed_only( $posted, string $lang ): array {
+		global $wpdb;
+		$testi = array();
+		foreach ( (array) $posted as $id => $t ) {
+			if ( (int) $id > 0 && is_scalar( $t ) ) {
+				$testi[ (int) $id ] = \TranslateRocket\Frontend\InlineText::sanitize( (string) $t );
+			}
+		}
+		$tab    = Database::translations_table();
+		$uguale = static fn( string $x ): string => trim( str_replace( "\r\n", "\n", $x ) );
+		foreach ( array_chunk( array_keys( $testi ), 500 ) as $ids ) {
+			$ora = array();
+			$in  = implode( ',', $ids ); // integers, cast above
+			foreach ( (array) $wpdb->get_results( $wpdb->prepare( "SELECT string_id, translation FROM {$tab} WHERE language = %s AND string_id IN ({$in})", $lang ) ) as $r ) { // phpcs:ignore WordPress.DB
+				$ora[ (int) $r->string_id ] = (string) $r->translation;
+			}
+			foreach ( $ids as $id ) {
+				if ( $uguale( \TranslateRocket\Frontend\InlineText::sanitize( $ora[ $id ] ?? '' ) ) === $uguale( $testi[ $id ] ) ) {
+					unset( $testi[ $id ] );
+				}
+			}
+		}
+		return $testi;
+	}
+
+	/**
 	 * Save (upsert) one human translation and invalidate the cached map.
 	 *
 	 * A sentence that holds a link or a bold word travels with numbered marks in
@@ -1902,6 +1939,7 @@ class Strings {
 	 */
 	public static function count_stale( int $days = 30 ): int {
 		global $wpdb;
+		Explanations::touch(); // in use, although no page of the site carries them
 		$strings     = Database::strings_table();
 		$occurrences = Database::occurrences_table();
 		return (int) $wpdb->get_var(
@@ -1924,6 +1962,7 @@ class Strings {
 	 */
 	public static function delete_stale( int $days = 30 ): int {
 		global $wpdb;
+		Explanations::touch(); // in use, although no page of the site carries them
 		self::forget_counts();
 		$strings      = Database::strings_table();
 		$translations = Database::translations_table();

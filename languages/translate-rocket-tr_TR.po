@@ -9473,3 +9473,2460 @@ msgstr "WordPress anahtarı (%s)"
 
 msgid "WordPress blocked this AI request: its AI features are switched off, or another plugin does not allow it."
 msgstr "WordPress bu yapay zekâ isteğini engelledi: yapay zekâ özellikleri kapalı veya başka bir eklenti izin vermiyor."
+
+msgid "Choose your language"
+msgstr "Dilinizi seçin"
+
+msgid "Search a language"
+msgstr "Dil ara"
+
+msgid "No language found"
+msgstr "Dil bulunamadı"
+
+msgid "Square"
+msgstr "Kare"
+
+msgid "TranslateRocket A-Z glossary"
+msgstr "TranslateRocket A-Z sözlüğü"
+
+msgid "Every word you explain, from A to Z, in the language of the page."
+msgstr "Açıkladığınız tüm kelimeler, A'dan Z'ye, sayfanın dilinde."
+
+msgid "What it shows"
+msgstr "Ne gösterir"
+
+msgid "Search field"
+msgstr "Arama alanı"
+
+msgid "Letters to jump to"
+msgstr "Atlanacak harfler"
+
+msgid "Pictures"
+msgstr "Görseller"
+
+msgid "Word explanations"
+msgstr "Kelime açıklamaları"
+
+msgid "half board"
+msgstr "yarım pansiyon"
+
+msgid "half-board, HB"
+msgstr "yarım pans., HB"
+
+msgid "Breakfast and one main meal, usually dinner, are included in the price of the room."
+msgstr "Kahvaltı ve genellikle akşam yemeği olmak üzere bir ana öğün oda fiyatına dâhildir."
+
+msgid "A sentence of your page with «%s» in it, as your visitors see it."
+msgstr "Sayfanızdan içinde «%s» geçen bir cümle, ziyaretçilerinizin gördüğü hâliyle."
+
+msgid "Choose a picture"
+msgstr "Bir görsel seçin"
+
+msgid "Use this picture"
+msgstr "Bu görseli kullan"
+
+msgid "Copied"
+msgstr "Kopyalandı"
+
+msgid "Delete this word and its explanation?"
+msgstr "Bu kelime ve açıklaması silinsin mi?"
+
+msgid "%d characters left"
+msgstr "Kalan karakter: %d"
+
+msgid "«%s» is in the list. Open a page that contains it to see it underlined."
+msgstr "«%s» listede. Altı çizili hâlini görmek için içinde geçtiği bir sayfayı açın."
+
+msgid "«%s» is saved."
+msgstr "«%s» kaydedildi."
+
+msgid "Word deleted."
+msgstr "Kelime silindi."
+
+msgid "Saved. Your pages show the words this way from now on."
+msgstr "Kaydedildi. Sayfalarınız kelimeleri artık böyle gösteriyor."
+
+msgid "File read: %1$d words added, %2$d updated, %3$d rows left out (no word or no explanation)."
+msgstr "Dosya okundu: %1$d kelime eklendi, %2$d kelime güncellendi, %3$d satır atlandı (kelime veya açıklama yok)."
+
+msgid "That word is no longer in the list."
+msgstr "Bu kelime artık listede değil."
+
+msgid "The page could not be created. Create it by hand and paste the shortcode in it."
+msgstr "Sayfa oluşturulamadı. Elle oluşturun ve içine kısa kodu yapıştırın."
+
+msgid "Choose a CSV file first."
+msgstr "Önce bir CSV dosyası seçin."
+
+msgid "The file is too big: 2 MB at most. Split it in two and import both."
+msgstr "Dosya çok büyük: en fazla 2 MB. İkiye bölüp ikisini de içe aktarın."
+
+msgid "This file is not a list of words: the first row must have at least «word» and «explanation». Export your list to see the right columns."
+msgstr "Bu dosya bir kelime listesi değil: ilk satırda en az «word» ve «explanation» bulunmalı. Doğru sütunları görmek için listenizi dışa aktarın."
+
+msgid "Technical words, abbreviations, terms of your trade: write the word and a short explanation once, and on every page the word gets a light underline that opens the explanation with the mouse, a tap or the keyboard. It works in every language of your site. Your pages and your translations are not changed: the underline is added when the page is shown, and disappears if you delete the word. Not to be confused with the «Glossary», which decides how a term is translated."
+msgstr "Teknik kelimeler, kısaltmalar, mesleğinizin terimleri: kelimeyi ve kısa bir açıklamayı bir kez yazın; her sayfada kelimenin altı hafifçe çizilir ve fareyle, dokunarak veya klavyeyle açıklaması açılır. Sitenizin her dilinde çalışır. Sayfalarınız ve çevirileriniz değişmez: alt çizgi sayfa gösterilirken eklenir ve kelimeyi silerseniz kaybolur. Bir terimin nasıl çevrileceğini belirleyen «Sözlük» ile karıştırmayın."
+
+msgid "Explain a word once: your visitors can open its meaning on every page, in their language."
+msgstr "Bir kelimeyi bir kez açıklayın: ziyaretçileriniz anlamını her sayfada kendi dillerinde açabilir."
+
+msgid "Our winter offer includes %s for two people."
+msgstr "Kış teklifimize iki kişi için %s dâhildir."
+
+msgid "How it works: an example"
+msgstr "Nasıl çalışır: bir örnek"
+
+msgid "Nothing changes on your site until you add the first word."
+msgstr "İlk kelimeyi ekleyene kadar sitenizde hiçbir şey değişmez."
+
+msgid "Start from this example"
+msgstr "Bu örnekle başla"
+
+msgid "Add a word"
+msgstr "Kelime ekle"
+
+msgid "Change «%s»"
+msgstr "«%s» kelimesini değiştir"
+
+msgid "Word or expression"
+msgstr "Kelime veya ifade"
+
+msgid "In %s, the language your site is written in."
+msgstr "Sitenizin yazıldığı dilde: %s."
+
+msgid "Other forms (optional)"
+msgstr "Diğer biçimler (isteğe bağlı)"
+
+msgid "The same word written another way: the plural, a synonym, the abbreviation. All of them open the same explanation. An abbreviation in capitals (VAT) is recognised only in capitals, so «IT» is not confused with «it»."
+msgstr "Aynı kelimenin başka yazılışları: çoğulu, eş anlamlısı, kısaltması. Hepsi aynı açıklamayı açar. Büyük harfli bir kısaltma (KDV) yalnızca büyük harfle yazıldığında tanınır; böylece «IT», «it» ile karışmaz."
+
+msgid "plural, synonym, abbreviation"
+msgstr "çoğul, eş anlamlı, kısaltma"
+
+msgid "Separated by commas."
+msgstr "Virgülle ayırın."
+
+msgid "Short explanation"
+msgstr "Kısa açıklama"
+
+msgid "One or two sentences, in plain words."
+msgstr "Sade kelimelerle bir iki cümle."
+
+msgid "Picture and link (optional)"
+msgstr "Görsel ve bağlantı (isteğe bağlı)"
+
+msgid "Picture"
+msgstr "Görsel"
+
+msgid "Choose from the media library"
+msgstr "Ortam kitaplığından seç"
+
+msgid "«Read more» address"
+msgstr "«Devamını oku» adresi"
+
+msgid "A page of your site that says more. In each language it leads to that page in the same language."
+msgstr "Sitenizde daha fazlasını anlatan bir sayfa. Her dilde o sayfanın aynı dildeki hâline götürür."
+
+msgid "In your languages (optional)"
+msgstr "Dillerinizde (isteğe bağlı)"
+
+msgid "The word and its explanation are translated together with the rest of your site: leave these fields empty to use that translation. Write here what you want to correct, above all the other forms a language needs: German and Polish change the end of the word."
+msgstr "Kelime ve açıklaması sitenizin geri kalanıyla birlikte çevrilir: o çeviriyi kullanmak için bu alanları boş bırakın. Düzeltmek istediğinizi buraya yazın; özellikle de bir dilin gerektirdiği diğer biçimleri: Almanca ve Lehçede kelimenin sonu değişir."
+
+msgid "Read more"
+msgstr "Devamını oku"
+
+msgid "Add this word"
+msgstr "Bu kelimeyi ekle"
+
+msgid "Word"
+msgstr "Kelime"
+
+msgid "Other forms"
+msgstr "Diğer biçimler"
+
+msgid "Reading in kana"
+msgstr "Kana ile okunuşu"
+
+msgid "How the word is read. It puts the word under the right letter of the A-Z page; it is not shown on the pages."
+msgstr "Kelimenin nasıl okunduğu. Kelimeyi A-Z sayfasında doğru harfin altına yerleştirir; sayfalarda gösterilmez."
+
+msgid "Explanation"
+msgstr "Açıklama"
+
+msgid "Your words"
+msgstr "Kelimeleriniz"
+
+msgid "Search your words"
+msgstr "Kelimelerinizde arayın"
+
+msgid "No word matches your search."
+msgstr "Aramanızla eşleşen kelime yok."
+
+msgid "%s: shown"
+msgstr "%s: gösteriliyor"
+
+msgid "%s: waiting for its translation"
+msgstr "%s: çevirisini bekliyor"
+
+msgid "Pages of the list"
+msgstr "Listenin sayfaları"
+
+msgid "The words and the explanations are among the texts of your site, on the Translations screen, under «Word explanations»: translate them there with the engine you already use, or by hand. In a language where an explanation is not translated yet the word is simply not underlined: nobody finds a box in the wrong language."
+msgstr "Kelimeler ve açıklamalar sitenizin metinleri arasındadır: Çeviriler ekranında, «Kelime açıklamaları» altında. Orada, zaten kullandığınız motorla veya elle çevirin. Bir açıklamanın henüz çevrilmediği dilde kelimenin altı çizilmez: kimse yanlış dilde bir kutuyla karşılaşmaz."
+
+msgid "%1$d of %2$d ready"
+msgstr "%2$d kelimeden %1$d tanesi hazır"
+
+msgid "Dotted underline"
+msgstr "Noktalı alt çizgi"
+
+msgid "Thin underline"
+msgstr "İnce alt çizgi"
+
+msgid "Soft background"
+msgstr "Hafif arka plan"
+
+msgid "How they show"
+msgstr "Nasıl görünürler"
+
+msgid "Look of the word"
+msgstr "Kelimenin görünümü"
+
+msgid "How often on a page"
+msgstr "Bir sayfada kaç kez"
+
+msgid "Only the first time"
+msgstr "Yalnızca ilk seferinde"
+
+msgid "Every time"
+msgstr "Her seferinde"
+
+msgid "only the first time, the page stays easy to read"
+msgstr "yalnızca ilk seferinde, sayfa kolay okunur kalır"
+
+msgid "Pages without explanations (optional)"
+msgstr "Açıklama olmayan sayfalar (isteğe bağlı)"
+
+msgid "One address per line, without the language: /contact/ counts in every language. An asterisk stands for anything: /shop/* is the shop and all its pages. Titles, menus, links, buttons, forms and code are always left alone, and so are the cart, the checkout and what you exclude from translation."
+msgstr "Her satıra bir adres, dil olmadan: /contact/ her dilde geçerlidir. Yıldız her şeyin yerine geçer: /shop/* mağaza ve tüm sayfalarıdır. Başlıklara, menülere, bağlantılara, düğmelere, formlara ve koda hiç dokunulmaz; sepete, ödeme sayfasına ve çeviriden hariç tuttuklarınıza da."
+
+msgid "Glossary page from A to Z"
+msgstr "A'dan Z'ye sözlük sayfası"
+
+msgid "A page with all your words under their letter, with a search field. In each language it shows that language's words, with the letters of its alphabet. Create it here, or add the block «TranslateRocket A-Z glossary» or the shortcode to a page you already have."
+msgstr "Tüm kelimelerinizi harflerinin altında toplayan, arama alanı olan bir sayfa. Her dilde o dilin kelimelerini, kendi alfabesinin harfleriyle gösterir. Buradan oluşturun ya da var olan bir sayfaya «TranslateRocket A-Z sözlüğü» bloğunu veya kısa kodu ekleyin."
+
+msgid "All your words on one page, with letters and a search, in every language."
+msgstr "Tüm kelimeleriniz tek sayfada, harfler ve aramayla, her dilde."
+
+msgid "Create the page (as a draft)"
+msgstr "Sayfayı oluştur (taslak olarak)"
+
+msgid "Copy the shortcode"
+msgstr "Kısa kodu kopyala"
+
+msgid "Many words at once"
+msgstr "Birçok kelime birden"
+
+msgid "A CSV file, made with Excel, Google Sheets or LibreOffice. The first row names the columns: word, other_forms, explanation, picture, link; for a language add its code, as in word_de, other_forms_de, explanation_de. More forms in a cell are separated by a bar |. A word already in your list is updated, an empty cell changes nothing. A picture is the address of one already in your media library. 2 MB and 2,000 rows at most."
+msgstr "Excel, Google E-Tablolar veya LibreOffice ile hazırlanmış bir CSV dosyası. İlk satır sütunları adlandırır: word, other_forms, explanation, picture, link; bir dil için kodunu ekleyin, örneğin word_de, other_forms_de, explanation_de. Bir hücrede birden fazla biçim | çubuğuyla ayrılır. Listenizde zaten olan bir kelime güncellenir, boş hücre hiçbir şeyi değiştirmez. Görsel, ortam kitaplığınızda zaten bulunan bir görselin adresidir. En fazla 2 MB ve 2.000 satır."
+
+msgid "CSV file"
+msgstr "CSV dosyası"
+
+msgid "Import the file"
+msgstr "Dosyayı içe aktar"
+
+msgid "Export your words"
+msgstr "Kelimelerinizi dışa aktarın"
+
+msgid "The first row must be: word,other_forms,explanation"
+msgstr "İlk satır şöyle olmalı: word,other_forms,explanation"
+
+msgid "Explain a word to your visitors"
+msgstr "Ziyaretçilere bir kelimeyi açıklamak"
+
+msgid "Write a word of your trade and a short explanation: on every page the word gets a light underline that opens its meaning, with the mouse, a tap or the keyboard, in the visitor's language. An A-Z page with all your words is included."
+msgstr "Mesleğinizden bir kelime ve kısa bir açıklama yazın: her sayfada kelimenin altı hafifçe çizilir ve fareyle, dokunarak veya klavyeyle anlamı ziyaretçinin dilinde açılır. Tüm kelimelerinizin bulunduğu bir A-Z sayfası da dâhildir."
+
+msgid "Words explained: %d"
+msgstr "Açıklanan kelime: %d"
+
+msgid "Add your first word when you like"
+msgstr "İlk kelimenizi istediğiniz zaman ekleyin"
+
+msgid "Write the word to explain."
+msgstr "Açıklanacak kelimeyi yazın."
+
+msgid "Write a short explanation of the word."
+msgstr "Kelimenin kısa bir açıklamasını yazın."
+
+msgid "«%s» is already in the list: open it and change it there."
+msgstr "«%s» zaten listede: onu açıp orada değiştirin."
+
+msgid "The list is full (%d words). Delete one you no longer need."
+msgstr "Liste dolu (%d kelime). Artık gerekmeyen birini silin."
+
+msgid "The list is empty for now: add the words on TranslateRocket → Word explanations and they appear here, in every language."
+msgstr "Liste şimdilik boş: kelimeleri TranslateRocket → Kelime açıklamaları bölümünde ekleyin, burada her dilde görünsünler."
+
+msgid "No words found."
+msgstr "Kelime bulunamadı."
+
+msgid "Guide"
+msgstr "Kılavuz"
+
+msgid "(opens in a new tab)"
+msgstr "(yeni sekmede açılır)"
+
+msgid "Find and replace"
+msgstr "Bul ve değiştir"
+
+msgid "Simple: change the words"
+msgstr "Basit: kelimeleri değiştir"
+
+msgid "Changes the translations already saved."
+msgstr "Zaten kayıtlı çevirileri değiştirir."
+
+msgid "Find and replace on this page"
+msgstr "Bu sayfada bul ve değiştir"
+
+msgid "Replace in the ticked sentences (%s)"
+msgstr "İşaretli cümlelerde değiştir (%s)"
+
+msgid "Tick at least one sentence"
+msgstr "En az bir cümle işaretleyin"
+
+msgid "Looking through your translations…"
+msgstr "Çevirilerinizde aranıyor…"
+
+msgid "Replacing…"
+msgstr "Değiştiriliyor…"
+
+msgid "Putting the translations back…"
+msgstr "Çeviriler geri getiriliyor…"
+
+msgid "No page with this name."
+msgstr "Bu adda bir sayfa yok."
+
+msgid "For a name that changed, a word translated the wrong way, a phone number: one search instead of opening every page. Links, bold words, codes such as %s and web addresses are never altered. Page addresses do not change either. Each sentence keeps the name of who translated it. The last five replacements can be undone."
+msgstr "Değişen bir ad, yanlış çevrilmiş bir kelime, bir telefon numarası için: her sayfayı açmak yerine tek bir arama. Bağlantılara, kalın kelimelere, %s gibi kodlara ve web adreslerine asla dokunulmaz. Sayfa adresleri de değişmez. Her cümlede onu çevirenin adı korunur. Son beş değiştirme geri alınabilir."
+
+msgid "Kind of replacement"
+msgstr "Değiştirme türü"
+
+msgid "Find"
+msgstr "Bul"
+
+msgid "The words as they are now in the translation."
+msgstr "Kelimeler, çeviride şu an geçtikleri gibi."
+
+msgid "Replace with"
+msgstr "Şununla değiştir"
+
+msgid "Leave it empty to take the words out."
+msgstr "Kelimeleri çıkarmak için boş bırakın."
+
+msgid "All the languages"
+msgstr "Tüm diller"
+
+msgid "More options"
+msgstr "Diğer seçenekler"
+
+msgid "Only on one page"
+msgstr "Yalnızca bir sayfada"
+
+msgid "The whole site: type here to choose a page"
+msgstr "Tüm site: sayfa seçmek için buraya yazın"
+
+msgid "Back to the whole site"
+msgstr "Tüm siteye dön"
+
+msgid "A sentence that is also on other pages changes there too."
+msgstr "Başka sayfalarda da bulunan bir cümle orada da değişir."
+
+msgid "Whole words only"
+msgstr "Yalnızca tam kelimeler"
+
+msgid "«art» does not change «party». In Chinese, Japanese and Thai, where words are not separated, it makes no difference."
+msgstr "«at», «saat» kelimesini değiştirmez. Kelimelerin ayrılmadığı Çince, Japonca ve Taycada fark etmez."
+
+msgid "Same capital letters"
+msgstr "Aynı büyük/küçük harfler"
+
+msgid "Without this, «hotel» also finds «Hotel» and «HOTEL», and the new word takes the same capitals."
+msgstr "Bu olmadan «otel», «Otel» ve «OTEL» yazılışlarını da bulur; yeni kelime de aynı büyük harfleri alır."
+
+msgid "Also the translations corrected by hand"
+msgstr "Elle düzeltilen çeviriler de"
+
+msgid "Without this they stay as they are, and you are told how many there are."
+msgstr "Bu olmadan oldukları gibi kalırlar ve kaç tane oldukları size bildirilir."
+
+msgid "Show me the changes"
+msgstr "Değişiklikleri göster"
+
+msgid "Nothing changes yet."
+msgstr "Henüz hiçbir şey değişmez."
+
+msgid "This screen needs JavaScript in your browser."
+msgstr "Bu ekran için tarayıcınızda JavaScript gerekir."
+
+msgid "You can close this page: the work goes on by itself, or waits for you to come back."
+msgstr "Bu sayfayı kapatabilirsiniz: iş kendiliğinden sürer ya da dönmenizi bekler."
+
+msgid "This page has been open for too long: reload it and try again."
+msgstr "Bu sayfa çok uzun süredir açık: yenileyip tekrar deneyin."
+
+msgid "The database refused this step, and nothing of it was changed. Reload the page to go on from here."
+msgstr "Veritabanı bu adımı kabul etmedi ve bu adımdan hiçbir şey değişmedi. Buradan devam etmek için sayfayı yenileyin."
+
+msgid "Write the words to find."
+msgstr "Bulunacak kelimeleri yazın."
+
+msgid "This text is too long: use a shorter one."
+msgstr "Bu metin çok uzun: daha kısasını kullanın."
+
+msgid "Only plain words here, no HTML tags: the links and the bold of a sentence stay as they are."
+msgstr "Buraya yalnızca düz kelimeler, HTML etiketi yok: cümlenin bağlantıları ve kalın yazıları olduğu gibi kalır."
+
+msgid "The new words are the same as the old ones."
+msgstr "Yeni kelimeler eskileriyle aynı."
+
+msgid "Choose one of the site's languages."
+msgstr "Sitenin dillerinden birini seçin."
+
+msgid "Another replacement is in progress on this site: wait for it to end."
+msgstr "Bu sitede başka bir değiştirme sürüyor: bitmesini bekleyin."
+
+msgid "This list is no longer the latest one: look again."
+msgstr "Bu liste artık güncel değil: yeniden arayın."
+
+msgid "Sentences found so far"
+msgstr "Şimdiye kadar bulunan cümle"
+
+msgid "Sentences changed so far"
+msgstr "Şimdiye kadar değişen cümle"
+
+msgid "Sentences put back so far"
+msgstr "Şimdiye kadar geri getirilen cümle"
+
+msgid "taken out"
+msgstr "çıkarıldı"
+
+msgid "One page"
+msgstr "Bir sayfa"
+
+msgid "Sentences that change"
+msgstr "Değişecek cümleler"
+
+msgid "Corrected by hand, left as they are"
+msgstr "Elle düzeltilmiş, olduğu gibi bırakılır"
+
+msgid "Include them"
+msgstr "Bunları da dâhil et"
+
+msgid "The words are cut by a link or a bold word: to change by hand"
+msgstr "Kelimeler bir bağlantı veya kalın yazıyla bölünmüş: elle değiştirilmeli"
+
+msgid "A code or an address in the sentence would be altered: left as they are"
+msgstr "Cümledeki bir kod veya adres bozulurdu: olduğu gibi bırakılır"
+
+msgid "Nothing would be left of the sentence: left as they are"
+msgstr "Cümleden geriye bir şey kalmazdı: olduğu gibi bırakılır"
+
+msgid "The words are only inside an address or a code: left as they are"
+msgstr "Kelimeler yalnızca bir adresin veya kodun içinde: olduğu gibi bırakılır"
+
+msgid "Nothing to change."
+msgstr "Değiştirilecek bir şey yok."
+
+msgid "Try again without «Whole words only» in «More options»: the word may be written with a different ending."
+msgstr "«Diğer seçenekler» içindeki «Yalnızca tam kelimeler» olmadan tekrar deneyin: kelime farklı bir ekle yazılmış olabilir."
+
+msgid "Untick all"
+msgstr "Tüm işaretleri kaldır"
+
+msgid "Tick all"
+msgstr "Tümünü işaretle"
+
+msgid "Take the tick off the sentences you want to leave as they are."
+msgstr "Olduğu gibi bırakmak istediğiniz cümlelerin işaretini kaldırın."
+
+msgid "Show more sentences"
+msgstr "Daha fazla cümle göster"
+
+msgid "The ones not shown are ticked too."
+msgstr "Gösterilmeyenler de işaretlidir."
+
+msgid "Corrected by hand"
+msgstr "Elle düzeltildi"
+
+msgid "Changed since the search: it will be left as it is"
+msgstr "Aramadan sonra değişti: olduğu gibi bırakılacak"
+
+msgid "Before:"
+msgstr "Önce:"
+
+msgid "After:"
+msgstr "Sonra:"
+
+msgid "Open its page"
+msgstr "Sayfasını aç"
+
+msgid "These are the first ones."
+msgstr "Bunlar ilk olanlar."
+
+msgid "Undone. Sentences back as they were"
+msgstr "Geri alındı. Eski hâline dönen cümle"
+
+msgid "Done. Sentences changed"
+msgstr "Tamam. Değişen cümle"
+
+msgid "You stopped it: the other sentences were not changed."
+msgstr "Siz durdurdunuz: diğer cümleler değiştirilmedi."
+
+msgid "Someone had changed these sentences in the meantime, so they were left as they are"
+msgstr "Bu cümleleri bu arada başka biri değiştirdiği için oldukları gibi bırakıldılar"
+
+msgid "Sentences changed"
+msgstr "Değişen cümle"
+
+msgid "Latest replacements"
+msgstr "Son değiştirmeler"
+
+msgid "Change a word or a phrase everywhere. You see every change first, and you can undo it."
+msgstr "Bir kelimeyi veya ifadeyi her yerde değiştirin. Önce her değişikliği görürsünüz ve geri alabilirsiniz."
+
+msgid "Advanced: formatting and HTML"
+msgstr "Gelişmiş: biçimlendirme ve HTML"
+
+msgid "Bold, colour, links or HTML in place of some words, on the page. Articles and saved translations do not change."
+msgstr "Sayfada bazı kelimelerin yerine kalın yazı, renk, bağlantı veya HTML. Yazılar ve kayıtlı çeviriler değişmez."
+
+msgid "«Advanced» works in another way: a rule changes the finished page while it is on, and nothing stays when you switch it off."
+msgstr "«Gelişmiş» başka türlü çalışır: bir kural açık olduğu sürece bitmiş sayfayı değiştirir, kapattığınızda geriye hiçbir şey kalmaz."
+
+msgid "Delete this rule? The page goes back to how it was without it."
+msgstr "Bu kural silinsin mi? Sayfa kuralsız hâline döner."
+
+msgid "New rule"
+msgstr "Yeni kural"
+
+msgid "Change the rule"
+msgstr "Kuralı değiştir"
+
+msgid "The words as a visitor reads them on the page. Whole words only."
+msgstr "Kelimeler, bir ziyaretçinin sayfada okuduğu gibi. Yalnızca tam kelimeler."
+
+msgid "Put this in their place"
+msgstr "Yerlerine bunu koy"
+
+msgid "Formatting"
+msgstr "Biçimlendirme"
+
+msgid "The words found"
+msgstr "Bulunan kelimeler"
+
+msgid "Address of the link"
+msgstr "Bağlantının adresi"
+
+msgid "Add the link"
+msgstr "Bağlantıyı ekle"
+
+msgid "Colour of the text"
+msgstr "Metnin rengi"
+
+msgid "Use this colour"
+msgstr "Bu rengi kullan"
+
+msgid "%s stands for the words found, as they are written on the page."
+msgstr "%s, bulunan kelimelerin yerine geçer; sayfada yazıldıkları gibi."
+
+msgid "You can also write HTML: scripts and forms are taken out."
+msgstr "HTML de yazabilirsiniz: betikler ve formlar çıkarılır."
+
+msgid "You can use bold, italic, links and line breaks. The other HTML tags are for administrators allowed to write HTML."
+msgstr "Kalın, italik, bağlantı ve satır sonu kullanabilirsiniz. Diğer HTML etiketleri, HTML yazma izni olan yöneticiler içindir."
+
+msgid "How many times on a page"
+msgstr "Bir sayfada kaç kez"
+
+msgid "Every time the words appear"
+msgstr "Kelimeler her geçtiğinde"
+
+msgid "With no tick, the rule works in all of them, the original one included."
+msgstr "Hiçbiri işaretli değilse kural, özgün dil dâhil hepsinde çalışır."
+
+msgid "Only on these pages"
+msgstr "Yalnızca bu sayfalarda"
+
+msgid "You can also type an address and press Enter: /shop/* means every page under /shop/."
+msgstr "Bir adres yazıp Enter'a da basabilirsiniz: /shop/*, /shop/ altındaki her sayfa demektir."
+
+msgid "Without this, «hotel» also finds «Hotel» and «HOTEL»."
+msgstr "Bu olmadan «otel», «Otel» ve «OTEL» yazılışlarını da bulur."
+
+msgid "Show before and after"
+msgstr "Önce ve sonrasını göster"
+
+msgid "Save and switch on"
+msgstr "Kaydet ve aç"
+
+msgid "Save switched off"
+msgstr "Kapalı olarak kaydet"
+
+msgid "You use «Translate without changing addresses»: on those pages only the rules without formatting work."
+msgstr "«Adresleri değiştirmeden çevir» kullanıyorsunuz: o sayfalarda yalnızca biçimlendirme içermeyen kurallar çalışır."
+
+msgid "Your rules"
+msgstr "Kurallarınız"
+
+msgid "No rules yet."
+msgstr "Henüz kural yok."
+
+msgid "They are applied from the first to the last. When two rules look for the same words, the first one wins."
+msgstr "İlkinden sonuncusuna doğru uygulanırlar. İki kural aynı kelimeleri arıyorsa ilki geçerli olur."
+
+msgid "See it on a page"
+msgstr "Bir sayfada gör"
+
+msgid "Saved: the rule is on."
+msgstr "Kaydedildi: kural açık."
+
+msgid "Saved, switched off: see it on a page before you switch it on."
+msgstr "Kapalı olarak kaydedildi: açmadan önce bir sayfada görün."
+
+msgid "In «Find» write only plain words, no HTML tags."
+msgstr "«Bul» alanına yalnızca düz kelimeler yazın, HTML etiketi yazmayın."
+
+msgid "Write at least one letter or number to find."
+msgstr "Bulmak için en az bir harf veya rakam yazın."
+
+msgid "There are already 100 rules: delete one that you no longer use."
+msgstr "Zaten 100 kural var: artık kullanmadığınız birini silin."
+
+msgid "This rule is no longer there: reload the page."
+msgstr "Bu kural artık yok: sayfayı yenileyin."
+
+msgid "Some of the HTML is not allowed here and was taken out. The result is the one shown on this page."
+msgstr "HTML'nin bir kısmına burada izin verilmiyor ve çıkarıldı. Sonuç bu sayfada gösterilendir."
+
+msgid "Before and after"
+msgstr "Önce ve sonra"
+
+msgid "No sentence of your site has these words."
+msgstr "Sitenizde bu kelimeleri içeren cümle yok."
+
+msgid "Check how they are written on the page, and the languages and pages you chose."
+msgstr "Sayfada nasıl yazıldıklarını ve seçtiğiniz dilleri ve sayfaları kontrol edin."
+
+msgid "Some sentences of your site. Nothing is saved and nothing changes yet. The colours and sizes of your theme are seen on the page itself."
+msgstr "Sitenizden bazı cümleler. Henüz hiçbir şey kaydedilmez ve değişmez. Temanızın renkleri ve boyutları sayfanın kendisinde görünür."
+
+msgid "Preview of a rule: only you see it."
+msgstr "Kural önizlemesi: yalnızca siz görürsünüz."
+
+msgid "Changes on this page"
+msgstr "Bu sayfadaki değişiklikler"
+
+msgid "Italic"
+msgstr "İtalik"
+
+msgid "Link"
+msgstr "Bağlantı"
+
+msgid "original"
+msgstr "özgün"
+
+msgid "Off"
+msgstr "Kapalı"
+
+msgid "Switch on"
+msgstr "Aç"
+
+msgid "Switch off"
+msgstr "Kapat"
+
+msgid "Move up"
+msgstr "Yukarı taşı"
+
+msgid "Move down"
+msgstr "Aşağı taşı"
+
+msgid "One of the page addresses is not written correctly: remove it and choose the page again."
+msgstr "Sayfa adreslerinden biri doğru yazılmamış: kaldırın ve sayfayı yeniden seçin."
+
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] "%d saat"
+msgstr[1] "%d saat"
+
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] "%d gün"
+msgstr[1] "%d gün"
+
+msgid "Publish when translated"
+msgstr "Çevrilince yayınla"
+
+msgid "The page stays unpublished until every language is ready, then it goes online by itself."
+msgstr "Sayfa, tüm diller hazır olana kadar yayınlanmaz; sonra kendiliğinden yayına girer."
+
+msgid "TranslateRocket reads the page as a visitor will see it, translates it in the background and publishes it only when every language is complete. Until then nobody can open it, in any language. Sentences marked «keep as they are» and images without a translated version never hold it back. If something stops the work you are told why and what to do; the page is never published half translated unless you press «Publish now anyway»."
+msgstr "TranslateRocket sayfayı bir ziyaretçinin göreceği gibi okur, arka planda çevirir ve ancak tüm diller tamamlandığında yayınlar. O zamana kadar kimse onu hiçbir dilde açamaz. «olduğu gibi kalsın» olarak işaretlenen cümleler ve çevrilmiş sürümü olmayan görseller onu bekletmez. Bir şey işi durdurursa nedeni ve ne yapacağınız size bildirilir; siz «Yine de şimdi yayınla» düğmesine basmadıkça sayfa asla yarı çevrilmiş olarak yayınlanmaz."
+
+msgid "Options"
+msgstr "Seçenekler"
+
+msgid "Languages to wait for"
+msgstr "Beklenecek diller"
+
+msgid "not online yet"
+msgstr "henüz yayında değil"
+
+msgid "Not before (optional)"
+msgstr "En erken (isteğe bağlı)"
+
+msgid "Time of the site: %s"
+msgstr "Sitenin saati: %s"
+
+msgid "Wait for my review"
+msgstr "İncelememi bekle"
+
+msgid "Machine translations must be approved, language by language, before the page goes online."
+msgstr "Sayfa yayına girmeden önce makine çevirileri dil dil onaylanmalıdır."
+
+msgid "If it is still waiting after"
+msgstr "Hâlâ bekliyorsa şu süreden sonra"
+
+msgid "What to do then"
+msgstr "O zaman ne yapılsın"
+
+msgid "Tell me, keep waiting"
+msgstr "Bana bildir, beklemeye devam et"
+
+msgid "Tell me, stop waiting"
+msgstr "Bana bildir, beklemeyi bırak"
+
+msgid "Choose at least one language."
+msgstr "En az bir dil seçin."
+
+msgid "Saving the page…"
+msgstr "Sayfa kaydediliyor…"
+
+msgid "The page could not be saved, so nothing was started. Save it first, then try again."
+msgstr "Sayfa kaydedilemedi, bu yüzden hiçbir şey başlatılmadı. Önce kaydedin, sonra tekrar deneyin."
+
+msgid "One moment…"
+msgstr "Bir saniye…"
+
+msgid "The site did not answer. Try again; if it goes on, reload the page."
+msgstr "Site yanıt vermedi. Tekrar deneyin; sürerse sayfayı yenileyin."
+
+msgid "Publish now anyway"
+msgstr "Yine de şimdi yayınla"
+
+msgid "Publish now? Visitors will see the original text where a translation is missing."
+msgstr "Şimdi yayınlansın mı? Çevirisi eksik olan yerlerde ziyaretçiler özgün metni görür."
+
+msgid "Yes, publish"
+msgstr "Evet, yayınla"
+
+msgid "No, keep waiting"
+msgstr "Hayır, beklemeye devam et"
+
+msgid "«Cancel» stops waiting: the page stays unpublished and the translations made so far are kept."
+msgstr "«İptal» beklemeyi durdurur: sayfa yayınlanmadan kalır ve şimdiye kadar yapılan çeviriler korunur."
+
+msgid "Keep waiting"
+msgstr "Beklemeye devam et"
+
+msgid "Read the translations"
+msgstr "Çevirileri oku"
+
+msgid "Correct them"
+msgstr "Onları düzelt"
+
+msgid "Approve"
+msgstr "Onayla"
+
+msgid "Still missing"
+msgstr "Hâlâ eksik"
+
+msgid "View the page"
+msgstr "Sayfayı görüntüle"
+
+msgid "Waiting: %1$s of %2$s"
+msgstr "Bekliyor: %1$s / %2$s"
+
+msgid "Stop waiting"
+msgstr "Beklemeyi bırak"
+
+msgid "Needs you"
+msgstr "Sizi bekliyor"
+
+msgid "The translations changed while you were reading them: look at them once more, then approve."
+msgstr "Siz okurken çeviriler değişti: bir kez daha bakın, sonra onaylayın."
+
+msgid "Published on %1$s, with %2$d of %3$d languages ready."
+msgstr "%1$s tarihinde, %3$d dilden %2$d tanesi hazırken yayınlandı."
+
+msgid "This page stopped waiting: its time ran out before the translations were ready. It is still unpublished."
+msgstr "Bu sayfa beklemeyi bıraktı: çeviriler hazır olmadan süresi doldu. Hâlâ yayınlanmadı."
+
+msgid "Asked by %1$s on %2$s."
+msgstr "%1$s tarafından %2$s tarihinde istendi."
+
+msgid "Not before %s."
+msgstr "En erken: %s."
+
+msgid "This page is not translated into this language"
+msgstr "Bu sayfa bu dile çevrilmiyor"
+
+msgid "%1$d of %2$d sentences"
+msgstr "%2$d cümleden %1$d tanesi"
+
+msgid "Not read yet"
+msgstr "Henüz okunmadı"
+
+msgid "Open the page"
+msgstr "Sayfayı aç"
+
+msgid "stopped waiting: its time ran out before the translations were ready. It is still unpublished."
+msgstr "beklemeyi bıraktı: çeviriler hazır olmadan süresi doldu. Hâlâ yayınlanmadı."
+
+msgid "Pages waiting for their translations:"
+msgstr "Çevirilerini bekleyen sayfalar:"
+
+msgid "%d page is waiting for its translations: if you deactivate the plugin, it simply stays unpublished"
+msgid_plural "%d pages are waiting for their translations: if you deactivate the plugin, they simply stay unpublished"
+msgstr[0] "%d sayfa çevirilerini bekliyor: eklentiyi devre dışı bırakırsanız sadece yayınlanmamış olarak kalır"
+msgstr[1] "%d sayfa çevirilerini bekliyor: eklentiyi devre dışı bırakırsanız sadece yayınlanmamış olarak kalırlar"
+
+msgid "Waiting for translations: %1$d of %2$d languages ready"
+msgstr "Çeviriler bekleniyor: %2$d dilden %1$d tanesi hazır"
+
+msgid "No engine on this site can translate by itself yet. The translator inside Chrome and Edge needs an open page, so the publication would wait for you."
+msgstr "Bu sitede henüz kendi başına çevirebilen bir motor yok. Chrome ve Edge'in içindeki çevirmen açık bir sayfa ister; bu yüzden yayınlama sizi beklerdi."
+
+msgid "Your unpublished text is sent only to the engine you already use: %s."
+msgstr "Yayınlanmamış metniniz yalnızca zaten kullandığınız motora gönderilir: %s."
+
+msgid "MyMemory is a public service and may keep the sentences it translates."
+msgstr "MyMemory herkese açık bir hizmettir ve çevirdiği cümleleri saklayabilir."
+
+msgid "This page is already online, so there is nothing to hold back. Nothing was changed: new or edited sentences are translated as usual."
+msgstr "Bu sayfa zaten yayında, bekletilecek bir şey yok. Hiçbir şey değiştirilmedi: yeni veya düzenlenen cümleler her zamanki gibi çevrilir."
+
+msgid "This page is private: visitors never see it, so there is nothing to wait for."
+msgstr "Bu sayfa özel: ziyaretçiler onu hiç görmez, bu yüzden beklenecek bir şey yok."
+
+msgid "Write something and save the page first."
+msgstr "Önce bir şeyler yazıp sayfayı kaydedin."
+
+msgid "This page is in the Trash."
+msgstr "Bu sayfa Çöp'te."
+
+msgid "Only someone who may publish this page can do this. Send it for review: the editor who approves it finds this button too."
+msgstr "Bunu yalnızca bu sayfayı yayınlama izni olan biri yapabilir. İncelemeye gönderin: onu onaylayan editör de bu düğmeyi bulur."
+
+msgid "No language is online yet: choose at least one language to wait for."
+msgstr "Henüz hiçbir dil yayında değil: beklenecek en az bir dil seçin."
+
+msgid "This kind of page cannot wait for its translations."
+msgstr "Bu tür bir sayfa çevirilerini bekleyemez."
+
+msgid "Add a free AI key"
+msgstr "Ücretsiz yapay zekâ anahtarı ekle"
+
+msgid "Ask the administrator of the site."
+msgstr "Sitenin yöneticisine sorun."
+
+msgid "TranslateRocket was switched off while this page was waiting, so nothing was published. Press «Keep waiting» to go on."
+msgstr "Bu sayfa beklerken TranslateRocket kapatıldı, bu yüzden hiçbir şey yayınlanmadı. Sürdürmek için «Beklemeye devam et» düğmesine basın."
+
+msgid "The person who pressed the button can no longer publish this page. Someone who can must press «Keep waiting»."
+msgstr "Düğmeye basan kişi artık bu sayfayı yayınlayamıyor. Yayınlayabilen biri «Beklemeye devam et» düğmesine basmalı."
+
+msgid "The page was changed by someone who may not publish it. Read it again, then press «Keep waiting» to accept the changes."
+msgstr "Sayfa, onu yayınlama izni olmayan biri tarafından değiştirildi. Yeniden okuyun, sonra değişiklikleri kabul etmek için «Beklemeye devam et» düğmesine basın."
+
+msgid "The languages this page was waiting for are no longer on the site, or none is online. Choose the languages again."
+msgstr "Bu sayfanın beklediği diller artık sitede değil ya da hiçbiri yayında değil. Dilleri yeniden seçin."
+
+msgid "The page could not be read as a visitor sees it%s. It is tried again by itself."
+msgstr "Sayfa, bir ziyaretçinin gördüğü gibi okunamadı%s. Kendiliğinden yeniden denenir."
+
+msgid "Everything is ready, but WordPress did not publish the page: another plugin may have stopped it. It is tried again by itself; you can also press «Publish now anyway»."
+msgstr "Her şey hazır ama WordPress sayfayı yayınlamadı: başka bir eklenti engellemiş olabilir. Kendiliğinden yeniden denenir; «Yine de şimdi yayınla» düğmesine de basabilirsiniz."
+
+msgid "No engine on this site can translate without an open browser. Translate this page yourself in Chrome or Edge, or add a free AI key: then it goes on by itself."
+msgstr "Bu sitedeki hiçbir motor açık bir tarayıcı olmadan çeviremiyor. Bu sayfayı Chrome veya Edge'de kendiniz çevirin ya da ücretsiz bir yapay zekâ anahtarı ekleyin: sonrası kendiliğinden ilerler."
+
+msgid "Today's limit of your engine is used up. It goes on by itself after %s. To finish sooner, add another engine."
+msgstr "Motorunuzun bugünkü sınırı doldu. %s sonrasında kendiliğinden sürer. Daha erken bitirmek için başka bir motor ekleyin."
+
+msgid "Today's limit of your engine is used up. It goes on by itself tomorrow. To finish sooner, add another engine."
+msgstr "Motorunuzun bugünkü sınırı doldu. Yarın kendiliğinden sürer. Daha erken bitirmek için başka bir motor ekleyin."
+
+msgid "Your engine is not answering%s. It is tried again every ten minutes. Check the engine, or add another one."
+msgstr "Motorunuz yanıt vermiyor%s. Her on dakikada bir yeniden denenir. Motoru kontrol edin veya başka bir tane ekleyin."
+
+msgid "Check the engines"
+msgstr "Motorları kontrol et"
+
+msgid "Your engine could not translate the sentences below. Write them by hand, or mark them «keep as they are»: then it goes on by itself."
+msgstr "Motorunuz aşağıdaki cümleleri çeviremedi. Elle yazın ya da «olduğu gibi kalsın» olarak işaretleyin: sonrası kendiliğinden ilerler."
+
+msgid "Everything is translated. Read the translations and approve each language: the page is published after the last one."
+msgstr "Her şey çevrildi. Çevirileri okuyun ve her dili onaylayın: sayfa sonuncusundan sonra yayınlanır."
+
+msgid "Everything is ready. The page goes online on %s, as you asked."
+msgstr "Her şey hazır. Sayfa, istediğiniz gibi %s tarihinde yayına girecek."
+
+msgid "Another translation is running on this site: this page is next."
+msgstr "Bu sitede başka bir çeviri sürüyor: sırada bu sayfa var."
+
+msgid "Translating in the background. You can close this page: it is published by itself when the last language is ready."
+msgstr "Arka planda çevriliyor. Bu sayfayı kapatabilirsiniz: son dil hazır olduğunda kendiliğinden yayınlanır."
+
+msgid "Reading the page and preparing the translations. You can close this page."
+msgstr "Sayfa okunuyor ve çeviriler hazırlanıyor. Bu sayfayı kapatabilirsiniz."
+
+msgid "The scheduled tasks of WordPress are not running on this site, so the work goes on only while this page is open. Keep it open, or ask your hosting to call wp-cron.php every few minutes."
+msgstr "WordPress'in zamanlanmış görevleri bu sitede çalışmıyor; bu yüzden iş yalnızca bu sayfa açıkken ilerler. Açık tutun ya da barındırma hizmetinizden birkaç dakikada bir wp-cron.php dosyasını çağırmasını isteyin."
+
+msgid "Translate into %s"
+msgstr "%s diline çevir"
+
+msgid "%1$s: %2$d of %3$d sentences"
+msgstr "%1$s: %3$d cümleden %2$d tanesi"
+
+msgid "[%1$s] «%2$s» was not published: its translations are not ready"
+msgstr "[%1$s] «%2$s» yayınlanmadı: çevirileri hazır değil"
+
+msgid "[%1$s] «%2$s» is still waiting for its translations"
+msgstr "[%1$s] «%2$s» hâlâ çevirilerini bekliyor"
+
+msgid "As you asked, the page stopped waiting. It is still unpublished and nothing was lost: you can press «Publish when translated» again."
+msgstr "İstediğiniz gibi sayfa beklemeyi bıraktı. Hâlâ yayınlanmadı ve hiçbir şey kaybolmadı: «Çevrilince yayınla» düğmesine yeniden basabilirsiniz."
+
+msgid "The page is still unpublished and keeps waiting. Open it to see what is missing, publish it anyway or stop waiting:"
+msgstr "Sayfa hâlâ yayınlanmadı ve beklemeye devam ediyor. Neyin eksik olduğunu görmek, yine de yayınlamak veya beklemeyi bırakmak için açın:"
+
+msgid "your site showed another page in its place (a «coming soon» or maintenance page?)"
+msgstr "siteniz onun yerine başka bir sayfa gösterdi («çok yakında» veya bakım sayfası mı?)"
+
+msgid "no text was found on it (HTTP %d)"
+msgstr "üzerinde metin bulunamadı (HTTP %d)"
+
+msgid "your server answered HTTP %d"
+msgstr "sunucunuz HTTP %d yanıtını verdi"
+
+msgid "%s (waiting to be published)"
+msgstr "%s (yayınlanmayı bekliyor)"
+
+msgid "Next to WordPress' «Publish» there is a second button, «Publish when translated»: the new page stays unpublished, is translated in the background and goes online by itself only when every language is ready. You find it in the editor and in the quick actions of the Posts and Pages lists."
+msgstr "WordPress'in «Yayınla» düğmesinin yanında ikinci bir düğme vardır: «Çevrilince yayınla». Yeni sayfa yayınlanmadan kalır, arka planda çevrilir ve ancak tüm diller hazır olduğunda kendiliğinden yayına girer. Düğmeyi düzenleyicide ve Yazılar ile Sayfalar listelerinin hızlı işlemlerinde bulursunuz."
+
+msgid "Ready: next to «Publish» in the editor"
+msgstr "Hazır: düzenleyicide «Yayınla» düğmesinin yanında"
+
+msgid "You get one e-mail, and a notice in WordPress. The page is never published only because time ran out."
+msgstr "Bir e-posta ve WordPress'te bir bildirim alırsınız. Sayfa asla yalnızca süre dolduğu için yayınlanmaz."
+
+msgid "On this site only administrators can use this button. You can still publish as usual."
+msgstr "Bu sitede bu düğmeyi yalnızca yöneticiler kullanabilir. Siz yine her zamanki gibi yayınlayabilirsiniz."
+
+msgid "This button is now for administrators only. An administrator can press «Keep waiting» to go on."
+msgstr "Bu düğme artık yalnızca yöneticiler için. Sürdürmek için bir yönetici «Beklemeye devam et» düğmesine basabilir."
+
+msgid "Only administrators can use «Publish when translated»"
+msgstr "«Çevrilince yayınla» düğmesini yalnızca yöneticiler kullanabilir"
+
+msgid "Off: everyone who may publish a page can use it, with your translation engine and its credit."
+msgstr "Kapalı: sayfa yayınlayabilen herkes, sizin çeviri motorunuz ve kredinizle bunu kullanabilir."
+
+msgid "Pills"
+msgstr "Oval düğmeler"
+
+msgid "A rounded button for each language."
+msgstr "Her dil için yuvarlak kenarlı bir düğme."
+
+msgid "Segmented buttons"
+msgstr "Bitişik düğmeler"
+
+msgid "One bar, the current language stands out."
+msgstr "Tek bir çubuk, geçerli dil öne çıkar."
+
+msgid "Tabs"
+msgstr "Sekmeler"
+
+msgid "A line under the current language."
+msgstr "Geçerli dilin altında bir çizgi."
+
+msgid "Plain text"
+msgstr "Düz metin"
+
+msgid "Only the names, like the links of your menu."
+msgstr "Yalnızca adlar, menünüzdeki bağlantılar gibi."
+
+msgid "Codes"
+msgstr "Kodlar"
+
+msgid "EN / IT / DE: very little space."
+msgstr "EN / IT / DE: çok az yer kaplar."
+
+msgid "Round flags"
+msgstr "Yuvarlak bayraklar"
+
+msgid "Only flags, a ring around the current one."
+msgstr "Yalnızca bayraklar, geçerli olanın çevresinde bir halka."
+
+msgid "Two-language switch"
+msgstr "İki dilli anahtar"
+
+msgid "One tap to the other language."
+msgstr "Tek dokunuşla diğer dile geçilir."
+
+msgid "Cards"
+msgstr "Kartlar"
+
+msgid "A tile for each language, for a page."
+msgstr "Her dil için bir kutu, bir sayfa için."
+
+msgid "Many languages under each other, for a footer."
+msgstr "Alt alta birçok dil, alt bilgi için."
+
+msgid "List"
+msgstr "Liste"
+
+msgid "One language per line, for a sidebar."
+msgstr "Her satırda bir dil, kenar çubuğu için."
+
+msgid "Drop-down"
+msgstr "Açılır liste"
+
+msgid "The current language, the others in a list."
+msgstr "Geçerli dil görünür, diğerleri listede."
+
+msgid "Flag and code"
+msgstr "Bayrak ve kod"
+
+msgid "A small button that opens the full names."
+msgstr "Tam adları açan küçük bir düğme."
+
+msgid "Globe"
+msgstr "Küre"
+
+msgid "Only an icon: the smallest of all."
+msgstr "Yalnızca bir simge: en küçüğü."
+
+msgid "Tab at the edge"
+msgstr "Kenarda sekme"
+
+msgid "Always at hand on the side of the screen."
+msgstr "Ekranın yanında, her zaman el altında."
+
+msgid "Accordion"
+msgstr "Akordeon"
+
+msgid "Opens in place, for phone menus and sidebars."
+msgstr "Olduğu yerde açılır; telefon menüleri ve kenar çubukları için."
+
+msgid "Full-screen window"
+msgstr "Tam ekran pencere"
+
+msgid "All the languages on one page, with a search."
+msgstr "Tüm diller tek sayfada, aramayla."
+
+msgid "Side panel"
+msgstr "Yan panel"
+
+msgid "Slides in from the side."
+msgstr "Yandan kayarak gelir."
+
+msgid "Bottom sheet"
+msgstr "Alt panel"
+
+msgid "Rises from the bottom on phones, a small window on computers."
+msgstr "Telefonda alttan yükselir, bilgisayarda küçük bir penceredir."
+
+msgid "Reset this group"
+msgstr "Bu grubu sıfırla"
+
+msgid "With your languages this design opens from a button in this place: there would be no room for all of them in a row."
+msgstr "Dillerinizle bu tasarım burada bir düğmeyle açılır: hepsi yan yana sığmazdı."
+
+msgid "This switch is for two languages. You have more, so «Segmented buttons» is used instead."
+msgstr "Bu anahtar iki dil içindir. Sizde daha fazlası var, bu yüzden onun yerine «Bitişik düğmeler» kullanılır."
+
+msgid "The tab lives at the edge of the screen: choose a «Floating» place. In any other place it becomes a drop-down."
+msgstr "Sekme ekranın kenarında durur: «Yüzen» bir yer seçin. Başka bir yerde açılır listeye dönüşür."
+
+msgid "Every language is one tap away. It works without JavaScript."
+msgstr "Her dil bir dokunuş uzakta. JavaScript olmadan da çalışır."
+
+msgid "The languages open from a button. Without JavaScript the list opens all the same."
+msgstr "Diller bir düğmeyle açılır. JavaScript olmasa da liste açılır."
+
+msgid "Opening your home page as on a phone…"
+msgstr "Ana sayfanız telefondaki gibi açılıyor…"
+
+msgid "Good: the languages are in your phone menu. We opened it on your home page and saw them."
+msgstr "Güzel: diller telefon menünüzde. Menüyü ana sayfanızda açtık ve onları gördük."
+
+msgid "Good: on a phone the languages are already in view, without opening the menu."
+msgstr "Güzel: telefonda diller, menüyü açmadan zaten görünüyor."
+
+msgid "Your phone menu opens, but the languages are not in it: your theme shows another menu there."
+msgstr "Telefon menünüz açılıyor ama diller içinde değil: temanız orada başka bir menü gösteriyor."
+
+msgid "We could not find or open the phone menu of your theme on the home page, so we cannot say if the languages are in it. Look at the page on your phone."
+msgstr "Ana sayfada temanızın telefon menüsünü bulamadık veya açamadık; bu yüzden dillerin içinde olup olmadığını söyleyemeyiz. Sayfaya telefonunuzdan bakın."
+
+msgid "The home page did not load in the check. Look at the page on your phone."
+msgstr "Kontrol sırasında ana sayfa yüklenmedi. Sayfaya telefonunuzdan bakın."
+
+msgid "What you can do:"
+msgstr "Neler yapabilirsiniz:"
+
+msgid "Under «Also in these menus», above, tick the menu your theme shows on phones."
+msgstr "Yukarıda, «Şu menülerde de» altında, temanızın telefonda gösterdiği menüyü işaretleyin."
+
+msgid "In Appearance → Menus, add the «Language switcher» item to that menu."
+msgstr "Görünüm → Menüler'de o menüye «Dil seçici» öğesini ekleyin."
+
+msgid "In the Site Editor, look at which Navigation block the phone menu uses, and choose it under «Which menu»."
+msgstr "Site Düzenleyici'de telefon menüsünün hangi Gezinme bloğunu kullandığına bakın ve onu «Hangi menü» altında seçin."
+
+msgid "Or let the switcher float on phones: it is always there, whatever the theme does."
+msgstr "Ya da dil seçici telefonda yüzsün: tema ne yaparsa yapsın hep oradadır."
+
+msgid "Float on phones"
+msgstr "Telefonda yüzsün"
+
+msgid "Done: on phones the switcher floats too. Save to keep it."
+msgstr "Tamam: dil seçici artık telefonda da yüzüyor. Böyle kalması için kaydedin."
+
+msgid "All the languages in view"
+msgstr "Tüm diller görünür"
+
+msgid "They open from a button"
+msgstr "Bir düğmeyle açılırlar"
+
+msgid "They open in a window"
+msgstr "Bir pencerede açılırlar"
+
+msgid "Design"
+msgstr "Tasarım"
+
+msgid "Pick a design, choose the place below, save: done. The live preview shows it before you save."
+msgstr "Bir tasarım seçin, aşağıdan yerini belirleyin, kaydedin: bu kadar. Canlı önizleme, kaydetmeden önce gösterir."
+
+msgid "Every design is made of real links that visitors and search engines can follow, works with the keyboard and with screen readers, and takes the font of your theme. «Classic» is the switcher as it has always been: choose it to go back."
+msgstr "Her tasarım, ziyaretçilerin ve arama motorlarının izleyebileceği gerçek bağlantılardan oluşur, klavyeyle ve ekran okuyucularla çalışır ve temanızın yazı tipini alır. «Klasik», dil seçicinin her zamanki hâlidir: geri dönmek için onu seçin."
+
+msgid "Classic"
+msgstr "Klasik"
+
+msgid "The layouts of the «Style» card below."
+msgstr "Aşağıdaki «Stil» kartının düzenleri."
+
+msgid "Phone menu (☰)"
+msgstr "Telefon menüsü (☰)"
+
+msgid "On phones most themes hide the menu behind the ☰ button. The languages go in there too, with a form made for fingers. The check opens your real home page as a phone does, presses ☰ and looks for the languages: it says honestly what it sees."
+msgstr "Telefonda çoğu tema menüyü ☰ düğmesinin arkasına gizler. Diller de oraya, parmakla kullanıma uygun bir biçimde girer. Kontrol, gerçek ana sayfanızı bir telefon gibi açar, ☰ düğmesine basar ve dilleri arar: ne gördüğünü dürüstçe söyler."
+
+msgid "Check my phone menu"
+msgstr "Telefon menümü kontrol et"
+
+msgid "Form in the phone menu"
+msgstr "Telefon menüsündeki biçim"
+
+msgid "Automatic, from the design"
+msgstr "Otomatik, tasarıma göre"
+
+msgid "Row of flags"
+msgstr "Bayrak sırası"
+
+msgid "Where in the phone menu"
+msgstr "Telefon menüsünün neresinde"
+
+msgid "As in the header"
+msgstr "Üst bilgideki gibi"
+
+msgid "At the top"
+msgstr "En üstte"
+
+msgid "At the bottom"
+msgstr "En altta"
+
+msgid "After an item…"
+msgstr "Bir öğeden sonra…"
+
+msgid "After this item"
+msgstr "Bu öğeden sonra"
+
+msgid "Float on phones too"
+msgstr "Telefonda da yüzsün"
+
+msgid "The way out when the theme keeps its phone menu for itself: on phones the switcher also floats in the bottom corner. On computers it stays only in the header."
+msgstr "Tema telefon menüsünü kimseye açmıyorsa çıkış yolu: telefonda dil seçici ayrıca alt köşede yüzer. Bilgisayarda yalnızca üst bilgide kalır."
+
+msgid "What each language shows"
+msgstr "Her dil ne gösterir"
+
+msgid "names, code, flag"
+msgstr "adlar, kod, bayrak"
+
+msgid "Tick what you want to see, in any combination. With nothing ticked, each design shows what suits it."
+msgstr "Görmek istediklerinizi dilediğiniz birleşimle işaretleyin. Hiçbiri işaretli değilse her tasarım kendine uygun olanı gösterir."
+
+msgid "Its own name (Deutsch)"
+msgstr "Kendi adı (Deutsch)"
+
+msgid "Name in the language of the page (German, Tedesco…)"
+msgstr "Sayfanın dilindeki adı (German, Tedesco…)"
+
+msgid "English name (German)"
+msgstr "İngilizce adı (German)"
+
+msgid "Code (DE)"
+msgstr "Kod (DE)"
+
+msgid "Your server has no «intl» extension of PHP, so the name in the language of the page is not available: the language’s own name is shown instead."
+msgstr "Sunucunuzda PHP'nin «intl» eklentisi yok, bu yüzden sayfanın dilindeki ad kullanılamıyor: yerine dilin kendi adı gösterilir."
+
+msgid "Order and hidden languages"
+msgstr "Sıra ve gizli diller"
+
+msgid "which come first, which stay out"
+msgstr "hangileri önce gelir, hangileri dışarıda kalır"
+
+msgid "Drag a language, or use the arrows. Untick one to keep it out of the switcher: its pages stay online and in search engines. The language being read is always shown."
+msgstr "Bir dili sürükleyin veya okları kullanın. Dil seçicide görünmemesi için işaretini kaldırın: sayfaları yayında ve arama motorlarında kalır. Okunan dil her zaman gösterilir."
+
+msgid "shape and size"
+msgstr "biçim ve boyut"
+
+msgid "For every flag of this switcher. Your own flags, chosen in «Languages», take the same shape."
+msgstr "Bu dil seçicinin tüm bayrakları için. «Diller» bölümünde seçtiğiniz kendi bayraklarınız da aynı biçimi alır."
+
+msgid "Shape"
+msgstr "Biçim"
+
+msgid "As in the design"
+msgstr "Tasarımdaki gibi"
+
+msgid "Rectangle"
+msgstr "Dikdörtgen"
+
+msgid "Rounded rectangle"
+msgstr "Yuvarlak köşeli dikdörtgen"
+
+msgid "Circle"
+msgstr "Daire"
+
+msgid "Width in pixels"
+msgstr "Piksel olarak genişlik"
+
+msgid "Button and search"
+msgstr "Düğme ve arama"
+
+msgid "for the designs that open"
+msgstr "açılan tasarımlar için"
+
+msgid "What the button says before it is opened, and when a search field helps to find a language."
+msgstr "Düğmenin açılmadan önce ne yazdığı ve arama alanının dil bulmaya ne zaman yardım ettiği."
+
+msgid "The button shows"
+msgstr "Düğme şunu gösterir"
+
+msgid "Flag and current language"
+msgstr "Bayrak ve geçerli dil"
+
+msgid "Globe only"
+msgstr "Yalnızca küre"
+
+msgid "Globe and code"
+msgstr "Küre ve kod"
+
+msgid "Globe and current language"
+msgstr "Küre ve geçerli dil"
+
+msgid "Globe and a word"
+msgstr "Küre ve bir kelime"
+
+msgid "A word"
+msgstr "Bir kelime"
+
+msgid "The word"
+msgstr "Kelime"
+
+msgid "Automatic: from 10 languages"
+msgstr "Otomatik: 10 dilden itibaren"
+
+msgid "Always"
+msgstr "Her zaman"
+
+msgid "Never"
+msgstr "Hiçbir zaman"
+
+msgid "Same as on the computer"
+msgstr "Bilgisayardakiyle aynı"
+
+msgid "Another design on phones"
+msgstr "Telefonda başka bir tasarım"
+
+msgid "below 783 pixels"
+msgstr "783 pikselin altında"
+
+msgid "For example a row of names on the computer and a bottom sheet on the phone. In the header the phone has the ☰ menu, with its own form in «Placement»."
+msgstr "Örneğin bilgisayarda bir ad sırası, telefonda bir alt panel. Üst bilgide telefonun, «Yerleşim» bölümünde kendi biçimi olan ☰ menüsü vardır."
+
+msgid "Design on phones"
+msgstr "Telefondaki tasarım"
+
+msgid "its own colours"
+msgstr "kendi renkleri"
+
+msgid "The language being read stands out by itself. Give it your colours here; if you choose only the background, the text is made readable for you."
+msgstr "Okunan dil kendiliğinden öne çıkar. Ona burada kendi renklerinizi verin; yalnızca arka planı seçerseniz metin sizin için okunur hâle getirilir."
+
+msgid "Dark colours"
+msgstr "Koyu renkler"
+
+msgid "for dark sites and dark devices"
+msgstr "koyu siteler ve koyu moddaki cihazlar için"
+
+msgid "«Follow the device» uses these colours when the visitor’s phone or computer is in dark mode: choose it only if your theme turns dark too."
+msgstr "«Cihaza uy», ziyaretçinin telefonu veya bilgisayarı koyu moddayken bu renkleri kullanır: yalnızca temanız da koyulaşıyorsa seçin."
+
+msgid "Use dark colours"
+msgstr "Koyu renkleri kullan"
+
+msgid "Follow the device"
+msgstr "Cihaza uy"
+
+msgid "Space"
+msgstr "Boşluk"
+
+msgid "between and inside the languages"
+msgstr "dillerin arasında ve içinde"
+
+msgid "On phones every language stays at least 44 pixels tall, so it is easy to touch."
+msgstr "Telefonda her dil en az 44 piksel yüksekliğinde kalır, böylece dokunması kolaydır."
+
+msgid "Between the languages (pixels)"
+msgstr "Diller arasında (piksel)"
+
+msgid "Inside each language"
+msgstr "Her dilin içinde"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Compact"
+msgstr "Dar"
+
+msgid "Roomy"
+msgstr "Geniş"
+
+msgid "As on the Switcher screen"
+msgstr "Dil seçici ekranındaki gibi"
+
+msgid "%1$s of %2$s free characters this month"
+msgstr "Bu ay %2$s ücretsiz karakterden %1$s kullanıldı"
+
+msgid "%s characters this month"
+msgstr "bu ay %s karakter"
+
+msgid "1,000,000 characters free, once, then paid (older «API Free» keys: 500,000 a month)"
+msgstr "1.000.000 karakter ücretsiz, bir kez, sonra ücretli (eski «API Free» anahtarları: ayda 500.000)"
+
+msgid "2,000,000 characters a month with the free Azure plan «F0», then it stops until the next month"
+msgstr "Ücretsiz Azure planı «F0» ile ayda 2.000.000 karakter, sonra gelecek aya kadar durur"
+
+msgid "A free Azure account and the key of its Translator"
+msgstr "Ücretsiz bir Azure hesabı ve Translator anahtarı"
+
+msgid "A new DeepL developer key gives 1,000,000 characters free, once. Free keys end in “:fx”. With the key saved, the characters used and left show below."
+msgstr "Yeni bir DeepL geliştirici anahtarı bir kez 1.000.000 karakter ücretsiz verir. Ücretsiz anahtarlar “:fx” ile biter. Anahtar kaydedildiğinde kullanılan ve kalan karakterler aşağıda görünür."
+
+msgid "Add a free AI key (Groq, Cloudflare or OpenRouter): it translates many sentences at once."
+msgstr "Ücretsiz bir yapay zekâ anahtarı ekleyin (Groq, Cloudflare veya OpenRouter): birçok cümleyi aynı anda çevirir."
+
+msgid "As pricing tier choose <strong>Free F0</strong>."
+msgstr "Fiyatlandırma katmanı olarak <strong>Free F0</strong> seçin."
+
+msgid "Azure plan"
+msgstr "Azure planı"
+
+msgid "Delete the selected copies for good? This cannot be undone. The original pages stay."
+msgstr "Seçilen kopyalar kalıcı olarak silinsin mi? Bu geri alınamaz. Özgün sayfalar kalır."
+
+msgid "Every step with pictures: %s."
+msgstr "Görsellerle her adım: %s."
+
+msgid "FREE · with a limit"
+msgstr "ÜCRETSİZ · sınırlı"
+
+msgid "Free (F0)"
+msgstr "Ücretsiz (F0)"
+
+msgid "Guide to this screen, with pictures"
+msgstr "Bu ekranın görselli kılavuzu"
+
+msgid "Has a free tier with limits: create a key in Google AI Studio. Google does not allow the free tier for sites aimed at the EU, Switzerland or the UK."
+msgstr "Sınırlı bir ücretsiz katmanı var: Google AI Studio'da bir anahtar oluşturun. Google, ücretsiz katmana AB, İsviçre veya Birleşik Krallık'a yönelik siteler için izin vermez."
+
+msgid "How to get this key, step by step"
+msgstr "Bu anahtar nasıl alınır, adım adım"
+
+msgid "Microsoft (Azure)"
+msgstr "Microsoft (Azure)"
+
+msgid "Open %s, sign in with a Microsoft account and create a «Translator» resource."
+msgstr "%s adresini açın, bir Microsoft hesabıyla oturum açın ve bir «Translator» kaynağı oluşturun."
+
+msgid "Open <strong>Keys and Endpoint</strong> and copy <strong>KEY 1</strong> and the <strong>Location/Region</strong> into the two fields here."
+msgstr "<strong>Keys and Endpoint</strong> bölümünü açın, <strong>KEY 1</strong> ve <strong>Location/Region</strong> değerlerini buradaki iki alana kopyalayın."
+
+msgid "PAID"
+msgstr "ÜCRETLİ"
+
+msgid "Paid"
+msgstr "Ücretli"
+
+msgid "Paid (S1 or higher)"
+msgstr "Ücretli (S1 veya üstü)"
+
+msgid "Region of your resource (for example swedencentral)"
+msgstr "Kaynağınızın bölgesi (örneğin swedencentral)"
+
+msgid "Report a problem"
+msgstr "Sorun bildir"
+
+msgid "Show the engines by cost"
+msgstr "Motorları maliyete göre göster"
+
+msgid "The official translator of Microsoft, with your own Azure key. The free plan «F0» gives 2 million characters a month and then stops by itself. Azure asks for a card to check who you are."
+msgstr "Kendi Azure anahtarınızla Microsoft'un resmî çevirmeni. Ücretsiz «F0» planı ayda 2 milyon karakter verir ve sonra kendiliğinden durur. Azure, kim olduğunuzu doğrulamak için kart ister."
+
+msgid "TranslateRocket stops a little before 2 million characters a month"
+msgstr "TranslateRocket ayda 2 milyon karaktere varmadan biraz önce durur"
+
+msgid "Without a key the free engine (MyMemory) translates about %s characters a day for the whole site, all languages together: many languages or many pages take long. Faster and still free: start with 1–2 languages, or add a free AI key (Groq, Cloudflare or OpenRouter) in AI Translation. The time is an estimate from the sentences read on your pages so far, for what is still to translate — not a promise."
+msgstr "Anahtar olmadan ücretsiz motor (MyMemory) tüm site için, tüm diller birlikte, günde yaklaşık %s karakter çevirir: çok dil veya çok sayfa uzun sürer. Daha hızlı ve yine ücretsiz: 1–2 dille başlayın ya da Yapay Zekâ Çevirisi bölümünde ücretsiz bir yapay zekâ anahtarı (Groq, Cloudflare veya OpenRouter) ekleyin. Süre, sayfalarınızda şimdiye kadar okunan cümlelere göre, çevrilmesi kalanlar için bir tahmindir — söz değildir."
+
+msgid "no monthly stop: Microsoft bills what you use"
+msgstr "aylık durma yok: Microsoft kullandığınız kadar fatura keser"
+
+msgid "the Microsoft key guide"
+msgstr "Microsoft anahtarı kılavuzu"
+
+msgid "the key or the region is not right. Copy both from «Keys and Endpoint» in Azure."
+msgstr "anahtar veya bölge doğru değil. İkisini de Azure'daki «Keys and Endpoint» bölümünden kopyalayın."
+
+msgid "this month's free share is used: the next provider in your chain carries on"
+msgstr "bu ayın ücretsiz payı kullanıldı: zincirinizdeki bir sonraki sağlayıcı devam eder"
+
+msgid "Profile"
+msgstr "Profil"
+
+msgid "Automation"
+msgstr "Otomasyon"
+
+msgid "Pro"
+msgstr "Pro"
+
+msgid "Background"
+msgstr "Arka plan"
+
+msgid "Bottom left"
+msgstr "Sol alt"
+
+msgid "Bottom right"
+msgstr "Sağ alt"
+
+msgid "Floating switcher"
+msgstr "Yüzen dil seçici"
+
+msgid "Hover"
+msgstr "Üzerine gelince"
+
+msgid "Position"
+msgstr "Konum"
+
+msgid "Rounded"
+msgstr "Yuvarlatılmış"
+
+msgid "Top left"
+msgstr "Sol üst"
+
+msgid "missing"
+msgstr "eksik"
+
+msgid "Menu background"
+msgstr "Menü arka planı"
+
+msgid "Open this phrase in Google Translate"
+msgstr "Bu ifadeyi Google Translate'te aç"
+
+msgid "Results"
+msgstr "Sonuçlar"
+
+msgid "The other models of Z.ai are paid, so none was chosen for you."
+msgstr "Z.ai'nin diğer modelleri ücretli, bu yüzden sizin yerinize hiçbiri seçilmedi."
+
+msgid "free"
+msgstr "ücretsiz"
+
+msgid "paid"
+msgstr "ücretli"
+
+msgid "The free model %s is not in this list. Press «Test this text» to see whether it still answers: every model listed here is paid."
+msgstr "Ücretsiz %s modeli bu listede yok. Hâlâ yanıt verip vermediğini görmek için «Bu metni dene» düğmesine basın: buradaki tüm modeller ücretlidir."
+
+msgid "Save the address of the server and choose a model first."
+msgstr "Önce sunucunun adresini kaydedin ve bir model seçin."
+
+msgid "With your own Z.ai key. Its model GLM-4.7-Flash is free and takes one request at a time, so a large site needs patience. The other GLM models are paid: TranslateRocket uses one only if you choose it."
+msgstr "Kendi Z.ai anahtarınızla. GLM-4.7-Flash modeli ücretsizdir ve her seferinde tek istek kabul eder; bu yüzden büyük bir site sabır ister. Diğer GLM modelleri ücretlidir: TranslateRocket bunları yalnızca siz seçerseniz kullanır."
+
+msgid "Who receives your texts: JINGSHENG HENGXING TECHNOLOGY PTE. LTD., Singapore, which says it generally processes the data in Singapore and does not train its models on texts sent through the API, except to prevent abuse and for safety."
+msgstr "Metinlerinizi alan taraf: JINGSHENG HENGXING TECHNOLOGY PTE. LTD., Singapur. Şirket, verileri genellikle Singapur'da işlediğini ve API üzerinden gönderilen metinlerle modellerini eğitmediğini belirtir; kötüye kullanımın önlenmesi ve güvenlik bunun dışındadır."
+
+msgid "Open %s and sign in."
+msgstr "%s adresini açın ve giriş yapın."
+
+msgid "Create an API key and copy it into «API key». Not the key of a «Coding Plan»: that one works only in coding programs."
+msgstr "Bir API anahtarı oluşturup «API anahtarı» alanına kopyalayın. «Coding Plan» anahtarı olmasın: o yalnızca kodlama programlarında çalışır."
+
+msgid "Save, then press <strong>Test this text</strong>."
+msgstr "Kaydedin, ardından <strong>Bu metni dene</strong> düğmesine basın."
+
+msgid "Before you start, read their %1$s and %2$s."
+msgstr "Başlamadan önce şunları okuyun: %1$s ve %2$s."
+
+msgid "terms"
+msgstr "kullanım koşulları"
+
+msgid "Your own AI server"
+msgstr "Kendi yapay zekâ sunucunuz"
+
+msgid "not set up yet"
+msgstr "henüz ayarlanmadı"
+
+msgid "A Z.ai key"
+msgstr "Bir Z.ai anahtarı"
+
+msgid "Z.ai (Singapore)"
+msgstr "Z.ai (Singapur)"
+
+msgid "An AI program such as Ollama or LM Studio, on a computer your website can reach"
+msgstr "Sitenizin ulaşabildiği bir bilgisayarda, Ollama veya LM Studio gibi bir yapay zekâ programı"
+
+msgid "Your own computer"
+msgstr "Kendi bilgisayarınız"
+
+msgid "Free models GLM-4.7-Flash and GLM-4.5-Flash, one request at a time; the other GLM models are paid"
+msgstr "Ücretsiz GLM-4.7-Flash ve GLM-4.5-Flash modelleri, her seferinde tek istek; diğer GLM modelleri ücretli"
+
+msgid "Runs on your own computer: no bill and no daily limit"
+msgstr "Kendi bilgisayarınızda çalışır: fatura yok, günlük sınır yok"
+
+msgid "You chose a paid model: Z.ai bills what you use"
+msgstr "Ücretli bir model seçtiniz: Z.ai kullandığınız kadarını faturalandırır"
+
+msgid "How to set it up, step by step"
+msgstr "Adım adım kurulum"
+
+msgid "Write the address of the server and save first."
+msgstr "Önce sunucunun adresini yazıp kaydedin."
+
+msgid "The server answers, but it has no model for text yet. Download one in the AI program (Ollama: «ollama pull» and the name; LM Studio: the search page), then test again."
+msgstr "Sunucu yanıt veriyor ama henüz metin için bir modeli yok. Yapay zekâ programında bir model indirin (Ollama: «ollama pull» ve modelin adı; LM Studio: arama sayfası), sonra yeniden deneyin."
+
+msgid "The server answers and has %d model. Choose it below and save."
+msgid_plural "The server answers and has %d models. Choose one below and save."
+msgstr[0] "Sunucu yanıt veriyor ve %d modeli var. Aşağıdan seçip kaydedin."
+msgstr[1] "Sunucu yanıt veriyor ve %d modeli var. Aşağıdan birini seçip kaydedin."
+
+msgid "The server answers, but it does not have the model %s any more. Choose another one below and save."
+msgstr "Sunucu yanıt veriyor ama %s modeli artık yok. Aşağıdan başka birini seçip kaydedin."
+
+msgid "The server answers and has the model %s. Press «Test this text» to try a translation: the first one can take a minute, while the model is loaded."
+msgstr "Sunucu yanıt veriyor ve %s modeli var. Bir çeviri denemek için «Bu metni dene» düğmesine basın: model yüklenirken ilki bir dakika sürebilir."
+
+msgid "Careful: this address is on the Internet and starts with http, so your texts and your key travel without encryption. Use https."
+msgstr "Dikkat: bu adres internette ve http ile başlıyor; metinleriniz ve anahtarınız şifrelenmeden gönderilir. https kullanın."
+
+msgid "Translates with an AI program on a computer of yours: Ollama, LM Studio, vLLM, llama.cpp or another one that speaks the OpenAI format. Your texts go to that computer and nowhere else."
+msgstr "Kendi bilgisayarınızdaki bir yapay zekâ programıyla çevirir: Ollama, LM Studio, vLLM, llama.cpp veya OpenAI biçimini destekleyen başka bir program. Metinleriniz o bilgisayara gider, başka hiçbir yere gitmez."
+
+msgid "Your website must be able to reach that computer."
+msgstr "Siteniz o bilgisayara ulaşabilmelidir."
+
+msgid "It works when both are on the same machine or on the same network. If your website is at a hosting company and the AI is on your computer at home, it does not work without extra setup."
+msgstr "İkisi aynı makinede veya aynı ağda olduğunda çalışır. Siteniz bir barındırma şirketinde, yapay zekâ ise evdeki bilgisayarınızdaysa ek ayar yapmadan çalışmaz."
+
+msgid "Address of the server"
+msgstr "Sunucunun adresi"
+
+msgid "Set by the administrator of the network. Only they can change it."
+msgstr "Ağ yöneticisi tarafından ayarlandı. Yalnızca o değiştirebilir."
+
+msgid "Not set. On a network of sites only the administrator of the network can set it."
+msgstr "Ayarlanmadı. Bir site ağında bunu yalnızca ağ yöneticisi ayarlayabilir."
+
+msgid "The address was not saved."
+msgstr "Adres kaydedilmedi."
+
+msgid "On the same machine as the website:"
+msgstr "Siteyle aynı makinede:"
+
+msgid "On another computer of the same network, its address in place of «localhost»:"
+msgstr "Aynı ağdaki başka bir bilgisayarda, «localhost» yerine onun adresi:"
+
+msgid "Key (only if the server asks for one)"
+msgstr "Anahtar (yalnızca sunucu isterse)"
+
+msgid "Ollama and LM Studio normally have none: leave it empty."
+msgstr "Ollama ve LM Studio'da genellikle anahtar yoktur: boş bırakın."
+
+msgid "Asking the server…"
+msgstr "Sunucuya soruluyor…"
+
+msgid "The address or the key changed: save first, the test uses what is saved."
+msgstr "Adres veya anahtar değişti: önce kaydedin, deneme kayıtlı olanı kullanır."
+
+msgid "The test did not finish. Reload the page and try again."
+msgstr "Deneme tamamlanmadı. Sayfayı yenileyip yeniden deneyin."
+
+msgid "Test the connection"
+msgstr "Bağlantıyı dene"
+
+msgid "The list comes from the server: save the address, press «Test the connection», choose a model and save again."
+msgstr "Liste sunucudan gelir: adresi kaydedin, «Bağlantıyı dene» düğmesine basın, bir model seçin ve yeniden kaydedin."
+
+msgid "Longest wait for an answer"
+msgstr "Yanıt için en uzun bekleme"
+
+msgid "%d minute"
+msgid_plural "%d minutes"
+msgstr[0] "%d dakika"
+msgstr[1] "%d dakika"
+
+msgid "A computer without a powerful graphics card needs time. TranslateRocket sends five sentences at a time."
+msgstr "Güçlü bir ekran kartı olmayan bilgisayar zamana ihtiyaç duyar. TranslateRocket her seferinde beş cümle gönderir."
+
+msgid "Requests today: %1$s (sentences: %2$s)"
+msgstr "Bugünkü istekler: %1$s (cümle: %2$s)"
+
+msgid "The address is not right. Write it like this: http://192.168.1.20:11434/v1 — http or https, no user name, no question mark."
+msgstr "Adres doğru değil. Şöyle yazın: http://192.168.1.20:11434/v1 — http veya https, kullanıcı adı ve soru işareti olmadan."
+
+msgid "This address is not allowed: it is one of those where cloud servers keep their own secrets, or not the address of a computer. For this same machine write localhost."
+msgstr "Bu adrese izin verilmiyor: ya bulut sunucularının kendi gizli bilgilerini tuttuğu adreslerden biri ya da bir bilgisayar adresi değil. Bu makinenin kendisi için localhost yazın."
+
+msgid "Your website does not know this computer name. Write its IP address instead, for example 192.168.1.20."
+msgstr "Siteniz bu bilgisayar adını tanımıyor. Bunun yerine IP adresini yazın, örneğin 192.168.1.20."
+
+msgid "This WordPress does not allow requests to other addresses (WP_HTTP_BLOCK_EXTERNAL in wp-config.php). Add the server to WP_ACCESSIBLE_HOSTS."
+msgstr "Bu WordPress başka adreslere istek gönderilmesine izin vermiyor (wp-config.php içindeki WP_HTTP_BLOCK_EXTERNAL). Sunucuyu WP_ACCESSIBLE_HOSTS içine ekleyin."
+
+msgid "The secure connection failed: the certificate of the server is not valid for your website. On your own network you can use http instead of https."
+msgstr "Güvenli bağlantı kurulamadı: sunucunun sertifikası siteniz için geçerli değil. Kendi ağınızda https yerine http kullanabilirsiniz."
+
+msgid "Your website cannot reach this server. Check that the AI program is running and that its server is switched on, that the address and the port are right, and that no firewall is in between. If your website is at a hosting company, it cannot see a computer at your home or office without extra setup: see the guide."
+msgstr "Siteniz bu sunucuya ulaşamıyor. Yapay zekâ programının çalıştığını ve sunucusunun açık olduğunu, adresin ve bağlantı noktasının doğru olduğunu, arada güvenlik duvarı bulunmadığını kontrol edin. Siteniz bir barındırma şirketindeyse ek ayar yapmadan evinizdeki veya ofisinizdeki bilgisayarı göremez: kılavuza bakın."
+
+msgid "The server is there, but the model did not finish in time. The next request will be smaller. You can also choose a longer wait, or a smaller model."
+msgstr "Sunucu orada, ama model zamanında bitiremedi. Bir sonraki istek daha küçük olacak. Daha uzun bir bekleme süresi veya daha küçük bir model de seçebilirsiniz."
+
+msgid "This address sends to another one, and TranslateRocket does not follow it. Write the final address of the server."
+msgstr "Bu adres başka bir adrese yönlendiriyor ve TranslateRocket onu izlemez. Sunucunun son adresini yazın."
+
+msgid "The server asks for a key, or refuses this one. Write the key you set when you started the server."
+msgstr "Sunucu bir anahtar istiyor veya bu anahtarı reddediyor. Sunucuyu başlatırken belirlediğiniz anahtarı yazın."
+
+msgid "The server does not have this model. Press «Test the connection» and choose one from its list."
+msgstr "Sunucuda bu model yok. «Bağlantıyı dene» düğmesine basın ve listesinden birini seçin."
+
+msgid "Something answers at this address, but not where an AI server should. The address usually ends with /v1."
+msgstr "Bu adreste yanıt veren bir şey var, ama bir yapay zekâ sunucusunun yanıt vermesi gereken yerde değil. Adres genellikle /v1 ile biter."
+
+msgid "Something answers at this address, but it is not an AI server of the expected type (OpenAI-compatible). Check the address and the port."
+msgstr "Bu adreste yanıt veren bir şey var, ama beklenen türde (OpenAI uyumlu) bir yapay zekâ sunucusu değil. Adresi ve bağlantı noktasını kontrol edin."
+
+msgid "The server answered without a translation. Some models only «think» and never get to the answer: choose another model, or a longer wait."
+msgstr "Sunucu çeviri olmadan yanıt verdi. Bazı modeller yalnızca «düşünür» ve yanıta hiç ulaşmaz: başka bir model veya daha uzun bir bekleme süresi seçin."
+
+msgid "The answer of the server was far too long and was dropped."
+msgstr "Sunucunun yanıtı fazlasıyla uzundu ve atıldı."
+
+msgid "The AI server answered with an error. Look at the window of the AI program: it says why. Often the model is too large for the memory of that computer."
+msgstr "Yapay zekâ sunucusu hatayla yanıt verdi. Yapay zekâ programının penceresine bakın: nedeni orada yazar. Çoğu zaman model o bilgisayarın belleği için fazla büyüktür."
+
+msgid "Z.ai takes one request at a time, and another translation of this site is using it now. Wait a minute and try again."
+msgstr "Z.ai her seferinde tek istek kabul ediyor ve şu anda bu sitenin başka bir çevirisi onu kullanıyor. Bir dakika bekleyip yeniden deneyin."
+
+msgid "This Z.ai model is paid and your account has no balance. Choose the free model %s, or add credit on Z.ai."
+msgstr "Bu Z.ai modeli ücretli ve hesabınızda bakiye yok. Ücretsiz %s modelini seçin veya Z.ai'de bakiye ekleyin."
+
+msgid "Z.ai does not offer this model any more, or your key cannot use it. TranslateRocket never moves you to a paid model by itself: choose a model on AI Translation."
+msgstr "Z.ai artık bu modeli sunmuyor veya anahtarınız onu kullanamıyor. TranslateRocket sizi asla kendiliğinden ücretli bir modele geçirmez: Yapay Zekâ Çevirisi bölümünde bir model seçin."
+
+msgid "Z.ai does not accept this key for this model. Use a normal API key, not one of a coding plan, and check your account on Z.ai."
+msgstr "Z.ai bu model için bu anahtarı kabul etmiyor. «coding plan» anahtarı değil, normal bir API anahtarı kullanın ve Z.ai hesabınızı kontrol edin."
+
+msgid "The usage limit of your Z.ai account is reached. TranslateRocket asks again in an hour; meanwhile the next engine in your chain carries on, if there is one."
+msgstr "Z.ai hesabınızın kullanım sınırına ulaşıldı. TranslateRocket bir saat sonra yeniden dener; bu arada varsa zincirinizdeki bir sonraki motor devam eder."
+
+msgid "Z.ai asks to slow down: its free models take one request at a time, and at busy hours it can be full. Try again in a minute; a translation already running goes on by itself after a short pause."
+msgstr "Z.ai yavaşlamanızı istiyor: ücretsiz modelleri her seferinde tek istek kabul eder ve yoğun saatlerde dolu olabilir. Bir dakika sonra yeniden deneyin; süren bir çeviri kısa bir aradan sonra kendiliğinden devam eder."
+
+msgid "The countdown needs a date that exists, written like this: %s. Only people who write on this site see this message."
+msgstr "Geri sayım için var olan ve şöyle yazılmış bir tarih gerekir: %s. Bu mesajı yalnızca bu sitede yazı yazanlar görür."
+
+msgid "Countdown"
+msgstr "Geri sayım"
+
+msgid "Boxes"
+msgstr "Kutular"
+
+msgid "Large numbers"
+msgstr "Büyük rakamlar"
+
+msgid "Inside a sentence"
+msgstr "Cümle içinde"
+
+msgid "Flip cards"
+msgstr "Dönen kartlar"
+
+msgid "Rings"
+msgstr "Halkalar"
+
+msgid "Strip at the top"
+msgstr "Üstte şerit"
+
+msgid "Card with picture"
+msgstr "Görselli kart"
+
+msgid "Small label"
+msgstr "Küçük etiket"
+
+msgid "Choose a day and a time."
+msgstr "Bir gün ve saat seçin."
+
+msgid "This moment has already passed: visitors see only the message for when the time is up."
+msgstr "Bu an zaten geçti: ziyaretçiler yalnızca süre dolduğunda gösterilen mesajı görür."
+
+msgid "A countdown to a sale, an event, an opening. The words «days, hours, minutes» and their plurals follow the language of the page by themselves; your sentences are translated with the rest of the page. The date is one, the same for every visitor: it never starts again for each person. With a page cache it stays right."
+msgstr "Bir indirime, etkinliğe veya açılışa geri sayım. «gün, saat, dakika» sözcükleri ve çoğulları sayfanın diline kendiliğinden uyar; cümleleriniz sayfanın geri kalanıyla birlikte çevrilir. Tarih tektir, her ziyaretçi için aynıdır: her kişi için baştan başlamaz. Sayfa önbelleğiyle de doğru kalır."
+
+msgid "Choose a style, a date and a sentence. Copy the shortcode and paste it in any page: it speaks every language of your site."
+msgstr "Bir stil, bir tarih ve bir cümle seçin. Kısa kodu kopyalayıp istediğiniz sayfaya yapıştırın: sitenizin tüm dillerinde görünür."
+
+msgid "Date and time"
+msgstr "Tarih ve saat"
+
+msgid "The sale starts in"
+msgstr "İndirimin başlamasına kalan"
+
+msgid "Write {count} where the time goes: «The new menu opens in {count}.»"
+msgstr "Sürenin geleceği yere {count} yazın: «Yeni menü {count} sonra açılıyor.»"
+
+msgid "Message when the time is up"
+msgstr "Süre dolduğundaki mesaj"
+
+msgid "The sale is on!"
+msgstr "İndirim başladı!"
+
+msgid "Leave it empty and the countdown disappears."
+msgstr "Boş bırakırsanız geri sayım kaybolur."
+
+msgid "Size"
+msgstr "Boyut"
+
+msgid "The colours of the site"
+msgstr "Sitenin renkleri"
+
+msgid "As the style"
+msgstr "Stildeki gibi"
+
+msgid "Start of the line"
+msgstr "Satır başı"
+
+msgid "End of the line"
+msgstr "Satır sonu"
+
+msgid "Where the strip goes"
+msgstr "Şeridin yeri"
+
+msgid "Top of the page"
+msgstr "Sayfanın üstü"
+
+msgid "Where it is written"
+msgstr "Yazıldığı yer"
+
+msgid "Pick a colour"
+msgstr "Bir renk seçin"
+
+msgid "Empty: the colour of the style."
+msgstr "Boş: stilin rengi."
+
+msgid "Rounded corners (0 to 40)"
+msgstr "Yuvarlatılmış köşeler (0-40)"
+
+msgid "Show the seconds"
+msgstr "Saniyeleri göster"
+
+msgid "Show the date below"
+msgstr "Tarihi altta göster"
+
+msgid "Text of the button"
+msgstr "Düğmenin metni"
+
+msgid "Address of the button"
+msgstr "Düğmenin adresi"
+
+msgid "Picture: its address, or its number in the media library"
+msgstr "Görsel: adresi veya ortam kitaplığındaki numarası"
+
+msgid "See it on a page in"
+msgstr "Sayfada görüleceği dil"
+
+msgid "Your sentences are translated later, with the page."
+msgstr "Cümleleriniz daha sonra, sayfayla birlikte çevrilir."
+
+msgid "Shortcode"
+msgstr "Kısa kod"
+
+msgid "In the block editor you can also add the block «TranslateRocket countdown»."
+msgstr "Blok düzenleyicide «TranslateRocket geri sayımı» bloğunu da ekleyebilirsiniz."
+
+msgid "Open a whole page at a set time"
+msgstr "Belirli bir saatte sayfanın tamamını açmak"
+
+msgid "Until that moment nobody can read the page, in any language: it is still an unpublished page of WordPress, so it is not in the site search, in the feeds, in the sitemap or in the source of the countdown page. Your server opens it at the first visit after the hour."
+msgstr "O ana kadar sayfayı hiç kimse, hiçbir dilde okuyamaz: WordPress için hâlâ yayınlanmamış bir sayfadır; bu yüzden site aramasında, akışlarda, site haritasında veya geri sayım sayfasının kaynak kodunda yer almaz. Sunucunuz, saat geldikten sonraki ilk ziyarette sayfayı açar."
+
+msgid "A page can show only its title and a countdown until the hour you choose, then open in all your languages together. Write the page, open «Publish when translated» in its editor, choose the date under «Options» and tick «Until then, show the title and a countdown»."
+msgstr "Bir sayfa, seçtiğiniz saate kadar yalnızca başlığını ve bir geri sayımı gösterebilir, ardından tüm dillerinizde aynı anda açılabilir. Sayfayı yazın, düzenleyicisinde «Çevrilince yayınla» bölümünü açın, «Seçenekler» altında tarihi seçin ve «O zamana kadar başlığı ve geri sayımı göster» kutusunu işaretleyin."
+
+msgid "Write a new page"
+msgstr "Yeni bir sayfa yaz"
+
+msgid "Until then, show the title and a countdown"
+msgstr "O zamana kadar başlığı ve geri sayımı göster"
+
+msgid "The countdown starts when every translation is ready. At the hour the page opens in all the languages together; until then nobody can read it."
+msgstr "Geri sayım, tüm çeviriler hazır olduğunda başlar. Saati geldiğinde sayfa tüm dillerde aynı anda açılır; o zamana kadar kimse okuyamaz."
+
+msgid "Sentence above the countdown (optional)"
+msgstr "Geri sayımın üstündeki cümle (isteğe bağlı)"
+
+msgid "Style of the countdown"
+msgstr "Geri sayımın stili"
+
+msgid "Choose the day and the time under «Not before»: the countdown needs them."
+msgstr "Günü ve saati «En erken» altında seçin: geri sayım için gereklidir."
+
+msgid "See what visitors see now"
+msgstr "Ziyaretçilerin şu anda ne gördüğüne bakın"
+
+msgid "Address to share"
+msgstr "Paylaşılacak adres"
+
+msgid "To open the page with a countdown, choose a day and a time still to come under «Not before»."
+msgstr "Sayfayı geri sayımla açmak için «En erken» altında henüz gelmemiş bir gün ve saat seçin."
+
+msgid "Everything is ready. Visitors see the title and the countdown; the page opens in every language on %s."
+msgstr "Her şey hazır. Ziyaretçiler başlığı ve geri sayımı görür; sayfanın tüm dillerde açılacağı tarih: %s."
+
+msgid "The countdown is online, but the page has changed and is not complete in every language."
+msgstr "Geri sayım yayında, ancak sayfa değişti ve tüm dillerde tamamlanmış değil."
+
+msgid "The countdown has ended, but the page is not complete in every language, so it has not opened."
+msgstr "Geri sayım bitti, ancak sayfa tüm dillerde tamamlanmadığı için açılmadı."
+
+msgid "TranslateRocket countdown"
+msgstr "TranslateRocket geri sayımı"
+
+msgid "Counts down to a date, in the language of each page."
+msgstr "Bir tarihe kalan süreyi her sayfanın kendi dilinde gösterir."
+
+msgid "In the time of your site."
+msgstr "Sitenizin saatine göre."
+
+msgid "Button and picture"
+msgstr "Düğme ve görsel"
+
+msgid "Choose the date and time in the panel on the side."
+msgstr "Tarihi ve saati yandaki panelden seçin."
+
+#. translators: 1: name of the site, 2: how many.
+msgid "[%1$s] Translation suggestions waiting: %2$d"
+msgstr "[%1$s] Bekleyen çeviri önerileri: %2$d"
+
+msgid "Your visitors have suggested better translations. Nothing changes on your site until you approve them."
+msgstr "Ziyaretçileriniz daha iyi çeviriler önerdi. Siz onaylayana kadar sitenizde hiçbir şey değişmez."
+
+msgid "You asked for this e-mail in TranslateRocket → Visitor suggestions, where you can switch it off."
+msgstr "Bu e-postayı TranslateRocket → Ziyaretçi önerileri bölümünde siz istediniz; oradan kapatabilirsiniz."
+
+msgid "Suggest a better translation"
+msgstr "Daha iyi bir çeviri önerin"
+
+msgid "Choose on the page the sentence you would improve."
+msgstr "Sayfada iyileştirmek istediğiniz cümleyi seçin."
+
+msgid "Previous sentence"
+msgstr "Önceki cümle"
+
+msgid "Next sentence"
+msgstr "Sonraki cümle"
+
+msgid "Choose this sentence"
+msgstr "Bu cümleyi seç"
+
+msgid "On this page there is no sentence you can improve here."
+msgstr "Bu sayfada buradan iyileştirebileceğiniz bir cümle yok."
+
+msgid "You cannot suggest anything for this text. Choose one of the marked sentences."
+msgstr "Bu metin için öneride bulunamazsınız. İşaretli cümlelerden birini seçin."
+
+msgid "Original text"
+msgstr "Özgün metin"
+
+msgid "Translation now"
+msgstr "Şu anki çeviri"
+
+msgid "Not translated yet"
+msgstr "Henüz çevrilmedi"
+
+msgid "Your translation"
+msgstr "Çeviriniz"
+
+msgid "Keep the numbers in brackets, like [1]: they hold the place of a link or of a formatted word. You can move them."
+msgstr "[1] gibi köşeli parantez içindeki sayıları koruyun: bir bağlantının veya biçimlendirilmiş bir sözcüğün yerini tutarlar. Yerlerini değiştirebilirsiniz."
+
+msgid "A note for the site (optional)"
+msgstr "Site için bir not (isteğe bağlı)"
+
+msgid "Please do not write personal data. You are not asked who you are, and nothing about you is kept with the suggestion."
+msgstr "Lütfen kişisel bilgi yazmayın. Kim olduğunuz sorulmaz ve öneriyle birlikte sizinle ilgili hiçbir şey saklanmaz."
+
+msgid "Send the suggestion"
+msgstr "Öneriyi gönder"
+
+msgid "Another sentence"
+msgstr "Başka bir cümle"
+
+msgid "Thank you! Whoever runs this site will read your suggestion. The page stays as it is until they approve it."
+msgstr "Teşekkürler! Bu siteyi yönetenler önerinizi okuyacak. Onlar onaylayana kadar sayfa olduğu gibi kalır."
+
+msgid "Write your translation first."
+msgstr "Önce çevirinizi yazın."
+
+msgid "This is much longer than the original. Please shorten it."
+msgstr "Bu, özgün metinden çok daha uzun. Lütfen kısaltın."
+
+msgid "Only plain text, please: no HTML, no code."
+msgstr "Lütfen yalnızca düz metin yazın: HTML veya kod olmasın."
+
+msgid "Please do not add links or e-mail addresses."
+msgstr "Lütfen bağlantı veya e-posta adresi eklemeyin."
+
+msgid "A number in brackets is missing or repeated. Each one must be there exactly as in the original, like [1]…[/1]."
+msgstr "Köşeli parantez içindeki bir sayı eksik veya yinelenmiş. Her biri tam olarak özgün metindeki gibi yer almalı, örneğin [1]…[/1]."
+
+#. translators: %s and {name} are examples to be left as they are.
+msgid "Keep the parts like %s or {name} exactly as they are in the original: the site fills them in."
+msgstr "%s veya {name} gibi bölümleri özgün metindeki gibi bırakın: bunları site doldurur."
+
+msgid "This is the same as the translation now. Write what you would change."
+msgstr "Bu, şu anki çeviriyle aynı. Neyi değiştirmek istediğinizi yazın."
+
+msgid "The note is too long."
+msgstr "Not çok uzun."
+
+msgid "That was very quick. Wait a few seconds and send it again."
+msgstr "Bu çok hızlı oldu. Birkaç saniye bekleyip yeniden gönderin."
+
+msgid "This sentence has changed, or the page has been open for a long time. Choose the sentence again."
+msgstr "Bu cümle değişti veya sayfa uzun süredir açık. Cümleyi yeniden seçin."
+
+msgid "You have sent many suggestions, thank you. Please go on a little later."
+msgstr "Çok sayıda öneri gönderdiniz, teşekkürler. Lütfen biraz sonra devam edin."
+
+msgid "The site has many suggestions to read for now. Please try again another day."
+msgstr "Sitede şu anda okunacak çok sayıda öneri var. Lütfen başka bir gün yeniden deneyin."
+
+msgid "It did not work. Please try again."
+msgstr "Olmadı. Lütfen yeniden deneyin."
+
+msgid "Visitor suggestions"
+msgstr "Ziyaretçi önerileri"
+
+#. translators: %d: number of suggestions
+msgid "Waiting for you: %d"
+msgstr "Sizi bekleyen: %d"
+
+msgid "That suggestion is no longer in the list: perhaps somebody already answered it."
+msgstr "Bu öneri artık listede değil: belki biri onu zaten yanıtladı."
+
+msgid "The original sentence is no longer on your site, so there is nothing to translate. You can discard this suggestion."
+msgstr "Özgün cümle artık sitenizde yok, bu yüzden çevrilecek bir şey de yok. Bu öneriyi reddedebilirsiniz."
+
+msgid "This language is no longer on your site."
+msgstr "Bu dil artık sitenizde yok."
+
+msgid "You excluded this text from translation, or fixed it in the glossary. Change it there, or discard this suggestion."
+msgstr "Bu metni çeviri dışında bıraktınız veya sözlükte sabitlediniz. Orada değiştirin ya da bu öneriyi reddedin."
+
+msgid "The translation changed while you were deciding. It is shown again below as it is now: look at it before approving."
+msgstr "Siz karar verirken çeviri değişti. Şu anki hâli aşağıda yeniden gösteriliyor: onaylamadan önce bakın."
+
+msgid "Not saved: every mark such as <1>…</1> must be there once, as in the original, because it holds the place of a link or a formatted word."
+msgstr "Kaydedilmedi: <1>…</1> gibi her işaret, özgün metindeki gibi bir kez yer almalıdır; çünkü bir bağlantının veya biçimlendirilmiş bir sözcüğün yerini tutar."
+
+msgid "Approved: your visitors read it from now on."
+msgstr "Onaylandı: ziyaretçileriniz bundan sonra bunu okuyacak."
+
+msgid "Discarded. Your translation stays as it was."
+msgstr "Reddedildi. Çeviriniz olduğu gibi kaldı."
+
+msgid "Saved. The button is on your translated pages."
+msgstr "Kaydedildi. Düğme çevrilmiş sayfalarınızda."
+
+msgid "Saved. The button is not shown on your site."
+msgstr "Kaydedildi. Düğme sitenizde gösterilmiyor."
+
+#. translators: %d: how many.
+msgid "Approved: %d."
+msgstr "Onaylanan: %d."
+
+#. translators: %d: how many.
+msgid "Left in the list: %d. Their translation changed after the suggestion, or something else needs your eyes: look at them one by one."
+msgstr "Listede kalan: %d. Çevirileri öneriden sonra değişti veya bakmanız gereken başka bir şey var: tek tek inceleyin."
+
+#. translators: %d: how many.
+msgid "Discarded: %d."
+msgstr "Reddedilen: %d."
+
+msgid "Tick at least one suggestion first."
+msgstr "Önce en az bir öneriyi işaretleyin."
+
+msgid "Choose at least one language: until then the button is not shown."
+msgstr "En az bir dil seçin: o zamana kadar düğme gösterilmez."
+
+msgid "This screen had been open for too long. Nothing was changed: please do it again."
+msgstr "Bu ekran çok uzun süre açık kaldı. Hiçbir şey değişmedi: lütfen yeniden yapın."
+
+msgid "On your translated pages a small button lets a visitor choose a sentence and write a better translation. No account is needed. The proposals arrive here, and nothing changes on your site until you approve them. Visitors never see what others proposed. No name, e-mail or IP address is kept."
+msgstr "Çevrilmiş sayfalarınızdaki küçük bir düğme, ziyaretçinin bir cümle seçip daha iyi bir çeviri yazmasını sağlar. Hesap gerekmez. Öneriler buraya gelir ve siz onaylayana kadar sitenizde hiçbir şey değişmez. Ziyaretçiler başkalarının önerilerini hiçbir zaman görmez. Ad, e-posta veya IP adresi saklanmaz."
+
+msgid "Your readers often know their language better than a machine: let them tell you, and decide yourself."
+msgstr "Okurlarınız kendi dillerini çoğu zaman bir makineden daha iyi bilir: bırakın size söylesinler, kararı siz verin."
+
+msgid "Another translation plugin is active, so visitors do not see your TranslateRocket pages yet, nor this button."
+msgstr "Başka bir çeviri eklentisi etkin; bu yüzden ziyaretçiler TranslateRocket sayfalarınızı da bu düğmeyi de henüz görmüyor."
+
+msgid "The button on your site"
+msgstr "Sitenizdeki düğme"
+
+msgid "Choose the languages of your site first: the button is shown only on translated pages."
+msgstr "Önce sitenizin dillerini seçin: düğme yalnızca çevrilmiş sayfalarda gösterilir."
+
+msgid "Let visitors suggest a better translation"
+msgstr "Ziyaretçiler daha iyi bir çeviri önerebilsin"
+
+msgid "In these languages"
+msgstr "Bu dillerde"
+
+msgid "(offline: visitors do not see it yet)"
+msgstr "(çevrimdışı: ziyaretçiler henüz görmüyor)"
+
+msgid "Corner of the page"
+msgstr "Sayfanın köşesi"
+
+msgid "In a language read from right to left the corners are swapped by themselves. If the language switcher or the chat is in the same corner, the button moves above it."
+msgstr "Sağdan sola okunan dillerde köşeler kendiliğinden yer değiştirir. Dil seçici veya sohbet aynı köşedeyse düğme onun üstüne taşınır."
+
+msgid "Pages without the button (optional)"
+msgstr "Düğmenin olmayacağı sayfalar (isteğe bağlı)"
+
+msgid "One address per line, without the language: /contact/ counts in every language. An asterisk stands for anything: /shop/* is the shop and all its pages. The cart, the checkout, the account, private pages and pages with a password never have it."
+msgstr "Her satıra bir adres, dil olmadan: /contact/ tüm diller için geçerlidir. Yıldız işareti her şeyin yerine geçer: /shop/* mağaza ve tüm sayfalarıdır. Sepet, ödeme, hesap, özel sayfalar ve parolalı sayfalarda düğme hiçbir zaman bulunmaz."
+
+msgid "Send me an e-mail when new suggestions arrive, once a day at most"
+msgstr "Yeni öneri geldiğinde bana e-posta gönder, günde en fazla bir kez"
+
+msgid "To this address"
+msgstr "Şu adrese"
+
+msgid "Empty: the address of the site in Settings → General."
+msgstr "Boş: Ayarlar → Genel içindeki site adresi."
+
+#. translators: 1: days, 2: days.
+msgid "Suggestions without an answer are deleted after %1$d days, the answered ones after %2$d."
+msgstr "Yanıtlanmayan öneriler %1$d gün sonra, yanıtlananlar %2$d gün sonra silinir."
+
+msgid "Waiting for you"
+msgstr "Sizi bekleyenler"
+
+msgid "Nothing to read for now. When a visitor suggests a translation you find it here."
+msgstr "Şimdilik okunacak bir şey yok. Bir ziyaretçi çeviri önerdiğinde burada görürsünüz."
+
+msgid "Filter by language"
+msgstr "Dile göre süz"
+
+msgid "Select all on this page"
+msgstr "Bu sayfadakilerin tümünü seç"
+
+msgid "Approve selected"
+msgstr "Seçilenleri onayla"
+
+msgid "Discard selected"
+msgstr "Seçilenleri reddet"
+
+#. translators: %d: how many visitors wrote the same words.
+msgid "Proposed %d times"
+msgstr "%d kez önerildi"
+
+msgid "See the page"
+msgstr "Sayfayı gör"
+
+msgid "The translation has changed since the visitor wrote this. Compare the proposal with the one of today."
+msgstr "Ziyaretçi bunu yazdıktan sonra çeviri değişti. Öneriyi bugünkü çeviriyle karşılaştırın."
+
+msgid "Today"
+msgstr "Bugün"
+
+msgid "When proposed"
+msgstr "Önerildiğinde"
+
+msgid "Proposed"
+msgstr "Önerilen"
+
+msgid "Correct it first"
+msgstr "Önce düzelt"
+
+msgid "Your version"
+msgstr "Sizin sürümünüz"
+
+msgid "Keep the marks such as <1>…</1>: they hold the place of a link or a formatted word. You can move them."
+msgstr "<1>…</1> gibi işaretleri koruyun: bir bağlantının veya biçimlendirilmiş bir sözcüğün yerini tutarlar. Yerlerini değiştirebilirsiniz."
+
+msgid "Save my version"
+msgstr "Sürümümü kaydet"
+
+msgid "Visitors suggest a better translation"
+msgstr "Ziyaretçiler daha iyi bir çeviri önersin"
+
+msgid "A small button on your translated pages: a visitor who finds a clumsy sentence chooses it and writes a better one, with no account. You find the proposals in a list and approve, correct or discard them. Nothing changes on your site until you approve."
+msgstr "Çevrilmiş sayfalarınızda küçük bir düğme: tuhaf bir cümle gören ziyaretçi onu seçer ve hesap açmadan daha iyisini yazar. Önerileri bir listede bulur; onaylar, düzeltir veya reddedersiniz. Siz onaylayana kadar sitenizde hiçbir şey değişmez."
+
+msgid "On, nothing waiting"
+msgstr "Açık, bekleyen yok"
+
+msgid "Off: turn it on when you like"
+msgstr "Kapalı: istediğinizde açın"
+
+msgid "Dots"
+msgstr "Noktalar"
+
+msgid "Your colours"
+msgstr "Kendi renkleriniz"
+
+msgid "With your logo"
+msgstr "Logonuzla"
+
+msgid "Framed"
+msgstr "Çerçeveli"
+
+msgid "Card to print"
+msgstr "Yazdırılacak kart"
+
+msgid "With the languages"
+msgstr "Dillerle birlikte"
+
+msgid "The colours are too close to each other: phones cannot read this code. Choose a darker colour, or a lighter background."
+msgstr "Renkler birbirine çok yakın: telefonlar bu kodu okuyamaz. Daha koyu bir renk veya daha açık bir arka plan seçin."
+
+msgid "Low contrast: some phones may struggle, above all in poor light. A darker colour is safer."
+msgstr "Düşük kontrast: bazı telefonlar, özellikle az ışıkta zorlanabilir. Daha koyu bir renk daha güvenlidir."
+
+msgid "Light code on a dark background: recent phones read it, older ones and many scanner apps do not. Dark on light is safer."
+msgstr "Koyu arka planda açık renkli kod: yeni telefonlar okur, eskiler ve birçok tarayıcı uygulaması okumaz. Açık üzerine koyu daha güvenlidir."
+
+msgid "The empty margin is smaller than the standard asks (4 squares). It works only if what is printed around the code is plain and of the same colour as its background."
+msgstr "Boş kenar, standardın istediğinden (4 kare) küçük. Yalnızca kodun çevresi düz ve arka planıyla aynı renkte basılırsa çalışır."
+
+#. translators: %s: a width in centimetres, e.g. 2.5.
+msgid "At this size the squares are very small. Print it at least %s cm wide."
+msgstr "Bu boyutta kareler çok küçük. En az %s cm genişliğinde yazdırın."
+
+#. translators: %s: title of a page.
+msgid "QR code: %s"
+msgstr "QR kodu: %s"
+
+msgid "QR code"
+msgstr "QR kodu"
+
+msgid "Checked: the code has been read back and it is right."
+msgstr "Denetlendi: kod yeniden okundu ve doğru."
+
+msgid "This picture could not be read back, so it is not offered. Change the colours or the style."
+msgstr "Bu görsel yeniden okunamadı, bu yüzden sunulmuyor. Renkleri veya stili değiştirin."
+
+msgid "Something went wrong. Reload the page and try again."
+msgstr "Bir şeyler ters gitti. Sayfayı yenileyip yeniden deneyin."
+
+msgid "No page found."
+msgstr "Sayfa bulunamadı."
+
+msgid "The code could not be made."
+msgstr "Kod oluşturulamadı."
+
+#. translators: 1: width, 2: height in centimetres, 3: a distance in centimetres.
+msgid "%1$s × %2$s cm on paper, read from up to about %3$s cm away."
+msgstr "Kâğıtta %1$s × %2$s cm, yaklaşık %3$s cm uzaklığa kadar okunur."
+
+#. translators: %d: number of a page.
+msgid "Page %d (no title)"
+msgstr "Sayfa %d (başlıksız)"
+
+#. translators: %s: name of a language.
+msgid "It opens the page in: %s."
+msgstr "Sayfayı şu dilde açar: %s."
+
+#. translators: %s: name of a language.
+msgid "Today it opens the page in %s only: no translation of this page is online yet. The code needs no change when they are."
+msgstr "Bugün sayfayı yalnızca şu dilde açar: %s. Bu sayfanın yayında bir çevirisi henüz yok. Çeviriler yayınlandığında kodu değiştirmek gerekmez."
+
+#. translators: 1: names of languages, 2: the language of the site.
+msgid "It opens the page in: %1$s. A phone in any other language gets %2$s."
+msgstr "Sayfayı şu dillerde açar: %1$s. Başka dildeki bir telefona gösterilen: %2$s."
+
+#. translators: %s: address of the site.
+msgid "This is a test address (%s): do not print this code, make it again on the real site."
+msgstr "Bu bir deneme adresi (%s): bu kodu yazdırmayın, gerçek sitede yeniden oluşturun."
+
+msgid "This page is not online yet. The code is already the final one: it will work as soon as you publish the page."
+msgstr "Bu sayfa henüz yayında değil. Kod şimdiden son hâlinde: sayfayı yayınladığınız anda çalışır."
+
+#. translators: %s: name of a language.
+msgid "This page is not online in %s yet: until it is, the code opens the original. No need to print it again later."
+msgstr "Bu sayfa şu dilde henüz yayında değil: %s. O zamana kadar kod özgün sayfayı açar. Sonradan yeniden yazdırmanız gerekmez."
+
+msgid "There is no picture to put in the middle: choose one under Advanced, or set the site icon in Settings → General. PNG, JPG or WebP, up to 300 KB."
+msgstr "Ortaya konacak bir görsel yok: Gelişmiş altında bir tane seçin veya Ayarlar → Genel bölümünde site simgesini belirleyin. PNG, JPG veya WebP, en fazla 300 KB."
+
+msgid "A code to print on menus, signs, packaging or business cards. One code is enough for every language: whoever scans it gets the page in the language of their phone. The code is made on your site: no outside service, no expiry, no limit."
+msgstr "Menülere, tabelalara, ambalajlara veya kartvizitlere basılacak bir kod. Tek kod tüm diller için yeter: okutan kişi sayfayı telefonunun dilinde görür. Kod sitenizde oluşturulur: dış hizmet yok, son kullanma tarihi yok, sınır yok."
+
+msgid "One code to print, and everybody reads the page in their own language."
+msgstr "Yazdırılacak tek bir kod; herkes sayfayı kendi dilinde okur."
+
+msgid "Publish a page first: its code will be here."
+msgstr "Önce bir sayfa yayınlayın: kodu burada olacak."
+
+msgid "1. The page"
+msgstr "1. Sayfa"
+
+msgid "Pages found"
+msgstr "Bulunan sayfalar"
+
+msgid "Write a few letters of its title."
+msgstr "Başlığından birkaç harf yazın."
+
+msgid "2. The language it opens"
+msgstr "2. Açılacağı dil"
+
+msgid "«The phone's language» is one code for everybody: it opens the best translation there is for each phone, and the original when there is none. A code for one language always opens that one: useful on a sheet already written in that language."
+msgstr "«Telefonun dili» herkes için tek koddur: her telefona uygun en iyi çeviriyi, yoksa özgün sayfayı açar. Tek bir dile ait kod her zaman o dili açar: zaten o dilde yazılmış bir kâğıtta işe yarar."
+
+msgid "The phone's language"
+msgstr "Telefonun dili"
+
+msgid "the phone's language, one code for everybody"
+msgstr "telefonun dili, herkes için tek kod"
+
+msgid "3. The style"
+msgstr "3. Stil"
+
+msgid "4. Download"
+msgstr "4. İndirme"
+
+msgid "Before you print many of them"
+msgstr "Çok sayıda yazdırmadan önce"
+
+msgid "The code keeps working if you"
+msgstr "Şu durumlarda kod çalışmaya devam eder"
+
+msgid "change the title, the text or the address (slug) of the page;"
+msgstr "sayfanın başlığını, metnini veya adresini (kısa adını) değiştirirseniz;"
+
+msgid "change a translation, or add a language: old codes open the new language too;"
+msgstr "bir çeviriyi değiştirir veya dil eklerseniz: eski kodlar yeni dili de açar;"
+
+msgid "deactivate TranslateRocket: the page still opens, but only in the original language."
+msgstr "TranslateRocket'i devre dışı bırakırsanız: sayfa yine açılır, ama yalnızca özgün dilde."
+
+msgid "The code stops working if you"
+msgstr "Şu durumlarda kod çalışmaz olur"
+
+msgid "change the domain without sending the old one to the new one;"
+msgstr "eski alan adını yenisine yönlendirmeden alan adını değiştirirseniz;"
+
+msgid "delete the page, or make it again as a new page: change the one you have instead;"
+msgstr "sayfayı siler veya yeni bir sayfa olarak yeniden oluşturursanız: bunun yerine var olan sayfayı değiştirin;"
+
+msgid "move the content to a new WordPress where the pages get new numbers."
+msgstr "içeriği, sayfaların yeni numaralar aldığı yeni bir WordPress'e taşırsanız."
+
+msgid "Always print one copy first and scan it with two different phones."
+msgstr "Her zaman önce tek bir kopya yazdırın ve iki farklı telefonla okutun."
+
+msgid "As in the style"
+msgstr "Stildeki gibi"
+
+msgid "Low (about 7% can be damaged)"
+msgstr "Düşük (yaklaşık %7'si zarar görebilir)"
+
+msgid "Medium (about 15%)"
+msgstr "Orta (yaklaşık %15)"
+
+msgid "High (about 25%)"
+msgstr "Yüksek (yaklaşık %25)"
+
+msgid "Highest (about 30%)"
+msgstr "En yüksek (yaklaşık %30)"
+
+msgid "The language of the code"
+msgstr "Kodun dili"
+
+msgid "Advanced: colours, shapes, words, logo"
+msgstr "Gelişmiş: renkler, şekiller, yazılar, logo"
+
+msgid "The code"
+msgstr "Kod"
+
+msgid "Corners and frame"
+msgstr "Köşeler ve çerçeve"
+
+msgid "Back to the colours of the style"
+msgstr "Stilin renklerine dön"
+
+msgid "Shapes"
+msgstr "Şekiller"
+
+msgid "Squares"
+msgstr "Kareler"
+
+msgid "Corners"
+msgstr "Köşeler"
+
+msgid "Round centre"
+msgstr "Yuvarlak orta"
+
+msgid "Error correction"
+msgstr "Hata düzeltme"
+
+msgid "How much of the code can be dirty, scratched or covered and still be read. More correction means more and smaller squares. With a logo it is always the highest."
+msgstr "Kodun ne kadarı kirlenir, çizilir veya kapanırsa yine de okunabileceğini belirler. Daha fazla düzeltme, daha çok ve daha küçük kare demektir. Logo varsa her zaman en yüksektir."
+
+msgid "Empty margin (squares)"
+msgstr "Boş kenar (kare)"
+
+msgid "The empty space around the code tells the phone where it begins. The standard asks for 4 squares: less only on a plain background of the same colour."
+msgstr "Kodun çevresindeki boşluk, telefona kodun nerede başladığını söyler. Standart 4 kare ister: daha azı yalnızca aynı renkte düz bir arka planda."
+
+msgid "Words"
+msgstr "Yazılar"
+
+msgid "Words under the code"
+msgstr "Kodun altındaki yazı"
+
+msgid "«Scan me» and the like. Written in the language of your site, they come out translated when your site already has their translation; otherwise write them here in the language you need. A dash (-) means no words."
+msgstr "«Beni okut» ve benzerleri. Sitenizin dilinde yazılırsa, sitenizde çevirisi zaten varsa çevrilmiş olarak görünür; yoksa burada ihtiyacınız olan dilde yazın. Kısa çizgi (-) yazı olmayacağı anlamına gelir."
+
+msgid "Language of the words"
+msgstr "Yazıların dili"
+
+msgid "Title on the card"
+msgstr "Karttaki başlık"
+
+msgid "Text on the card"
+msgstr "Karttaki metin"
+
+msgid "Logo in the middle"
+msgstr "Ortadaki logo"
+
+msgid "The style «With your logo» uses the icon of your site. Any style can have a picture: it stays small enough for the code to be read."
+msgstr "«Logonuzla» stili sitenizin simgesini kullanır. Her stile görsel eklenebilir: kod okunabilsin diye yeterince küçük kalır."
+
+msgid "Printed width (cm)"
+msgstr "Baskı genişliği (cm)"
+
+msgid "Download PNG"
+msgstr "PNG indir"
+
+msgid "Download SVG"
+msgstr "SVG indir"
+
+msgid "PNG for Word, e-mail and most printers. SVG for a graphic designer or a print shop: sharp at any size."
+msgstr "PNG; Word, e-posta ve çoğu yazıcı için. SVG; grafik tasarımcı veya matbaa için: her boyutta net."
+
+msgid "Show it on a page of the site"
+msgstr "Sitenin bir sayfasında göster"
+
+msgid "In the block editor add «TranslateRocket QR code», or paste this shortcode:"
+msgstr "Blok düzenleyicide «TranslateRocket QR kodu» bloğunu ekleyin veya şu kısa kodu yapıştırın:"
+
+msgid "The address inside the code:"
+msgstr "Kodun içindeki adres:"
+
+msgid "Copy the address"
+msgstr "Adresi kopyala"
+
+msgid "QR code of this page"
+msgstr "Bu sayfanın QR kodu"
+
+msgid "The language it opens"
+msgstr "Açılacağı dil"
+
+msgid "Colours, words, logo and everything else"
+msgstr "Renkler, yazılar, logo ve diğer her şey"
+
+msgid "TranslateRocket QR code"
+msgstr "TranslateRocket QR kodu"
+
+msgid "A QR code of the page: whoever scans it reads the page in their own language."
+msgstr "Sayfanın QR kodu: okutan kişi sayfayı kendi dilinde okur."
+
+msgid "The language of the page it is on"
+msgstr "Bulunduğu sayfanın dili"
+
+msgid "A dash (-) means no words."
+msgstr "Kısa çizgi (-) yazı olmayacağı anlamına gelir."
+
+msgid "Number of another page (ID)"
+msgstr "Başka bir sayfanın numarası (ID)"
+
+msgid "Empty: the page this block is on."
+msgstr "Boş: bu bloğun bulunduğu sayfa."
+
+msgid "Colour of the code"
+msgstr "Kodun rengi"
+
+msgid "DeepL: the characters of your plan are used up (quota exceeded). A monthly plan starts again with its next period; the free characters of newer accounts are given once and do not renew."
+msgstr "DeepL: planınızdaki karakterler tükendi (quota exceeded). Aylık plan bir sonraki dönemde yeniden başlar; yeni hesaplardaki ücretsiz karakterler yalnızca bir kez verilir ve yenilenmez."

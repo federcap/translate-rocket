@@ -19,6 +19,26 @@ defined( 'ABSPATH' ) || exit;
 class Translator {
 
 	/**
+	 * 23/12/2026, «Publish when translated»: a sentence in the site's language that the engines cannot translate is left
+	 * «to translate» for its owner to decide, instead of being kept in the original by itself.
+	 *
+	 * @var bool
+	 */
+	public static $ask_first = false;
+
+	/**
+	 * Is this one of those sentences? A real one, of five words or more: a name the engine drops is kept as always.
+	 *
+	 * @param string $text   Sentence.
+	 * @param string $source Site language.
+	 * @param int[]  $ids    Its strings: whoever is translating (the whole site, another page), one that belongs to a
+	 *                       page still waiting is not decided here, or that page would go online with it in the original.
+	 */
+	private static function ask_owner( string $text, string $source, array $ids ): bool {
+		return preg_match_all( '/\p{L}{2,}/u', $text ) >= 5 && self::looks_like( $text, $source ) && ( self::$ask_first || Publish\Wait::owns( $ids ) );
+	}
+
+	/**
 	 * Translate the strings still missing for a language using the free Google
 	 * endpoint (no API key, no usage limit). One request per string, so this is
 	 * meant for a single page; it stops early if Google starts refusing.
@@ -338,7 +358,9 @@ class Translator {
 		// «Sentences per request» in the AI settings, when chosen, wins: a slow or distant provider wants smaller ones.
 		if ( $batch <= 0 ) {
 			$scelta = (int) ( Settings::get()['ai_batch'] ?? 0 );
-			$batch  = $scelta > 0 ? $scelta : min( array_map( static fn( $p ) => $p->batch_size(), $providers ) );
+			// 24/12/2026: the small requests of the owner's own AI server only when it is the one that works, not as a spare wheel.
+			$misure = array_filter( $providers, static fn( $p ) => ! $p instanceof Providers\OwnServerProvider || $p === $providers[0] );
+			$batch  = $scelta > 0 ? $scelta : min( array_map( static fn( $p ) => $p->batch_size(), $misure ) );
 		}
 		// 1.8.51 (19/11/2026, razis-oldbooks.gr: free Groq, 20 book descriptions in one request = 9,450 tokens against
 		// 8,000 a minute → HTTP 413 «Request too large»): an engine that said «too large» a while ago gets the size it
@@ -365,7 +387,7 @@ class Translator {
 				 *
 				 * @param int $chars Characters.
 				 */
-				$budget = max( 0, (int) apply_filters( 'trrocket_ai_request_chars', 4000 ) );
+				$budget = max( 0, (int) apply_filters( 'trrocket_ai_request_chars', $p instanceof Providers\OwnServerProvider ? Providers\OwnServerProvider::REQUEST_CHARS : 4000 ) );
 				break;
 			}
 		}
@@ -585,7 +607,7 @@ class Translator {
 							self::save_group( $pending[ $text ], $lang, $pezzi[0], $pezzi[1], $text, $count );
 							AiUsage::add( mb_strlen( $text ) );
 						}
-					} elseif ( null !== $one && '' === $uno ) {
+					} elseif ( null !== $one && '' === $uno && ! self::ask_owner( $text, $source, $pending[ $text ] ) ) {
 						// 24/10/2026: only when the engine really gave nothing back. A translation that lost the marks
 						// of its links stays pending (parts_kept: «tried again next time»): kept, it was an English
 						// sentence counted as translated for ever (≈100 on translaterocket.com, zh/ko/ja/hi).
@@ -598,7 +620,7 @@ class Translator {
 					// 7/11/2026 (1.8.34, «100% guaranteed»): an engine answered but the sentence is still to translate (sent
 					// back unchanged, marks lost). After the third such try it is kept as it is and counted, with «translate
 					// again» in the panel. A failed engine (quota, network) never counts as a try.
-					if ( null !== $one && $count + $kept === $prima && self::tried( $text, $lang ) >= 3 ) {
+					if ( null !== $one && $count + $kept === $prima && ! self::ask_owner( $text, $source, $pending[ $text ] ) && self::tried( $text, $lang ) >= 3 ) {
 						foreach ( $pending[ $text ] as $id ) {
 							if ( Strings::save_translation( (int) $id, $lang, $text, 1, 'kept' ) ) {
 								++$kept;
@@ -815,6 +837,9 @@ class Translator {
 	private static function is_permanent( string $error ): bool {
 		if ( self::is_too_large( $error ) ) {
 			return false; // the request was too big, the account is fine (1.8.51)
+		}
+		if ( false !== strpos( $error, '[engine-stop]' ) ) {
+			return true; // the engine itself says that asking again changes nothing
 		}
 		// A plain HTTP 429 can be a passing rate limit (already retried in the
 		// provider), so it's NOT listed here — only quota/billing/auth errors,

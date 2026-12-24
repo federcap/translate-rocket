@@ -1,0 +1,257 @@
+/* TranslateRocket: the panel of «Suggest a better translation». Loaded when the visitor opens it. */
+/* Open because the visitor asked for it: above the language switcher and the chat, at the bottom of the screen. */
+.trrocket-suggest.is-open {
+	bottom: 16px !important;
+	z-index: 2147483100;
+}
+.trrocket-suggest .trrsg-panel,
+.trrocket-suggest .trrsg-panel * {
+	box-sizing: border-box;
+	letter-spacing: normal;
+	text-transform: none;
+}
+.trrocket-suggest .trrsg-panel {
+	display: flex;
+	flex-direction: column;
+	width: 380px;
+	max-width: 100%;
+	max-height: min( 640px, calc( 100vh - 48px ) );
+	border: 1px solid #c9ccd3;
+	border-radius: 14px;
+	background: #fff;
+	color: #1f2430;
+	font: 400 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+	text-align: start;
+	box-shadow: 0 10px 34px rgba( 15, 20, 40, 0.24 );
+}
+.trrocket-suggest .trrsg-panel.is-busy {
+	cursor: progress;
+}
+.trrocket-suggest .trrsg-panel.is-busy .trrsg-body {
+	opacity: 0.55;
+	pointer-events: none;
+}
+.trrocket-suggest .trrsg-head {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	padding: 8px 8px 0 16px;
+	padding-inline: 16px 8px;
+}
+.trrocket-suggest .trrsg-t {
+	flex: 1 1 auto;
+	min-width: 0;
+	margin: 0;
+	padding: 0;
+	color: inherit;
+	font: 650 16px/1.35 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+	overflow-wrap: anywhere;
+}
+.trrocket-suggest .trrsg-t:focus {
+	outline: none;
+}
+.trrocket-suggest .trrsg-x {
+	all: unset;
+	display: flex;
+	flex: none;
+	align-items: center;
+	justify-content: center;
+	width: 44px;
+	height: 44px;
+	border-radius: 10px;
+	color: #444a57;
+	font: 400 26px/1 system-ui, sans-serif;
+	cursor: pointer;
+}
+.trrocket-suggest .trrsg-x:hover {
+	background: #f1f2f6;
+}
+.trrocket-suggest .trrsg-body {
+	min-height: 0;
+	padding: 6px 16px 14px;
+	overflow-y: auto;
+	overscroll-behavior: contain;
+}
+.trrocket-suggest .trrsg-p,
+.trrocket-suggest .trrsg-l,
+.trrocket-suggest .trrsg-text,
+.trrocket-suggest .trrsg-hint,
+.trrocket-suggest .trrsg-say,
+.trrocket-suggest .trrsg-quote {
+	margin: 0;
+	padding: 0;
+	color: inherit;
+	font-family: inherit;
+	overflow-wrap: anywhere;
+}
+.trrocket-suggest .trrsg-say {
+	padding: 0 16px 14px;
+	font-size: 14px;
+}
+.trrocket-suggest .trrsg-head + .trrsg-say {
+	padding: 6px 16px 0;
+}
+/* Where the panel is not translated yet its English words keep their order in a page read from right to left. */
+.trrocket-suggest .trrsg-p,
+.trrocket-suggest .trrsg-say,
+.trrocket-suggest .trrsg-hint,
+.trrocket-suggest .trrsg-l,
+.trrocket-suggest .trrsg-b {
+	unicode-bidi: plaintext;
+}
+.trrocket-suggest .trrsg-say:empty {
+	display: none;
+}
+.trrocket-suggest .trrsg-say.is-bad {
+	color: #a4161a;
+	font-weight: 600;
+}
+.trrocket-suggest .trrsg-quote {
+	display: -webkit-box;
+	margin-top: 8px;
+	padding: 8px 11px;
+	border-radius: 8px;
+	background: #f4f4fd;
+	font-size: 14px;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 3;
+	overflow: hidden;
+}
+.trrocket-suggest .trrsg-quote[hidden] {
+	display: none;
+}
+.trrocket-suggest .trrsg-form {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	background: none;
+}
+.trrocket-suggest .trrsg-f {
+	margin: 0 0 12px;
+}
+.trrocket-suggest .trrsg-l {
+	display: block;
+	margin: 0 0 4px;
+	color: #4a5060;
+	font-size: 13px;
+	font-weight: 600;
+	line-height: 1.4;
+}
+.trrocket-suggest .trrsg-text {
+	max-height: 7.5em;
+	padding: 8px 11px;
+	border-radius: 8px;
+	background: #f4f5f8;
+	font-size: 14px;
+	overflow-y: auto;
+	white-space: pre-line;
+}
+.trrocket-suggest .trrsg-in {
+	display: block;
+	width: 100%;
+	min-height: 44px;
+	margin: 0;
+	padding: 9px 11px;
+	border: 1px solid #8b90a0;
+	border-radius: 8px;
+	background: #fff;
+	color: #1f2430;
+	font: 400 16px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+	box-shadow: none;
+}
+.trrocket-suggest textarea.trrsg-in {
+	min-height: 84px;
+	resize: vertical;
+}
+.trrocket-suggest .trrsg-in[aria-invalid] {
+	border-color: #a4161a;
+}
+.trrocket-suggest .trrsg-hint {
+	margin: 0 0 12px;
+	color: #4a5060;
+	font-size: 13px;
+	line-height: 1.45;
+}
+.trrocket-suggest .trrsg-web {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip-path: inset( 50% );
+}
+.trrocket-suggest .trrsg-row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin-top: 12px;
+}
+.trrocket-suggest .trrsg-b {
+	all: unset;
+	box-sizing: border-box;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-width: 44px;
+	min-height: 44px;
+	padding: 8px 15px;
+	border: 1px solid #b9bdc8;
+	border-radius: 9px;
+	background: #fff;
+	color: #1f2430;
+	font: 600 14px/1.3 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+	text-align: center;
+	cursor: pointer;
+}
+.trrocket-suggest .trrsg-b:hover {
+	border-color: #4f46e5;
+}
+.trrocket-suggest .trrsg-main {
+	flex: 1 1 auto;
+	border-color: #4f46e5;
+	background: #4f46e5;
+	color: #fff;
+}
+.trrocket-suggest .trrsg-main:hover {
+	background: #4038c7;
+}
+.trrocket-suggest .trrsg-main:disabled {
+	border-color: #d5d7de;
+	background: #e9eaee;
+	color: #5d6270;
+	cursor: default;
+}
+.trrocket-suggest .trrsg-b:focus-visible,
+.trrocket-suggest .trrsg-x:focus-visible,
+.trrocket-suggest .trrsg-in:focus-visible {
+	outline: 3px solid #4f46e5;
+	outline-offset: 2px;
+}
+
+/* The sentences of the page while one is being chosen: lines around them, nothing moves. */
+.trrsg-picking .trrsg-can {
+	outline: 1px dashed #4f46e5 !important;
+	outline-offset: 2px !important;
+	cursor: pointer !important;
+}
+.trrsg-picking .trrsg-can:hover,
+.trrsg-on {
+	outline: 2px solid #4f46e5 !important;
+	outline-offset: 2px !important;
+	background-color: rgba( 79, 70, 229, 0.12 ) !important;
+}
+
+@media ( max-width: 600px ) {
+	.trrocket-suggest.is-open {
+		inset-inline: 8px !important;
+		bottom: 8px !important;
+		max-width: none;
+	}
+	.trrocket-suggest .trrsg-panel {
+		width: 100%;
+		max-height: calc( 100vh - 16px );
+		max-height: calc( 100dvh - 16px );
+	}
+	.trrocket-suggest .trrsg-panel.is-pick .trrsg-quote {
+		-webkit-line-clamp: 2;
+	}
+}

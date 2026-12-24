@@ -111,6 +111,11 @@ class Conflicts {
 				$out['hummingbird'] = 'Hummingbird';
 			}
 		}
+		// 24/12/2026 (SpeedyCache 1.4.4, reproduced): not known here, so its cache and ours were one on top of the other,
+		// and a corrected translation stayed out of sight until its cache expired (see also Cache::purge_external()).
+		if ( defined( 'SPEEDYCACHE_VERSION' ) && ! empty( $opt( 'speedycache_options' )['status'] ) ) {
+			$out['speedycache'] = 'SpeedyCache';
+		}
 		if ( defined( 'CLOUDFLARE_PLUGIN_DIR' ) ) {
 			$apo = $opt( 'automatic_platform_optimization' );
 			$psc = $opt( 'plugin_specific_cache' );

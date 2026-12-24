@@ -158,6 +158,9 @@ class WooCommerce {
 		$this->lang = $lang;
 		add_filter( 'woocommerce_get_script_data', array( $this, 'script_data' ), 20, 2 );
 		add_filter( 'woocommerce_add_to_cart_fragments', array( $this, 'fragments' ), 20 );
+		// 23/12/2026 (CartFlows' checkout, and any classic one): the order review redrawn as soon as the checkout opens
+		// came back with the source language's links («privacy policy», «terms»): the page's own were right.
+		add_filter( 'woocommerce_update_order_review_fragments', array( $this, 'fragments' ), 20 );
 		add_action( 'wp_enqueue_scripts', array( $this, 'enqueue_blocks' ), 20 );
 		add_filter( 'woocommerce_cart_item_name', array( $this, 'cart_item_name' ), 20 );
 		add_filter( 'wc_add_to_cart_message_html', array( $this, 'add_to_cart_message' ), 20, 2 );
@@ -920,10 +923,32 @@ class WooCommerce {
 		}
 		foreach ( $fragments as $key => $html ) {
 			if ( is_string( $html ) && '' !== trim( $html ) ) {
-				$fragments[ $key ] = $this->translate_html( $html, $this->lang );
+				$fragments[ $key ] = $this->links_in_language( $this->translate_html( $html, $this->lang ) );
 			}
 		}
 		return $fragments;
+	}
+
+	/** The site's own links of a piece of page sent by AJAX, in the visitor's language. */
+	private function links_in_language( string $html ): string {
+		if ( false === stripos( $html, 'href=' ) ) {
+			return $html;
+		}
+		$home   = (string) get_option( 'home' );
+		$host   = (string) wp_parse_url( $home, PHP_URL_HOST );
+		$path   = rtrim( (string) wp_parse_url( $home, PHP_URL_PATH ), '/' );
+		$others = Plugin::instance()->router()->secondary_languages();
+		$lang   = $this->lang;
+		$out    = preg_replace_callback(
+			'/(<a\b[^>]*?\shref=)(["\'])([^"\']+)\2/i',
+			static function ( $m ) use ( $host, $path, $lang, $others ) {
+				$old = html_entity_decode( $m[3], ENT_QUOTES );
+				$new = Engine::localize_link( $old, $host, $path, $lang, $others );
+				return $new === $old ? $m[0] : $m[1] . $m[2] . esc_attr( $new ) . $m[2];
+			},
+			$html
+		);
+		return is_string( $out ) ? $out : $html;
 	}
 
 	/**

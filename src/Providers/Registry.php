@@ -35,10 +35,14 @@ class Registry {
 			new OpenRouterProvider( (array) ( $cfg['openrouter'] ?? array() ) ),
 			new DeepSeekProvider( (array) ( $cfg['deepseek'] ?? array() ) ),
 			new QwenProvider( (array) ( $cfg['qwen'] ?? array() ) ),
+			new OwnServerProvider( (array) ( $cfg['ownai'] ?? array() ) ),
 			new ServerProvider( (array) ( $cfg['trrserver'] ?? array() ) ),
 			new WordPressAiProvider( (array) ( $cfg['wpai'] ?? array() ) ),
 		);
-		$ids = array( 'deepl' => true, 'openai' => true, 'google' => true, 'gemini' => true, 'anthropic' => true, 'cloudflare' => true, 'groq' => true, 'openrouter' => true, 'deepseek' => true, 'qwen' => true, 'trrserver' => true, 'wpai' => true );
+		if ( ZaiProvider::offered() ) {
+			array_splice( $list, 10, 0, array( new ZaiProvider( (array) ( $cfg['zai'] ?? array() ) ) ) ); // after Qwen
+		}
+		$ids = array( 'deepl' => true, 'openai' => true, 'google' => true, 'gemini' => true, 'anthropic' => true, 'cloudflare' => true, 'groq' => true, 'openrouter' => true, 'deepseek' => true, 'qwen' => true, 'zai' => true, 'ownai' => true, 'trrserver' => true, 'wpai' => true );
 
 		/**
 		 * Extra translation providers from another plugin. Each one must implement
@@ -55,6 +59,10 @@ class Registry {
 				$ids[ $provider->id() ] = true;
 				$list[]                 = $provider;
 			}
+		}
+		// Microsoft comes last: Premium brings its own «microsoft», with the key saved there, and that one stays.
+		if ( ! isset( $ids[ MicrosoftProvider::ID ] ) ) {
+			$list[] = new MicrosoftProvider( (array) ( $cfg[ MicrosoftProvider::ID ] ?? array() ) );
 		}
 		return $list;
 	}
@@ -93,9 +101,14 @@ class Registry {
 			'openrouter' => OpenRouterProvider::class,
 			'deepseek'   => DeepSeekProvider::class,
 			'qwen'       => QwenProvider::class,
+			'zai'        => ZaiProvider::class,
+			'ownai'      => OwnServerProvider::class,
 			'trrserver'  => ServerProvider::class,
 			'wpai'       => WordPressAiProvider::class,
 		);
+		if ( ! ZaiProvider::offered() ) {
+			unset( $map[ ZaiProvider::ID ] );
+		}
 		if ( ! isset( $map[ $id ] ) ) {
 			// A provider added by another plugin: the one it registered.
 			return self::get( $id );

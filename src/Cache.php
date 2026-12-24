@@ -107,6 +107,24 @@ class Cache {
 	}
 
 	/**
+	 * 23/12/2026 (LightStart and CMP, reproduced): with the «coming soon» page switched on, visitors of /de/ kept seeing
+	 * the site from our cache; switched off, they could keep seeing the «coming soon» page.
+	 *
+	 * @param string $option Name of the option just saved.
+	 */
+	public static function switch_changed( $option ): void {
+		/**
+		 * Options that replace the whole site with one page for visitors (maintenance, coming soon).
+		 *
+		 * @param string[] $options Option names.
+		 */
+		$switches = array( 'wpmm_settings', 'niteoCS_status', 'elementor_maintenance_mode_mode', 'woocommerce_coming_soon', 'woocommerce_store_pages_only', 'seedprod_settings' );
+		if ( in_array( $option, (array) apply_filters( 'trrocket_cache_switch_options', $switches ), true ) ) {
+			self::content_changed();
+		}
+	}
+
+	/**
 	 * Invalidate every cached page. The version bump retires all keys instantly
 	 * (and is the only thing that works with a persistent object cache); we also
 	 * delete the stored transients so the options table doesn't accumulate garbage
@@ -155,6 +173,32 @@ class Cache {
 	}
 
 	/**
+	 * The pages the booked flush is about (24/12/2026): false = nobody said, null = everything, or address => language.
+	 *
+	 * @var array<string,string>|null|false
+	 */
+	private static $solo = false;
+
+	/**
+	 * One sentence was corrected: the booked flush is only about these pages (CachePages). Null, once, means everything.
+	 *
+	 * @param array<string,string>|null $pages Address => language.
+	 */
+	public static function only( ?array $pages ): void {
+		self::$solo = null === $pages || null === self::$solo ? null : array_merge( (array) ( self::$solo ? self::$solo : array() ), $pages );
+	}
+
+	/**
+	 * Forget one page of our cache.
+	 *
+	 * @param string $url  Request URI, as Engine::request_uri() writes it.
+	 * @param string $lang Language code.
+	 */
+	public static function forget( string $url, string $lang ): void {
+		delete_transient( self::key( $url, $lang ) );
+	}
+
+	/**
 	 * Run the booked flush, once.
 	 */
 	public static function flush_booked(): void {
@@ -162,6 +206,11 @@ class Cache {
 			return;
 		}
 		self::$da_svuotare = false;
+		$solo              = self::$solo;
+		self::$solo        = false;
+		if ( is_array( $solo ) && CachePages::clear( $solo ) ) {
+			return;
+		}
 		if ( self::$bulk ) {
 			self::flush_background();
 			return;
@@ -348,6 +397,9 @@ class Cache {
 		// 8/12/2026 (LATW Multilingual 2.12.0 «with Jetpack Boost, translated pages kept showing their old text»; read in
 		// Jetpack Boost 4.10.0): its page cache was never emptied when a translation changed. Its own «everything» action.
 		do_action( 'jetpack_boost_clear_page_cache_all' );
+		if ( class_exists( '\SpeedyCache\Delete' ) && method_exists( '\SpeedyCache\Delete', 'run' ) ) { // 24/12/2026: every page, its own way
+			\SpeedyCache\Delete::run( array() );
+		}
 		if ( class_exists( '\FlyingPress\Purge' ) && method_exists( '\FlyingPress\Purge', 'purge_everything' ) ) {
 			\FlyingPress\Purge::purge_everything();
 		}

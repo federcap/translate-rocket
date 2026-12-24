@@ -13,6 +13,14 @@ defined( 'WP_UNINSTALL_PLUGIN' ) || exit;
 
 $trrocket_settings = get_option( 'trrocket_settings' );
 
+// Pages waiting for their translations stay unpublished: only the note that they were waiting goes away, whatever was chosen.
+foreach ( array( '', '_on', '_run', '_read', '_key', '_approved', '_done' ) as $trrocket_k ) {
+	delete_post_meta_by_key( '_trrocket_wait' . $trrocket_k );
+}
+delete_option( 'trrocket_wait_lock' );
+delete_option( 'trrocket_openings' ); // pages that open at a set time: they stay unpublished
+wp_clear_scheduled_hook( 'trrocket_publish_wait' );
+
 if ( is_array( $trrocket_settings ) && ! empty( $trrocket_settings['delete_data_on_uninstall'] ) ) {
 	global $wpdb;
 
@@ -24,7 +32,13 @@ if ( is_array( $trrocket_settings ) && ! empty( $trrocket_settings['delete_data_
 	$wpdb->query( "DROP TABLE IF EXISTS {$wpdb->prefix}trrocket_stats" );
 	$wpdb->query( "DROP TABLE IF EXISTS {$wpdb->prefix}trrocket_chat_msgs" ); // 1.8.80: the chat with visitors
 	$wpdb->query( "DROP TABLE IF EXISTS {$wpdb->prefix}trrocket_chats" );
+	$wpdb->query( "DROP TABLE IF EXISTS {$wpdb->prefix}trrocket_suggestions" ); // what visitors suggested
+	foreach ( array( '', '_db', '_salt', '_mailed', '_words' ) as $trrocket_k ) {
+		delete_option( 'trrocket_suggest' . $trrocket_k );
+	}
+	wp_clear_scheduled_hook( 'trrocket_suggest_daily' );
 	delete_option( 'trrocket_chat' );
+	delete_option( 'trrocket_explanations' ); // word explanations (their ready-made lists are transients, removed below)
 	delete_option( 'trrocket_chat_db' );
 	delete_option( 'trrocket_chat_phrases' );
 	wp_clear_scheduled_hook( 'trrocket_chat_daily' );
@@ -45,8 +59,13 @@ if ( is_array( $trrocket_settings ) && ! empty( $trrocket_settings['delete_data_
 		$wpdb->esc_like( '_transient_timeout_trrocket_' ) . '%'
 	) );
 
+	// Daily and monthly counters of the engines.
+	$wpdb->query( $wpdb->prepare( "DELETE FROM {$wpdb->options} WHERE option_name LIKE %s", $wpdb->esc_like( 'trrocket_uso_' ) . '%' ) );
 	// Counts kept per language (1.8.24): trrocket_cn*.
 	$wpdb->query( $wpdb->prepare( "DELETE FROM {$wpdb->options} WHERE option_name LIKE %s", $wpdb->esc_like( 'trrocket_cn' ) . '%' ) );
+	// Find and replace: its previews and undo copies.
+	$wpdb->query( $wpdb->prepare( "DELETE FROM {$wpdb->options} WHERE option_name LIKE %s", $wpdb->esc_like( 'trrocket_fr_' ) . '%' ) );
+	wp_clear_scheduled_hook( 'trrocket_fr_resume' );
 	// The «next steps» list (1.8.29, an option instead of a transient).
 	delete_option( 'trrocket_passi_elenco' );
 	delete_option( 'trrocket_auto_ritmo' );

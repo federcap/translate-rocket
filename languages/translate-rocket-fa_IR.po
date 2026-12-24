@@ -9473,3 +9473,2460 @@ msgstr "کلید وردپرس (%s)"
 
 msgid "WordPress blocked this AI request: its AI features are switched off, or another plugin does not allow it."
 msgstr "وردپرس این درخواست هوش مصنوعی را مسدود کرد: قابلیت‌های هوش مصنوعی آن خاموش است یا افزونهٔ دیگری اجازه نمی‌دهد."
+
+msgid "Choose your language"
+msgstr "زبان خود را انتخاب کنید"
+
+msgid "Search a language"
+msgstr "جستجوی زبان"
+
+msgid "No language found"
+msgstr "زبانی پیدا نشد"
+
+msgid "Square"
+msgstr "مربع"
+
+msgid "TranslateRocket A-Z glossary"
+msgstr "واژه‌نامهٔ الفبایی TranslateRocket"
+
+msgid "Every word you explain, from A to Z, in the language of the page."
+msgstr "همهٔ واژه‌هایی که توضیح می‌دهید، به ترتیب الفبا، به زبان برگه."
+
+msgid "What it shows"
+msgstr "چه چیزی نشان می‌دهد"
+
+msgid "Search field"
+msgstr "کادر جستجو"
+
+msgid "Letters to jump to"
+msgstr "حرف‌ها برای پرش سریع"
+
+msgid "Pictures"
+msgstr "تصویرها"
+
+msgid "Word explanations"
+msgstr "توضیح واژه‌ها"
+
+msgid "half board"
+msgstr "نیم‌پانسیون"
+
+msgid "half-board, HB"
+msgstr "نیم پانسیون، HB"
+
+msgid "Breakfast and one main meal, usually dinner, are included in the price of the room."
+msgstr "صبحانه و یک وعدهٔ اصلی، معمولاً شام، در قیمت اتاق گنجانده شده است."
+
+msgid "A sentence of your page with «%s» in it, as your visitors see it."
+msgstr "جمله‌ای از برگهٔ شما که «%s» در آن آمده، همان‌طور که بازدیدکنندگان می‌بینند."
+
+msgid "Choose a picture"
+msgstr "یک تصویر انتخاب کنید"
+
+msgid "Use this picture"
+msgstr "استفاده از این تصویر"
+
+msgid "Copied"
+msgstr "کپی شد"
+
+msgid "Delete this word and its explanation?"
+msgstr "این واژه و توضیح آن حذف شود؟"
+
+msgid "%d characters left"
+msgstr "نویسهٔ باقی‌مانده: %d"
+
+msgid "«%s» is in the list. Open a page that contains it to see it underlined."
+msgstr "«%s» در فهرست است. برگه‌ای را که این واژه در آن آمده باز کنید تا آن را با زیرخط ببینید."
+
+msgid "«%s» is saved."
+msgstr "«%s» ذخیره شد."
+
+msgid "Word deleted."
+msgstr "واژه حذف شد."
+
+msgid "Saved. Your pages show the words this way from now on."
+msgstr "ذخیره شد. از این پس واژه‌ها در برگه‌های شما این‌طور نشان داده می‌شوند."
+
+msgid "File read: %1$d words added, %2$d updated, %3$d rows left out (no word or no explanation)."
+msgstr "فایل خوانده شد: %1$d واژه اضافه شد، %2$d واژه به‌روزرسانی شد، %3$d ردیف کنار گذاشته شد (بدون واژه یا بدون توضیح)."
+
+msgid "That word is no longer in the list."
+msgstr "این واژه دیگر در فهرست نیست."
+
+msgid "The page could not be created. Create it by hand and paste the shortcode in it."
+msgstr "برگه ساخته نشد. آن را دستی بسازید و کد کوتاه را در آن بچسبانید."
+
+msgid "Choose a CSV file first."
+msgstr "ابتدا یک فایل CSV انتخاب کنید."
+
+msgid "The file is too big: 2 MB at most. Split it in two and import both."
+msgstr "فایل خیلی بزرگ است: حداکثر ۲ مگابایت. آن را دو بخش کنید و هر دو را درون‌ریزی کنید."
+
+msgid "This file is not a list of words: the first row must have at least «word» and «explanation». Export your list to see the right columns."
+msgstr "این فایل فهرست واژه‌ها نیست: ردیف اول باید دست‌کم «word» و «explanation» را داشته باشد. برای دیدن ستون‌های درست، از فهرست خودتان برون‌بری بگیرید."
+
+msgid "Technical words, abbreviations, terms of your trade: write the word and a short explanation once, and on every page the word gets a light underline that opens the explanation with the mouse, a tap or the keyboard. It works in every language of your site. Your pages and your translations are not changed: the underline is added when the page is shown, and disappears if you delete the word. Not to be confused with the «Glossary», which decides how a term is translated."
+msgstr "واژه‌های فنی، کوته‌نوشت‌ها، اصطلاحات حرفهٔ شما: واژه و یک توضیح کوتاه را یک بار بنویسید تا در همهٔ برگه‌ها زیر واژه خطی کم‌رنگ بیاید که با ماوس، لمس یا صفحه‌کلید توضیح را باز می‌کند. در همهٔ زبان‌های سایت شما کار می‌کند. برگه‌ها و ترجمه‌های شما تغییر نمی‌کنند: زیرخط هنگام نمایش برگه اضافه می‌شود و اگر واژه را حذف کنید ناپدید می‌شود. با «واژه‌نامه» اشتباه نشود که تعیین می‌کند یک اصطلاح چطور ترجمه شود."
+
+msgid "Explain a word once: your visitors can open its meaning on every page, in their language."
+msgstr "یک واژه را یک بار توضیح دهید: بازدیدکنندگان می‌توانند معنای آن را در هر برگه، به زبان خودشان باز کنند."
+
+msgid "Our winter offer includes %s for two people."
+msgstr "پیشنهاد زمستانی ما شامل %s برای دو نفر است."
+
+msgid "How it works: an example"
+msgstr "چطور کار می‌کند: یک نمونه"
+
+msgid "Nothing changes on your site until you add the first word."
+msgstr "تا وقتی اولین واژه را اضافه نکنید، چیزی در سایت شما تغییر نمی‌کند."
+
+msgid "Start from this example"
+msgstr "شروع با این نمونه"
+
+msgid "Add a word"
+msgstr "افزودن واژه"
+
+msgid "Change «%s»"
+msgstr "تغییر «%s»"
+
+msgid "Word or expression"
+msgstr "واژه یا عبارت"
+
+msgid "In %s, the language your site is written in."
+msgstr "به زبانی که سایت شما با آن نوشته شده است: %s."
+
+msgid "Other forms (optional)"
+msgstr "شکل‌های دیگر (اختیاری)"
+
+msgid "The same word written another way: the plural, a synonym, the abbreviation. All of them open the same explanation. An abbreviation in capitals (VAT) is recognised only in capitals, so «IT» is not confused with «it»."
+msgstr "همان واژه با نوشتاری دیگر: جمع، مترادف، کوته‌نوشت. همه همان توضیح را باز می‌کنند. کوته‌نوشت لاتین با حروف بزرگ (VAT) فقط با حروف بزرگ شناخته می‌شود تا «IT» با «it» اشتباه نشود."
+
+msgid "plural, synonym, abbreviation"
+msgstr "جمع، مترادف، کوته‌نوشت"
+
+msgid "Separated by commas."
+msgstr "با ویرگول جدا کنید."
+
+msgid "Short explanation"
+msgstr "توضیح کوتاه"
+
+msgid "One or two sentences, in plain words."
+msgstr "یک یا دو جمله، با واژه‌های ساده."
+
+msgid "Picture and link (optional)"
+msgstr "تصویر و پیوند (اختیاری)"
+
+msgid "Picture"
+msgstr "تصویر"
+
+msgid "Choose from the media library"
+msgstr "انتخاب از کتابخانهٔ رسانه"
+
+msgid "«Read more» address"
+msgstr "نشانی «بیشتر بخوانید»"
+
+msgid "A page of your site that says more. In each language it leads to that page in the same language."
+msgstr "برگه‌ای از سایت شما که بیشتر توضیح می‌دهد. در هر زبان، پیوند به همان برگه در همان زبان می‌رود."
+
+msgid "In your languages (optional)"
+msgstr "در زبان‌های شما (اختیاری)"
+
+msgid "The word and its explanation are translated together with the rest of your site: leave these fields empty to use that translation. Write here what you want to correct, above all the other forms a language needs: German and Polish change the end of the word."
+msgstr "واژه و توضیح آن همراه بقیهٔ سایت ترجمه می‌شوند: برای استفاده از آن ترجمه، این کادرها را خالی بگذارید. آنچه را می‌خواهید اصلاح کنید اینجا بنویسید، به‌ویژه شکل‌های دیگری که یک زبان لازم دارد: در آلمانی و لهستانی پایان واژه تغییر می‌کند."
+
+msgid "Read more"
+msgstr "بیشتر بخوانید"
+
+msgid "Add this word"
+msgstr "افزودن این واژه"
+
+msgid "Word"
+msgstr "واژه"
+
+msgid "Other forms"
+msgstr "شکل‌های دیگر"
+
+msgid "Reading in kana"
+msgstr "خوانش با کانا"
+
+msgid "How the word is read. It puts the word under the right letter of the A-Z page; it is not shown on the pages."
+msgstr "واژه چطور خوانده می‌شود. واژه را در برگهٔ الفبایی زیر حرف درست می‌گذارد؛ در برگه‌ها نشان داده نمی‌شود."
+
+msgid "Explanation"
+msgstr "توضیح"
+
+msgid "Your words"
+msgstr "واژه‌های شما"
+
+msgid "Search your words"
+msgstr "جستجو در واژه‌های شما"
+
+msgid "No word matches your search."
+msgstr "هیچ واژه‌ای با جستجوی شما مطابقت ندارد."
+
+msgid "%s: shown"
+msgstr "%s: نمایش داده می‌شود"
+
+msgid "%s: waiting for its translation"
+msgstr "%s: در انتظار ترجمه"
+
+msgid "Pages of the list"
+msgstr "صفحه‌های فهرست"
+
+msgid "The words and the explanations are among the texts of your site, on the Translations screen, under «Word explanations»: translate them there with the engine you already use, or by hand. In a language where an explanation is not translated yet the word is simply not underlined: nobody finds a box in the wrong language."
+msgstr "واژه‌ها و توضیح‌ها جزو متن‌های سایت شما هستند، در صفحهٔ «ترجمه‌ها»، زیر «توضیح واژه‌ها»: همان‌جا با موتوری که از آن استفاده می‌کنید یا دستی ترجمه‌شان کنید. در زبانی که توضیح هنوز ترجمه نشده، زیر واژه خط نمی‌آید: هیچ‌کس با کادری به زبان اشتباه روبه‌رو نمی‌شود."
+
+msgid "%1$d of %2$d ready"
+msgstr "%1$d از %2$d آماده"
+
+msgid "Dotted underline"
+msgstr "زیرخط نقطه‌چین"
+
+msgid "Thin underline"
+msgstr "زیرخط نازک"
+
+msgid "Soft background"
+msgstr "پس‌زمینهٔ ملایم"
+
+msgid "How they show"
+msgstr "چطور دیده می‌شوند"
+
+msgid "Look of the word"
+msgstr "ظاهر واژه"
+
+msgid "How often on a page"
+msgstr "چند بار در یک برگه"
+
+msgid "Only the first time"
+msgstr "فقط بار اول"
+
+msgid "Every time"
+msgstr "هر بار"
+
+msgid "only the first time, the page stays easy to read"
+msgstr "فقط بار اول، تا خواندن برگه آسان بماند"
+
+msgid "Pages without explanations (optional)"
+msgstr "برگه‌های بدون توضیح (اختیاری)"
+
+msgid "One address per line, without the language: /contact/ counts in every language. An asterisk stands for anything: /shop/* is the shop and all its pages. Titles, menus, links, buttons, forms and code are always left alone, and so are the cart, the checkout and what you exclude from translation."
+msgstr "در هر خط یک نشانی، بدون زبان: ‎/contact/‎ در همهٔ زبان‌ها اثر دارد. ستاره جای هر چیزی می‌نشیند: ‎/shop/*‎ یعنی فروشگاه و همهٔ برگه‌هایش. به عنوان‌ها، فهرست‌ها، پیوندها، دکمه‌ها، فرم‌ها و کد هرگز دست زده نمی‌شود؛ به سبد خرید، تسویه‌حساب و آنچه از ترجمه استثنا می‌کنید هم همین‌طور."
+
+msgid "Glossary page from A to Z"
+msgstr "برگهٔ واژه‌نامه به ترتیب الفبا"
+
+msgid "A page with all your words under their letter, with a search field. In each language it shows that language's words, with the letters of its alphabet. Create it here, or add the block «TranslateRocket A-Z glossary» or the shortcode to a page you already have."
+msgstr "برگه‌ای با همهٔ واژه‌های شما، هر کدام زیر حرف خودش، با کادر جستجو. در هر زبان، واژه‌های همان زبان را با حروف الفبای خودش نشان می‌دهد. آن را اینجا بسازید، یا بلوک «واژه‌نامهٔ الفبایی TranslateRocket» یا کد کوتاه را به برگه‌ای که دارید اضافه کنید."
+
+msgid "All your words on one page, with letters and a search, in every language."
+msgstr "همهٔ واژه‌های شما در یک برگه، با حرف‌ها و جستجو، در همهٔ زبان‌ها."
+
+msgid "Create the page (as a draft)"
+msgstr "ساختن برگه (به‌صورت پیش‌نویس)"
+
+msgid "Copy the shortcode"
+msgstr "کپی کد کوتاه"
+
+msgid "Many words at once"
+msgstr "چندین واژه با هم"
+
+msgid "A CSV file, made with Excel, Google Sheets or LibreOffice. The first row names the columns: word, other_forms, explanation, picture, link; for a language add its code, as in word_de, other_forms_de, explanation_de. More forms in a cell are separated by a bar |. A word already in your list is updated, an empty cell changes nothing. A picture is the address of one already in your media library. 2 MB and 2,000 rows at most."
+msgstr "یک فایل CSV ساخته‌شده با Excel، Google Sheets یا LibreOffice. ردیف اول نام ستون‌هاست: word, other_forms, explanation, picture, link؛ برای هر زبان کد آن را اضافه کنید، مثل word_de, other_forms_de, explanation_de. اگر در یک خانه چند شکل هست، آن‌ها را با خط عمودی | جدا کنید. واژه‌ای که در فهرست شما هست به‌روزرسانی می‌شود و خانهٔ خالی چیزی را تغییر نمی‌دهد. تصویر، نشانی تصویری است که از قبل در کتابخانهٔ رسانهٔ شماست. حداکثر ۲ مگابایت و ۲٬۰۰۰ ردیف."
+
+msgid "CSV file"
+msgstr "فایل CSV"
+
+msgid "Import the file"
+msgstr "درون‌ریزی فایل"
+
+msgid "Export your words"
+msgstr "برون‌بری واژه‌های شما"
+
+msgid "The first row must be: word,other_forms,explanation"
+msgstr "ردیف اول باید این باشد: word,other_forms,explanation"
+
+msgid "Explain a word to your visitors"
+msgstr "توضیح یک واژه برای بازدیدکنندگان"
+
+msgid "Write a word of your trade and a short explanation: on every page the word gets a light underline that opens its meaning, with the mouse, a tap or the keyboard, in the visitor's language. An A-Z page with all your words is included."
+msgstr "واژه‌ای از حرفهٔ خود و توضیحی کوتاه بنویسید: در همهٔ برگه‌ها زیر واژه خطی کم‌رنگ می‌آید که با ماوس، لمس یا صفحه‌کلید معنای آن را به زبان بازدیدکننده باز می‌کند. یک برگهٔ الفبایی با همهٔ واژه‌های شما هم هست."
+
+msgid "Words explained: %d"
+msgstr "واژه‌های توضیح‌داده‌شده: %d"
+
+msgid "Add your first word when you like"
+msgstr "هر وقت خواستید اولین واژه را اضافه کنید"
+
+msgid "Write the word to explain."
+msgstr "واژه‌ای را که باید توضیح داده شود بنویسید."
+
+msgid "Write a short explanation of the word."
+msgstr "توضیحی کوتاه برای واژه بنویسید."
+
+msgid "«%s» is already in the list: open it and change it there."
+msgstr "«%s» از قبل در فهرست است: آن را باز کنید و همان‌جا تغییر دهید."
+
+msgid "The list is full (%d words). Delete one you no longer need."
+msgstr "فهرست پر است (%d واژه). یکی را که دیگر لازم ندارید حذف کنید."
+
+msgid "The list is empty for now: add the words on TranslateRocket → Word explanations and they appear here, in every language."
+msgstr "فهرست فعلاً خالی است: واژه‌ها را در TranslateRocket ← توضیح واژه‌ها اضافه کنید تا اینجا در همهٔ زبان‌ها نمایان شوند."
+
+msgid "No words found."
+msgstr "هیچ واژه‌ای پیدا نشد."
+
+msgid "Guide"
+msgstr "راهنما"
+
+msgid "(opens in a new tab)"
+msgstr "(در زبانهٔ جدید باز می‌شود)"
+
+msgid "Find and replace"
+msgstr "یافتن و جایگزینی"
+
+msgid "Simple: change the words"
+msgstr "ساده: تغییر واژه‌ها"
+
+msgid "Changes the translations already saved."
+msgstr "ترجمه‌های ذخیره‌شده را تغییر می‌دهد."
+
+msgid "Find and replace on this page"
+msgstr "یافتن و جایگزینی در این برگه"
+
+msgid "Replace in the ticked sentences (%s)"
+msgstr "جایگزینی در جمله‌های تیک‌خورده (%s)"
+
+msgid "Tick at least one sentence"
+msgstr "دست‌کم یک جمله را تیک بزنید"
+
+msgid "Looking through your translations…"
+msgstr "در حال گشتن در ترجمه‌های شما…"
+
+msgid "Replacing…"
+msgstr "در حال جایگزینی…"
+
+msgid "Putting the translations back…"
+msgstr "در حال بازگرداندن ترجمه‌ها…"
+
+msgid "No page with this name."
+msgstr "برگه‌ای با این نام نیست."
+
+msgid "For a name that changed, a word translated the wrong way, a phone number: one search instead of opening every page. Links, bold words, codes such as %s and web addresses are never altered. Page addresses do not change either. Each sentence keeps the name of who translated it. The last five replacements can be undone."
+msgstr "برای نامی که عوض شده، واژه‌ای که اشتباه ترجمه شده یا یک شماره تلفن: یک جستجو به‌جای باز کردن تک‌تک برگه‌ها. پیوندها، واژه‌های پررنگ، کدهایی مانند %s و نشانی‌های وب هرگز دستکاری نمی‌شوند. نشانی برگه‌ها هم تغییر نمی‌کند. هر جمله نام کسی را که ترجمه‌اش کرده نگه می‌دارد. پنج جایگزینی آخر را می‌توان واگرد کرد."
+
+msgid "Kind of replacement"
+msgstr "نوع جایگزینی"
+
+msgid "Find"
+msgstr "یافتن"
+
+msgid "The words as they are now in the translation."
+msgstr "واژه‌ها، همان‌طور که اکنون در ترجمه هستند."
+
+msgid "Replace with"
+msgstr "جایگزینی با"
+
+msgid "Leave it empty to take the words out."
+msgstr "برای برداشتن واژه‌ها خالی بگذارید."
+
+msgid "All the languages"
+msgstr "همهٔ زبان‌ها"
+
+msgid "More options"
+msgstr "گزینه‌های بیشتر"
+
+msgid "Only on one page"
+msgstr "فقط در یک برگه"
+
+msgid "The whole site: type here to choose a page"
+msgstr "کل سایت: برای انتخاب یک برگه اینجا بنویسید"
+
+msgid "Back to the whole site"
+msgstr "بازگشت به کل سایت"
+
+msgid "A sentence that is also on other pages changes there too."
+msgstr "جمله‌ای که در برگه‌های دیگر هم هست، آنجا هم تغییر می‌کند."
+
+msgid "Whole words only"
+msgstr "فقط واژه‌های کامل"
+
+msgid "«art» does not change «party». In Chinese, Japanese and Thai, where words are not separated, it makes no difference."
+msgstr "«کار» واژهٔ «کارت» را تغییر نمی‌دهد. در چینی، ژاپنی و تایلندی که واژه‌ها از هم جدا نیستند، فرقی نمی‌کند."
+
+msgid "Same capital letters"
+msgstr "حروف بزرگ و کوچک یکسان"
+
+msgid "Without this, «hotel» also finds «Hotel» and «HOTEL», and the new word takes the same capitals."
+msgstr "بدون این، با «hotel» واژه‌های «Hotel» و «HOTEL» هم پیدا می‌شوند و واژهٔ جدید همان حروف بزرگ را می‌گیرد."
+
+msgid "Also the translations corrected by hand"
+msgstr "همچنین ترجمه‌هایی که دستی اصلاح شده‌اند"
+
+msgid "Without this they stay as they are, and you are told how many there are."
+msgstr "بدون این، همان‌طور می‌مانند و به شما گفته می‌شود چند تا هستند."
+
+msgid "Show me the changes"
+msgstr "تغییرات را نشانم بده"
+
+msgid "Nothing changes yet."
+msgstr "هنوز چیزی تغییر نمی‌کند."
+
+msgid "This screen needs JavaScript in your browser."
+msgstr "این صفحه به JavaScript در مرورگر شما نیاز دارد."
+
+msgid "You can close this page: the work goes on by itself, or waits for you to come back."
+msgstr "می‌توانید این صفحه را ببندید: کار خودش ادامه پیدا می‌کند یا منتظر بازگشت شما می‌ماند."
+
+msgid "This page has been open for too long: reload it and try again."
+msgstr "این صفحه مدت زیادی باز مانده است: آن را دوباره بارگذاری کنید و باز امتحان کنید."
+
+msgid "The database refused this step, and nothing of it was changed. Reload the page to go on from here."
+msgstr "پایگاه داده این مرحله را نپذیرفت و هیچ بخشی از آن تغییر نکرد. برای ادامه از همین‌جا، صفحه را دوباره بارگذاری کنید."
+
+msgid "Write the words to find."
+msgstr "واژه‌هایی را که باید پیدا شوند بنویسید."
+
+msgid "This text is too long: use a shorter one."
+msgstr "این متن خیلی بلند است: متن کوتاه‌تری بنویسید."
+
+msgid "Only plain words here, no HTML tags: the links and the bold of a sentence stay as they are."
+msgstr "اینجا فقط واژه‌های ساده، بدون برچسب HTML: پیوندها و بخش‌های پررنگ جمله همان‌طور می‌مانند."
+
+msgid "The new words are the same as the old ones."
+msgstr "واژه‌های جدید با قبلی‌ها یکی هستند."
+
+msgid "Choose one of the site's languages."
+msgstr "یکی از زبان‌های سایت را انتخاب کنید."
+
+msgid "Another replacement is in progress on this site: wait for it to end."
+msgstr "جایگزینی دیگری در این سایت در جریان است: صبر کنید تا تمام شود."
+
+msgid "This list is no longer the latest one: look again."
+msgstr "این فهرست دیگر آخرین نسخه نیست: دوباره جستجو کنید."
+
+msgid "Sentences found so far"
+msgstr "جمله‌های پیداشده تا اینجا"
+
+msgid "Sentences changed so far"
+msgstr "جمله‌های تغییرکرده تا اینجا"
+
+msgid "Sentences put back so far"
+msgstr "جمله‌های بازگردانده‌شده تا اینجا"
+
+msgid "taken out"
+msgstr "برداشته شد"
+
+msgid "One page"
+msgstr "یک برگه"
+
+msgid "Sentences that change"
+msgstr "جمله‌هایی که تغییر می‌کنند"
+
+msgid "Corrected by hand, left as they are"
+msgstr "دستی اصلاح شده‌اند، همان‌طور می‌مانند"
+
+msgid "Include them"
+msgstr "این‌ها را هم در نظر بگیر"
+
+msgid "The words are cut by a link or a bold word: to change by hand"
+msgstr "یک پیوند یا واژهٔ پررنگ میان واژه‌ها فاصله انداخته است: باید دستی تغییر کند"
+
+msgid "A code or an address in the sentence would be altered: left as they are"
+msgstr "کد یا نشانی‌ای در جمله دستکاری می‌شد: همان‌طور می‌مانند"
+
+msgid "Nothing would be left of the sentence: left as they are"
+msgstr "چیزی از جمله باقی نمی‌ماند: همان‌طور می‌مانند"
+
+msgid "The words are only inside an address or a code: left as they are"
+msgstr "واژه‌ها فقط داخل یک نشانی یا کد هستند: همان‌طور می‌مانند"
+
+msgid "Nothing to change."
+msgstr "چیزی برای تغییر نیست."
+
+msgid "Try again without «Whole words only» in «More options»: the word may be written with a different ending."
+msgstr "بدون «فقط واژه‌های کامل» در «گزینه‌های بیشتر» دوباره امتحان کنید: شاید واژه با پایانی دیگر نوشته شده باشد."
+
+msgid "Untick all"
+msgstr "برداشتن همهٔ تیک‌ها"
+
+msgid "Tick all"
+msgstr "تیک زدن همه"
+
+msgid "Take the tick off the sentences you want to leave as they are."
+msgstr "تیک جمله‌هایی را که می‌خواهید همان‌طور بمانند بردارید."
+
+msgid "Show more sentences"
+msgstr "نمایش جمله‌های بیشتر"
+
+msgid "The ones not shown are ticked too."
+msgstr "آن‌هایی که نشان داده نشده‌اند هم تیک خورده‌اند."
+
+msgid "Corrected by hand"
+msgstr "دستی اصلاح شده"
+
+msgid "Changed since the search: it will be left as it is"
+msgstr "پس از جستجو تغییر کرده است: همان‌طور می‌ماند"
+
+msgid "Before:"
+msgstr "قبل:"
+
+msgid "After:"
+msgstr "بعد:"
+
+msgid "Open its page"
+msgstr "باز کردن برگهٔ آن"
+
+msgid "These are the first ones."
+msgstr "این‌ها نخستین موارد هستند."
+
+msgid "Undone. Sentences back as they were"
+msgstr "واگرد شد. جمله‌هایی که به حالت قبل برگشتند"
+
+msgid "Done. Sentences changed"
+msgstr "انجام شد. جمله‌های تغییرکرده"
+
+msgid "You stopped it: the other sentences were not changed."
+msgstr "شما آن را متوقف کردید: جمله‌های دیگر تغییر نکردند."
+
+msgid "Someone had changed these sentences in the meantime, so they were left as they are"
+msgstr "در این فاصله کسی این جمله‌ها را تغییر داده بود، پس همان‌طور ماندند"
+
+msgid "Sentences changed"
+msgstr "جمله‌های تغییرکرده"
+
+msgid "Latest replacements"
+msgstr "آخرین جایگزینی‌ها"
+
+msgid "Change a word or a phrase everywhere. You see every change first, and you can undo it."
+msgstr "یک واژه یا عبارت را همه‌جا تغییر دهید. ابتدا هر تغییر را می‌بینید و می‌توانید آن را واگرد کنید."
+
+msgid "Advanced: formatting and HTML"
+msgstr "پیشرفته: قالب‌بندی و HTML"
+
+msgid "Bold, colour, links or HTML in place of some words, on the page. Articles and saved translations do not change."
+msgstr "پررنگ، رنگ، پیوند یا HTML به‌جای چند واژه، در برگه. نوشته‌ها و ترجمه‌های ذخیره‌شده تغییر نمی‌کنند."
+
+msgid "«Advanced» works in another way: a rule changes the finished page while it is on, and nothing stays when you switch it off."
+msgstr "«پیشرفته» طور دیگری کار می‌کند: قاعده تا وقتی روشن است برگهٔ نهایی را تغییر می‌دهد و وقتی خاموشش کنید چیزی باقی نمی‌ماند."
+
+msgid "Delete this rule? The page goes back to how it was without it."
+msgstr "این قاعده حذف شود؟ برگه به حالت بدون آن برمی‌گردد."
+
+msgid "New rule"
+msgstr "قاعدهٔ جدید"
+
+msgid "Change the rule"
+msgstr "تغییر قاعده"
+
+msgid "The words as a visitor reads them on the page. Whole words only."
+msgstr "واژه‌ها، همان‌طور که بازدیدکننده در برگه می‌خواند. فقط واژه‌های کامل."
+
+msgid "Put this in their place"
+msgstr "این را جای آن‌ها بگذار"
+
+msgid "Formatting"
+msgstr "قالب‌بندی"
+
+msgid "The words found"
+msgstr "واژه‌های پیداشده"
+
+msgid "Address of the link"
+msgstr "نشانی پیوند"
+
+msgid "Add the link"
+msgstr "افزودن پیوند"
+
+msgid "Colour of the text"
+msgstr "رنگ متن"
+
+msgid "Use this colour"
+msgstr "استفاده از این رنگ"
+
+msgid "%s stands for the words found, as they are written on the page."
+msgstr "%s جای واژه‌های پیداشده را می‌گیرد، همان‌طور که در برگه نوشته شده‌اند."
+
+msgid "You can also write HTML: scripts and forms are taken out."
+msgstr "می‌توانید HTML هم بنویسید: اسکریپت‌ها و فرم‌ها برداشته می‌شوند."
+
+msgid "You can use bold, italic, links and line breaks. The other HTML tags are for administrators allowed to write HTML."
+msgstr "می‌توانید از پررنگ، کج، پیوند و شکست خط استفاده کنید. برچسب‌های دیگر HTML برای مدیرانی است که اجازهٔ نوشتن HTML دارند."
+
+msgid "How many times on a page"
+msgstr "چند بار در یک برگه"
+
+msgid "Every time the words appear"
+msgstr "هر بار که واژه‌ها می‌آیند"
+
+msgid "With no tick, the rule works in all of them, the original one included."
+msgstr "بدون هیچ تیکی، قاعده در همهٔ زبان‌ها کار می‌کند، از جمله زبان اصلی."
+
+msgid "Only on these pages"
+msgstr "فقط در این برگه‌ها"
+
+msgid "You can also type an address and press Enter: /shop/* means every page under /shop/."
+msgstr "می‌توانید یک نشانی هم بنویسید و Enter را بزنید: ‎/shop/*‎ یعنی همهٔ برگه‌های زیر ‎/shop/‎."
+
+msgid "Without this, «hotel» also finds «Hotel» and «HOTEL»."
+msgstr "بدون این، با «hotel» واژه‌های «Hotel» و «HOTEL» هم پیدا می‌شوند."
+
+msgid "Show before and after"
+msgstr "نمایش قبل و بعد"
+
+msgid "Save and switch on"
+msgstr "ذخیره و روشن کردن"
+
+msgid "Save switched off"
+msgstr "ذخیره به‌صورت خاموش"
+
+msgid "You use «Translate without changing addresses»: on those pages only the rules without formatting work."
+msgstr "شما از «ترجمه بدون تغییر نشانی‌ها» استفاده می‌کنید: در آن برگه‌ها فقط قاعده‌های بدون قالب‌بندی کار می‌کنند."
+
+msgid "Your rules"
+msgstr "قاعده‌های شما"
+
+msgid "No rules yet."
+msgstr "هنوز قاعده‌ای نیست."
+
+msgid "They are applied from the first to the last. When two rules look for the same words, the first one wins."
+msgstr "از اولی تا آخری اعمال می‌شوند. وقتی دو قاعده دنبال واژه‌های یکسان باشند، اولی اعمال می‌شود."
+
+msgid "See it on a page"
+msgstr "دیدن آن در یک برگه"
+
+msgid "Saved: the rule is on."
+msgstr "ذخیره شد: قاعده روشن است."
+
+msgid "Saved, switched off: see it on a page before you switch it on."
+msgstr "ذخیره شد، خاموش: پیش از روشن کردن، آن را در یک برگه ببینید."
+
+msgid "In «Find» write only plain words, no HTML tags."
+msgstr "در «یافتن» فقط واژه‌های ساده بنویسید، بدون برچسب HTML."
+
+msgid "Write at least one letter or number to find."
+msgstr "دست‌کم یک حرف یا عدد برای یافتن بنویسید."
+
+msgid "There are already 100 rules: delete one that you no longer use."
+msgstr "همین حالا ۱۰۰ قاعده هست: یکی را که دیگر استفاده نمی‌کنید حذف کنید."
+
+msgid "This rule is no longer there: reload the page."
+msgstr "این قاعده دیگر وجود ندارد: صفحه را دوباره بارگذاری کنید."
+
+msgid "Some of the HTML is not allowed here and was taken out. The result is the one shown on this page."
+msgstr "بخشی از HTML اینجا مجاز نیست و برداشته شد. نتیجه همان است که در این صفحه نشان داده می‌شود."
+
+msgid "Before and after"
+msgstr "قبل و بعد"
+
+msgid "No sentence of your site has these words."
+msgstr "هیچ جمله‌ای در سایت شما این واژه‌ها را ندارد."
+
+msgid "Check how they are written on the page, and the languages and pages you chose."
+msgstr "بررسی کنید در برگه چطور نوشته شده‌اند، و زبان‌ها و برگه‌هایی را که انتخاب کرده‌اید."
+
+msgid "Some sentences of your site. Nothing is saved and nothing changes yet. The colours and sizes of your theme are seen on the page itself."
+msgstr "چند جمله از سایت شما. هنوز چیزی ذخیره نمی‌شود و تغییر نمی‌کند. رنگ‌ها و اندازه‌های پوستهٔ شما در خود برگه دیده می‌شوند."
+
+msgid "Preview of a rule: only you see it."
+msgstr "پیش‌نمایش یک قاعده: فقط شما آن را می‌بینید."
+
+msgid "Changes on this page"
+msgstr "تغییرات در این برگه"
+
+msgid "Italic"
+msgstr "کج"
+
+msgid "Link"
+msgstr "پیوند"
+
+msgid "original"
+msgstr "اصلی"
+
+msgid "Off"
+msgstr "خاموش"
+
+msgid "Switch on"
+msgstr "روشن کردن"
+
+msgid "Switch off"
+msgstr "خاموش کردن"
+
+msgid "Move up"
+msgstr "انتقال به بالا"
+
+msgid "Move down"
+msgstr "انتقال به پایین"
+
+msgid "One of the page addresses is not written correctly: remove it and choose the page again."
+msgstr "یکی از نشانی‌های برگه درست نوشته نشده است: آن را بردارید و برگه را دوباره انتخاب کنید."
+
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] "%d ساعت"
+msgstr[1] "%d ساعت"
+
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] "%d روز"
+msgstr[1] "%d روز"
+
+msgid "Publish when translated"
+msgstr "انتشار پس از ترجمه"
+
+msgid "The page stays unpublished until every language is ready, then it goes online by itself."
+msgstr "برگه تا آماده شدن همهٔ زبان‌ها منتشر نمی‌شود، سپس خودش آنلاین می‌شود."
+
+msgid "TranslateRocket reads the page as a visitor will see it, translates it in the background and publishes it only when every language is complete. Until then nobody can open it, in any language. Sentences marked «keep as they are» and images without a translated version never hold it back. If something stops the work you are told why and what to do; the page is never published half translated unless you press «Publish now anyway»."
+msgstr "TranslateRocket برگه را همان‌طور که بازدیدکننده خواهد دید می‌خواند، در پس‌زمینه ترجمه می‌کند و فقط وقتی همهٔ زبان‌ها کامل شدند منتشرش می‌کند. تا آن زمان هیچ‌کس نمی‌تواند آن را به هیچ زبانی باز کند. جمله‌های دارای نشان «همان‌طور بماند» و تصویرهای بدون نسخهٔ ترجمه‌شده هرگز آن را معطل نمی‌کنند. اگر چیزی کار را متوقف کند، دلیل و راه‌حل به شما گفته می‌شود؛ برگه هرگز نیمه‌ترجمه منتشر نمی‌شود، مگر اینکه «در هر حال منتشر کن» را بزنید."
+
+msgid "Options"
+msgstr "گزینه‌ها"
+
+msgid "Languages to wait for"
+msgstr "زبان‌هایی که باید منتظرشان ماند"
+
+msgid "not online yet"
+msgstr "هنوز آنلاین نیست"
+
+msgid "Not before (optional)"
+msgstr "نه زودتر از (اختیاری)"
+
+msgid "Time of the site: %s"
+msgstr "ساعت سایت: %s"
+
+msgid "Wait for my review"
+msgstr "منتظر بازبینی من بمان"
+
+msgid "Machine translations must be approved, language by language, before the page goes online."
+msgstr "ترجمه‌های ماشینی باید زبان به زبان تأیید شوند تا برگه آنلاین شود."
+
+msgid "If it is still waiting after"
+msgstr "اگر هنوز منتظر بود، پس از"
+
+msgid "What to do then"
+msgstr "آن وقت چه کار شود"
+
+msgid "Tell me, keep waiting"
+msgstr "خبرم کن، منتظر بمان"
+
+msgid "Tell me, stop waiting"
+msgstr "خبرم کن، دیگر منتظر نمان"
+
+msgid "Choose at least one language."
+msgstr "دست‌کم یک زبان انتخاب کنید."
+
+msgid "Saving the page…"
+msgstr "در حال ذخیرهٔ برگه…"
+
+msgid "The page could not be saved, so nothing was started. Save it first, then try again."
+msgstr "برگه ذخیره نشد، پس چیزی شروع نشد. ابتدا آن را ذخیره کنید، سپس دوباره امتحان کنید."
+
+msgid "One moment…"
+msgstr "یک لحظه…"
+
+msgid "The site did not answer. Try again; if it goes on, reload the page."
+msgstr "سایت پاسخ نداد. دوباره امتحان کنید؛ اگر ادامه داشت، صفحه را دوباره بارگذاری کنید."
+
+msgid "Publish now anyway"
+msgstr "در هر حال منتشر کن"
+
+msgid "Publish now? Visitors will see the original text where a translation is missing."
+msgstr "همین حالا منتشر شود؟ جایی که ترجمه نیست، بازدیدکنندگان متن اصلی را می‌بینند."
+
+msgid "Yes, publish"
+msgstr "بله، منتشر کن"
+
+msgid "No, keep waiting"
+msgstr "نه، منتظر بمان"
+
+msgid "«Cancel» stops waiting: the page stays unpublished and the translations made so far are kept."
+msgstr "«لغو» انتظار را متوقف می‌کند: برگه منتشرنشده می‌ماند و ترجمه‌های انجام‌شده تا اینجا نگه داشته می‌شوند."
+
+msgid "Keep waiting"
+msgstr "ادامهٔ انتظار"
+
+msgid "Read the translations"
+msgstr "خواندن ترجمه‌ها"
+
+msgid "Correct them"
+msgstr "اصلاح آن‌ها"
+
+msgid "Approve"
+msgstr "تأیید"
+
+msgid "Still missing"
+msgstr "هنوز مانده"
+
+msgid "View the page"
+msgstr "دیدن برگه"
+
+msgid "Waiting: %1$s of %2$s"
+msgstr "در انتظار: %1$s از %2$s"
+
+msgid "Stop waiting"
+msgstr "پایان انتظار"
+
+msgid "Needs you"
+msgstr "منتظر اقدام شما"
+
+msgid "The translations changed while you were reading them: look at them once more, then approve."
+msgstr "هنگام خواندن شما، ترجمه‌ها تغییر کردند: یک بار دیگر نگاهشان کنید، سپس تأیید کنید."
+
+msgid "Published on %1$s, with %2$d of %3$d languages ready."
+msgstr "در %1$s منتشر شد، با %2$d زبان آماده از %3$d زبان."
+
+msgid "This page stopped waiting: its time ran out before the translations were ready. It is still unpublished."
+msgstr "این برگه دیگر منتظر نیست: پیش از آماده شدن ترجمه‌ها مهلتش تمام شد. هنوز منتشر نشده است."
+
+msgid "Asked by %1$s on %2$s."
+msgstr "درخواست %1$s در %2$s."
+
+msgid "Not before %s."
+msgstr "نه زودتر از %s."
+
+msgid "This page is not translated into this language"
+msgstr "این برگه به این زبان ترجمه نمی‌شود"
+
+msgid "%1$d of %2$d sentences"
+msgstr "%1$d از %2$d جمله"
+
+msgid "Not read yet"
+msgstr "هنوز خوانده نشده"
+
+msgid "Open the page"
+msgstr "باز کردن برگه"
+
+msgid "stopped waiting: its time ran out before the translations were ready. It is still unpublished."
+msgstr "دیگر منتظر نیست: پیش از آماده شدن ترجمه‌ها مهلتش تمام شد. هنوز منتشر نشده است."
+
+msgid "Pages waiting for their translations:"
+msgstr "برگه‌هایی که منتظر ترجمه‌اند:"
+
+msgid "%d page is waiting for its translations: if you deactivate the plugin, it simply stays unpublished"
+msgid_plural "%d pages are waiting for their translations: if you deactivate the plugin, they simply stay unpublished"
+msgstr[0] "%d برگه منتظر ترجمه است: اگر افزونه را غیرفعال کنید، فقط منتشرنشده می‌ماند"
+msgstr[1] "%d برگه منتظر ترجمه‌اند: اگر افزونه را غیرفعال کنید، فقط منتشرنشده می‌مانند"
+
+msgid "Waiting for translations: %1$d of %2$d languages ready"
+msgstr "در انتظار ترجمه‌ها: %1$d از %2$d زبان آماده است"
+
+msgid "No engine on this site can translate by itself yet. The translator inside Chrome and Edge needs an open page, so the publication would wait for you."
+msgstr "هنوز هیچ موتوری در این سایت نمی‌تواند خودش ترجمه کند. مترجم داخل Chrome و Edge به یک برگهٔ باز نیاز دارد، پس انتشار منتظر شما می‌ماند."
+
+msgid "Your unpublished text is sent only to the engine you already use: %s."
+msgstr "متن منتشرنشدهٔ شما فقط به موتوری فرستاده می‌شود که از قبل استفاده می‌کنید: %s."
+
+msgid "MyMemory is a public service and may keep the sentences it translates."
+msgstr "MyMemory یک سرویس عمومی است و ممکن است جمله‌هایی را که ترجمه می‌کند نگه دارد."
+
+msgid "This page is already online, so there is nothing to hold back. Nothing was changed: new or edited sentences are translated as usual."
+msgstr "این برگه از قبل آنلاین است، پس چیزی برای نگه داشتن نیست. چیزی تغییر نکرد: جمله‌های جدید یا ویرایش‌شده مثل همیشه ترجمه می‌شوند."
+
+msgid "This page is private: visitors never see it, so there is nothing to wait for."
+msgstr "این برگه خصوصی است: بازدیدکنندگان هرگز آن را نمی‌بینند، پس چیزی برای انتظار نیست."
+
+msgid "Write something and save the page first."
+msgstr "ابتدا چیزی بنویسید و برگه را ذخیره کنید."
+
+msgid "This page is in the Trash."
+msgstr "این برگه در زباله‌دان است."
+
+msgid "Only someone who may publish this page can do this. Send it for review: the editor who approves it finds this button too."
+msgstr "فقط کسی که اجازهٔ انتشار این برگه را دارد می‌تواند این کار را بکند. آن را برای بازبینی بفرستید: ویرایشگری که تأییدش می‌کند هم این دکمه را می‌بیند."
+
+msgid "No language is online yet: choose at least one language to wait for."
+msgstr "هنوز هیچ زبانی آنلاین نیست: دست‌کم یک زبان برای انتظار انتخاب کنید."
+
+msgid "This kind of page cannot wait for its translations."
+msgstr "این نوع برگه نمی‌تواند منتظر ترجمه‌هایش بماند."
+
+msgid "Add a free AI key"
+msgstr "افزودن کلید رایگان هوش مصنوعی"
+
+msgid "Ask the administrator of the site."
+msgstr "از مدیر سایت بپرسید."
+
+msgid "TranslateRocket was switched off while this page was waiting, so nothing was published. Press «Keep waiting» to go on."
+msgstr "هنگام انتظار این برگه، TranslateRocket خاموش شد، پس چیزی منتشر نشد. برای ادامه «ادامهٔ انتظار» را بزنید."
+
+msgid "The person who pressed the button can no longer publish this page. Someone who can must press «Keep waiting»."
+msgstr "کسی که دکمه را زده بود دیگر نمی‌تواند این برگه را منتشر کند. کسی که می‌تواند باید «ادامهٔ انتظار» را بزند."
+
+msgid "The page was changed by someone who may not publish it. Read it again, then press «Keep waiting» to accept the changes."
+msgstr "برگه را کسی تغییر داده که اجازهٔ انتشار آن را ندارد. دوباره آن را بخوانید، سپس برای پذیرفتن تغییرات «ادامهٔ انتظار» را بزنید."
+
+msgid "The languages this page was waiting for are no longer on the site, or none is online. Choose the languages again."
+msgstr "زبان‌هایی که این برگه منتظرشان بود دیگر در سایت نیستند، یا هیچ‌کدام آنلاین نیست. زبان‌ها را دوباره انتخاب کنید."
+
+msgid "The page could not be read as a visitor sees it%s. It is tried again by itself."
+msgstr "برگه آن‌طور که بازدیدکننده می‌بیند خوانده نشد%s. خودش دوباره امتحان می‌شود."
+
+msgid "Everything is ready, but WordPress did not publish the page: another plugin may have stopped it. It is tried again by itself; you can also press «Publish now anyway»."
+msgstr "همه چیز آماده است، اما وردپرس برگه را منتشر نکرد: شاید افزونهٔ دیگری جلوی آن را گرفته باشد. خودش دوباره امتحان می‌شود؛ می‌توانید «در هر حال منتشر کن» را هم بزنید."
+
+msgid "No engine on this site can translate without an open browser. Translate this page yourself in Chrome or Edge, or add a free AI key: then it goes on by itself."
+msgstr "هیچ موتوری در این سایت نمی‌تواند بدون مرورگر باز ترجمه کند. این برگه را خودتان در Chrome یا Edge ترجمه کنید، یا یک کلید رایگان هوش مصنوعی اضافه کنید: بعد خودش ادامه می‌یابد."
+
+msgid "Today's limit of your engine is used up. It goes on by itself after %s. To finish sooner, add another engine."
+msgstr "سقف امروز موتور شما تمام شده است. پس از %s خودش ادامه می‌یابد. برای زودتر تمام شدن، موتور دیگری اضافه کنید."
+
+msgid "Today's limit of your engine is used up. It goes on by itself tomorrow. To finish sooner, add another engine."
+msgstr "سقف امروز موتور شما تمام شده است. فردا خودش ادامه می‌یابد. برای زودتر تمام شدن، موتور دیگری اضافه کنید."
+
+msgid "Your engine is not answering%s. It is tried again every ten minutes. Check the engine, or add another one."
+msgstr "موتور شما پاسخ نمی‌دهد%s. هر ده دقیقه دوباره امتحان می‌شود. موتور را بررسی کنید یا یکی دیگر اضافه کنید."
+
+msgid "Check the engines"
+msgstr "بررسی موتورها"
+
+msgid "Your engine could not translate the sentences below. Write them by hand, or mark them «keep as they are»: then it goes on by itself."
+msgstr "موتور شما نتوانست جمله‌های زیر را ترجمه کند. آن‌ها را دستی بنویسید یا نشان «همان‌طور بماند» را بزنید: بعد خودش ادامه می‌یابد."
+
+msgid "Everything is translated. Read the translations and approve each language: the page is published after the last one."
+msgstr "همه چیز ترجمه شده است. ترجمه‌ها را بخوانید و هر زبان را تأیید کنید: برگه پس از آخرین تأیید منتشر می‌شود."
+
+msgid "Everything is ready. The page goes online on %s, as you asked."
+msgstr "همه چیز آماده است. همان‌طور که خواستید، برگه در %s آنلاین می‌شود."
+
+msgid "Another translation is running on this site: this page is next."
+msgstr "ترجمهٔ دیگری در این سایت در جریان است: نوبت بعدی این برگه است."
+
+msgid "Translating in the background. You can close this page: it is published by itself when the last language is ready."
+msgstr "در حال ترجمه در پس‌زمینه. می‌توانید این صفحه را ببندید: وقتی آخرین زبان آماده شد، خودش منتشر می‌شود."
+
+msgid "Reading the page and preparing the translations. You can close this page."
+msgstr "در حال خواندن برگه و آماده کردن ترجمه‌ها. می‌توانید این صفحه را ببندید."
+
+msgid "The scheduled tasks of WordPress are not running on this site, so the work goes on only while this page is open. Keep it open, or ask your hosting to call wp-cron.php every few minutes."
+msgstr "کارهای زمان‌بندی‌شدهٔ وردپرس در این سایت اجرا نمی‌شوند، پس کار فقط تا وقتی این صفحه باز است پیش می‌رود. آن را باز نگه دارید، یا از هاست خود بخواهید هر چند دقیقه wp-cron.php را اجرا کند."
+
+msgid "Translate into %s"
+msgstr "ترجمه به %s"
+
+msgid "%1$s: %2$d of %3$d sentences"
+msgstr "%1$s: %2$d از %3$d جمله"
+
+msgid "[%1$s] «%2$s» was not published: its translations are not ready"
+msgstr "[%1$s] «%2$s» منتشر نشد: ترجمه‌هایش آماده نیست"
+
+msgid "[%1$s] «%2$s» is still waiting for its translations"
+msgstr "[%1$s] «%2$s» هنوز منتظر ترجمه‌هایش است"
+
+msgid "As you asked, the page stopped waiting. It is still unpublished and nothing was lost: you can press «Publish when translated» again."
+msgstr "همان‌طور که خواستید، برگه دیگر منتظر نیست. هنوز منتشر نشده و چیزی از دست نرفته است: می‌توانید دوباره «انتشار پس از ترجمه» را بزنید."
+
+msgid "The page is still unpublished and keeps waiting. Open it to see what is missing, publish it anyway or stop waiting:"
+msgstr "برگه هنوز منتشر نشده و همچنان منتظر است. آن را باز کنید تا ببینید چه کم است، در هر حال منتشرش کنید یا به انتظار پایان دهید:"
+
+msgid "your site showed another page in its place (a «coming soon» or maintenance page?)"
+msgstr "سایت شما برگهٔ دیگری به‌جای آن نشان داد (برگهٔ «به‌زودی» یا تعمیر و نگهداری؟)"
+
+msgid "no text was found on it (HTTP %d)"
+msgstr "هیچ متنی در آن پیدا نشد (HTTP %d)"
+
+msgid "your server answered HTTP %d"
+msgstr "سرور شما پاسخ HTTP %d داد"
+
+msgid "%s (waiting to be published)"
+msgstr "%s (در انتظار انتشار)"
+
+msgid "Next to WordPress' «Publish» there is a second button, «Publish when translated»: the new page stays unpublished, is translated in the background and goes online by itself only when every language is ready. You find it in the editor and in the quick actions of the Posts and Pages lists."
+msgstr "کنار دکمهٔ «انتشار» وردپرس دکمهٔ دومی هست، «انتشار پس از ترجمه»: برگهٔ جدید منتشرنشده می‌ماند، در پس‌زمینه ترجمه می‌شود و فقط وقتی همهٔ زبان‌ها آماده شدند خودش آنلاین می‌شود. آن را در ویرایشگر و در کارهای سریع فهرست‌های نوشته‌ها و برگه‌ها پیدا می‌کنید."
+
+msgid "Ready: next to «Publish» in the editor"
+msgstr "آماده: کنار «انتشار» در ویرایشگر"
+
+msgid "You get one e-mail, and a notice in WordPress. The page is never published only because time ran out."
+msgstr "یک ایمیل و یک اعلان در وردپرس دریافت می‌کنید. برگه هرگز فقط به‌خاطر تمام شدن مهلت منتشر نمی‌شود."
+
+msgid "On this site only administrators can use this button. You can still publish as usual."
+msgstr "در این سایت فقط مدیران می‌توانند از این دکمه استفاده کنند. شما همچنان می‌توانید مثل همیشه منتشر کنید."
+
+msgid "This button is now for administrators only. An administrator can press «Keep waiting» to go on."
+msgstr "این دکمه اکنون فقط برای مدیران است. یک مدیر می‌تواند برای ادامه «ادامهٔ انتظار» را بزند."
+
+msgid "Only administrators can use «Publish when translated»"
+msgstr "فقط مدیران می‌توانند از «انتشار پس از ترجمه» استفاده کنند"
+
+msgid "Off: everyone who may publish a page can use it, with your translation engine and its credit."
+msgstr "خاموش: هر کس اجازهٔ انتشار برگه را دارد می‌تواند از آن استفاده کند، با موتور ترجمه و اعتبار شما."
+
+msgid "Pills"
+msgstr "دکمه‌های بیضی"
+
+msgid "A rounded button for each language."
+msgstr "یک دکمهٔ گرد برای هر زبان."
+
+msgid "Segmented buttons"
+msgstr "دکمه‌های به‌هم‌پیوسته"
+
+msgid "One bar, the current language stands out."
+msgstr "یک نوار؛ زبان فعلی برجسته است."
+
+msgid "Tabs"
+msgstr "زبانه‌ها"
+
+msgid "A line under the current language."
+msgstr "یک خط زیر زبان فعلی."
+
+msgid "Plain text"
+msgstr "متن ساده"
+
+msgid "Only the names, like the links of your menu."
+msgstr "فقط نام‌ها، مثل پیوندهای فهرست شما."
+
+msgid "Codes"
+msgstr "کدها"
+
+msgid "EN / IT / DE: very little space."
+msgstr "EN / IT / DE: جای خیلی کمی می‌گیرد."
+
+msgid "Round flags"
+msgstr "پرچم‌های گرد"
+
+msgid "Only flags, a ring around the current one."
+msgstr "فقط پرچم‌ها، با حلقه‌ای دور پرچم فعلی."
+
+msgid "Two-language switch"
+msgstr "کلید دوزبانه"
+
+msgid "One tap to the other language."
+msgstr "با یک لمس به زبان دیگر."
+
+msgid "Cards"
+msgstr "کارت‌ها"
+
+msgid "A tile for each language, for a page."
+msgstr "یک کاشی برای هر زبان، مناسب یک برگه."
+
+msgid "Many languages under each other, for a footer."
+msgstr "زبان‌های زیاد زیر هم، برای پاورقی."
+
+msgid "List"
+msgstr "فهرست"
+
+msgid "One language per line, for a sidebar."
+msgstr "هر زبان در یک خط، برای ستون کناری."
+
+msgid "Drop-down"
+msgstr "فهرست کشویی"
+
+msgid "The current language, the others in a list."
+msgstr "زبان فعلی، و بقیه در یک فهرست."
+
+msgid "Flag and code"
+msgstr "پرچم و کد"
+
+msgid "A small button that opens the full names."
+msgstr "دکمه‌ای کوچک که نام‌های کامل را باز می‌کند."
+
+msgid "Globe"
+msgstr "کرهٔ زمین"
+
+msgid "Only an icon: the smallest of all."
+msgstr "فقط یک نماد: کوچک‌ترین گزینه."
+
+msgid "Tab at the edge"
+msgstr "زبانهٔ لبهٔ صفحه"
+
+msgid "Always at hand on the side of the screen."
+msgstr "همیشه در دسترس، در کنار صفحه."
+
+msgid "Accordion"
+msgstr "آکاردئون"
+
+msgid "Opens in place, for phone menus and sidebars."
+msgstr "در همان جا باز می‌شود، برای منوی موبایل و ستون کناری."
+
+msgid "Full-screen window"
+msgstr "پنجرهٔ تمام‌صفحه"
+
+msgid "All the languages on one page, with a search."
+msgstr "همهٔ زبان‌ها در یک صفحه، با جستجو."
+
+msgid "Side panel"
+msgstr "پنل کناری"
+
+msgid "Slides in from the side."
+msgstr "از کنار صفحه وارد می‌شود."
+
+msgid "Bottom sheet"
+msgstr "پنل پایین"
+
+msgid "Rises from the bottom on phones, a small window on computers."
+msgstr "در موبایل از پایین بالا می‌آید، در رایانه یک پنجرهٔ کوچک است."
+
+msgid "Reset this group"
+msgstr "بازنشانی این گروه"
+
+msgid "With your languages this design opens from a button in this place: there would be no room for all of them in a row."
+msgstr "با زبان‌های شما، این طرح در این جایگاه با یک دکمه باز می‌شود: جا برای همهٔ آن‌ها در یک ردیف نیست."
+
+msgid "This switch is for two languages. You have more, so «Segmented buttons» is used instead."
+msgstr "این کلید برای دو زبان است. شما بیشتر دارید، پس به‌جای آن از «دکمه‌های به‌هم‌پیوسته» استفاده می‌شود."
+
+msgid "The tab lives at the edge of the screen: choose a «Floating» place. In any other place it becomes a drop-down."
+msgstr "این زبانه در لبهٔ صفحه جا دارد: یکی از جایگاه‌های «شناور» را انتخاب کنید. در هر جای دیگر به فهرست کشویی تبدیل می‌شود."
+
+msgid "Every language is one tap away. It works without JavaScript."
+msgstr "هر زبان فقط یک لمس فاصله دارد. بدون JavaScript هم کار می‌کند."
+
+msgid "The languages open from a button. Without JavaScript the list opens all the same."
+msgstr "زبان‌ها با یک دکمه باز می‌شوند. بدون JavaScript هم فهرست باز می‌شود."
+
+msgid "Opening your home page as on a phone…"
+msgstr "در حال باز کردن صفحهٔ اصلی شما مثل موبایل…"
+
+msgid "Good: the languages are in your phone menu. We opened it on your home page and saw them."
+msgstr "خوب است: زبان‌ها در منوی موبایل شما هستند. آن را در صفحهٔ اصلی باز کردیم و دیدیمشان."
+
+msgid "Good: on a phone the languages are already in view, without opening the menu."
+msgstr "خوب است: در موبایل، زبان‌ها بدون باز کردن منو دیده می‌شوند."
+
+msgid "Your phone menu opens, but the languages are not in it: your theme shows another menu there."
+msgstr "منوی موبایل شما باز می‌شود، اما زبان‌ها در آن نیستند: پوستهٔ شما فهرست دیگری آنجا نشان می‌دهد."
+
+msgid "We could not find or open the phone menu of your theme on the home page, so we cannot say if the languages are in it. Look at the page on your phone."
+msgstr "نتوانستیم منوی موبایل پوستهٔ شما را در صفحهٔ اصلی پیدا یا باز کنیم، پس نمی‌توانیم بگوییم زبان‌ها در آن هستند یا نه. صفحه را در موبایل خود ببینید."
+
+msgid "The home page did not load in the check. Look at the page on your phone."
+msgstr "صفحهٔ اصلی هنگام بررسی بارگذاری نشد. صفحه را در موبایل خود ببینید."
+
+msgid "What you can do:"
+msgstr "چه کار می‌توانید بکنید:"
+
+msgid "Under «Also in these menus», above, tick the menu your theme shows on phones."
+msgstr "در بالا، زیر «همچنین در این منوها»، فهرستی را که پوستهٔ شما در موبایل نشان می‌دهد تیک بزنید."
+
+msgid "In Appearance → Menus, add the «Language switcher» item to that menu."
+msgstr "در نمایش ← فهرست‌ها، مورد «تغییردهنده زبان» را به آن فهرست اضافه کنید."
+
+msgid "In the Site Editor, look at which Navigation block the phone menu uses, and choose it under «Which menu»."
+msgstr "در ویرایشگر سایت ببینید منوی موبایل از کدام بلوک ناوبری استفاده می‌کند و آن را زیر «کدام فهرست» انتخاب کنید."
+
+msgid "Or let the switcher float on phones: it is always there, whatever the theme does."
+msgstr "یا بگذارید تغییردهنده در موبایل شناور باشد: هر کاری پوسته بکند، همیشه آنجاست."
+
+msgid "Float on phones"
+msgstr "شناور در موبایل"
+
+msgid "Done: on phones the switcher floats too. Save to keep it."
+msgstr "انجام شد: تغییردهنده در موبایل هم شناور است. برای ماندگار شدن، ذخیره کنید."
+
+msgid "All the languages in view"
+msgstr "همهٔ زبان‌ها در دید"
+
+msgid "They open from a button"
+msgstr "با یک دکمه باز می‌شوند"
+
+msgid "They open in a window"
+msgstr "در یک پنجره باز می‌شوند"
+
+msgid "Design"
+msgstr "طرح"
+
+msgid "Pick a design, choose the place below, save: done. The live preview shows it before you save."
+msgstr "یک طرح انتخاب کنید، جایگاه را در پایین برگزینید، ذخیره کنید: تمام. پیش‌نمایش زنده پیش از ذخیره آن را نشان می‌دهد."
+
+msgid "Every design is made of real links that visitors and search engines can follow, works with the keyboard and with screen readers, and takes the font of your theme. «Classic» is the switcher as it has always been: choose it to go back."
+msgstr "هر طرح از پیوندهای واقعی ساخته شده که بازدیدکنندگان و موتورهای جستجو می‌توانند دنبال کنند، با صفحه‌کلید و صفحه‌خوان کار می‌کند و قلم پوستهٔ شما را می‌گیرد. «کلاسیک» همان تغییردهندهٔ همیشگی است: برای برگشتن آن را انتخاب کنید."
+
+msgid "Classic"
+msgstr "کلاسیک"
+
+msgid "The layouts of the «Style» card below."
+msgstr "چیدمان‌های کارت «سبک» در پایین."
+
+msgid "Phone menu (☰)"
+msgstr "منوی موبایل (☰)"
+
+msgid "On phones most themes hide the menu behind the ☰ button. The languages go in there too, with a form made for fingers. The check opens your real home page as a phone does, presses ☰ and looks for the languages: it says honestly what it sees."
+msgstr "در موبایل، بیشتر پوسته‌ها فهرست را پشت دکمهٔ ☰ پنهان می‌کنند. زبان‌ها هم با شکلی مناسب انگشت به آنجا می‌روند. بررسی، صفحهٔ اصلی واقعی شما را مثل موبایل باز می‌کند، ☰ را می‌زند و دنبال زبان‌ها می‌گردد: صادقانه می‌گوید چه می‌بیند."
+
+msgid "Check my phone menu"
+msgstr "بررسی منوی موبایل من"
+
+msgid "Form in the phone menu"
+msgstr "شکل در منوی موبایل"
+
+msgid "Automatic, from the design"
+msgstr "خودکار، بر اساس طرح"
+
+msgid "Row of flags"
+msgstr "ردیف پرچم‌ها"
+
+msgid "Where in the phone menu"
+msgstr "کجای منوی موبایل"
+
+msgid "As in the header"
+msgstr "مثل سربرگ"
+
+msgid "At the top"
+msgstr "در بالا"
+
+msgid "At the bottom"
+msgstr "در پایین"
+
+msgid "After an item…"
+msgstr "بعد از یک مورد…"
+
+msgid "After this item"
+msgstr "بعد از این مورد"
+
+msgid "Float on phones too"
+msgstr "در موبایل هم شناور باشد"
+
+msgid "The way out when the theme keeps its phone menu for itself: on phones the switcher also floats in the bottom corner. On computers it stays only in the header."
+msgstr "راه چاره وقتی پوسته منوی موبایل را برای خودش نگه می‌دارد: در موبایل، تغییردهنده در گوشهٔ پایین هم شناور می‌شود. در رایانه فقط در سربرگ می‌ماند."
+
+msgid "What each language shows"
+msgstr "هر زبان چه چیزی نشان می‌دهد"
+
+msgid "names, code, flag"
+msgstr "نام‌ها، کد، پرچم"
+
+msgid "Tick what you want to see, in any combination. With nothing ticked, each design shows what suits it."
+msgstr "هر چه را می‌خواهید ببینید، با هر ترکیبی تیک بزنید. اگر چیزی تیک نخورده باشد، هر طرح آنچه را مناسبش است نشان می‌دهد."
+
+msgid "Its own name (Deutsch)"
+msgstr "نام خود زبان (Deutsch)"
+
+msgid "Name in the language of the page (German, Tedesco…)"
+msgstr "نام به زبان برگه (German, Tedesco…)"
+
+msgid "English name (German)"
+msgstr "نام انگلیسی (German)"
+
+msgid "Code (DE)"
+msgstr "کد (DE)"
+
+msgid "Your server has no «intl» extension of PHP, so the name in the language of the page is not available: the language’s own name is shown instead."
+msgstr "سرور شما افزونهٔ «intl» از PHP را ندارد، پس نام به زبان برگه در دسترس نیست: به‌جای آن نام خود زبان نشان داده می‌شود."
+
+msgid "Order and hidden languages"
+msgstr "ترتیب و زبان‌های پنهان"
+
+msgid "which come first, which stay out"
+msgstr "کدام‌ها اول می‌آیند، کدام‌ها بیرون می‌مانند"
+
+msgid "Drag a language, or use the arrows. Untick one to keep it out of the switcher: its pages stay online and in search engines. The language being read is always shown."
+msgstr "یک زبان را بکشید یا از پیکان‌ها استفاده کنید. تیک زبانی را بردارید تا در تغییردهنده نباشد: برگه‌هایش آنلاین و در موتورهای جستجو می‌مانند. زبانی که برگه به آن خوانده می‌شود همیشه نشان داده می‌شود."
+
+msgid "shape and size"
+msgstr "شکل و اندازه"
+
+msgid "For every flag of this switcher. Your own flags, chosen in «Languages», take the same shape."
+msgstr "برای همهٔ پرچم‌های این تغییردهنده. پرچم‌های خودتان که در «زبان‌ها» انتخاب کرده‌اید هم همین شکل را می‌گیرند."
+
+msgid "Shape"
+msgstr "شکل"
+
+msgid "As in the design"
+msgstr "مثل طرح"
+
+msgid "Rectangle"
+msgstr "مستطیل"
+
+msgid "Rounded rectangle"
+msgstr "مستطیل با گوشه‌های گرد"
+
+msgid "Circle"
+msgstr "دایره"
+
+msgid "Width in pixels"
+msgstr "عرض به پیکسل"
+
+msgid "Button and search"
+msgstr "دکمه و جستجو"
+
+msgid "for the designs that open"
+msgstr "برای طرح‌هایی که باز می‌شوند"
+
+msgid "What the button says before it is opened, and when a search field helps to find a language."
+msgstr "اینکه دکمه پیش از باز شدن چه می‌گوید و کادر جستجو چه وقت به پیدا کردن زبان کمک می‌کند."
+
+msgid "The button shows"
+msgstr "دکمه نشان می‌دهد"
+
+msgid "Flag and current language"
+msgstr "پرچم و زبان فعلی"
+
+msgid "Globe only"
+msgstr "فقط کرهٔ زمین"
+
+msgid "Globe and code"
+msgstr "کرهٔ زمین و کد"
+
+msgid "Globe and current language"
+msgstr "کرهٔ زمین و زبان فعلی"
+
+msgid "Globe and a word"
+msgstr "کرهٔ زمین و یک واژه"
+
+msgid "A word"
+msgstr "یک واژه"
+
+msgid "The word"
+msgstr "آن واژه"
+
+msgid "Automatic: from 10 languages"
+msgstr "خودکار: از ۱۰ زبان به بالا"
+
+msgid "Always"
+msgstr "همیشه"
+
+msgid "Never"
+msgstr "هرگز"
+
+msgid "Same as on the computer"
+msgstr "مثل رایانه"
+
+msgid "Another design on phones"
+msgstr "طرحی دیگر در موبایل"
+
+msgid "below 783 pixels"
+msgstr "زیر ۷۸۳ پیکسل"
+
+msgid "For example a row of names on the computer and a bottom sheet on the phone. In the header the phone has the ☰ menu, with its own form in «Placement»."
+msgstr "برای نمونه، یک ردیف نام در رایانه و یک پنل پایین در موبایل. در سربرگ، موبایل منوی ☰ را دارد که شکل خودش را در «جایگذاری» دارد."
+
+msgid "Design on phones"
+msgstr "طرح در موبایل"
+
+msgid "its own colours"
+msgstr "رنگ‌های خودش"
+
+msgid "The language being read stands out by itself. Give it your colours here; if you choose only the background, the text is made readable for you."
+msgstr "زبانی که برگه به آن خوانده می‌شود خودش برجسته می‌شود. اینجا رنگ‌های خود را به آن بدهید؛ اگر فقط پس‌زمینه را انتخاب کنید، متن برای شما خوانا می‌شود."
+
+msgid "Dark colours"
+msgstr "رنگ‌های تیره"
+
+msgid "for dark sites and dark devices"
+msgstr "برای سایت‌های تیره و دستگاه‌های در حالت تیره"
+
+msgid "«Follow the device» uses these colours when the visitor’s phone or computer is in dark mode: choose it only if your theme turns dark too."
+msgstr "«پیروی از دستگاه» وقتی موبایل یا رایانهٔ بازدیدکننده در حالت تیره است از این رنگ‌ها استفاده می‌کند: فقط اگر پوستهٔ شما هم تیره می‌شود آن را انتخاب کنید."
+
+msgid "Use dark colours"
+msgstr "استفاده از رنگ‌های تیره"
+
+msgid "Follow the device"
+msgstr "پیروی از دستگاه"
+
+msgid "Space"
+msgstr "فاصله"
+
+msgid "between and inside the languages"
+msgstr "بین زبان‌ها و درون آن‌ها"
+
+msgid "On phones every language stays at least 44 pixels tall, so it is easy to touch."
+msgstr "در موبایل، بلندی هر زبان دست‌کم ۴۴ پیکسل می‌ماند تا لمس آن آسان باشد."
+
+msgid "Between the languages (pixels)"
+msgstr "بین زبان‌ها (پیکسل)"
+
+msgid "Inside each language"
+msgstr "درون هر زبان"
+
+msgid "Normal"
+msgstr "معمولی"
+
+msgid "Compact"
+msgstr "فشرده"
+
+msgid "Roomy"
+msgstr "جادار"
+
+msgid "As on the Switcher screen"
+msgstr "مثل صفحهٔ تغییردهنده زبان"
+
+msgid "%1$s of %2$s free characters this month"
+msgstr "%1$s از %2$s نویسهٔ رایگان این ماه"
+
+msgid "%s characters this month"
+msgstr "%s نویسه در این ماه"
+
+msgid "1,000,000 characters free, once, then paid (older «API Free» keys: 500,000 a month)"
+msgstr "۱٬۰۰۰٬۰۰۰ نویسهٔ رایگان، یک بار، سپس پولی (کلیدهای قدیمی‌تر «API Free»: ماهی ۵۰۰٬۰۰۰)"
+
+msgid "2,000,000 characters a month with the free Azure plan «F0», then it stops until the next month"
+msgstr "ماهی ۲٬۰۰۰٬۰۰۰ نویسه با طرح رایگان «F0» در Azure، سپس تا ماه بعد متوقف می‌شود"
+
+msgid "A free Azure account and the key of its Translator"
+msgstr "یک حساب رایگان Azure و کلید Translator آن"
+
+msgid "A new DeepL developer key gives 1,000,000 characters free, once. Free keys end in “:fx”. With the key saved, the characters used and left show below."
+msgstr "کلید جدید توسعه‌دهندهٔ DeepL یک بار ۱٬۰۰۰٬۰۰۰ نویسهٔ رایگان می‌دهد. کلیدهای رایگان با “:fx” تمام می‌شوند. با ذخیرهٔ کلید، نویسه‌های مصرف‌شده و باقی‌مانده در پایین نشان داده می‌شوند."
+
+msgid "Add a free AI key (Groq, Cloudflare or OpenRouter): it translates many sentences at once."
+msgstr "یک کلید رایگان هوش مصنوعی اضافه کنید (Groq، Cloudflare یا OpenRouter): جمله‌های زیادی را یکجا ترجمه می‌کند."
+
+msgid "As pricing tier choose <strong>Free F0</strong>."
+msgstr "برای سطح قیمت، <strong>Free F0</strong> را انتخاب کنید."
+
+msgid "Azure plan"
+msgstr "طرح Azure"
+
+msgid "Delete the selected copies for good? This cannot be undone. The original pages stay."
+msgstr "نسخه‌های انتخاب‌شده برای همیشه حذف شوند؟ این کار قابل واگرد نیست. برگه‌های اصلی می‌مانند."
+
+msgid "Every step with pictures: %s."
+msgstr "همهٔ مراحل با تصویر: %s."
+
+msgid "FREE · with a limit"
+msgstr "رایگان · با سقف"
+
+msgid "Free (F0)"
+msgstr "رایگان (F0)"
+
+msgid "Guide to this screen, with pictures"
+msgstr "راهنمای این صفحه، با تصویر"
+
+msgid "Has a free tier with limits: create a key in Google AI Studio. Google does not allow the free tier for sites aimed at the EU, Switzerland or the UK."
+msgstr "سطح رایگان با محدودیت دارد: در Google AI Studio یک کلید بسازید. Google سطح رایگان را برای سایت‌هایی که مخاطبشان اتحادیهٔ اروپا، سوئیس یا بریتانیاست مجاز نمی‌داند."
+
+msgid "How to get this key, step by step"
+msgstr "چطور این کلید را بگیرید، گام به گام"
+
+msgid "Microsoft (Azure)"
+msgstr "Microsoft (Azure)"
+
+msgid "Open %s, sign in with a Microsoft account and create a «Translator» resource."
+msgstr "%s را باز کنید، با یک حساب Microsoft وارد شوید و یک منبع «Translator» بسازید."
+
+msgid "Open <strong>Keys and Endpoint</strong> and copy <strong>KEY 1</strong> and the <strong>Location/Region</strong> into the two fields here."
+msgstr "<strong>Keys and Endpoint</strong> را باز کنید و <strong>KEY 1</strong> و <strong>Location/Region</strong> را در دو کادر اینجا کپی کنید."
+
+msgid "PAID"
+msgstr "پولی"
+
+msgid "Paid"
+msgstr "پولی"
+
+msgid "Paid (S1 or higher)"
+msgstr "پولی (S1 یا بالاتر)"
+
+msgid "Region of your resource (for example swedencentral)"
+msgstr "منطقهٔ منبع شما (برای نمونه swedencentral)"
+
+msgid "Report a problem"
+msgstr "گزارش مشکل"
+
+msgid "Show the engines by cost"
+msgstr "نمایش موتورها بر اساس هزینه"
+
+msgid "The official translator of Microsoft, with your own Azure key. The free plan «F0» gives 2 million characters a month and then stops by itself. Azure asks for a card to check who you are."
+msgstr "مترجم رسمی Microsoft، با کلید Azure خودتان. طرح رایگان «F0» ماهی ۲ میلیون نویسه می‌دهد و سپس خودش متوقف می‌شود. Azure برای تأیید هویت شما کارت می‌خواهد."
+
+msgid "TranslateRocket stops a little before 2 million characters a month"
+msgstr "TranslateRocket کمی پیش از ۲ میلیون نویسه در ماه متوقف می‌شود"
+
+msgid "Without a key the free engine (MyMemory) translates about %s characters a day for the whole site, all languages together: many languages or many pages take long. Faster and still free: start with 1–2 languages, or add a free AI key (Groq, Cloudflare or OpenRouter) in AI Translation. The time is an estimate from the sentences read on your pages so far, for what is still to translate — not a promise."
+msgstr "بدون کلید، موتور رایگان (MyMemory) روزانه حدود %s نویسه برای کل سایت، همهٔ زبان‌ها با هم، ترجمه می‌کند: زبان‌های زیاد یا برگه‌های زیاد طول می‌کشد. سریع‌تر و باز هم رایگان: با ۱ تا ۲ زبان شروع کنید، یا یک کلید رایگان هوش مصنوعی (Groq، Cloudflare یا OpenRouter) در «ترجمه با هوش مصنوعی» اضافه کنید. زمان، برآوردی از روی جمله‌هایی است که تا اینجا در برگه‌های شما خوانده شده، برای آنچه هنوز باید ترجمه شود — نه یک قول."
+
+msgid "no monthly stop: Microsoft bills what you use"
+msgstr "بدون توقف ماهانه: Microsoft به اندازهٔ مصرف شما صورت‌حساب می‌فرستد"
+
+msgid "the Microsoft key guide"
+msgstr "راهنمای کلید Microsoft"
+
+msgid "the key or the region is not right. Copy both from «Keys and Endpoint» in Azure."
+msgstr "کلید یا منطقه درست نیست. هر دو را از «Keys and Endpoint» در Azure کپی کنید."
+
+msgid "this month's free share is used: the next provider in your chain carries on"
+msgstr "سهم رایگان این ماه مصرف شده است: ارائه‌دهندهٔ بعدی در زنجیرهٔ شما کار را ادامه می‌دهد"
+
+msgid "Profile"
+msgstr "نمایه"
+
+msgid "Automation"
+msgstr "خودکارسازی"
+
+msgid "Pro"
+msgstr "Pro"
+
+msgid "Background"
+msgstr "پس‌زمینه"
+
+msgid "Bottom left"
+msgstr "پایین چپ"
+
+msgid "Bottom right"
+msgstr "پایین راست"
+
+msgid "Floating switcher"
+msgstr "تغییردهنده شناور"
+
+msgid "Hover"
+msgstr "با رفتن نشانگر"
+
+msgid "Position"
+msgstr "جایگاه"
+
+msgid "Rounded"
+msgstr "گرد"
+
+msgid "Top left"
+msgstr "بالا چپ"
+
+msgid "missing"
+msgstr "ترجمه‌نشده"
+
+msgid "Menu background"
+msgstr "پس‌زمینه منو"
+
+msgid "Open this phrase in Google Translate"
+msgstr "این عبارت را در Google Translate باز کنید"
+
+msgid "Results"
+msgstr "نتایج"
+
+msgid "The other models of Z.ai are paid, so none was chosen for you."
+msgstr "مدل‌های دیگر Z.ai پولی هستند، پس هیچ‌کدام به‌جای شما انتخاب نشد."
+
+msgid "free"
+msgstr "رایگان"
+
+msgid "paid"
+msgstr "پولی"
+
+msgid "The free model %s is not in this list. Press «Test this text» to see whether it still answers: every model listed here is paid."
+msgstr "مدل رایگان %s در این فهرست نیست. «آزمایش این متن» را بزنید تا ببینید هنوز پاسخ می‌دهد یا نه: همهٔ مدل‌های این فهرست پولی هستند."
+
+msgid "Save the address of the server and choose a model first."
+msgstr "اول نشانی سرور را ذخیره و یک مدل انتخاب کنید."
+
+msgid "With your own Z.ai key. Its model GLM-4.7-Flash is free and takes one request at a time, so a large site needs patience. The other GLM models are paid: TranslateRocket uses one only if you choose it."
+msgstr "با کلید Z.ai خودتان. مدل GLM-4.7-Flash آن رایگان است و هر بار یک درخواست می‌پذیرد، پس برای سایت بزرگ باید صبور بود. مدل‌های دیگر GLM پولی هستند: TranslateRocket فقط در صورتی از آن‌ها استفاده می‌کند که خودتان انتخاب کنید."
+
+msgid "Who receives your texts: JINGSHENG HENGXING TECHNOLOGY PTE. LTD., Singapore, which says it generally processes the data in Singapore and does not train its models on texts sent through the API, except to prevent abuse and for safety."
+msgstr "چه کسی متن‌های شما را دریافت می‌کند: JINGSHENG HENGXING TECHNOLOGY PTE. LTD.، سنگاپور، که اعلام می‌کند داده‌ها را معمولاً در سنگاپور پردازش می‌کند و مدل‌هایش را با متن‌های فرستاده‌شده از راه API آموزش نمی‌دهد، مگر برای جلوگیری از سوءاستفاده و برای ایمنی."
+
+msgid "Open %s and sign in."
+msgstr "%s را باز کنید و وارد شوید."
+
+msgid "Create an API key and copy it into «API key». Not the key of a «Coding Plan»: that one works only in coding programs."
+msgstr "یک کلید API بسازید و آن را در «کلید API» کپی کنید. کلید «Coding Plan» را نگذارید: آن کلید فقط در برنامه‌های کدنویسی کار می‌کند."
+
+msgid "Save, then press <strong>Test this text</strong>."
+msgstr "ذخیره کنید، سپس <strong>آزمایش این متن</strong> را بزنید."
+
+msgid "Before you start, read their %1$s and %2$s."
+msgstr "پیش از شروع، %1$s و %2$s آن‌ها را بخوانید."
+
+msgid "terms"
+msgstr "شرایط استفاده"
+
+msgid "Your own AI server"
+msgstr "سرور هوش مصنوعی خودتان"
+
+msgid "not set up yet"
+msgstr "هنوز تنظیم نشده"
+
+msgid "A Z.ai key"
+msgstr "یک کلید Z.ai"
+
+msgid "Z.ai (Singapore)"
+msgstr "Z.ai (سنگاپور)"
+
+msgid "An AI program such as Ollama or LM Studio, on a computer your website can reach"
+msgstr "یک برنامهٔ هوش مصنوعی مانند Ollama یا LM Studio، روی رایانه‌ای که سایت شما به آن دسترسی دارد"
+
+msgid "Your own computer"
+msgstr "رایانهٔ خودتان"
+
+msgid "Free models GLM-4.7-Flash and GLM-4.5-Flash, one request at a time; the other GLM models are paid"
+msgstr "مدل‌های رایگان GLM-4.7-Flash و GLM-4.5-Flash، هر بار یک درخواست؛ مدل‌های دیگر GLM پولی هستند"
+
+msgid "Runs on your own computer: no bill and no daily limit"
+msgstr "روی رایانهٔ خودتان اجرا می‌شود: بدون صورت‌حساب و بدون محدودیت روزانه"
+
+msgid "You chose a paid model: Z.ai bills what you use"
+msgstr "یک مدل پولی انتخاب کرده‌اید: Z.ai هزینهٔ مصرف شما را می‌گیرد"
+
+msgid "How to set it up, step by step"
+msgstr "راه‌اندازی، گام به گام"
+
+msgid "Write the address of the server and save first."
+msgstr "اول نشانی سرور را بنویسید و ذخیره کنید."
+
+msgid "The server answers, but it has no model for text yet. Download one in the AI program (Ollama: «ollama pull» and the name; LM Studio: the search page), then test again."
+msgstr "سرور پاسخ می‌دهد، اما هنوز مدلی برای متن ندارد. یکی را در برنامهٔ هوش مصنوعی دانلود کنید (Ollama: «ollama pull» و نام مدل؛ LM Studio: صفحهٔ جستجو)، سپس دوباره آزمایش کنید."
+
+msgid "The server answers and has %d model. Choose it below and save."
+msgid_plural "The server answers and has %d models. Choose one below and save."
+msgstr[0] "سرور پاسخ می‌دهد و %d مدل دارد. آن را در پایین انتخاب و ذخیره کنید."
+msgstr[1] "سرور پاسخ می‌دهد و %d مدل دارد. یکی را در پایین انتخاب و ذخیره کنید."
+
+msgid "The server answers, but it does not have the model %s any more. Choose another one below and save."
+msgstr "سرور پاسخ می‌دهد، اما دیگر مدل %s را ندارد. مدل دیگری را در پایین انتخاب و ذخیره کنید."
+
+msgid "The server answers and has the model %s. Press «Test this text» to try a translation: the first one can take a minute, while the model is loaded."
+msgstr "سرور پاسخ می‌دهد و مدل %s را دارد. برای امتحان یک ترجمه «آزمایش این متن» را بزنید: اولی ممکن است یک دقیقه طول بکشد تا مدل بارگذاری شود."
+
+msgid "Careful: this address is on the Internet and starts with http, so your texts and your key travel without encryption. Use https."
+msgstr "توجه: این نشانی در اینترنت است و با http شروع می‌شود، پس متن‌ها و کلید شما بدون رمزنگاری فرستاده می‌شوند. از https استفاده کنید."
+
+msgid "Translates with an AI program on a computer of yours: Ollama, LM Studio, vLLM, llama.cpp or another one that speaks the OpenAI format. Your texts go to that computer and nowhere else."
+msgstr "با یک برنامهٔ هوش مصنوعی روی رایانهٔ خودتان ترجمه می‌کند: Ollama، LM Studio، vLLM، llama.cpp یا هر برنامهٔ دیگری که قالب OpenAI را پشتیبانی کند. متن‌های شما فقط به همان رایانه می‌روند و نه جای دیگر."
+
+msgid "Your website must be able to reach that computer."
+msgstr "سایت شما باید بتواند به آن رایانه دسترسی داشته باشد."
+
+msgid "It works when both are on the same machine or on the same network. If your website is at a hosting company and the AI is on your computer at home, it does not work without extra setup."
+msgstr "وقتی کار می‌کند که هر دو روی یک دستگاه یا در یک شبکه باشند. اگر سایت شما نزد شرکت هاستینگ است و هوش مصنوعی روی رایانهٔ خانه، بدون تنظیمات اضافی کار نمی‌کند."
+
+msgid "Address of the server"
+msgstr "نشانی سرور"
+
+msgid "Set by the administrator of the network. Only they can change it."
+msgstr "مدیر شبکه آن را تعیین کرده است. فقط او می‌تواند تغییرش دهد."
+
+msgid "Not set. On a network of sites only the administrator of the network can set it."
+msgstr "تعیین نشده. در شبکه‌ای از سایت‌ها فقط مدیر شبکه می‌تواند آن را تعیین کند."
+
+msgid "The address was not saved."
+msgstr "نشانی ذخیره نشد."
+
+msgid "On the same machine as the website:"
+msgstr "روی همان دستگاهی که سایت روی آن است:"
+
+msgid "On another computer of the same network, its address in place of «localhost»:"
+msgstr "روی رایانهٔ دیگری در همان شبکه، نشانی آن به‌جای «localhost»:"
+
+msgid "Key (only if the server asks for one)"
+msgstr "کلید (فقط اگر سرور بخواهد)"
+
+msgid "Ollama and LM Studio normally have none: leave it empty."
+msgstr "Ollama و LM Studio معمولاً کلیدی ندارند: خالی بگذارید."
+
+msgid "Asking the server…"
+msgstr "در حال پرسیدن از سرور…"
+
+msgid "The address or the key changed: save first, the test uses what is saved."
+msgstr "نشانی یا کلید تغییر کرده است: اول ذخیره کنید، آزمایش از مقدار ذخیره‌شده استفاده می‌کند."
+
+msgid "The test did not finish. Reload the page and try again."
+msgstr "آزمایش تمام نشد. صفحه را دوباره بارگذاری و دوباره امتحان کنید."
+
+msgid "Test the connection"
+msgstr "آزمایش اتصال"
+
+msgid "The list comes from the server: save the address, press «Test the connection», choose a model and save again."
+msgstr "فهرست از سرور می‌آید: نشانی را ذخیره کنید، «آزمایش اتصال» را بزنید، یک مدل انتخاب کنید و دوباره ذخیره کنید."
+
+msgid "Longest wait for an answer"
+msgstr "بیشترین انتظار برای پاسخ"
+
+msgid "%d minute"
+msgid_plural "%d minutes"
+msgstr[0] "%d دقیقه"
+msgstr[1] "%d دقیقه"
+
+msgid "A computer without a powerful graphics card needs time. TranslateRocket sends five sentences at a time."
+msgstr "رایانه‌ای که کارت گرافیک قوی ندارد به زمان نیاز دارد. TranslateRocket هر بار پنج جمله می‌فرستد."
+
+msgid "Requests today: %1$s (sentences: %2$s)"
+msgstr "درخواست‌های امروز: %1$s (جمله‌ها: %2$s)"
+
+msgid "The address is not right. Write it like this: http://192.168.1.20:11434/v1 — http or https, no user name, no question mark."
+msgstr "نشانی درست نیست. آن را این‌طور بنویسید: http://192.168.1.20:11434/v1 — با http یا https، بدون نام کاربری و بدون علامت سؤال."
+
+msgid "This address is not allowed: it is one of those where cloud servers keep their own secrets, or not the address of a computer. For this same machine write localhost."
+msgstr "این نشانی مجاز نیست: یا از نشانی‌هایی است که سرورهای ابری اسرار خود را در آن‌ها نگه می‌دارند، یا نشانی یک رایانه نیست. برای همین دستگاه بنویسید localhost."
+
+msgid "Your website does not know this computer name. Write its IP address instead, for example 192.168.1.20."
+msgstr "سایت شما این نام رایانه را نمی‌شناسد. به‌جای آن نشانی IP را بنویسید، مثلاً 192.168.1.20."
+
+msgid "This WordPress does not allow requests to other addresses (WP_HTTP_BLOCK_EXTERNAL in wp-config.php). Add the server to WP_ACCESSIBLE_HOSTS."
+msgstr "این وردپرس اجازهٔ درخواست به نشانی‌های دیگر را نمی‌دهد (WP_HTTP_BLOCK_EXTERNAL در wp-config.php). سرور را به WP_ACCESSIBLE_HOSTS اضافه کنید."
+
+msgid "The secure connection failed: the certificate of the server is not valid for your website. On your own network you can use http instead of https."
+msgstr "اتصال امن برقرار نشد: گواهی سرور برای سایت شما معتبر نیست. در شبکهٔ خودتان می‌توانید به‌جای https از http استفاده کنید."
+
+msgid "Your website cannot reach this server. Check that the AI program is running and that its server is switched on, that the address and the port are right, and that no firewall is in between. If your website is at a hosting company, it cannot see a computer at your home or office without extra setup: see the guide."
+msgstr "سایت شما به این سرور دسترسی ندارد. بررسی کنید که برنامهٔ هوش مصنوعی در حال اجرا و سرور آن روشن باشد، نشانی و درگاه درست باشند و دیوار آتشی در میان نباشد. اگر سایت شما نزد شرکت هاستینگ است، بدون تنظیمات اضافی نمی‌تواند رایانهٔ خانه یا دفتر شما را ببیند: راهنما را ببینید."
+
+msgid "The server is there, but the model did not finish in time. The next request will be smaller. You can also choose a longer wait, or a smaller model."
+msgstr "سرور در دسترس است، اما مدل به‌موقع تمام نکرد. درخواست بعدی کوچک‌تر خواهد بود. می‌توانید انتظار طولانی‌تر یا مدل کوچک‌تری هم انتخاب کنید."
+
+msgid "This address sends to another one, and TranslateRocket does not follow it. Write the final address of the server."
+msgstr "این نشانی به نشانی دیگری هدایت می‌کند و TranslateRocket آن را دنبال نمی‌کند. نشانی نهایی سرور را بنویسید."
+
+msgid "The server asks for a key, or refuses this one. Write the key you set when you started the server."
+msgstr "سرور کلید می‌خواهد یا این کلید را نمی‌پذیرد. کلیدی را بنویسید که هنگام راه‌اندازی سرور تعیین کرده‌اید."
+
+msgid "The server does not have this model. Press «Test the connection» and choose one from its list."
+msgstr "سرور این مدل را ندارد. «آزمایش اتصال» را بزنید و یکی را از فهرست آن انتخاب کنید."
+
+msgid "Something answers at this address, but not where an AI server should. The address usually ends with /v1."
+msgstr "چیزی در این نشانی پاسخ می‌دهد، اما نه در جایی که یک سرور هوش مصنوعی باید پاسخ دهد. نشانی معمولاً به /v1 ختم می‌شود."
+
+msgid "Something answers at this address, but it is not an AI server of the expected type (OpenAI-compatible). Check the address and the port."
+msgstr "چیزی در این نشانی پاسخ می‌دهد، اما سرور هوش مصنوعی از نوع مورد انتظار (سازگار با OpenAI) نیست. نشانی و درگاه را بررسی کنید."
+
+msgid "The server answered without a translation. Some models only «think» and never get to the answer: choose another model, or a longer wait."
+msgstr "سرور بدون ترجمه پاسخ داد. بعضی مدل‌ها فقط «فکر می‌کنند» و هرگز به پاسخ نمی‌رسند: مدل دیگر یا انتظار طولانی‌تری انتخاب کنید."
+
+msgid "The answer of the server was far too long and was dropped."
+msgstr "پاسخ سرور بیش از حد بلند بود و کنار گذاشته شد."
+
+msgid "The AI server answered with an error. Look at the window of the AI program: it says why. Often the model is too large for the memory of that computer."
+msgstr "سرور هوش مصنوعی با خطا پاسخ داد. به پنجرهٔ برنامهٔ هوش مصنوعی نگاه کنید: علت را می‌گوید. اغلب مدل برای حافظهٔ آن رایانه بیش از حد بزرگ است."
+
+msgid "Z.ai takes one request at a time, and another translation of this site is using it now. Wait a minute and try again."
+msgstr "Z.ai هر بار یک درخواست می‌پذیرد و اکنون ترجمهٔ دیگری در همین سایت از آن استفاده می‌کند. یک دقیقه صبر کنید و دوباره امتحان کنید."
+
+msgid "This Z.ai model is paid and your account has no balance. Choose the free model %s, or add credit on Z.ai."
+msgstr "این مدل Z.ai پولی است و حساب شما موجودی ندارد. مدل رایگان %s را انتخاب کنید، یا در Z.ai اعتبار اضافه کنید."
+
+msgid "Z.ai does not offer this model any more, or your key cannot use it. TranslateRocket never moves you to a paid model by itself: choose a model on AI Translation."
+msgstr "Z.ai دیگر این مدل را ارائه نمی‌دهد، یا کلید شما نمی‌تواند از آن استفاده کند. TranslateRocket هرگز خودسرانه شما را به مدل پولی منتقل نمی‌کند: در «ترجمه با هوش مصنوعی» یک مدل انتخاب کنید."
+
+msgid "Z.ai does not accept this key for this model. Use a normal API key, not one of a coding plan, and check your account on Z.ai."
+msgstr "Z.ai این کلید را برای این مدل نمی‌پذیرد. از یک کلید API معمولی استفاده کنید، نه کلید «coding plan»، و حساب خود را در Z.ai بررسی کنید."
+
+msgid "The usage limit of your Z.ai account is reached. TranslateRocket asks again in an hour; meanwhile the next engine in your chain carries on, if there is one."
+msgstr "سقف استفادهٔ حساب Z.ai شما پر شده است. TranslateRocket یک ساعت دیگر دوباره درخواست می‌کند؛ در این فاصله موتور بعدی زنجیرهٔ شما، اگر باشد، کار را ادامه می‌دهد."
+
+msgid "Z.ai asks to slow down: its free models take one request at a time, and at busy hours it can be full. Try again in a minute; a translation already running goes on by itself after a short pause."
+msgstr "Z.ai می‌خواهد سرعت کم شود: مدل‌های رایگان آن هر بار یک درخواست می‌پذیرند و در ساعت‌های شلوغ ممکن است پر باشند. یک دقیقه دیگر دوباره امتحان کنید؛ ترجمه‌ای که در حال اجراست پس از مکثی کوتاه خودش ادامه می‌یابد."
+
+msgid "The countdown needs a date that exists, written like this: %s. Only people who write on this site see this message."
+msgstr "شمارش معکوس به تاریخی نیاز دارد که وجود داشته باشد و این‌طور نوشته شود: %s. این پیام را فقط کسانی می‌بینند که در این سایت می‌نویسند."
+
+msgid "Countdown"
+msgstr "شمارش معکوس"
+
+msgid "Boxes"
+msgstr "کادرها"
+
+msgid "Large numbers"
+msgstr "عددهای بزرگ"
+
+msgid "Inside a sentence"
+msgstr "درون یک جمله"
+
+msgid "Flip cards"
+msgstr "کارت‌های چرخان"
+
+msgid "Rings"
+msgstr "حلقه‌ها"
+
+msgid "Strip at the top"
+msgstr "نوار بالای صفحه"
+
+msgid "Card with picture"
+msgstr "کارت با تصویر"
+
+msgid "Small label"
+msgstr "برچسب کوچک"
+
+msgid "Choose a day and a time."
+msgstr "یک روز و یک ساعت انتخاب کنید."
+
+msgid "This moment has already passed: visitors see only the message for when the time is up."
+msgstr "این لحظه گذشته است: بازدیدکنندگان فقط پیام پایان زمان را می‌بینند."
+
+msgid "A countdown to a sale, an event, an opening. The words «days, hours, minutes» and their plurals follow the language of the page by themselves; your sentences are translated with the rest of the page. The date is one, the same for every visitor: it never starts again for each person. With a page cache it stays right."
+msgstr "شمارش معکوس تا یک حراج، یک رویداد یا یک افتتاحیه. واژه‌های «روز، ساعت، دقیقه» و شکل جمعشان خودکار از زبان صفحه پیروی می‌کنند؛ جمله‌های شما همراه بقیهٔ صفحه ترجمه می‌شوند. تاریخ یکی است و برای همهٔ بازدیدکنندگان یکسان: هرگز برای هر نفر از نو شروع نمی‌شود. با کش صفحه هم درست می‌ماند."
+
+msgid "Choose a style, a date and a sentence. Copy the shortcode and paste it in any page: it speaks every language of your site."
+msgstr "یک سبک، یک تاریخ و یک جمله انتخاب کنید. کد کوتاه را کپی کنید و در هر برگه‌ای بچسبانید: به همهٔ زبان‌های سایت شما نمایش داده می‌شود."
+
+msgid "Date and time"
+msgstr "تاریخ و ساعت"
+
+msgid "The sale starts in"
+msgstr "زمان مانده تا شروع حراج"
+
+msgid "Write {count} where the time goes: «The new menu opens in {count}.»"
+msgstr "جایی که زمان باید بیاید {count} بنویسید: «منوی جدید تا {count} دیگر آغاز می‌شود.»"
+
+msgid "Message when the time is up"
+msgstr "پیام پس از پایان زمان"
+
+msgid "The sale is on!"
+msgstr "حراج شروع شد!"
+
+msgid "Leave it empty and the countdown disappears."
+msgstr "اگر خالی بگذارید، شمارش معکوس ناپدید می‌شود."
+
+msgid "Size"
+msgstr "اندازه"
+
+msgid "The colours of the site"
+msgstr "رنگ‌های سایت"
+
+msgid "As the style"
+msgstr "مطابق سبک"
+
+msgid "Start of the line"
+msgstr "ابتدای خط"
+
+msgid "End of the line"
+msgstr "انتهای خط"
+
+msgid "Where the strip goes"
+msgstr "جای نوار"
+
+msgid "Top of the page"
+msgstr "بالای صفحه"
+
+msgid "Where it is written"
+msgstr "همان جا که در متن آمده"
+
+msgid "Pick a colour"
+msgstr "یک رنگ انتخاب کنید"
+
+msgid "Empty: the colour of the style."
+msgstr "خالی: رنگ سبک."
+
+msgid "Rounded corners (0 to 40)"
+msgstr "گوشه‌های گرد (0 تا 40)"
+
+msgid "Show the seconds"
+msgstr "نمایش ثانیه‌ها"
+
+msgid "Show the date below"
+msgstr "نمایش تاریخ در پایین"
+
+msgid "Text of the button"
+msgstr "متن دکمه"
+
+msgid "Address of the button"
+msgstr "نشانی دکمه"
+
+msgid "Picture: its address, or its number in the media library"
+msgstr "تصویر: نشانی آن، یا شماره‌اش در کتابخانهٔ رسانه"
+
+msgid "See it on a page in"
+msgstr "دیدن در صفحه‌ای به زبان"
+
+msgid "Your sentences are translated later, with the page."
+msgstr "جمله‌های شما بعداً، همراه صفحه ترجمه می‌شوند."
+
+msgid "Shortcode"
+msgstr "کد کوتاه"
+
+msgid "In the block editor you can also add the block «TranslateRocket countdown»."
+msgstr "در ویرایشگر بلوک می‌توانید بلوک «شمارش معکوس TranslateRocket» را هم اضافه کنید."
+
+msgid "Open a whole page at a set time"
+msgstr "باز کردن یک برگهٔ کامل در زمان تعیین‌شده"
+
+msgid "Until that moment nobody can read the page, in any language: it is still an unpublished page of WordPress, so it is not in the site search, in the feeds, in the sitemap or in the source of the countdown page. Your server opens it at the first visit after the hour."
+msgstr "تا آن لحظه هیچ‌کس نمی‌تواند برگه را به هیچ زبانی بخواند: برای وردپرس هنوز برگه‌ای منتشرنشده است، پس نه در جستجوی سایت دیده می‌شود، نه در خوراک‌ها، نه در نقشهٔ سایت و نه در کد منبع صفحهٔ شمارش معکوس. سرور شما آن را با نخستین بازدید پس از آن ساعت باز می‌کند."
+
+msgid "A page can show only its title and a countdown until the hour you choose, then open in all your languages together. Write the page, open «Publish when translated» in its editor, choose the date under «Options» and tick «Until then, show the title and a countdown»."
+msgstr "یک برگه می‌تواند تا ساعتی که انتخاب می‌کنید فقط عنوان و یک شمارش معکوس نشان دهد و سپس به همهٔ زبان‌های شما با هم باز شود. برگه را بنویسید، «انتشار پس از ترجمه» را در ویرایشگر آن باز کنید، تاریخ را در «گزینه‌ها» انتخاب کنید و «تا آن زمان، عنوان و شمارش معکوس نمایش داده شود» را تیک بزنید."
+
+msgid "Write a new page"
+msgstr "نوشتن برگهٔ جدید"
+
+msgid "Until then, show the title and a countdown"
+msgstr "تا آن زمان، عنوان و شمارش معکوس نمایش داده شود"
+
+msgid "The countdown starts when every translation is ready. At the hour the page opens in all the languages together; until then nobody can read it."
+msgstr "شمارش معکوس وقتی شروع می‌شود که همهٔ ترجمه‌ها آماده باشند. سر ساعت، برگه به همهٔ زبان‌ها با هم باز می‌شود؛ تا آن زمان هیچ‌کس نمی‌تواند آن را بخواند."
+
+msgid "Sentence above the countdown (optional)"
+msgstr "جملهٔ بالای شمارش معکوس (اختیاری)"
+
+msgid "Style of the countdown"
+msgstr "سبک شمارش معکوس"
+
+msgid "Choose the day and the time under «Not before»: the countdown needs them."
+msgstr "روز و ساعت را در «نه زودتر از» انتخاب کنید: شمارش معکوس به آن‌ها نیاز دارد."
+
+msgid "See what visitors see now"
+msgstr "ببینید بازدیدکنندگان اکنون چه می‌بینند"
+
+msgid "Address to share"
+msgstr "نشانی برای هم‌رسانی"
+
+msgid "To open the page with a countdown, choose a day and a time still to come under «Not before»."
+msgstr "برای باز کردن برگه با شمارش معکوس، در «نه زودتر از» روز و ساعتی را انتخاب کنید که هنوز نرسیده باشد."
+
+msgid "Everything is ready. Visitors see the title and the countdown; the page opens in every language on %s."
+msgstr "همه‌چیز آماده است. بازدیدکنندگان عنوان و شمارش معکوس را می‌بینند؛ برگه در %s به همهٔ زبان‌ها باز می‌شود."
+
+msgid "The countdown is online, but the page has changed and is not complete in every language."
+msgstr "شمارش معکوس آنلاین است، اما برگه تغییر کرده و به همهٔ زبان‌ها کامل نیست."
+
+msgid "The countdown has ended, but the page is not complete in every language, so it has not opened."
+msgstr "شمارش معکوس تمام شد، اما برگه به همهٔ زبان‌ها کامل نیست، پس باز نشده است."
+
+msgid "TranslateRocket countdown"
+msgstr "شمارش معکوس TranslateRocket"
+
+msgid "Counts down to a date, in the language of each page."
+msgstr "زمان مانده تا یک تاریخ را به زبان هر صفحه می‌شمارد."
+
+msgid "In the time of your site."
+msgstr "به وقت سایت شما."
+
+msgid "Button and picture"
+msgstr "دکمه و تصویر"
+
+msgid "Choose the date and time in the panel on the side."
+msgstr "تاریخ و ساعت را در پنل کناری انتخاب کنید."
+
+#. translators: 1: name of the site, 2: how many.
+msgid "[%1$s] Translation suggestions waiting: %2$d"
+msgstr "[%1$s] پیشنهادهای ترجمهٔ در انتظار: %2$d"
+
+msgid "Your visitors have suggested better translations. Nothing changes on your site until you approve them."
+msgstr "بازدیدکنندگان شما ترجمه‌های بهتری پیشنهاد کرده‌اند. تا وقتی آن‌ها را تأیید نکنید، چیزی در سایت شما تغییر نمی‌کند."
+
+msgid "You asked for this e-mail in TranslateRocket → Visitor suggestions, where you can switch it off."
+msgstr "این ایمیل را خودتان در TranslateRocket ← پیشنهادهای بازدیدکنندگان درخواست کرده‌اید؛ همان‌جا می‌توانید آن را خاموش کنید."
+
+msgid "Suggest a better translation"
+msgstr "پیشنهاد ترجمهٔ بهتر"
+
+msgid "Choose on the page the sentence you would improve."
+msgstr "جمله‌ای را که می‌خواهید بهتر کنید در صفحه انتخاب کنید."
+
+msgid "Previous sentence"
+msgstr "جملهٔ قبلی"
+
+msgid "Next sentence"
+msgstr "جملهٔ بعدی"
+
+msgid "Choose this sentence"
+msgstr "انتخاب این جمله"
+
+msgid "On this page there is no sentence you can improve here."
+msgstr "در این صفحه جمله‌ای نیست که بتوانید اینجا بهترش کنید."
+
+msgid "You cannot suggest anything for this text. Choose one of the marked sentences."
+msgstr "برای این متن نمی‌توان پیشنهادی داد. یکی از جمله‌های مشخص‌شده را انتخاب کنید."
+
+msgid "Original text"
+msgstr "متن اصلی"
+
+msgid "Translation now"
+msgstr "ترجمهٔ فعلی"
+
+msgid "Not translated yet"
+msgstr "هنوز ترجمه نشده"
+
+msgid "Your translation"
+msgstr "ترجمهٔ شما"
+
+msgid "Keep the numbers in brackets, like [1]: they hold the place of a link or of a formatted word. You can move them."
+msgstr "عددهای داخل کروشه، مانند [1]، را نگه دارید: جای یک پیوند یا واژه‌ای قالب‌بندی‌شده را نگه می‌دارند. می‌توانید جابه‌جایشان کنید."
+
+msgid "A note for the site (optional)"
+msgstr "یادداشتی برای سایت (اختیاری)"
+
+msgid "Please do not write personal data. You are not asked who you are, and nothing about you is kept with the suggestion."
+msgstr "لطفاً اطلاعات شخصی ننویسید. از شما نمی‌پرسیم کیستید و همراه پیشنهاد چیزی دربارهٔ شما نگهداری نمی‌شود."
+
+msgid "Send the suggestion"
+msgstr "فرستادن پیشنهاد"
+
+msgid "Another sentence"
+msgstr "یک جملهٔ دیگر"
+
+msgid "Thank you! Whoever runs this site will read your suggestion. The page stays as it is until they approve it."
+msgstr "سپاسگزاریم! گردانندگان این سایت پیشنهاد شما را می‌خوانند. تا وقتی آن را تأیید نکنند، صفحه همین‌طور می‌ماند."
+
+msgid "Write your translation first."
+msgstr "اول ترجمهٔ خود را بنویسید."
+
+msgid "This is much longer than the original. Please shorten it."
+msgstr "این خیلی بلندتر از متن اصلی است. لطفاً کوتاهش کنید."
+
+msgid "Only plain text, please: no HTML, no code."
+msgstr "لطفاً فقط متن ساده: بدون HTML و بدون کد."
+
+msgid "Please do not add links or e-mail addresses."
+msgstr "لطفاً پیوند یا نشانی ایمیل اضافه نکنید."
+
+msgid "A number in brackets is missing or repeated. Each one must be there exactly as in the original, like [1]…[/1]."
+msgstr "یکی از عددهای داخل کروشه جا افتاده یا تکرار شده است. هر کدام باید درست مانند متن اصلی باشد، مثل [1]…[/1]."
+
+#. translators: %s and {name} are examples to be left as they are.
+msgid "Keep the parts like %s or {name} exactly as they are in the original: the site fills them in."
+msgstr "بخش‌هایی مانند %s یا {name} را درست همان‌طور که در متن اصلی هستند نگه دارید: سایت آن‌ها را پر می‌کند."
+
+msgid "This is the same as the translation now. Write what you would change."
+msgstr "این با ترجمهٔ فعلی یکی است. آنچه را می‌خواهید تغییر دهید بنویسید."
+
+msgid "The note is too long."
+msgstr "یادداشت خیلی بلند است."
+
+msgid "That was very quick. Wait a few seconds and send it again."
+msgstr "خیلی سریع بود. چند ثانیه صبر کنید و دوباره بفرستید."
+
+msgid "This sentence has changed, or the page has been open for a long time. Choose the sentence again."
+msgstr "این جمله تغییر کرده یا صفحه مدت زیادی باز بوده است. جمله را دوباره انتخاب کنید."
+
+msgid "You have sent many suggestions, thank you. Please go on a little later."
+msgstr "پیشنهادهای زیادی فرستاده‌اید، سپاسگزاریم. لطفاً کمی بعد ادامه دهید."
+
+msgid "The site has many suggestions to read for now. Please try again another day."
+msgstr "سایت فعلاً پیشنهادهای زیادی برای خواندن دارد. لطفاً روز دیگری امتحان کنید."
+
+msgid "It did not work. Please try again."
+msgstr "انجام نشد. لطفاً دوباره امتحان کنید."
+
+msgid "Visitor suggestions"
+msgstr "پیشنهادهای بازدیدکنندگان"
+
+#. translators: %d: number of suggestions
+msgid "Waiting for you: %d"
+msgstr "در انتظار شما: %d"
+
+msgid "That suggestion is no longer in the list: perhaps somebody already answered it."
+msgstr "آن پیشنهاد دیگر در فهرست نیست: شاید کسی قبلاً به آن پاسخ داده باشد."
+
+msgid "The original sentence is no longer on your site, so there is nothing to translate. You can discard this suggestion."
+msgstr "جملهٔ اصلی دیگر در سایت شما نیست، پس چیزی برای ترجمه وجود ندارد. می‌توانید این پیشنهاد را دور بیندازید."
+
+msgid "This language is no longer on your site."
+msgstr "این زبان دیگر در سایت شما نیست."
+
+msgid "You excluded this text from translation, or fixed it in the glossary. Change it there, or discard this suggestion."
+msgstr "این متن را از ترجمه مستثنا کرده‌اید، یا در واژه‌نامه ثابتش کرده‌اید. آن را همان‌جا تغییر دهید، یا این پیشنهاد را دور بیندازید."
+
+msgid "The translation changed while you were deciding. It is shown again below as it is now: look at it before approving."
+msgstr "وقتی در حال تصمیم‌گیری بودید ترجمه تغییر کرد. در پایین دوباره آن‌طور که اکنون هست نمایش داده شده: پیش از تأیید نگاهش کنید."
+
+msgid "Not saved: every mark such as <1>…</1> must be there once, as in the original, because it holds the place of a link or a formatted word."
+msgstr "ذخیره نشد: هر نشانه مانند <1>…</1> باید یک بار، همان‌طور که در متن اصلی است، وجود داشته باشد، چون جای یک پیوند یا واژه‌ای قالب‌بندی‌شده را نگه می‌دارد."
+
+msgid "Approved: your visitors read it from now on."
+msgstr "تأیید شد: از این پس بازدیدکنندگان همین را می‌خوانند."
+
+msgid "Discarded. Your translation stays as it was."
+msgstr "دور انداخته شد. ترجمهٔ شما همان‌طور که بود می‌ماند."
+
+msgid "Saved. The button is on your translated pages."
+msgstr "ذخیره شد. دکمه در صفحه‌های ترجمه‌شدهٔ شما هست."
+
+msgid "Saved. The button is not shown on your site."
+msgstr "ذخیره شد. دکمه در سایت شما نمایش داده نمی‌شود."
+
+#. translators: %d: how many.
+msgid "Approved: %d."
+msgstr "تأییدشده: %d."
+
+#. translators: %d: how many.
+msgid "Left in the list: %d. Their translation changed after the suggestion, or something else needs your eyes: look at them one by one."
+msgstr "مانده در فهرست: %d. ترجمهٔ آن‌ها پس از پیشنهاد تغییر کرده، یا چیز دیگری به نگاه شما نیاز دارد: یکی‌یکی بررسی‌شان کنید."
+
+#. translators: %d: how many.
+msgid "Discarded: %d."
+msgstr "دورانداخته‌شده: %d."
+
+msgid "Tick at least one suggestion first."
+msgstr "اول دست‌کم یک پیشنهاد را تیک بزنید."
+
+msgid "Choose at least one language: until then the button is not shown."
+msgstr "دست‌کم یک زبان انتخاب کنید: تا آن زمان دکمه نمایش داده نمی‌شود."
+
+msgid "This screen had been open for too long. Nothing was changed: please do it again."
+msgstr "این صفحه مدت زیادی باز مانده بود. چیزی تغییر نکرد: لطفاً دوباره انجام دهید."
+
+msgid "On your translated pages a small button lets a visitor choose a sentence and write a better translation. No account is needed. The proposals arrive here, and nothing changes on your site until you approve them. Visitors never see what others proposed. No name, e-mail or IP address is kept."
+msgstr "در صفحه‌های ترجمه‌شدهٔ شما، دکمه‌ای کوچک به بازدیدکننده امکان می‌دهد جمله‌ای را انتخاب کند و ترجمهٔ بهتری بنویسد. به حساب کاربری نیاز نیست. پیشنهادها به اینجا می‌رسند و تا وقتی تأییدشان نکنید چیزی در سایت شما تغییر نمی‌کند. بازدیدکنندگان هرگز پیشنهادهای دیگران را نمی‌بینند. هیچ نام، ایمیل یا نشانی IP نگهداری نمی‌شود."
+
+msgid "Your readers often know their language better than a machine: let them tell you, and decide yourself."
+msgstr "خوانندگان شما اغلب زبان خود را بهتر از ماشین می‌دانند: بگذارید به شما بگویند و خودتان تصمیم بگیرید."
+
+msgid "Another translation plugin is active, so visitors do not see your TranslateRocket pages yet, nor this button."
+msgstr "افزونهٔ ترجمهٔ دیگری فعال است، پس بازدیدکنندگان هنوز نه صفحه‌های TranslateRocket شما را می‌بینند و نه این دکمه را."
+
+msgid "The button on your site"
+msgstr "دکمه در سایت شما"
+
+msgid "Choose the languages of your site first: the button is shown only on translated pages."
+msgstr "اول زبان‌های سایت خود را انتخاب کنید: دکمه فقط در صفحه‌های ترجمه‌شده نمایش داده می‌شود."
+
+msgid "Let visitors suggest a better translation"
+msgstr "بازدیدکنندگان بتوانند ترجمهٔ بهتری پیشنهاد کنند"
+
+msgid "In these languages"
+msgstr "به این زبان‌ها"
+
+msgid "(offline: visitors do not see it yet)"
+msgstr "(آفلاین: بازدیدکنندگان هنوز آن را نمی‌بینند)"
+
+msgid "Corner of the page"
+msgstr "گوشهٔ صفحه"
+
+msgid "In a language read from right to left the corners are swapped by themselves. If the language switcher or the chat is in the same corner, the button moves above it."
+msgstr "در زبان‌هایی که از راست به چپ خوانده می‌شوند، گوشه‌ها خودکار جابه‌جا می‌شوند. اگر تغییردهنده زبان یا گفتگو در همان گوشه باشد، دکمه به بالای آن می‌رود."
+
+msgid "Pages without the button (optional)"
+msgstr "صفحه‌های بدون دکمه (اختیاری)"
+
+msgid "One address per line, without the language: /contact/ counts in every language. An asterisk stands for anything: /shop/* is the shop and all its pages. The cart, the checkout, the account, private pages and pages with a password never have it."
+msgstr "هر خط یک نشانی، بدون زبان: /contact/ برای همهٔ زبان‌ها حساب می‌شود. ستاره به معنای هر چیزی است: /shop/* یعنی فروشگاه و همهٔ صفحه‌هایش. سبد خرید، پرداخت، حساب کاربری، صفحه‌های خصوصی و صفحه‌های دارای رمز هرگز این دکمه را ندارند."
+
+msgid "Send me an e-mail when new suggestions arrive, once a day at most"
+msgstr "وقتی پیشنهاد جدیدی می‌رسد به من ایمیل بزن، حداکثر روزی یک بار"
+
+msgid "To this address"
+msgstr "به این نشانی"
+
+msgid "Empty: the address of the site in Settings → General."
+msgstr "خالی: نشانی سایت در تنظیمات ← عمومی."
+
+#. translators: 1: days, 2: days.
+msgid "Suggestions without an answer are deleted after %1$d days, the answered ones after %2$d."
+msgstr "پیشنهادهای بی‌پاسخ پس از %1$d روز و پیشنهادهای پاسخ‌داده‌شده پس از %2$d روز حذف می‌شوند."
+
+msgid "Waiting for you"
+msgstr "در انتظار شما"
+
+msgid "Nothing to read for now. When a visitor suggests a translation you find it here."
+msgstr "فعلاً چیزی برای خواندن نیست. وقتی بازدیدکننده‌ای ترجمه‌ای پیشنهاد کند، آن را اینجا می‌بینید."
+
+msgid "Filter by language"
+msgstr "فیلتر بر اساس زبان"
+
+msgid "Select all on this page"
+msgstr "انتخاب همه در این صفحه"
+
+msgid "Approve selected"
+msgstr "تأیید انتخاب‌شده‌ها"
+
+msgid "Discard selected"
+msgstr "دور انداختن انتخاب‌شده‌ها"
+
+#. translators: %d: how many visitors wrote the same words.
+msgid "Proposed %d times"
+msgstr "%d بار پیشنهاد شده"
+
+msgid "See the page"
+msgstr "دیدن صفحه"
+
+msgid "The translation has changed since the visitor wrote this. Compare the proposal with the one of today."
+msgstr "از وقتی بازدیدکننده این را نوشته، ترجمه تغییر کرده است. پیشنهاد را با ترجمهٔ امروز مقایسه کنید."
+
+msgid "Today"
+msgstr "امروز"
+
+msgid "When proposed"
+msgstr "هنگام پیشنهاد"
+
+msgid "Proposed"
+msgstr "پیشنهادشده"
+
+msgid "Correct it first"
+msgstr "اول اصلاحش کنید"
+
+msgid "Your version"
+msgstr "نسخهٔ شما"
+
+msgid "Keep the marks such as <1>…</1>: they hold the place of a link or a formatted word. You can move them."
+msgstr "نشانه‌هایی مانند <1>…</1> را نگه دارید: جای یک پیوند یا واژه‌ای قالب‌بندی‌شده را نگه می‌دارند. می‌توانید جابه‌جایشان کنید."
+
+msgid "Save my version"
+msgstr "ذخیرهٔ نسخهٔ من"
+
+msgid "Visitors suggest a better translation"
+msgstr "بازدیدکنندگان ترجمهٔ بهتری پیشنهاد می‌کنند"
+
+msgid "A small button on your translated pages: a visitor who finds a clumsy sentence chooses it and writes a better one, with no account. You find the proposals in a list and approve, correct or discard them. Nothing changes on your site until you approve."
+msgstr "دکمه‌ای کوچک در صفحه‌های ترجمه‌شدهٔ شما: بازدیدکننده‌ای که جمله‌ای ناجور می‌بیند، بدون حساب کاربری انتخابش می‌کند و جملهٔ بهتری می‌نویسد. پیشنهادها را در یک فهرست می‌بینید و آن‌ها را تأیید، اصلاح یا دور می‌اندازید. تا تأیید نکنید چیزی در سایت شما تغییر نمی‌کند."
+
+msgid "On, nothing waiting"
+msgstr "روشن، چیزی در انتظار نیست"
+
+msgid "Off: turn it on when you like"
+msgstr "خاموش: هر وقت خواستید روشنش کنید"
+
+msgid "Dots"
+msgstr "نقطه‌ها"
+
+msgid "Your colours"
+msgstr "رنگ‌های شما"
+
+msgid "With your logo"
+msgstr "با لوگوی شما"
+
+msgid "Framed"
+msgstr "قاب‌دار"
+
+msgid "Card to print"
+msgstr "کارت برای چاپ"
+
+msgid "With the languages"
+msgstr "همراه زبان‌ها"
+
+msgid "The colours are too close to each other: phones cannot read this code. Choose a darker colour, or a lighter background."
+msgstr "رنگ‌ها خیلی به هم نزدیک‌اند: موبایل‌ها نمی‌توانند این کد را بخوانند. رنگی تیره‌تر یا پس‌زمینه‌ای روشن‌تر انتخاب کنید."
+
+msgid "Low contrast: some phones may struggle, above all in poor light. A darker colour is safer."
+msgstr "کنتراست کم: بعضی موبایل‌ها ممکن است به‌سختی بخوانند، به‌ویژه در نور کم. رنگ تیره‌تر مطمئن‌تر است."
+
+msgid "Light code on a dark background: recent phones read it, older ones and many scanner apps do not. Dark on light is safer."
+msgstr "کد روشن روی پس‌زمینهٔ تیره: موبایل‌های جدید آن را می‌خوانند، اما موبایل‌های قدیمی‌تر و بسیاری از برنامه‌های اسکنر نه. تیره روی روشن مطمئن‌تر است."
+
+msgid "The empty margin is smaller than the standard asks (4 squares). It works only if what is printed around the code is plain and of the same colour as its background."
+msgstr "حاشیهٔ خالی از آنچه استاندارد می‌خواهد (4 مربع) کمتر است. فقط وقتی کار می‌کند که چاپ اطراف کد ساده و هم‌رنگ پس‌زمینهٔ آن باشد."
+
+#. translators: %s: a width in centimetres, e.g. 2.5.
+msgid "At this size the squares are very small. Print it at least %s cm wide."
+msgstr "در این اندازه مربع‌ها خیلی کوچک‌اند. آن را دست‌کم با عرض %s سانتی‌متر چاپ کنید."
+
+#. translators: %s: title of a page.
+msgid "QR code: %s"
+msgstr "کد QR: %s"
+
+msgid "QR code"
+msgstr "کد QR"
+
+msgid "Checked: the code has been read back and it is right."
+msgstr "بررسی شد: کد دوباره خوانده شد و درست است."
+
+msgid "This picture could not be read back, so it is not offered. Change the colours or the style."
+msgstr "این تصویر دوباره خوانده نشد، پس به شما ارائه نمی‌شود. رنگ‌ها یا سبک را تغییر دهید."
+
+msgid "Something went wrong. Reload the page and try again."
+msgstr "مشکلی پیش آمد. صفحه را دوباره بارگذاری و دوباره امتحان کنید."
+
+msgid "No page found."
+msgstr "برگه‌ای پیدا نشد."
+
+msgid "The code could not be made."
+msgstr "ساخت کد ممکن نشد."
+
+#. translators: 1: width, 2: height in centimetres, 3: a distance in centimetres.
+msgid "%1$s × %2$s cm on paper, read from up to about %3$s cm away."
+msgstr "%1$s × %2$s سانتی‌متر روی کاغذ، تا فاصلهٔ حدود %3$s سانتی‌متری خوانده می‌شود."
+
+#. translators: %d: number of a page.
+msgid "Page %d (no title)"
+msgstr "برگهٔ %d (بدون عنوان)"
+
+#. translators: %s: name of a language.
+msgid "It opens the page in: %s."
+msgstr "صفحه را به این زبان باز می‌کند: %s."
+
+#. translators: %s: name of a language.
+msgid "Today it opens the page in %s only: no translation of this page is online yet. The code needs no change when they are."
+msgstr "امروز صفحه را فقط به %s باز می‌کند: هنوز هیچ ترجمه‌ای از این صفحه آنلاین نیست. وقتی ترجمه‌ها آنلاین شوند، کد نیازی به تغییر ندارد."
+
+#. translators: 1: names of languages, 2: the language of the site.
+msgid "It opens the page in: %1$s. A phone in any other language gets %2$s."
+msgstr "صفحه را به این زبان‌ها باز می‌کند: %1$s. موبایلی با هر زبان دیگر این را می‌گیرد: %2$s."
+
+#. translators: %s: address of the site.
+msgid "This is a test address (%s): do not print this code, make it again on the real site."
+msgstr "این یک نشانی آزمایشی است (%s): این کد را چاپ نکنید و آن را در سایت واقعی دوباره بسازید."
+
+msgid "This page is not online yet. The code is already the final one: it will work as soon as you publish the page."
+msgstr "این صفحه هنوز آنلاین نیست. کد همین حالا نهایی است: به‌محض انتشار صفحه کار می‌کند."
+
+#. translators: %s: name of a language.
+msgid "This page is not online in %s yet: until it is, the code opens the original. No need to print it again later."
+msgstr "این صفحه هنوز به %s آنلاین نیست: تا آن زمان کد، متن اصلی را باز می‌کند. لازم نیست بعداً دوباره چاپش کنید."
+
+msgid "There is no picture to put in the middle: choose one under Advanced, or set the site icon in Settings → General. PNG, JPG or WebP, up to 300 KB."
+msgstr "تصویری برای قرار دادن در وسط نیست: در «پیشرفته» یکی انتخاب کنید، یا نماد سایت را در تنظیمات ← عمومی تعیین کنید. PNG، JPG یا WebP، تا 300 کیلوبایت."
+
+msgid "A code to print on menus, signs, packaging or business cards. One code is enough for every language: whoever scans it gets the page in the language of their phone. The code is made on your site: no outside service, no expiry, no limit."
+msgstr "کدی برای چاپ روی منو، تابلو، بسته‌بندی یا کارت ویزیت. یک کد برای همهٔ زبان‌ها کافی است: هر کس آن را اسکن کند، صفحه را به زبان موبایل خودش می‌بیند. کد در سایت خودتان ساخته می‌شود: بدون سرویس بیرونی، بدون انقضا، بدون محدودیت."
+
+msgid "One code to print, and everybody reads the page in their own language."
+msgstr "یک کد برای چاپ، و هر کس صفحه را به زبان خودش می‌خواند."
+
+msgid "Publish a page first: its code will be here."
+msgstr "اول یک برگه منتشر کنید: کد آن اینجا خواهد بود."
+
+msgid "1. The page"
+msgstr "1. برگه"
+
+msgid "Pages found"
+msgstr "برگه‌های پیداشده"
+
+msgid "Write a few letters of its title."
+msgstr "چند حرف از عنوان آن را بنویسید."
+
+msgid "2. The language it opens"
+msgstr "2. زبانی که باز می‌کند"
+
+msgid "«The phone's language» is one code for everybody: it opens the best translation there is for each phone, and the original when there is none. A code for one language always opens that one: useful on a sheet already written in that language."
+msgstr "«زبان موبایل» یک کد برای همه است: بهترین ترجمهٔ موجود برای هر موبایل را باز می‌کند و اگر ترجمه‌ای نباشد، متن اصلی را. کدی که برای یک زبان باشد همیشه همان را باز می‌کند: برای برگه‌ای کاغذی که از قبل به آن زبان نوشته شده مفید است."
+
+msgid "The phone's language"
+msgstr "زبان موبایل"
+
+msgid "the phone's language, one code for everybody"
+msgstr "زبان موبایل، یک کد برای همه"
+
+msgid "3. The style"
+msgstr "3. سبک"
+
+msgid "4. Download"
+msgstr "4. دانلود"
+
+msgid "Before you print many of them"
+msgstr "پیش از آنکه تعداد زیادی چاپ کنید"
+
+msgid "The code keeps working if you"
+msgstr "کد همچنان کار می‌کند اگر"
+
+msgid "change the title, the text or the address (slug) of the page;"
+msgstr "عنوان، متن یا نشانی (نامک) برگه را تغییر دهید؛"
+
+msgid "change a translation, or add a language: old codes open the new language too;"
+msgstr "ترجمه‌ای را تغییر دهید یا زبانی اضافه کنید: کدهای قدیمی زبان جدید را هم باز می‌کنند؛"
+
+msgid "deactivate TranslateRocket: the page still opens, but only in the original language."
+msgstr "TranslateRocket را غیرفعال کنید: صفحه همچنان باز می‌شود، اما فقط به زبان اصلی."
+
+msgid "The code stops working if you"
+msgstr "کد از کار می‌افتد اگر"
+
+msgid "change the domain without sending the old one to the new one;"
+msgstr "دامنه را تغییر دهید بدون آنکه دامنهٔ قدیمی را به جدید هدایت کنید؛"
+
+msgid "delete the page, or make it again as a new page: change the one you have instead;"
+msgstr "برگه را حذف کنید یا آن را به‌صورت برگه‌ای جدید دوباره بسازید: به‌جای آن همان برگهٔ موجود را تغییر دهید؛"
+
+msgid "move the content to a new WordPress where the pages get new numbers."
+msgstr "محتوا را به وردپرس جدیدی ببرید که در آن برگه‌ها شماره‌های تازه می‌گیرند."
+
+msgid "Always print one copy first and scan it with two different phones."
+msgstr "همیشه اول یک نسخه چاپ کنید و با دو موبایل مختلف اسکنش کنید."
+
+msgid "As in the style"
+msgstr "مطابق سبک"
+
+msgid "Low (about 7% can be damaged)"
+msgstr "کم (حدود 7% می‌تواند آسیب ببیند)"
+
+msgid "Medium (about 15%)"
+msgstr "متوسط (حدود 15%)"
+
+msgid "High (about 25%)"
+msgstr "زیاد (حدود 25%)"
+
+msgid "Highest (about 30%)"
+msgstr "بیشترین (حدود 30%)"
+
+msgid "The language of the code"
+msgstr "زبان کد"
+
+msgid "Advanced: colours, shapes, words, logo"
+msgstr "پیشرفته: رنگ‌ها، شکل‌ها، نوشته‌ها، لوگو"
+
+msgid "The code"
+msgstr "کد"
+
+msgid "Corners and frame"
+msgstr "گوشه‌ها و قاب"
+
+msgid "Back to the colours of the style"
+msgstr "بازگشت به رنگ‌های سبک"
+
+msgid "Shapes"
+msgstr "شکل‌ها"
+
+msgid "Squares"
+msgstr "مربع‌ها"
+
+msgid "Corners"
+msgstr "گوشه‌ها"
+
+msgid "Round centre"
+msgstr "مرکز گرد"
+
+msgid "Error correction"
+msgstr "تصحیح خطا"
+
+msgid "How much of the code can be dirty, scratched or covered and still be read. More correction means more and smaller squares. With a logo it is always the highest."
+msgstr "چه مقدار از کد می‌تواند کثیف، خراشیده یا پوشیده باشد و باز هم خوانده شود. تصحیح بیشتر یعنی مربع‌های بیشتر و کوچک‌تر. با لوگو همیشه بیشترین مقدار است."
+
+msgid "Empty margin (squares)"
+msgstr "حاشیهٔ خالی (مربع)"
+
+msgid "The empty space around the code tells the phone where it begins. The standard asks for 4 squares: less only on a plain background of the same colour."
+msgstr "فضای خالی دور کد به موبایل می‌گوید کد از کجا شروع می‌شود. استاندارد 4 مربع می‌خواهد: کمتر از آن فقط روی پس‌زمینهٔ ساده و هم‌رنگ."
+
+msgid "Words"
+msgstr "نوشته‌ها"
+
+msgid "Words under the code"
+msgstr "نوشتهٔ زیر کد"
+
+msgid "«Scan me» and the like. Written in the language of your site, they come out translated when your site already has their translation; otherwise write them here in the language you need. A dash (-) means no words."
+msgstr "«اسکنم کن» و مانند آن. اگر به زبان سایت شما نوشته شود و سایت از قبل ترجمه‌اش را داشته باشد، ترجمه‌شده نمایش داده می‌شود؛ وگرنه آن را همین‌جا به زبانی که لازم دارید بنویسید. خط تیره (-) یعنی بدون نوشته."
+
+msgid "Language of the words"
+msgstr "زبان نوشته‌ها"
+
+msgid "Title on the card"
+msgstr "عنوان روی کارت"
+
+msgid "Text on the card"
+msgstr "متن روی کارت"
+
+msgid "Logo in the middle"
+msgstr "لوگو در وسط"
+
+msgid "The style «With your logo» uses the icon of your site. Any style can have a picture: it stays small enough for the code to be read."
+msgstr "سبک «با لوگوی شما» از نماد سایت شما استفاده می‌کند. هر سبکی می‌تواند تصویر داشته باشد: آن‌قدر کوچک می‌ماند که کد خوانده شود."
+
+msgid "Printed width (cm)"
+msgstr "عرض چاپ (سانتی‌متر)"
+
+msgid "Download PNG"
+msgstr "دانلود PNG"
+
+msgid "Download SVG"
+msgstr "دانلود SVG"
+
+msgid "PNG for Word, e-mail and most printers. SVG for a graphic designer or a print shop: sharp at any size."
+msgstr "PNG برای Word، ایمیل و بیشتر چاپگرها. SVG برای طراح گرافیک یا چاپخانه: در هر اندازه‌ای واضح."
+
+msgid "Show it on a page of the site"
+msgstr "نمایش آن در یکی از برگه‌های سایت"
+
+msgid "In the block editor add «TranslateRocket QR code», or paste this shortcode:"
+msgstr "در ویرایشگر بلوک «کد QR از TranslateRocket» را اضافه کنید، یا این کد کوتاه را بچسبانید:"
+
+msgid "The address inside the code:"
+msgstr "نشانی درون کد:"
+
+msgid "Copy the address"
+msgstr "کپی نشانی"
+
+msgid "QR code of this page"
+msgstr "کد QR این صفحه"
+
+msgid "The language it opens"
+msgstr "زبانی که باز می‌کند"
+
+msgid "Colours, words, logo and everything else"
+msgstr "رنگ‌ها، نوشته‌ها، لوگو و بقیهٔ چیزها"
+
+msgid "TranslateRocket QR code"
+msgstr "کد QR از TranslateRocket"
+
+msgid "A QR code of the page: whoever scans it reads the page in their own language."
+msgstr "کد QR صفحه: هر کس آن را اسکن کند، صفحه را به زبان خودش می‌خواند."
+
+msgid "The language of the page it is on"
+msgstr "زبان صفحه‌ای که در آن قرار دارد"
+
+msgid "A dash (-) means no words."
+msgstr "خط تیره (-) یعنی بدون نوشته."
+
+msgid "Number of another page (ID)"
+msgstr "شمارهٔ یک برگهٔ دیگر (ID)"
+
+msgid "Empty: the page this block is on."
+msgstr "خالی: برگه‌ای که این بلوک در آن است."
+
+msgid "Colour of the code"
+msgstr "رنگ کد"
+
+msgid "DeepL: the characters of your plan are used up (quota exceeded). A monthly plan starts again with its next period; the free characters of newer accounts are given once and do not renew."
+msgstr "DeepL: نویسه‌های طرح شما تمام شده است (quota exceeded). طرح ماهانه با دورهٔ بعدی از نو شروع می‌شود؛ نویسه‌های رایگان حساب‌های جدیدتر فقط یک بار داده می‌شوند و تمدید نمی‌شوند."

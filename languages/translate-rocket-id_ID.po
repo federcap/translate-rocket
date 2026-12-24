@@ -9437,3 +9437,2455 @@ msgstr "Kunci WordPress (%s)"
 
 msgid "WordPress blocked this AI request: its AI features are switched off, or another plugin does not allow it."
 msgstr "WordPress memblokir permintaan AI ini: fitur AI-nya dimatikan, atau plugin lain tidak mengizinkannya."
+
+msgid "Choose your language"
+msgstr "Pilih bahasa Anda"
+
+msgid "Search a language"
+msgstr "Cari bahasa"
+
+msgid "No language found"
+msgstr "Bahasa tidak ditemukan"
+
+msgid "Square"
+msgstr "Persegi"
+
+msgid "TranslateRocket A-Z glossary"
+msgstr "Glosarium A-Z TranslateRocket"
+
+msgid "Every word you explain, from A to Z, in the language of the page."
+msgstr "Setiap kata yang Anda jelaskan, dari A sampai Z, dalam bahasa halaman."
+
+msgid "What it shows"
+msgstr "Yang ditampilkan"
+
+msgid "Search field"
+msgstr "Kolom pencarian"
+
+msgid "Letters to jump to"
+msgstr "Huruf untuk navigasi"
+
+msgid "Pictures"
+msgstr "Gambar"
+
+msgid "Word explanations"
+msgstr "Penjelasan kata"
+
+msgid "half board"
+msgstr "half board"
+
+msgid "half-board, HB"
+msgstr "half-board, HB"
+
+msgid "Breakfast and one main meal, usually dinner, are included in the price of the room."
+msgstr "Sarapan dan satu kali makan utama, biasanya makan malam, sudah termasuk dalam harga kamar."
+
+msgid "A sentence of your page with «%s» in it, as your visitors see it."
+msgstr "Kalimat di halaman Anda yang memuat «%s», seperti yang dilihat pengunjung."
+
+msgid "Choose a picture"
+msgstr "Pilih gambar"
+
+msgid "Use this picture"
+msgstr "Gunakan gambar ini"
+
+msgid "Copied"
+msgstr "Tersalin"
+
+msgid "Delete this word and its explanation?"
+msgstr "Hapus kata ini beserta penjelasannya?"
+
+msgid "%d characters left"
+msgstr "sisa %d karakter"
+
+msgid "«%s» is in the list. Open a page that contains it to see it underlined."
+msgstr "«%s» ada di daftar. Buka halaman yang memuatnya untuk melihatnya digarisbawahi."
+
+msgid "«%s» is saved."
+msgstr "«%s» tersimpan."
+
+msgid "Word deleted."
+msgstr "Kata dihapus."
+
+msgid "Saved. Your pages show the words this way from now on."
+msgstr "Tersimpan. Mulai sekarang halaman Anda menampilkan kata-kata seperti ini."
+
+msgid "File read: %1$d words added, %2$d updated, %3$d rows left out (no word or no explanation)."
+msgstr "File dibaca: %1$d kata ditambahkan, %2$d diperbarui, %3$d baris dilewati (tanpa kata atau tanpa penjelasan)."
+
+msgid "That word is no longer in the list."
+msgstr "Kata itu sudah tidak ada di daftar."
+
+msgid "The page could not be created. Create it by hand and paste the shortcode in it."
+msgstr "Halaman tidak dapat dibuat. Buat secara manual lalu tempel shortcode di dalamnya."
+
+msgid "Choose a CSV file first."
+msgstr "Pilih file CSV terlebih dahulu."
+
+msgid "The file is too big: 2 MB at most. Split it in two and import both."
+msgstr "File terlalu besar: maksimal 2 MB. Bagi menjadi dua lalu impor keduanya."
+
+msgid "This file is not a list of words: the first row must have at least «word» and «explanation». Export your list to see the right columns."
+msgstr "File ini bukan daftar kata: baris pertama harus memuat setidaknya «word» dan «explanation». Ekspor daftar Anda untuk melihat kolom yang benar."
+
+msgid "Technical words, abbreviations, terms of your trade: write the word and a short explanation once, and on every page the word gets a light underline that opens the explanation with the mouse, a tap or the keyboard. It works in every language of your site. Your pages and your translations are not changed: the underline is added when the page is shown, and disappears if you delete the word. Not to be confused with the «Glossary», which decides how a term is translated."
+msgstr "Kata teknis, singkatan, istilah bidang Anda: tulis kata dan penjelasan singkatnya sekali saja, lalu di setiap halaman kata itu mendapat garis bawah tipis yang membuka penjelasannya dengan mouse, ketukan, atau keyboard. Berfungsi dalam semua bahasa situs Anda. Halaman dan terjemahan Anda tidak berubah: garis bawah ditambahkan saat halaman ditampilkan, dan hilang jika Anda menghapus kata itu. Jangan tertukar dengan «Glosarium», yang menentukan cara suatu istilah diterjemahkan."
+
+msgid "Explain a word once: your visitors can open its meaning on every page, in their language."
+msgstr "Jelaskan sebuah kata sekali saja: pengunjung bisa membuka artinya di setiap halaman, dalam bahasa mereka."
+
+msgid "Our winter offer includes %s for two people."
+msgstr "Penawaran musim dingin kami mencakup %s untuk dua orang."
+
+msgid "How it works: an example"
+msgstr "Cara kerjanya: sebuah contoh"
+
+msgid "Nothing changes on your site until you add the first word."
+msgstr "Tidak ada yang berubah di situs Anda sampai Anda menambahkan kata pertama."
+
+msgid "Start from this example"
+msgstr "Mulai dari contoh ini"
+
+msgid "Add a word"
+msgstr "Tambah kata"
+
+msgid "Change «%s»"
+msgstr "Ubah «%s»"
+
+msgid "Word or expression"
+msgstr "Kata atau ungkapan"
+
+msgid "In %s, the language your site is written in."
+msgstr "Dalam bahasa %s, bahasa asli situs Anda."
+
+msgid "Other forms (optional)"
+msgstr "Bentuk lain (opsional)"
+
+msgid "The same word written another way: the plural, a synonym, the abbreviation. All of them open the same explanation. An abbreviation in capitals (VAT) is recognised only in capitals, so «IT» is not confused with «it»."
+msgstr "Kata yang sama dengan penulisan lain: bentuk jamak, sinonim, singkatan. Semuanya membuka penjelasan yang sama. Singkatan berhuruf besar (VAT) hanya dikenali dalam huruf besar, jadi «IT» tidak tertukar dengan «it»."
+
+msgid "plural, synonym, abbreviation"
+msgstr "bentuk jamak, sinonim, singkatan"
+
+msgid "Separated by commas."
+msgstr "Pisahkan dengan koma."
+
+msgid "Short explanation"
+msgstr "Penjelasan singkat"
+
+msgid "One or two sentences, in plain words."
+msgstr "Satu atau dua kalimat, dengan kata-kata sederhana."
+
+msgid "Picture and link (optional)"
+msgstr "Gambar dan tautan (opsional)"
+
+msgid "Picture"
+msgstr "Gambar"
+
+msgid "Choose from the media library"
+msgstr "Pilih dari pustaka media"
+
+msgid "«Read more» address"
+msgstr "Alamat «Baca selengkapnya»"
+
+msgid "A page of your site that says more. In each language it leads to that page in the same language."
+msgstr "Halaman di situs Anda yang membahasnya lebih lanjut. Dalam setiap bahasa, tautannya menuju halaman itu dalam bahasa yang sama."
+
+msgid "In your languages (optional)"
+msgstr "Dalam bahasa Anda yang lain (opsional)"
+
+msgid "The word and its explanation are translated together with the rest of your site: leave these fields empty to use that translation. Write here what you want to correct, above all the other forms a language needs: German and Polish change the end of the word."
+msgstr "Kata dan penjelasannya diterjemahkan bersama bagian lain situs Anda: biarkan kolom ini kosong untuk memakai terjemahan itu. Tulis di sini apa yang ingin Anda koreksi, terutama bentuk lain yang dibutuhkan suatu bahasa: bahasa Jerman dan Polandia mengubah akhir kata."
+
+msgid "Read more"
+msgstr "Baca selengkapnya"
+
+msgid "Add this word"
+msgstr "Tambahkan kata ini"
+
+msgid "Word"
+msgstr "Kata"
+
+msgid "Other forms"
+msgstr "Bentuk lain"
+
+msgid "Reading in kana"
+msgstr "Cara baca dalam kana"
+
+msgid "How the word is read. It puts the word under the right letter of the A-Z page; it is not shown on the pages."
+msgstr "Cara kata ini dibaca. Dipakai untuk menempatkan kata di bawah huruf yang tepat di halaman A-Z; tidak ditampilkan di halaman."
+
+msgid "Explanation"
+msgstr "Penjelasan"
+
+msgid "Your words"
+msgstr "Kata-kata Anda"
+
+msgid "Search your words"
+msgstr "Cari kata Anda"
+
+msgid "No word matches your search."
+msgstr "Tidak ada kata yang cocok dengan pencarian Anda."
+
+msgid "%s: shown"
+msgstr "%s: ditampilkan"
+
+msgid "%s: waiting for its translation"
+msgstr "%s: menunggu terjemahannya"
+
+msgid "Pages of the list"
+msgstr "Halaman daftar"
+
+msgid "The words and the explanations are among the texts of your site, on the Translations screen, under «Word explanations»: translate them there with the engine you already use, or by hand. In a language where an explanation is not translated yet the word is simply not underlined: nobody finds a box in the wrong language."
+msgstr "Kata dan penjelasannya termasuk dalam teks situs Anda, di layar Terjemahan, di bawah «Penjelasan kata»: terjemahkan di sana dengan mesin yang sudah Anda pakai, atau secara manual. Dalam bahasa yang penjelasannya belum diterjemahkan, kata itu tidak digarisbawahi: tidak ada yang menemukan kotak dalam bahasa yang salah."
+
+msgid "%1$d of %2$d ready"
+msgstr "%1$d dari %2$d siap"
+
+msgid "Dotted underline"
+msgstr "Garis bawah titik-titik"
+
+msgid "Thin underline"
+msgstr "Garis bawah tipis"
+
+msgid "Soft background"
+msgstr "Latar lembut"
+
+msgid "How they show"
+msgstr "Cara tampilnya"
+
+msgid "Look of the word"
+msgstr "Tampilan kata"
+
+msgid "How often on a page"
+msgstr "Seberapa sering per halaman"
+
+msgid "Only the first time"
+msgstr "Hanya yang pertama"
+
+msgid "Every time"
+msgstr "Setiap kali"
+
+msgid "only the first time, the page stays easy to read"
+msgstr "hanya yang pertama, halaman tetap mudah dibaca"
+
+msgid "Pages without explanations (optional)"
+msgstr "Halaman tanpa penjelasan (opsional)"
+
+msgid "One address per line, without the language: /contact/ counts in every language. An asterisk stands for anything: /shop/* is the shop and all its pages. Titles, menus, links, buttons, forms and code are always left alone, and so are the cart, the checkout and what you exclude from translation."
+msgstr "Satu alamat per baris, tanpa bahasa: /contact/ berlaku dalam semua bahasa. Tanda bintang berarti apa saja: /shop/* adalah toko dan semua halamannya. Judul, menu, tautan, tombol, formulir, dan kode tidak pernah disentuh, begitu juga keranjang, checkout, dan bagian yang Anda kecualikan dari terjemahan."
+
+msgid "Glossary page from A to Z"
+msgstr "Halaman glosarium A-Z"
+
+msgid "A page with all your words under their letter, with a search field. In each language it shows that language's words, with the letters of its alphabet. Create it here, or add the block «TranslateRocket A-Z glossary» or the shortcode to a page you already have."
+msgstr "Halaman berisi semua kata Anda menurut hurufnya, dengan kolom pencarian. Dalam setiap bahasa, halaman ini menampilkan kata-kata bahasa itu dengan huruf alfabetnya. Buat di sini, atau tambahkan blok «Glosarium A-Z TranslateRocket» atau shortcode ke halaman yang sudah ada."
+
+msgid "All your words on one page, with letters and a search, in every language."
+msgstr "Semua kata Anda di satu halaman, dengan huruf dan pencarian, dalam semua bahasa."
+
+msgid "Create the page (as a draft)"
+msgstr "Buat halaman (sebagai draf)"
+
+msgid "Copy the shortcode"
+msgstr "Salin shortcode"
+
+msgid "Many words at once"
+msgstr "Banyak kata sekaligus"
+
+msgid "A CSV file, made with Excel, Google Sheets or LibreOffice. The first row names the columns: word, other_forms, explanation, picture, link; for a language add its code, as in word_de, other_forms_de, explanation_de. More forms in a cell are separated by a bar |. A word already in your list is updated, an empty cell changes nothing. A picture is the address of one already in your media library. 2 MB and 2,000 rows at most."
+msgstr "File CSV, dibuat dengan Excel, Google Sheets, atau LibreOffice. Baris pertama berisi nama kolom: word, other_forms, explanation, picture, link; untuk suatu bahasa tambahkan kodenya, seperti word_de, other_forms_de, explanation_de. Beberapa bentuk dalam satu sel dipisahkan dengan garis tegak |. Kata yang sudah ada di daftar diperbarui, sel kosong tidak mengubah apa pun. Gambar berupa alamat gambar yang sudah ada di pustaka media Anda. Maksimal 2 MB dan 2.000 baris."
+
+msgid "CSV file"
+msgstr "File CSV"
+
+msgid "Import the file"
+msgstr "Impor file"
+
+msgid "Export your words"
+msgstr "Ekspor kata Anda"
+
+msgid "The first row must be: word,other_forms,explanation"
+msgstr "Baris pertama harus: word,other_forms,explanation"
+
+msgid "Explain a word to your visitors"
+msgstr "Jelaskan kata kepada pengunjung"
+
+msgid "Write a word of your trade and a short explanation: on every page the word gets a light underline that opens its meaning, with the mouse, a tap or the keyboard, in the visitor's language. An A-Z page with all your words is included."
+msgstr "Tulis istilah bidang Anda dan penjelasan singkatnya: di setiap halaman kata itu mendapat garis bawah tipis yang membuka artinya, dengan mouse, ketukan, atau keyboard, dalam bahasa pengunjung. Halaman A-Z berisi semua kata Anda sudah termasuk."
+
+msgid "Words explained: %d"
+msgstr "Kata yang dijelaskan: %d"
+
+msgid "Add your first word when you like"
+msgstr "Tambahkan kata pertama kapan pun Anda mau"
+
+msgid "Write the word to explain."
+msgstr "Tulis kata yang akan dijelaskan."
+
+msgid "Write a short explanation of the word."
+msgstr "Tulis penjelasan singkat untuk kata itu."
+
+msgid "«%s» is already in the list: open it and change it there."
+msgstr "«%s» sudah ada di daftar: buka dan ubah di sana."
+
+msgid "The list is full (%d words). Delete one you no longer need."
+msgstr "Daftar sudah penuh (%d kata). Hapus satu yang tidak lagi Anda perlukan."
+
+msgid "The list is empty for now: add the words on TranslateRocket → Word explanations and they appear here, in every language."
+msgstr "Daftar masih kosong: tambahkan kata di TranslateRocket → Penjelasan kata dan kata-kata itu muncul di sini, dalam semua bahasa."
+
+msgid "No words found."
+msgstr "Kata tidak ditemukan."
+
+msgid "Guide"
+msgstr "Panduan"
+
+msgid "(opens in a new tab)"
+msgstr "(terbuka di tab baru)"
+
+msgid "Find and replace"
+msgstr "Cari dan ganti"
+
+msgid "Simple: change the words"
+msgstr "Sederhana: ganti kata"
+
+msgid "Changes the translations already saved."
+msgstr "Mengubah terjemahan yang sudah tersimpan."
+
+msgid "Find and replace on this page"
+msgstr "Cari dan ganti di halaman ini"
+
+msgid "Replace in the ticked sentences (%s)"
+msgstr "Ganti di kalimat yang dicentang (%s)"
+
+msgid "Tick at least one sentence"
+msgstr "Centang setidaknya satu kalimat"
+
+msgid "Looking through your translations…"
+msgstr "Menelusuri terjemahan Anda…"
+
+msgid "Replacing…"
+msgstr "Mengganti…"
+
+msgid "Putting the translations back…"
+msgstr "Mengembalikan terjemahan…"
+
+msgid "No page with this name."
+msgstr "Tidak ada halaman dengan nama ini."
+
+msgid "For a name that changed, a word translated the wrong way, a phone number: one search instead of opening every page. Links, bold words, codes such as %s and web addresses are never altered. Page addresses do not change either. Each sentence keeps the name of who translated it. The last five replacements can be undone."
+msgstr "Untuk nama yang berubah, kata yang salah diterjemahkan, nomor telepon: satu pencarian saja, tanpa membuka setiap halaman. Tautan, kata tebal, kode seperti %s, dan alamat web tidak pernah diubah. Alamat halaman juga tidak berubah. Setiap kalimat tetap menyimpan nama penerjemahnya. Lima penggantian terakhir bisa diurungkan."
+
+msgid "Kind of replacement"
+msgstr "Jenis penggantian"
+
+msgid "Find"
+msgstr "Cari"
+
+msgid "The words as they are now in the translation."
+msgstr "Kata-kata persis seperti yang ada di terjemahan sekarang."
+
+msgid "Replace with"
+msgstr "Ganti dengan"
+
+msgid "Leave it empty to take the words out."
+msgstr "Kosongkan untuk menghapus kata-kata itu."
+
+msgid "All the languages"
+msgstr "Semua bahasa"
+
+msgid "More options"
+msgstr "Opsi lainnya"
+
+msgid "Only on one page"
+msgstr "Hanya di satu halaman"
+
+msgid "The whole site: type here to choose a page"
+msgstr "Seluruh situs: ketik di sini untuk memilih halaman"
+
+msgid "Back to the whole site"
+msgstr "Kembali ke seluruh situs"
+
+msgid "A sentence that is also on other pages changes there too."
+msgstr "Kalimat yang juga ada di halaman lain ikut berubah di sana."
+
+msgid "Whole words only"
+msgstr "Hanya kata utuh"
+
+msgid "«art» does not change «party». In Chinese, Japanese and Thai, where words are not separated, it makes no difference."
+msgstr "«art» tidak mengubah «party». Dalam bahasa Mandarin, Jepang, dan Thai, yang kata-katanya tidak dipisahkan, opsi ini tidak berpengaruh."
+
+msgid "Same capital letters"
+msgstr "Bedakan huruf besar/kecil"
+
+msgid "Without this, «hotel» also finds «Hotel» and «HOTEL», and the new word takes the same capitals."
+msgstr "Tanpa ini, «hotel» juga menemukan «Hotel» dan «HOTEL», dan kata baru mengikuti huruf besar yang sama."
+
+msgid "Also the translations corrected by hand"
+msgstr "Juga terjemahan yang dikoreksi manual"
+
+msgid "Without this they stay as they are, and you are told how many there are."
+msgstr "Tanpa ini semuanya dibiarkan apa adanya, dan Anda diberi tahu jumlahnya."
+
+msgid "Show me the changes"
+msgstr "Tampilkan perubahannya"
+
+msgid "Nothing changes yet."
+msgstr "Belum ada yang berubah."
+
+msgid "This screen needs JavaScript in your browser."
+msgstr "Layar ini memerlukan JavaScript di browser Anda."
+
+msgid "You can close this page: the work goes on by itself, or waits for you to come back."
+msgstr "Anda bisa menutup halaman ini: pekerjaan berlanjut sendiri, atau menunggu Anda kembali."
+
+msgid "This page has been open for too long: reload it and try again."
+msgstr "Halaman ini sudah terlalu lama terbuka: muat ulang dan coba lagi."
+
+msgid "The database refused this step, and nothing of it was changed. Reload the page to go on from here."
+msgstr "Basis data menolak langkah ini, dan tidak ada yang diubah olehnya. Muat ulang halaman untuk melanjutkan dari sini."
+
+msgid "Write the words to find."
+msgstr "Tulis kata yang akan dicari."
+
+msgid "This text is too long: use a shorter one."
+msgstr "Teks ini terlalu panjang: gunakan yang lebih pendek."
+
+msgid "Only plain words here, no HTML tags: the links and the bold of a sentence stay as they are."
+msgstr "Hanya kata biasa di sini, tanpa tag HTML: tautan dan huruf tebal dalam kalimat tetap seperti semula."
+
+msgid "The new words are the same as the old ones."
+msgstr "Kata yang baru sama dengan yang lama."
+
+msgid "Choose one of the site's languages."
+msgstr "Pilih salah satu bahasa situs."
+
+msgid "Another replacement is in progress on this site: wait for it to end."
+msgstr "Penggantian lain sedang berjalan di situs ini: tunggu sampai selesai."
+
+msgid "This list is no longer the latest one: look again."
+msgstr "Daftar ini bukan lagi yang terbaru: cari sekali lagi."
+
+msgid "Sentences found so far"
+msgstr "Kalimat yang ditemukan sejauh ini"
+
+msgid "Sentences changed so far"
+msgstr "Kalimat yang diubah sejauh ini"
+
+msgid "Sentences put back so far"
+msgstr "Kalimat yang dikembalikan sejauh ini"
+
+msgid "taken out"
+msgstr "dihapus"
+
+msgid "One page"
+msgstr "Satu halaman"
+
+msgid "Sentences that change"
+msgstr "Kalimat yang berubah"
+
+msgid "Corrected by hand, left as they are"
+msgstr "Dikoreksi manual, dibiarkan apa adanya"
+
+msgid "Include them"
+msgstr "Sertakan juga"
+
+msgid "The words are cut by a link or a bold word: to change by hand"
+msgstr "Kata-katanya terpotong oleh tautan atau huruf tebal: ubah secara manual"
+
+msgid "A code or an address in the sentence would be altered: left as they are"
+msgstr "Kode atau alamat dalam kalimat akan berubah: dibiarkan apa adanya"
+
+msgid "Nothing would be left of the sentence: left as they are"
+msgstr "Tidak akan ada yang tersisa dari kalimatnya: dibiarkan apa adanya"
+
+msgid "The words are only inside an address or a code: left as they are"
+msgstr "Kata-katanya hanya ada di dalam alamat atau kode: dibiarkan apa adanya"
+
+msgid "Nothing to change."
+msgstr "Tidak ada yang perlu diubah."
+
+msgid "Try again without «Whole words only» in «More options»: the word may be written with a different ending."
+msgstr "Coba lagi tanpa «Hanya kata utuh» di «Opsi lainnya»: kata itu mungkin ditulis dengan akhiran yang berbeda."
+
+msgid "Untick all"
+msgstr "Hapus semua centang"
+
+msgid "Tick all"
+msgstr "Centang semua"
+
+msgid "Take the tick off the sentences you want to leave as they are."
+msgstr "Hapus centang pada kalimat yang ingin Anda biarkan apa adanya."
+
+msgid "Show more sentences"
+msgstr "Tampilkan kalimat lainnya"
+
+msgid "The ones not shown are ticked too."
+msgstr "Yang tidak ditampilkan juga dicentang."
+
+msgid "Corrected by hand"
+msgstr "Dikoreksi manual"
+
+msgid "Changed since the search: it will be left as it is"
+msgstr "Berubah sejak pencarian: akan dibiarkan apa adanya"
+
+msgid "Before:"
+msgstr "Sebelum:"
+
+msgid "After:"
+msgstr "Sesudah:"
+
+msgid "Open its page"
+msgstr "Buka halamannya"
+
+msgid "These are the first ones."
+msgstr "Ini baru sebagian yang pertama."
+
+msgid "Undone. Sentences back as they were"
+msgstr "Diurungkan. Kalimat yang kembali seperti semula"
+
+msgid "Done. Sentences changed"
+msgstr "Selesai. Kalimat yang diubah"
+
+msgid "You stopped it: the other sentences were not changed."
+msgstr "Anda menghentikannya: kalimat lainnya tidak diubah."
+
+msgid "Someone had changed these sentences in the meantime, so they were left as they are"
+msgstr "Kalimat yang sementara itu diubah orang lain, jadi dibiarkan apa adanya"
+
+msgid "Sentences changed"
+msgstr "Kalimat yang diubah"
+
+msgid "Latest replacements"
+msgstr "Penggantian terbaru"
+
+msgid "Change a word or a phrase everywhere. You see every change first, and you can undo it."
+msgstr "Ganti kata atau frasa di mana-mana. Anda melihat setiap perubahan dulu, dan bisa mengurungkannya."
+
+msgid "Advanced: formatting and HTML"
+msgstr "Lanjutan: format dan HTML"
+
+msgid "Bold, colour, links or HTML in place of some words, on the page. Articles and saved translations do not change."
+msgstr "Huruf tebal, warna, tautan, atau HTML sebagai ganti kata tertentu, di halaman. Artikel dan terjemahan tersimpan tidak berubah."
+
+msgid "«Advanced» works in another way: a rule changes the finished page while it is on, and nothing stays when you switch it off."
+msgstr "«Lanjutan» bekerja dengan cara lain: aturan mengubah halaman yang sudah jadi selama aktif, dan tidak ada yang tersisa saat dinonaktifkan."
+
+msgid "Delete this rule? The page goes back to how it was without it."
+msgstr "Hapus aturan ini? Halaman kembali seperti saat tanpa aturan ini."
+
+msgid "New rule"
+msgstr "Aturan baru"
+
+msgid "Change the rule"
+msgstr "Ubah aturan"
+
+msgid "The words as a visitor reads them on the page. Whole words only."
+msgstr "Kata-kata persis seperti yang dibaca pengunjung di halaman. Hanya kata utuh."
+
+msgid "Put this in their place"
+msgstr "Ganti dengan ini"
+
+msgid "Formatting"
+msgstr "Format"
+
+msgid "The words found"
+msgstr "Kata yang ditemukan"
+
+msgid "Address of the link"
+msgstr "Alamat tautan"
+
+msgid "Add the link"
+msgstr "Tambahkan tautan"
+
+msgid "Colour of the text"
+msgstr "Warna teks"
+
+msgid "Use this colour"
+msgstr "Gunakan warna ini"
+
+msgid "%s stands for the words found, as they are written on the page."
+msgstr "%s mewakili kata yang ditemukan, sesuai penulisannya di halaman."
+
+msgid "You can also write HTML: scripts and forms are taken out."
+msgstr "Anda juga bisa menulis HTML: skrip dan formulir akan dihapus."
+
+msgid "You can use bold, italic, links and line breaks. The other HTML tags are for administrators allowed to write HTML."
+msgstr "Anda bisa memakai huruf tebal, miring, tautan, dan ganti baris. Tag HTML lainnya hanya untuk administrator yang diizinkan menulis HTML."
+
+msgid "How many times on a page"
+msgstr "Berapa kali per halaman"
+
+msgid "Every time the words appear"
+msgstr "Setiap kali kata itu muncul"
+
+msgid "With no tick, the rule works in all of them, the original one included."
+msgstr "Tanpa centang, aturan berlaku di semua bahasa, termasuk bahasa aslinya."
+
+msgid "Only on these pages"
+msgstr "Hanya di halaman ini"
+
+msgid "You can also type an address and press Enter: /shop/* means every page under /shop/."
+msgstr "Anda juga bisa mengetik alamat lalu menekan Enter: /shop/* berarti semua halaman di bawah /shop/."
+
+msgid "Without this, «hotel» also finds «Hotel» and «HOTEL»."
+msgstr "Tanpa ini, «hotel» juga menemukan «Hotel» dan «HOTEL»."
+
+msgid "Show before and after"
+msgstr "Tampilkan sebelum dan sesudah"
+
+msgid "Save and switch on"
+msgstr "Simpan dan aktifkan"
+
+msgid "Save switched off"
+msgstr "Simpan dalam keadaan nonaktif"
+
+msgid "You use «Translate without changing addresses»: on those pages only the rules without formatting work."
+msgstr "Anda memakai «Terjemahkan tanpa mengubah alamat»: di halaman itu hanya aturan tanpa format yang berfungsi."
+
+msgid "Your rules"
+msgstr "Aturan Anda"
+
+msgid "No rules yet."
+msgstr "Belum ada aturan."
+
+msgid "They are applied from the first to the last. When two rules look for the same words, the first one wins."
+msgstr "Aturan diterapkan dari yang pertama sampai yang terakhir. Jika dua aturan mencari kata yang sama, yang pertama berlaku."
+
+msgid "See it on a page"
+msgstr "Lihat di halaman"
+
+msgid "Saved: the rule is on."
+msgstr "Tersimpan: aturan aktif."
+
+msgid "Saved, switched off: see it on a page before you switch it on."
+msgstr "Tersimpan, nonaktif: lihat dulu di halaman sebelum mengaktifkannya."
+
+msgid "In «Find» write only plain words, no HTML tags."
+msgstr "Di «Cari» tulis hanya kata biasa, tanpa tag HTML."
+
+msgid "Write at least one letter or number to find."
+msgstr "Tulis setidaknya satu huruf atau angka untuk dicari."
+
+msgid "There are already 100 rules: delete one that you no longer use."
+msgstr "Sudah ada 100 aturan: hapus satu yang tidak lagi Anda pakai."
+
+msgid "This rule is no longer there: reload the page."
+msgstr "Aturan ini sudah tidak ada: muat ulang halaman."
+
+msgid "Some of the HTML is not allowed here and was taken out. The result is the one shown on this page."
+msgstr "Sebagian HTML tidak diizinkan di sini dan telah dihapus. Hasilnya seperti yang ditampilkan di halaman ini."
+
+msgid "Before and after"
+msgstr "Sebelum dan sesudah"
+
+msgid "No sentence of your site has these words."
+msgstr "Tidak ada kalimat di situs Anda yang memuat kata-kata ini."
+
+msgid "Check how they are written on the page, and the languages and pages you chose."
+msgstr "Periksa penulisannya di halaman, serta bahasa dan halaman yang Anda pilih."
+
+msgid "Some sentences of your site. Nothing is saved and nothing changes yet. The colours and sizes of your theme are seen on the page itself."
+msgstr "Beberapa kalimat di situs Anda. Belum ada yang disimpan atau berubah. Warna dan ukuran tema Anda terlihat di halamannya langsung."
+
+msgid "Preview of a rule: only you see it."
+msgstr "Pratinjau aturan: hanya Anda yang melihatnya."
+
+msgid "Changes on this page"
+msgstr "Perubahan di halaman ini"
+
+msgid "Italic"
+msgstr "Miring"
+
+msgid "Link"
+msgstr "Tautan"
+
+msgid "original"
+msgstr "asli"
+
+msgid "Off"
+msgstr "Nonaktif"
+
+msgid "Switch on"
+msgstr "Aktifkan"
+
+msgid "Switch off"
+msgstr "Nonaktifkan"
+
+msgid "Move up"
+msgstr "Pindah ke atas"
+
+msgid "Move down"
+msgstr "Pindah ke bawah"
+
+msgid "One of the page addresses is not written correctly: remove it and choose the page again."
+msgstr "Salah satu alamat halaman tidak ditulis dengan benar: hapus dan pilih lagi halamannya."
+
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] "%d jam"
+
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] "%d hari"
+
+msgid "Publish when translated"
+msgstr "Terbitkan setelah diterjemahkan"
+
+msgid "The page stays unpublished until every language is ready, then it goes online by itself."
+msgstr "Halaman tetap belum terbit sampai semua bahasa siap, lalu terbit dengan sendirinya."
+
+msgid "TranslateRocket reads the page as a visitor will see it, translates it in the background and publishes it only when every language is complete. Until then nobody can open it, in any language. Sentences marked «keep as they are» and images without a translated version never hold it back. If something stops the work you are told why and what to do; the page is never published half translated unless you press «Publish now anyway»."
+msgstr "TranslateRocket membaca halaman seperti yang akan dilihat pengunjung, menerjemahkannya di latar belakang, dan menerbitkannya hanya setelah semua bahasa lengkap. Sampai saat itu tidak ada yang bisa membukanya, dalam bahasa apa pun. Kalimat bertanda «biarkan apa adanya» dan gambar tanpa versi terjemahan tidak pernah menahannya. Jika pekerjaan terhenti, Anda diberi tahu alasannya dan apa yang harus dilakukan; halaman tidak pernah terbit setengah diterjemahkan kecuali Anda menekan «Tetap terbitkan sekarang»."
+
+msgid "Options"
+msgstr "Opsi"
+
+msgid "Languages to wait for"
+msgstr "Bahasa yang ditunggu"
+
+msgid "not online yet"
+msgstr "belum tayang"
+
+msgid "Not before (optional)"
+msgstr "Tidak sebelum (opsional)"
+
+msgid "Time of the site: %s"
+msgstr "Waktu situs: %s"
+
+msgid "Wait for my review"
+msgstr "Tunggu tinjauan saya"
+
+msgid "Machine translations must be approved, language by language, before the page goes online."
+msgstr "Terjemahan mesin harus disetujui, bahasa demi bahasa, sebelum halaman tayang."
+
+msgid "If it is still waiting after"
+msgstr "Jika masih menunggu setelah"
+
+msgid "What to do then"
+msgstr "Yang dilakukan setelah itu"
+
+msgid "Tell me, keep waiting"
+msgstr "Beri tahu saya, tetap menunggu"
+
+msgid "Tell me, stop waiting"
+msgstr "Beri tahu saya, berhenti menunggu"
+
+msgid "Choose at least one language."
+msgstr "Pilih setidaknya satu bahasa."
+
+msgid "Saving the page…"
+msgstr "Menyimpan halaman…"
+
+msgid "The page could not be saved, so nothing was started. Save it first, then try again."
+msgstr "Halaman tidak dapat disimpan, jadi tidak ada yang dimulai. Simpan dulu, lalu coba lagi."
+
+msgid "One moment…"
+msgstr "Sebentar…"
+
+msgid "The site did not answer. Try again; if it goes on, reload the page."
+msgstr "Situs tidak menjawab. Coba lagi; jika berlanjut, muat ulang halaman."
+
+msgid "Publish now anyway"
+msgstr "Tetap terbitkan sekarang"
+
+msgid "Publish now? Visitors will see the original text where a translation is missing."
+msgstr "Terbitkan sekarang? Pengunjung akan melihat teks asli di bagian yang belum ada terjemahannya."
+
+msgid "Yes, publish"
+msgstr "Ya, terbitkan"
+
+msgid "No, keep waiting"
+msgstr "Tidak, tetap menunggu"
+
+msgid "«Cancel» stops waiting: the page stays unpublished and the translations made so far are kept."
+msgstr "«Batal» menghentikan penantian: halaman tetap belum terbit dan terjemahan yang sudah dibuat tetap disimpan."
+
+msgid "Keep waiting"
+msgstr "Tetap menunggu"
+
+msgid "Read the translations"
+msgstr "Baca terjemahan"
+
+msgid "Correct them"
+msgstr "Koreksi terjemahan"
+
+msgid "Approve"
+msgstr "Setujui"
+
+msgid "Still missing"
+msgstr "Belum ada"
+
+msgid "View the page"
+msgstr "Lihat halaman"
+
+msgid "Waiting: %1$s of %2$s"
+msgstr "Menunggu: %1$s dari %2$s"
+
+msgid "Stop waiting"
+msgstr "Berhenti menunggu"
+
+msgid "Needs you"
+msgstr "Perlu tindakan Anda"
+
+msgid "The translations changed while you were reading them: look at them once more, then approve."
+msgstr "Terjemahan berubah saat Anda membacanya: periksa sekali lagi, lalu setujui."
+
+msgid "Published on %1$s, with %2$d of %3$d languages ready."
+msgstr "Terbit pada %1$s, dengan %2$d dari %3$d bahasa siap."
+
+msgid "This page stopped waiting: its time ran out before the translations were ready. It is still unpublished."
+msgstr "Halaman ini berhenti menunggu: waktunya habis sebelum terjemahan siap. Halaman masih belum terbit."
+
+msgid "Asked by %1$s on %2$s."
+msgstr "Diminta oleh %1$s pada %2$s."
+
+msgid "Not before %s."
+msgstr "Tidak sebelum %s."
+
+msgid "This page is not translated into this language"
+msgstr "Halaman ini tidak diterjemahkan ke bahasa ini"
+
+msgid "%1$d of %2$d sentences"
+msgstr "%1$d dari %2$d kalimat"
+
+msgid "Not read yet"
+msgstr "Belum dibaca"
+
+msgid "Open the page"
+msgstr "Buka halaman"
+
+msgid "stopped waiting: its time ran out before the translations were ready. It is still unpublished."
+msgstr "berhenti menunggu: waktunya habis sebelum terjemahan siap. Halaman masih belum terbit."
+
+msgid "Pages waiting for their translations:"
+msgstr "Halaman yang menunggu terjemahannya:"
+
+msgid "%d page is waiting for its translations: if you deactivate the plugin, it simply stays unpublished"
+msgid_plural "%d pages are waiting for their translations: if you deactivate the plugin, they simply stay unpublished"
+msgstr[0] "%d halaman sedang menunggu terjemahannya: jika Anda menonaktifkan plugin, halaman itu hanya tetap belum terbit"
+
+msgid "Waiting for translations: %1$d of %2$d languages ready"
+msgstr "Menunggu terjemahan: %1$d dari %2$d bahasa siap"
+
+msgid "No engine on this site can translate by itself yet. The translator inside Chrome and Edge needs an open page, so the publication would wait for you."
+msgstr "Belum ada mesin di situs ini yang bisa menerjemahkan sendiri. Penerjemah di dalam Chrome dan Edge memerlukan halaman yang terbuka, jadi penerbitannya akan menunggu Anda."
+
+msgid "Your unpublished text is sent only to the engine you already use: %s."
+msgstr "Teks Anda yang belum terbit hanya dikirim ke mesin yang sudah Anda pakai: %s."
+
+msgid "MyMemory is a public service and may keep the sentences it translates."
+msgstr "MyMemory adalah layanan publik dan mungkin menyimpan kalimat yang diterjemahkannya."
+
+msgid "This page is already online, so there is nothing to hold back. Nothing was changed: new or edited sentences are translated as usual."
+msgstr "Halaman ini sudah tayang, jadi tidak ada yang perlu ditahan. Tidak ada yang diubah: kalimat baru atau yang disunting diterjemahkan seperti biasa."
+
+msgid "This page is private: visitors never see it, so there is nothing to wait for."
+msgstr "Halaman ini privat: pengunjung tidak pernah melihatnya, jadi tidak ada yang perlu ditunggu."
+
+msgid "Write something and save the page first."
+msgstr "Tulis sesuatu dan simpan halaman terlebih dahulu."
+
+msgid "This page is in the Trash."
+msgstr "Halaman ini ada di Tempat Sampah."
+
+msgid "Only someone who may publish this page can do this. Send it for review: the editor who approves it finds this button too."
+msgstr "Hanya orang yang boleh menerbitkan halaman ini yang bisa melakukannya. Kirim untuk ditinjau: editor yang menyetujuinya juga menemukan tombol ini."
+
+msgid "No language is online yet: choose at least one language to wait for."
+msgstr "Belum ada bahasa yang tayang: pilih setidaknya satu bahasa yang ditunggu."
+
+msgid "This kind of page cannot wait for its translations."
+msgstr "Jenis halaman ini tidak bisa menunggu terjemahannya."
+
+msgid "Add a free AI key"
+msgstr "Tambahkan kunci AI gratis"
+
+msgid "Ask the administrator of the site."
+msgstr "Hubungi administrator situs."
+
+msgid "TranslateRocket was switched off while this page was waiting, so nothing was published. Press «Keep waiting» to go on."
+msgstr "TranslateRocket dimatikan saat halaman ini menunggu, jadi tidak ada yang diterbitkan. Tekan «Tetap menunggu» untuk melanjutkan."
+
+msgid "The person who pressed the button can no longer publish this page. Someone who can must press «Keep waiting»."
+msgstr "Orang yang menekan tombol tidak lagi bisa menerbitkan halaman ini. Seseorang yang bisa harus menekan «Tetap menunggu»."
+
+msgid "The page was changed by someone who may not publish it. Read it again, then press «Keep waiting» to accept the changes."
+msgstr "Halaman diubah oleh orang yang tidak boleh menerbitkannya. Baca lagi, lalu tekan «Tetap menunggu» untuk menerima perubahannya."
+
+msgid "The languages this page was waiting for are no longer on the site, or none is online. Choose the languages again."
+msgstr "Bahasa yang ditunggu halaman ini sudah tidak ada di situs, atau tidak ada yang tayang. Pilih lagi bahasanya."
+
+msgid "The page could not be read as a visitor sees it%s. It is tried again by itself."
+msgstr "Halaman tidak dapat dibaca seperti yang dilihat pengunjung%s. Akan dicoba lagi dengan sendirinya."
+
+msgid "Everything is ready, but WordPress did not publish the page: another plugin may have stopped it. It is tried again by itself; you can also press «Publish now anyway»."
+msgstr "Semuanya siap, tetapi WordPress tidak menerbitkan halaman: mungkin plugin lain menghentikannya. Akan dicoba lagi dengan sendirinya; Anda juga bisa menekan «Tetap terbitkan sekarang»."
+
+msgid "No engine on this site can translate without an open browser. Translate this page yourself in Chrome or Edge, or add a free AI key: then it goes on by itself."
+msgstr "Tidak ada mesin di situs ini yang bisa menerjemahkan tanpa browser terbuka. Terjemahkan sendiri halaman ini di Chrome atau Edge, atau tambahkan kunci AI gratis: setelah itu berlanjut dengan sendirinya."
+
+msgid "Today's limit of your engine is used up. It goes on by itself after %s. To finish sooner, add another engine."
+msgstr "Batas hari ini untuk mesin Anda sudah habis. Akan berlanjut sendiri setelah %s. Agar lebih cepat selesai, tambahkan mesin lain."
+
+msgid "Today's limit of your engine is used up. It goes on by itself tomorrow. To finish sooner, add another engine."
+msgstr "Batas hari ini untuk mesin Anda sudah habis. Akan berlanjut sendiri besok. Agar lebih cepat selesai, tambahkan mesin lain."
+
+msgid "Your engine is not answering%s. It is tried again every ten minutes. Check the engine, or add another one."
+msgstr "Mesin Anda tidak menjawab%s. Akan dicoba lagi setiap sepuluh menit. Periksa mesinnya, atau tambahkan yang lain."
+
+msgid "Check the engines"
+msgstr "Periksa mesin"
+
+msgid "Your engine could not translate the sentences below. Write them by hand, or mark them «keep as they are»: then it goes on by itself."
+msgstr "Mesin Anda tidak dapat menerjemahkan kalimat di bawah ini. Tulis secara manual, atau tandai «biarkan apa adanya»: setelah itu berlanjut dengan sendirinya."
+
+msgid "Everything is translated. Read the translations and approve each language: the page is published after the last one."
+msgstr "Semuanya sudah diterjemahkan. Baca terjemahannya dan setujui setiap bahasa: halaman terbit setelah yang terakhir."
+
+msgid "Everything is ready. The page goes online on %s, as you asked."
+msgstr "Semuanya siap. Halaman tayang pada %s, seperti yang Anda minta."
+
+msgid "Another translation is running on this site: this page is next."
+msgstr "Terjemahan lain sedang berjalan di situs ini: halaman ini berikutnya."
+
+msgid "Translating in the background. You can close this page: it is published by itself when the last language is ready."
+msgstr "Menerjemahkan di latar belakang. Anda bisa menutup halaman ini: halaman terbit sendiri saat bahasa terakhir siap."
+
+msgid "Reading the page and preparing the translations. You can close this page."
+msgstr "Membaca halaman dan menyiapkan terjemahan. Anda bisa menutup halaman ini."
+
+msgid "The scheduled tasks of WordPress are not running on this site, so the work goes on only while this page is open. Keep it open, or ask your hosting to call wp-cron.php every few minutes."
+msgstr "Tugas terjadwal WordPress tidak berjalan di situs ini, jadi pekerjaan hanya berlanjut selama halaman ini terbuka. Biarkan terbuka, atau minta hosting Anda memanggil wp-cron.php setiap beberapa menit."
+
+msgid "Translate into %s"
+msgstr "Terjemahkan ke %s"
+
+msgid "%1$s: %2$d of %3$d sentences"
+msgstr "%1$s: %2$d dari %3$d kalimat"
+
+msgid "[%1$s] «%2$s» was not published: its translations are not ready"
+msgstr "[%1$s] «%2$s» tidak diterbitkan: terjemahannya belum siap"
+
+msgid "[%1$s] «%2$s» is still waiting for its translations"
+msgstr "[%1$s] «%2$s» masih menunggu terjemahannya"
+
+msgid "As you asked, the page stopped waiting. It is still unpublished and nothing was lost: you can press «Publish when translated» again."
+msgstr "Seperti yang Anda minta, halaman berhenti menunggu. Halaman masih belum terbit dan tidak ada yang hilang: Anda bisa menekan «Terbitkan setelah diterjemahkan» lagi."
+
+msgid "The page is still unpublished and keeps waiting. Open it to see what is missing, publish it anyway or stop waiting:"
+msgstr "Halaman masih belum terbit dan tetap menunggu. Buka untuk melihat apa yang kurang, tetap menerbitkannya, atau berhenti menunggu:"
+
+msgid "your site showed another page in its place (a «coming soon» or maintenance page?)"
+msgstr "situs Anda menampilkan halaman lain sebagai gantinya (halaman «segera hadir» atau pemeliharaan?)"
+
+msgid "no text was found on it (HTTP %d)"
+msgstr "tidak ada teks yang ditemukan di dalamnya (HTTP %d)"
+
+msgid "your server answered HTTP %d"
+msgstr "server Anda menjawab HTTP %d"
+
+msgid "%s (waiting to be published)"
+msgstr "%s (menunggu diterbitkan)"
+
+msgid "Next to WordPress' «Publish» there is a second button, «Publish when translated»: the new page stays unpublished, is translated in the background and goes online by itself only when every language is ready. You find it in the editor and in the quick actions of the Posts and Pages lists."
+msgstr "Di samping «Terbitkan» milik WordPress ada tombol kedua, «Terbitkan setelah diterjemahkan»: halaman baru tetap belum terbit, diterjemahkan di latar belakang, dan tayang sendiri hanya setelah semua bahasa siap. Anda menemukannya di editor dan di tindakan cepat pada daftar Pos dan Halaman."
+
+msgid "Ready: next to «Publish» in the editor"
+msgstr "Siap: di samping «Terbitkan» di editor"
+
+msgid "You get one e-mail, and a notice in WordPress. The page is never published only because time ran out."
+msgstr "Anda menerima satu email, dan pemberitahuan di WordPress. Halaman tidak pernah terbit hanya karena waktunya habis."
+
+msgid "On this site only administrators can use this button. You can still publish as usual."
+msgstr "Di situs ini hanya administrator yang bisa memakai tombol ini. Anda tetap bisa menerbitkan seperti biasa."
+
+msgid "This button is now for administrators only. An administrator can press «Keep waiting» to go on."
+msgstr "Tombol ini sekarang hanya untuk administrator. Administrator bisa menekan «Tetap menunggu» untuk melanjutkan."
+
+msgid "Only administrators can use «Publish when translated»"
+msgstr "Hanya administrator yang bisa memakai «Terbitkan setelah diterjemahkan»"
+
+msgid "Off: everyone who may publish a page can use it, with your translation engine and its credit."
+msgstr "Nonaktif: semua orang yang boleh menerbitkan halaman bisa memakainya, dengan mesin terjemahan Anda dan saldonya."
+
+msgid "Pills"
+msgstr "Pil"
+
+msgid "A rounded button for each language."
+msgstr "Tombol membulat untuk setiap bahasa."
+
+msgid "Segmented buttons"
+msgstr "Tombol menyatu"
+
+msgid "One bar, the current language stands out."
+msgstr "Satu bilah, bahasa saat ini menonjol."
+
+msgid "Tabs"
+msgstr "Tab"
+
+msgid "A line under the current language."
+msgstr "Garis di bawah bahasa saat ini."
+
+msgid "Plain text"
+msgstr "Teks saja"
+
+msgid "Only the names, like the links of your menu."
+msgstr "Hanya nama, seperti tautan di menu Anda."
+
+msgid "Codes"
+msgstr "Kode"
+
+msgid "EN / IT / DE: very little space."
+msgstr "EN / IT / DE: sangat hemat tempat."
+
+msgid "Round flags"
+msgstr "Bendera bulat"
+
+msgid "Only flags, a ring around the current one."
+msgstr "Hanya bendera, dengan lingkaran pada bahasa saat ini."
+
+msgid "Two-language switch"
+msgstr "Sakelar dua bahasa"
+
+msgid "One tap to the other language."
+msgstr "Sekali ketuk ke bahasa lainnya."
+
+msgid "Cards"
+msgstr "Kartu"
+
+msgid "A tile for each language, for a page."
+msgstr "Satu ubin untuk setiap bahasa, untuk halaman."
+
+msgid "Many languages under each other, for a footer."
+msgstr "Banyak bahasa tersusun ke bawah, untuk footer."
+
+msgid "List"
+msgstr "Daftar"
+
+msgid "One language per line, for a sidebar."
+msgstr "Satu bahasa per baris, untuk bilah samping."
+
+msgid "Drop-down"
+msgstr "Dropdown"
+
+msgid "The current language, the others in a list."
+msgstr "Bahasa saat ini, yang lain dalam daftar."
+
+msgid "Flag and code"
+msgstr "Bendera dan kode"
+
+msgid "A small button that opens the full names."
+msgstr "Tombol kecil yang membuka nama lengkap."
+
+msgid "Globe"
+msgstr "Globe"
+
+msgid "Only an icon: the smallest of all."
+msgstr "Hanya ikon: yang terkecil dari semuanya."
+
+msgid "Tab at the edge"
+msgstr "Tab di tepi"
+
+msgid "Always at hand on the side of the screen."
+msgstr "Selalu mudah dijangkau di sisi layar."
+
+msgid "Accordion"
+msgstr "Akordeon"
+
+msgid "Opens in place, for phone menus and sidebars."
+msgstr "Terbuka di tempatnya, untuk menu ponsel dan bilah samping."
+
+msgid "Full-screen window"
+msgstr "Jendela layar penuh"
+
+msgid "All the languages on one page, with a search."
+msgstr "Semua bahasa di satu halaman, dengan pencarian."
+
+msgid "Side panel"
+msgstr "Panel samping"
+
+msgid "Slides in from the side."
+msgstr "Bergeser masuk dari samping."
+
+msgid "Bottom sheet"
+msgstr "Panel bawah"
+
+msgid "Rises from the bottom on phones, a small window on computers."
+msgstr "Naik dari bawah di ponsel, jendela kecil di komputer."
+
+msgid "Reset this group"
+msgstr "Setel ulang grup ini"
+
+msgid "With your languages this design opens from a button in this place: there would be no room for all of them in a row."
+msgstr "Dengan jumlah bahasa Anda, desain ini terbuka dari tombol di tempat ini: tidak akan ada ruang untuk semuanya dalam satu baris."
+
+msgid "This switch is for two languages. You have more, so «Segmented buttons» is used instead."
+msgstr "Sakelar ini untuk dua bahasa. Bahasa Anda lebih banyak, jadi «Tombol menyatu» yang dipakai."
+
+msgid "The tab lives at the edge of the screen: choose a «Floating» place. In any other place it becomes a drop-down."
+msgstr "Tab berada di tepi layar: pilih posisi «Mengambang». Di tempat lain, tab ini menjadi dropdown."
+
+msgid "Every language is one tap away. It works without JavaScript."
+msgstr "Setiap bahasa cukup sekali ketuk. Berfungsi tanpa JavaScript."
+
+msgid "The languages open from a button. Without JavaScript the list opens all the same."
+msgstr "Bahasa terbuka dari sebuah tombol. Tanpa JavaScript, daftarnya tetap terbuka."
+
+msgid "Opening your home page as on a phone…"
+msgstr "Membuka beranda Anda seperti di ponsel…"
+
+msgid "Good: the languages are in your phone menu. We opened it on your home page and saw them."
+msgstr "Bagus: bahasa ada di menu ponsel Anda. Kami membukanya di beranda Anda dan melihatnya."
+
+msgid "Good: on a phone the languages are already in view, without opening the menu."
+msgstr "Bagus: di ponsel, bahasa sudah terlihat tanpa membuka menu."
+
+msgid "Your phone menu opens, but the languages are not in it: your theme shows another menu there."
+msgstr "Menu ponsel Anda terbuka, tetapi bahasa tidak ada di dalamnya: tema Anda menampilkan menu lain di sana."
+
+msgid "We could not find or open the phone menu of your theme on the home page, so we cannot say if the languages are in it. Look at the page on your phone."
+msgstr "Kami tidak dapat menemukan atau membuka menu ponsel tema Anda di beranda, jadi kami tidak bisa memastikan apakah bahasa ada di dalamnya. Lihat halamannya di ponsel Anda."
+
+msgid "The home page did not load in the check. Look at the page on your phone."
+msgstr "Beranda tidak termuat saat pemeriksaan. Lihat halamannya di ponsel Anda."
+
+msgid "What you can do:"
+msgstr "Yang bisa Anda lakukan:"
+
+msgid "Under «Also in these menus», above, tick the menu your theme shows on phones."
+msgstr "Di bawah «Juga di menu-menu ini», di atas, centang menu yang ditampilkan tema Anda di ponsel."
+
+msgid "In Appearance → Menus, add the «Language switcher» item to that menu."
+msgstr "Di Tampilan → Menu, tambahkan item «Pengalih bahasa» ke menu itu."
+
+msgid "In the Site Editor, look at which Navigation block the phone menu uses, and choose it under «Which menu»."
+msgstr "Di Editor Situs, lihat blok Navigasi mana yang dipakai menu ponsel, lalu pilih di «Menu yang mana»."
+
+msgid "Or let the switcher float on phones: it is always there, whatever the theme does."
+msgstr "Atau biarkan pengalih mengambang di ponsel: selalu ada di sana, apa pun temanya."
+
+msgid "Float on phones"
+msgstr "Mengambang di ponsel"
+
+msgid "Done: on phones the switcher floats too. Save to keep it."
+msgstr "Selesai: di ponsel pengalih juga mengambang. Simpan untuk mempertahankannya."
+
+msgid "All the languages in view"
+msgstr "Semua bahasa langsung terlihat"
+
+msgid "They open from a button"
+msgstr "Terbuka dari tombol"
+
+msgid "They open in a window"
+msgstr "Terbuka di jendela"
+
+msgid "Design"
+msgstr "Desain"
+
+msgid "Pick a design, choose the place below, save: done. The live preview shows it before you save."
+msgstr "Pilih desain, pilih tempatnya di bawah, simpan: selesai. Pratinjau langsung menampilkannya sebelum Anda menyimpan."
+
+msgid "Every design is made of real links that visitors and search engines can follow, works with the keyboard and with screen readers, and takes the font of your theme. «Classic» is the switcher as it has always been: choose it to go back."
+msgstr "Setiap desain terdiri dari tautan asli yang bisa diikuti pengunjung dan mesin pencari, berfungsi dengan keyboard dan pembaca layar, serta memakai font tema Anda. «Klasik» adalah pengalih seperti yang selama ini ada: pilih itu untuk kembali."
+
+msgid "Classic"
+msgstr "Klasik"
+
+msgid "The layouts of the «Style» card below."
+msgstr "Tata letak dari kartu «Gaya» di bawah."
+
+msgid "Phone menu (☰)"
+msgstr "Menu ponsel (☰)"
+
+msgid "On phones most themes hide the menu behind the ☰ button. The languages go in there too, with a form made for fingers. The check opens your real home page as a phone does, presses ☰ and looks for the languages: it says honestly what it sees."
+msgstr "Di ponsel, sebagian besar tema menyembunyikan menu di balik tombol ☰. Bahasa juga masuk ke sana, dengan bentuk yang mudah disentuh jari. Pemeriksaan membuka beranda asli Anda seperti di ponsel, menekan ☰, dan mencari bahasa: hasilnya disampaikan apa adanya."
+
+msgid "Check my phone menu"
+msgstr "Periksa menu ponsel saya"
+
+msgid "Form in the phone menu"
+msgstr "Bentuk di menu ponsel"
+
+msgid "Automatic, from the design"
+msgstr "Otomatis, mengikuti desain"
+
+msgid "Row of flags"
+msgstr "Deretan bendera"
+
+msgid "Where in the phone menu"
+msgstr "Letak di menu ponsel"
+
+msgid "As in the header"
+msgstr "Seperti di header"
+
+msgid "At the top"
+msgstr "Di atas"
+
+msgid "At the bottom"
+msgstr "Di bawah"
+
+msgid "After an item…"
+msgstr "Setelah item…"
+
+msgid "After this item"
+msgstr "Setelah item ini"
+
+msgid "Float on phones too"
+msgstr "Mengambang di ponsel juga"
+
+msgid "The way out when the theme keeps its phone menu for itself: on phones the switcher also floats in the bottom corner. On computers it stays only in the header."
+msgstr "Jalan keluar saat tema tidak membuka menu ponselnya untuk yang lain: di ponsel, pengalih juga mengambang di sudut bawah. Di komputer, pengalih tetap hanya di header."
+
+msgid "What each language shows"
+msgstr "Yang ditampilkan tiap bahasa"
+
+msgid "names, code, flag"
+msgstr "nama, kode, bendera"
+
+msgid "Tick what you want to see, in any combination. With nothing ticked, each design shows what suits it."
+msgstr "Centang yang ingin Anda tampilkan, dalam kombinasi apa pun. Jika tidak ada yang dicentang, setiap desain menampilkan yang cocok untuknya."
+
+msgid "Its own name (Deutsch)"
+msgstr "Nama aslinya (Deutsch)"
+
+msgid "Name in the language of the page (German, Tedesco…)"
+msgstr "Nama dalam bahasa halaman (Jerman, Tedesco…)"
+
+msgid "English name (German)"
+msgstr "Nama Inggris (German)"
+
+msgid "Code (DE)"
+msgstr "Kode (DE)"
+
+msgid "Your server has no «intl» extension of PHP, so the name in the language of the page is not available: the language’s own name is shown instead."
+msgstr "Server Anda tidak memiliki ekstensi PHP «intl», jadi nama dalam bahasa halaman tidak tersedia: sebagai gantinya ditampilkan nama asli bahasa itu."
+
+msgid "Order and hidden languages"
+msgstr "Urutan dan bahasa tersembunyi"
+
+msgid "which come first, which stay out"
+msgstr "mana yang tampil dulu, mana yang tidak"
+
+msgid "Drag a language, or use the arrows. Untick one to keep it out of the switcher: its pages stay online and in search engines. The language being read is always shown."
+msgstr "Seret bahasa, atau gunakan panah. Hapus centang untuk mengeluarkannya dari pengalih: halamannya tetap tayang dan tetap ada di mesin pencari. Bahasa yang sedang dibaca selalu ditampilkan."
+
+msgid "shape and size"
+msgstr "bentuk dan ukuran"
+
+msgid "For every flag of this switcher. Your own flags, chosen in «Languages», take the same shape."
+msgstr "Untuk semua bendera di pengalih ini. Bendera Anda sendiri, yang dipilih di «Bahasa», mengikuti bentuk yang sama."
+
+msgid "Shape"
+msgstr "Bentuk"
+
+msgid "As in the design"
+msgstr "Sesuai desain"
+
+msgid "Rectangle"
+msgstr "Persegi panjang"
+
+msgid "Rounded rectangle"
+msgstr "Persegi panjang membulat"
+
+msgid "Circle"
+msgstr "Lingkaran"
+
+msgid "Width in pixels"
+msgstr "Lebar dalam piksel"
+
+msgid "Button and search"
+msgstr "Tombol dan pencarian"
+
+msgid "for the designs that open"
+msgstr "untuk desain yang bisa dibuka"
+
+msgid "What the button says before it is opened, and when a search field helps to find a language."
+msgstr "Yang tertulis di tombol sebelum dibuka, dan kapan kolom pencarian membantu menemukan bahasa."
+
+msgid "The button shows"
+msgstr "Tombol menampilkan"
+
+msgid "Flag and current language"
+msgstr "Bendera dan bahasa saat ini"
+
+msgid "Globe only"
+msgstr "Globe saja"
+
+msgid "Globe and code"
+msgstr "Globe dan kode"
+
+msgid "Globe and current language"
+msgstr "Globe dan bahasa saat ini"
+
+msgid "Globe and a word"
+msgstr "Globe dan sebuah kata"
+
+msgid "A word"
+msgstr "Sebuah kata"
+
+msgid "The word"
+msgstr "Kata yang ditampilkan"
+
+msgid "Automatic: from 10 languages"
+msgstr "Otomatis: mulai 10 bahasa"
+
+msgid "Always"
+msgstr "Selalu"
+
+msgid "Never"
+msgstr "Tidak pernah"
+
+msgid "Same as on the computer"
+msgstr "Sama seperti di komputer"
+
+msgid "Another design on phones"
+msgstr "Desain lain di ponsel"
+
+msgid "below 783 pixels"
+msgstr "di bawah 783 piksel"
+
+msgid "For example a row of names on the computer and a bottom sheet on the phone. In the header the phone has the ☰ menu, with its own form in «Placement»."
+msgstr "Misalnya deretan nama di komputer dan panel bawah di ponsel. Di header, ponsel memakai menu ☰, dengan bentuknya sendiri di «Penempatan»."
+
+msgid "Design on phones"
+msgstr "Desain di ponsel"
+
+msgid "its own colours"
+msgstr "warnanya sendiri"
+
+msgid "The language being read stands out by itself. Give it your colours here; if you choose only the background, the text is made readable for you."
+msgstr "Bahasa yang sedang dibaca sudah menonjol dengan sendirinya. Beri warna Anda di sini; jika Anda hanya memilih latar, teksnya disesuaikan agar mudah dibaca."
+
+msgid "Dark colours"
+msgstr "Warna gelap"
+
+msgid "for dark sites and dark devices"
+msgstr "untuk situs gelap dan perangkat mode gelap"
+
+msgid "«Follow the device» uses these colours when the visitor’s phone or computer is in dark mode: choose it only if your theme turns dark too."
+msgstr "«Ikuti perangkat» memakai warna ini saat ponsel atau komputer pengunjung dalam mode gelap: pilih hanya jika tema Anda juga berubah gelap."
+
+msgid "Use dark colours"
+msgstr "Gunakan warna gelap"
+
+msgid "Follow the device"
+msgstr "Ikuti perangkat"
+
+msgid "Space"
+msgstr "Jarak"
+
+msgid "between and inside the languages"
+msgstr "di antara dan di dalam bahasa"
+
+msgid "On phones every language stays at least 44 pixels tall, so it is easy to touch."
+msgstr "Di ponsel, tinggi setiap bahasa minimal 44 piksel, jadi mudah disentuh."
+
+msgid "Between the languages (pixels)"
+msgstr "Di antara bahasa (piksel)"
+
+msgid "Inside each language"
+msgstr "Di dalam tiap bahasa"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Compact"
+msgstr "Rapat"
+
+msgid "Roomy"
+msgstr "Longgar"
+
+msgid "As on the Switcher screen"
+msgstr "Seperti di layar Pengalih bahasa"
+
+msgid "%1$s of %2$s free characters this month"
+msgstr "%1$s dari %2$s karakter gratis bulan ini"
+
+msgid "%s characters this month"
+msgstr "%s karakter bulan ini"
+
+msgid "1,000,000 characters free, once, then paid (older «API Free» keys: 500,000 a month)"
+msgstr "1.000.000 karakter gratis, sekali saja, lalu berbayar (kunci «API Free» lama: 500.000 per bulan)"
+
+msgid "2,000,000 characters a month with the free Azure plan «F0», then it stops until the next month"
+msgstr "2.000.000 karakter per bulan dengan paket gratis Azure «F0», lalu berhenti sampai bulan berikutnya"
+
+msgid "A free Azure account and the key of its Translator"
+msgstr "Akun Azure gratis dan kunci Translator-nya"
+
+msgid "A new DeepL developer key gives 1,000,000 characters free, once. Free keys end in “:fx”. With the key saved, the characters used and left show below."
+msgstr "Kunci pengembang DeepL yang baru memberi 1.000.000 karakter gratis, sekali saja. Kunci gratis berakhiran “:fx”. Setelah kunci disimpan, karakter yang terpakai dan tersisa tampil di bawah."
+
+msgid "Add a free AI key (Groq, Cloudflare or OpenRouter): it translates many sentences at once."
+msgstr "Tambahkan kunci AI gratis (Groq, Cloudflare, atau OpenRouter): kunci ini menerjemahkan banyak kalimat sekaligus."
+
+msgid "As pricing tier choose <strong>Free F0</strong>."
+msgstr "Sebagai tingkat harga, pilih <strong>Free F0</strong>."
+
+msgid "Azure plan"
+msgstr "Paket Azure"
+
+msgid "Delete the selected copies for good? This cannot be undone. The original pages stay."
+msgstr "Hapus salinan yang dipilih secara permanen? Ini tidak dapat diurungkan. Halaman asli tetap ada."
+
+msgid "Every step with pictures: %s."
+msgstr "Setiap langkah dengan gambar: %s."
+
+msgid "FREE · with a limit"
+msgstr "GRATIS · dengan batas"
+
+msgid "Free (F0)"
+msgstr "Gratis (F0)"
+
+msgid "Guide to this screen, with pictures"
+msgstr "Panduan layar ini, dengan gambar"
+
+msgid "Has a free tier with limits: create a key in Google AI Studio. Google does not allow the free tier for sites aimed at the EU, Switzerland or the UK."
+msgstr "Punya tingkat gratis dengan batas: buat kunci di Google AI Studio. Google tidak mengizinkan tingkat gratis untuk situs yang ditujukan ke Uni Eropa, Swiss, atau Inggris Raya."
+
+msgid "How to get this key, step by step"
+msgstr "Cara mendapatkan kunci ini, langkah demi langkah"
+
+msgid "Microsoft (Azure)"
+msgstr "Microsoft (Azure)"
+
+msgid "Open %s, sign in with a Microsoft account and create a «Translator» resource."
+msgstr "Buka %s, masuk dengan akun Microsoft, lalu buat resource «Translator»."
+
+msgid "Open <strong>Keys and Endpoint</strong> and copy <strong>KEY 1</strong> and the <strong>Location/Region</strong> into the two fields here."
+msgstr "Buka <strong>Keys and Endpoint</strong> lalu salin <strong>KEY 1</strong> dan <strong>Location/Region</strong> ke dua kolom di sini."
+
+msgid "PAID"
+msgstr "BERBAYAR"
+
+msgid "Paid"
+msgstr "Berbayar"
+
+msgid "Paid (S1 or higher)"
+msgstr "Berbayar (S1 atau lebih tinggi)"
+
+msgid "Region of your resource (for example swedencentral)"
+msgstr "Wilayah resource Anda (misalnya swedencentral)"
+
+msgid "Report a problem"
+msgstr "Laporkan masalah"
+
+msgid "Show the engines by cost"
+msgstr "Tampilkan mesin menurut biaya"
+
+msgid "The official translator of Microsoft, with your own Azure key. The free plan «F0» gives 2 million characters a month and then stops by itself. Azure asks for a card to check who you are."
+msgstr "Penerjemah resmi Microsoft, dengan kunci Azure Anda sendiri. Paket gratis «F0» memberi 2 juta karakter per bulan lalu berhenti dengan sendirinya. Azure meminta kartu untuk memastikan identitas Anda."
+
+msgid "TranslateRocket stops a little before 2 million characters a month"
+msgstr "TranslateRocket berhenti sedikit sebelum 2 juta karakter per bulan"
+
+msgid "Without a key the free engine (MyMemory) translates about %s characters a day for the whole site, all languages together: many languages or many pages take long. Faster and still free: start with 1–2 languages, or add a free AI key (Groq, Cloudflare or OpenRouter) in AI Translation. The time is an estimate from the sentences read on your pages so far, for what is still to translate — not a promise."
+msgstr "Tanpa kunci, mesin gratis (MyMemory) menerjemahkan sekitar %s karakter per hari untuk seluruh situs, semua bahasa digabung: banyak bahasa atau banyak halaman butuh waktu lama. Lebih cepat dan tetap gratis: mulai dengan 1–2 bahasa, atau tambahkan kunci AI gratis (Groq, Cloudflare, atau OpenRouter) di Terjemahan AI. Waktunya adalah perkiraan dari kalimat yang dibaca di halaman Anda sejauh ini, untuk yang masih harus diterjemahkan — bukan janji."
+
+msgid "no monthly stop: Microsoft bills what you use"
+msgstr "tanpa henti otomatis tiap bulan: Microsoft menagih yang Anda pakai"
+
+msgid "the Microsoft key guide"
+msgstr "panduan kunci Microsoft"
+
+msgid "the key or the region is not right. Copy both from «Keys and Endpoint» in Azure."
+msgstr "kunci atau wilayahnya tidak benar. Salin keduanya dari «Keys and Endpoint» di Azure."
+
+msgid "this month's free share is used: the next provider in your chain carries on"
+msgstr "jatah gratis bulan ini sudah habis: penyedia berikutnya dalam rantai Anda melanjutkan"
+
+msgid "Profile"
+msgstr "Profil"
+
+msgid "Automation"
+msgstr "Otomatisasi"
+
+msgid "Pro"
+msgstr "Pro"
+
+msgid "Background"
+msgstr "Latar belakang"
+
+msgid "Bottom left"
+msgstr "Kiri bawah"
+
+msgid "Bottom right"
+msgstr "Kanan bawah"
+
+msgid "Floating switcher"
+msgstr "Pengalih mengambang"
+
+msgid "Hover"
+msgstr "Saat disorot"
+
+msgid "Position"
+msgstr "Posisi"
+
+msgid "Rounded"
+msgstr "Membulat"
+
+msgid "Top left"
+msgstr "Kiri atas"
+
+msgid "missing"
+msgstr "belum ada"
+
+msgid "Menu background"
+msgstr "Latar belakang menu"
+
+msgid "Open this phrase in Google Translate"
+msgstr "Buka frasa ini di Google Translate"
+
+msgid "Results"
+msgstr "Hasil"
+
+msgid "The other models of Z.ai are paid, so none was chosen for you."
+msgstr "Model Z.ai lainnya berbayar, jadi tidak ada yang dipilihkan untuk Anda."
+
+msgid "free"
+msgstr "gratis"
+
+msgid "paid"
+msgstr "berbayar"
+
+msgid "The free model %s is not in this list. Press «Test this text» to see whether it still answers: every model listed here is paid."
+msgstr "Model gratis %s tidak ada dalam daftar ini. Tekan «Uji teks ini» untuk melihat apakah model itu masih menjawab: semua model di daftar ini berbayar."
+
+msgid "Save the address of the server and choose a model first."
+msgstr "Simpan alamat server dan pilih model terlebih dahulu."
+
+msgid "With your own Z.ai key. Its model GLM-4.7-Flash is free and takes one request at a time, so a large site needs patience. The other GLM models are paid: TranslateRocket uses one only if you choose it."
+msgstr "Dengan kunci Z.ai Anda sendiri. Modelnya, GLM-4.7-Flash, gratis dan menerima satu permintaan setiap kali, jadi situs besar butuh kesabaran. Model GLM lainnya berbayar: TranslateRocket hanya memakainya jika Anda memilihnya."
+
+msgid "Who receives your texts: JINGSHENG HENGXING TECHNOLOGY PTE. LTD., Singapore, which says it generally processes the data in Singapore and does not train its models on texts sent through the API, except to prevent abuse and for safety."
+msgstr "Penerima teks Anda: JINGSHENG HENGXING TECHNOLOGY PTE. LTD., Singapura, yang menyatakan bahwa data umumnya diproses di Singapura dan modelnya tidak dilatih dengan teks yang dikirim melalui API, kecuali untuk mencegah penyalahgunaan dan demi keamanan."
+
+msgid "Open %s and sign in."
+msgstr "Buka %s dan masuk."
+
+msgid "Create an API key and copy it into «API key». Not the key of a «Coding Plan»: that one works only in coding programs."
+msgstr "Buat kunci API lalu salin ke «Kunci API». Bukan kunci «Coding Plan»: kunci itu hanya berfungsi di program pemrograman."
+
+msgid "Save, then press <strong>Test this text</strong>."
+msgstr "Simpan, lalu tekan <strong>Uji teks ini</strong>."
+
+msgid "Before you start, read their %1$s and %2$s."
+msgstr "Sebelum mulai, baca %1$s dan %2$s mereka."
+
+msgid "terms"
+msgstr "ketentuan"
+
+msgid "Your own AI server"
+msgstr "Server AI Anda sendiri"
+
+msgid "not set up yet"
+msgstr "belum disiapkan"
+
+msgid "A Z.ai key"
+msgstr "Kunci Z.ai"
+
+msgid "Z.ai (Singapore)"
+msgstr "Z.ai (Singapura)"
+
+msgid "An AI program such as Ollama or LM Studio, on a computer your website can reach"
+msgstr "Program AI seperti Ollama atau LM Studio, di komputer yang dapat dijangkau situs web Anda"
+
+msgid "Your own computer"
+msgstr "Komputer Anda sendiri"
+
+msgid "Free models GLM-4.7-Flash and GLM-4.5-Flash, one request at a time; the other GLM models are paid"
+msgstr "Model gratis GLM-4.7-Flash dan GLM-4.5-Flash, satu permintaan setiap kali; model GLM lainnya berbayar"
+
+msgid "Runs on your own computer: no bill and no daily limit"
+msgstr "Berjalan di komputer Anda sendiri: tanpa tagihan dan tanpa batas harian"
+
+msgid "You chose a paid model: Z.ai bills what you use"
+msgstr "Anda memilih model berbayar: Z.ai menagih sesuai pemakaian"
+
+msgid "How to set it up, step by step"
+msgstr "Cara menyiapkannya, langkah demi langkah"
+
+msgid "Write the address of the server and save first."
+msgstr "Tulis alamat server dan simpan terlebih dahulu."
+
+msgid "The server answers, but it has no model for text yet. Download one in the AI program (Ollama: «ollama pull» and the name; LM Studio: the search page), then test again."
+msgstr "Server menjawab, tetapi belum punya model untuk teks. Unduh satu di program AI (Ollama: «ollama pull» diikuti namanya; LM Studio: halaman pencarian), lalu uji lagi."
+
+msgid "The server answers and has %d model. Choose it below and save."
+msgid_plural "The server answers and has %d models. Choose one below and save."
+msgstr[0] "Server menjawab dan memiliki %d model. Pilih satu di bawah lalu simpan."
+
+msgid "The server answers, but it does not have the model %s any more. Choose another one below and save."
+msgstr "Server menjawab, tetapi tidak lagi memiliki model %s. Pilih yang lain di bawah lalu simpan."
+
+msgid "The server answers and has the model %s. Press «Test this text» to try a translation: the first one can take a minute, while the model is loaded."
+msgstr "Server menjawab dan memiliki model %s. Tekan «Uji teks ini» untuk mencoba terjemahan: yang pertama bisa memakan waktu satu menit selama model dimuat."
+
+msgid "Careful: this address is on the Internet and starts with http, so your texts and your key travel without encryption. Use https."
+msgstr "Hati-hati: alamat ini ada di Internet dan diawali http, jadi teks dan kunci Anda dikirim tanpa enkripsi. Gunakan https."
+
+msgid "Translates with an AI program on a computer of yours: Ollama, LM Studio, vLLM, llama.cpp or another one that speaks the OpenAI format. Your texts go to that computer and nowhere else."
+msgstr "Menerjemahkan dengan program AI di komputer Anda: Ollama, LM Studio, vLLM, llama.cpp, atau program lain yang mendukung format OpenAI. Teks Anda dikirim ke komputer itu saja, tidak ke tempat lain."
+
+msgid "Your website must be able to reach that computer."
+msgstr "Situs web Anda harus dapat menjangkau komputer itu."
+
+msgid "It works when both are on the same machine or on the same network. If your website is at a hosting company and the AI is on your computer at home, it does not work without extra setup."
+msgstr "Ini berfungsi jika keduanya berada di mesin yang sama atau jaringan yang sama. Jika situs web Anda ada di perusahaan hosting dan AI ada di komputer rumah Anda, ini tidak berfungsi tanpa pengaturan tambahan."
+
+msgid "Address of the server"
+msgstr "Alamat server"
+
+msgid "Set by the administrator of the network. Only they can change it."
+msgstr "Diatur oleh administrator jaringan. Hanya dia yang dapat mengubahnya."
+
+msgid "Not set. On a network of sites only the administrator of the network can set it."
+msgstr "Belum diatur. Pada jaringan situs, hanya administrator jaringan yang dapat mengaturnya."
+
+msgid "The address was not saved."
+msgstr "Alamat tidak tersimpan."
+
+msgid "On the same machine as the website:"
+msgstr "Di mesin yang sama dengan situs web:"
+
+msgid "On another computer of the same network, its address in place of «localhost»:"
+msgstr "Di komputer lain dalam jaringan yang sama, alamatnya sebagai pengganti «localhost»:"
+
+msgid "Key (only if the server asks for one)"
+msgstr "Kunci (hanya jika diminta server)"
+
+msgid "Ollama and LM Studio normally have none: leave it empty."
+msgstr "Ollama dan LM Studio biasanya tidak memakai kunci: biarkan kosong."
+
+msgid "Asking the server…"
+msgstr "Menanyakan ke server…"
+
+msgid "The address or the key changed: save first, the test uses what is saved."
+msgstr "Alamat atau kunci berubah: simpan dahulu, pengujian memakai yang tersimpan."
+
+msgid "The test did not finish. Reload the page and try again."
+msgstr "Pengujian tidak selesai. Muat ulang halaman dan coba lagi."
+
+msgid "Test the connection"
+msgstr "Uji koneksi"
+
+msgid "The list comes from the server: save the address, press «Test the connection», choose a model and save again."
+msgstr "Daftar ini berasal dari server: simpan alamat, tekan «Uji koneksi», pilih model, lalu simpan lagi."
+
+msgid "Longest wait for an answer"
+msgstr "Waktu tunggu jawaban terlama"
+
+msgid "%d minute"
+msgid_plural "%d minutes"
+msgstr[0] "%d menit"
+
+msgid "A computer without a powerful graphics card needs time. TranslateRocket sends five sentences at a time."
+msgstr "Komputer tanpa kartu grafis yang kuat membutuhkan waktu. TranslateRocket mengirim lima kalimat setiap kali."
+
+msgid "Requests today: %1$s (sentences: %2$s)"
+msgstr "Permintaan hari ini: %1$s (kalimat: %2$s)"
+
+msgid "The address is not right. Write it like this: http://192.168.1.20:11434/v1 — http or https, no user name, no question mark."
+msgstr "Alamatnya tidak benar. Tulis seperti ini: http://192.168.1.20:11434/v1 — http atau https, tanpa nama pengguna, tanpa tanda tanya."
+
+msgid "This address is not allowed: it is one of those where cloud servers keep their own secrets, or not the address of a computer. For this same machine write localhost."
+msgstr "Alamat ini tidak diizinkan: alamat ini termasuk yang dipakai server cloud untuk menyimpan rahasianya sendiri, atau bukan alamat komputer. Untuk mesin ini sendiri, tulis localhost."
+
+msgid "Your website does not know this computer name. Write its IP address instead, for example 192.168.1.20."
+msgstr "Situs web Anda tidak mengenali nama komputer ini. Tulis alamat IP-nya, misalnya 192.168.1.20."
+
+msgid "This WordPress does not allow requests to other addresses (WP_HTTP_BLOCK_EXTERNAL in wp-config.php). Add the server to WP_ACCESSIBLE_HOSTS."
+msgstr "WordPress ini tidak mengizinkan permintaan ke alamat lain (WP_HTTP_BLOCK_EXTERNAL di wp-config.php). Tambahkan server ke WP_ACCESSIBLE_HOSTS."
+
+msgid "The secure connection failed: the certificate of the server is not valid for your website. On your own network you can use http instead of https."
+msgstr "Koneksi aman gagal: sertifikat server tidak valid bagi situs web Anda. Di jaringan Anda sendiri, Anda bisa memakai http sebagai ganti https."
+
+msgid "Your website cannot reach this server. Check that the AI program is running and that its server is switched on, that the address and the port are right, and that no firewall is in between. If your website is at a hosting company, it cannot see a computer at your home or office without extra setup: see the guide."
+msgstr "Situs web Anda tidak dapat menjangkau server ini. Pastikan program AI berjalan dan servernya aktif, alamat dan port benar, dan tidak ada firewall di antaranya. Jika situs web Anda ada di perusahaan hosting, situs itu tidak dapat melihat komputer di rumah atau kantor Anda tanpa pengaturan tambahan: lihat panduan."
+
+msgid "The server is there, but the model did not finish in time. The next request will be smaller. You can also choose a longer wait, or a smaller model."
+msgstr "Servernya ada, tetapi model tidak selesai tepat waktu. Permintaan berikutnya akan lebih kecil. Anda juga bisa memilih waktu tunggu yang lebih lama atau model yang lebih kecil."
+
+msgid "This address sends to another one, and TranslateRocket does not follow it. Write the final address of the server."
+msgstr "Alamat ini mengalihkan ke alamat lain, dan TranslateRocket tidak mengikutinya. Tulis alamat akhir server."
+
+msgid "The server asks for a key, or refuses this one. Write the key you set when you started the server."
+msgstr "Server meminta kunci, atau menolak kunci ini. Tulis kunci yang Anda tetapkan saat menjalankan server."
+
+msgid "The server does not have this model. Press «Test the connection» and choose one from its list."
+msgstr "Server tidak memiliki model ini. Tekan «Uji koneksi» dan pilih satu dari daftarnya."
+
+msgid "Something answers at this address, but not where an AI server should. The address usually ends with /v1."
+msgstr "Ada yang menjawab di alamat ini, tetapi bukan di tempat server AI seharusnya menjawab. Alamat biasanya diakhiri /v1."
+
+msgid "Something answers at this address, but it is not an AI server of the expected type (OpenAI-compatible). Check the address and the port."
+msgstr "Ada yang menjawab di alamat ini, tetapi bukan server AI dari jenis yang diharapkan (kompatibel dengan OpenAI). Periksa alamat dan port."
+
+msgid "The server answered without a translation. Some models only «think» and never get to the answer: choose another model, or a longer wait."
+msgstr "Server menjawab tanpa terjemahan. Beberapa model hanya «berpikir» dan tidak pernah sampai ke jawaban: pilih model lain atau waktu tunggu yang lebih lama."
+
+msgid "The answer of the server was far too long and was dropped."
+msgstr "Jawaban server terlalu panjang dan dibuang."
+
+msgid "The AI server answered with an error. Look at the window of the AI program: it says why. Often the model is too large for the memory of that computer."
+msgstr "Server AI menjawab dengan kesalahan. Lihat jendela program AI: penyebabnya tertulis di sana. Sering kali modelnya terlalu besar untuk memori komputer itu."
+
+msgid "Z.ai takes one request at a time, and another translation of this site is using it now. Wait a minute and try again."
+msgstr "Z.ai menerima satu permintaan setiap kali, dan terjemahan lain di situs ini sedang memakainya. Tunggu satu menit lalu coba lagi."
+
+msgid "This Z.ai model is paid and your account has no balance. Choose the free model %s, or add credit on Z.ai."
+msgstr "Model Z.ai ini berbayar dan akun Anda tidak punya saldo. Pilih model gratis %s, atau tambahkan kredit di Z.ai."
+
+msgid "Z.ai does not offer this model any more, or your key cannot use it. TranslateRocket never moves you to a paid model by itself: choose a model on AI Translation."
+msgstr "Z.ai tidak lagi menawarkan model ini, atau kunci Anda tidak dapat memakainya. TranslateRocket tidak pernah memindahkan Anda ke model berbayar dengan sendirinya: pilih model di Terjemahan AI."
+
+msgid "Z.ai does not accept this key for this model. Use a normal API key, not one of a coding plan, and check your account on Z.ai."
+msgstr "Z.ai tidak menerima kunci ini untuk model ini. Gunakan kunci API biasa, bukan kunci «coding plan», dan periksa akun Anda di Z.ai."
+
+msgid "The usage limit of your Z.ai account is reached. TranslateRocket asks again in an hour; meanwhile the next engine in your chain carries on, if there is one."
+msgstr "Batas pemakaian akun Z.ai Anda sudah tercapai. TranslateRocket mencoba lagi dalam satu jam; sementara itu mesin berikutnya dalam rantai Anda melanjutkan, jika ada."
+
+msgid "Z.ai asks to slow down: its free models take one request at a time, and at busy hours it can be full. Try again in a minute; a translation already running goes on by itself after a short pause."
+msgstr "Z.ai meminta untuk melambat: model gratisnya menerima satu permintaan setiap kali, dan pada jam sibuk bisa penuh. Coba lagi dalam satu menit; terjemahan yang sedang berjalan akan lanjut sendiri setelah jeda singkat."
+
+msgid "The countdown needs a date that exists, written like this: %s. Only people who write on this site see this message."
+msgstr "Hitung mundur memerlukan tanggal yang benar-benar ada, ditulis seperti ini: %s. Hanya orang yang menulis di situs ini yang melihat pesan ini."
+
+msgid "Countdown"
+msgstr "Hitung mundur"
+
+msgid "Boxes"
+msgstr "Kotak"
+
+msgid "Large numbers"
+msgstr "Angka besar"
+
+msgid "Inside a sentence"
+msgstr "Di dalam kalimat"
+
+msgid "Flip cards"
+msgstr "Kartu balik"
+
+msgid "Rings"
+msgstr "Cincin"
+
+msgid "Strip at the top"
+msgstr "Pita di atas"
+
+msgid "Card with picture"
+msgstr "Kartu bergambar"
+
+msgid "Small label"
+msgstr "Label kecil"
+
+msgid "Choose a day and a time."
+msgstr "Pilih hari dan jam."
+
+msgid "This moment has already passed: visitors see only the message for when the time is up."
+msgstr "Waktu ini sudah lewat: pengunjung hanya melihat pesan saat waktu habis."
+
+msgid "A countdown to a sale, an event, an opening. The words «days, hours, minutes» and their plurals follow the language of the page by themselves; your sentences are translated with the rest of the page. The date is one, the same for every visitor: it never starts again for each person. With a page cache it stays right."
+msgstr "Hitung mundur menuju obral, acara, atau pembukaan. Kata «hari, jam, menit» dan bentuk jamaknya otomatis mengikuti bahasa halaman; kalimat Anda diterjemahkan bersama bagian halaman lainnya. Tanggalnya satu, sama untuk semua pengunjung: tidak pernah mulai lagi untuk setiap orang. Dengan cache halaman pun tetap tepat."
+
+msgid "Choose a style, a date and a sentence. Copy the shortcode and paste it in any page: it speaks every language of your site."
+msgstr "Pilih gaya, tanggal, dan kalimat. Salin shortcode lalu tempel di halaman mana pun: hitung mundur tampil dalam semua bahasa situs Anda."
+
+msgid "Date and time"
+msgstr "Tanggal dan jam"
+
+msgid "The sale starts in"
+msgstr "Obral dimulai dalam"
+
+msgid "Write {count} where the time goes: «The new menu opens in {count}.»"
+msgstr "Tulis {count} di tempat waktunya: «Menu baru dibuka dalam {count}.»"
+
+msgid "Message when the time is up"
+msgstr "Pesan saat waktu habis"
+
+msgid "The sale is on!"
+msgstr "Obral sudah dimulai!"
+
+msgid "Leave it empty and the countdown disappears."
+msgstr "Biarkan kosong dan hitung mundur akan hilang."
+
+msgid "Size"
+msgstr "Ukuran"
+
+msgid "The colours of the site"
+msgstr "Warna situs"
+
+msgid "As the style"
+msgstr "Sesuai gaya"
+
+msgid "Start of the line"
+msgstr "Awal baris"
+
+msgid "End of the line"
+msgstr "Akhir baris"
+
+msgid "Where the strip goes"
+msgstr "Letak pita"
+
+msgid "Top of the page"
+msgstr "Bagian atas halaman"
+
+msgid "Where it is written"
+msgstr "Di tempat penulisannya"
+
+msgid "Pick a colour"
+msgstr "Pilih warna"
+
+msgid "Empty: the colour of the style."
+msgstr "Kosong: warna dari gaya."
+
+msgid "Rounded corners (0 to 40)"
+msgstr "Sudut membulat (0 sampai 40)"
+
+msgid "Show the seconds"
+msgstr "Tampilkan detik"
+
+msgid "Show the date below"
+msgstr "Tampilkan tanggal di bawah"
+
+msgid "Text of the button"
+msgstr "Teks tombol"
+
+msgid "Address of the button"
+msgstr "Alamat tombol"
+
+msgid "Picture: its address, or its number in the media library"
+msgstr "Gambar: alamatnya, atau nomornya di pustaka media"
+
+msgid "See it on a page in"
+msgstr "Lihat di halaman berbahasa"
+
+msgid "Your sentences are translated later, with the page."
+msgstr "Kalimat Anda diterjemahkan nanti, bersama halamannya."
+
+msgid "Shortcode"
+msgstr "Shortcode"
+
+msgid "In the block editor you can also add the block «TranslateRocket countdown»."
+msgstr "Di editor blok, Anda juga bisa menambahkan blok «Hitung mundur TranslateRocket»."
+
+msgid "Open a whole page at a set time"
+msgstr "Buka seluruh halaman pada waktu tertentu"
+
+msgid "Until that moment nobody can read the page, in any language: it is still an unpublished page of WordPress, so it is not in the site search, in the feeds, in the sitemap or in the source of the countdown page. Your server opens it at the first visit after the hour."
+msgstr "Sampai saat itu tidak ada yang bisa membaca halaman, dalam bahasa apa pun: bagi WordPress halaman itu belum diterbitkan, jadi tidak muncul di pencarian situs, feed, peta situs, maupun kode sumber halaman hitung mundur. Server Anda membukanya pada kunjungan pertama setelah waktunya tiba."
+
+msgid "A page can show only its title and a countdown until the hour you choose, then open in all your languages together. Write the page, open «Publish when translated» in its editor, choose the date under «Options» and tick «Until then, show the title and a countdown»."
+msgstr "Halaman bisa menampilkan judul dan hitung mundur saja sampai jam yang Anda pilih, lalu terbuka dalam semua bahasa sekaligus. Tulis halamannya, buka «Terbitkan setelah diterjemahkan» di editornya, pilih tanggal di «Opsi», lalu centang «Sampai saat itu, tampilkan judul dan hitung mundur»."
+
+msgid "Write a new page"
+msgstr "Tulis halaman baru"
+
+msgid "Until then, show the title and a countdown"
+msgstr "Sampai saat itu, tampilkan judul dan hitung mundur"
+
+msgid "The countdown starts when every translation is ready. At the hour the page opens in all the languages together; until then nobody can read it."
+msgstr "Hitung mundur dimulai setelah semua terjemahan siap. Pada waktunya, halaman terbuka dalam semua bahasa sekaligus; sampai saat itu tidak ada yang bisa membacanya."
+
+msgid "Sentence above the countdown (optional)"
+msgstr "Kalimat di atas hitung mundur (opsional)"
+
+msgid "Style of the countdown"
+msgstr "Gaya hitung mundur"
+
+msgid "Choose the day and the time under «Not before»: the countdown needs them."
+msgstr "Pilih hari dan jam di «Tidak sebelum»: hitung mundur memerlukannya."
+
+msgid "See what visitors see now"
+msgstr "Lihat apa yang dilihat pengunjung sekarang"
+
+msgid "Address to share"
+msgstr "Alamat untuk dibagikan"
+
+msgid "To open the page with a countdown, choose a day and a time still to come under «Not before»."
+msgstr "Untuk membuka halaman dengan hitung mundur, pilih hari dan jam yang belum lewat di «Tidak sebelum»."
+
+msgid "Everything is ready. Visitors see the title and the countdown; the page opens in every language on %s."
+msgstr "Semuanya siap. Pengunjung melihat judul dan hitung mundur; halaman terbuka dalam semua bahasa pada %s."
+
+msgid "The countdown is online, but the page has changed and is not complete in every language."
+msgstr "Hitung mundur sudah tayang, tetapi halaman telah berubah dan belum lengkap dalam semua bahasa."
+
+msgid "The countdown has ended, but the page is not complete in every language, so it has not opened."
+msgstr "Hitung mundur sudah selesai, tetapi halaman belum lengkap dalam semua bahasa, jadi belum dibuka."
+
+msgid "TranslateRocket countdown"
+msgstr "Hitung mundur TranslateRocket"
+
+msgid "Counts down to a date, in the language of each page."
+msgstr "Menghitung mundur ke suatu tanggal, dalam bahasa setiap halaman."
+
+msgid "In the time of your site."
+msgstr "Menurut waktu situs Anda."
+
+msgid "Button and picture"
+msgstr "Tombol dan gambar"
+
+msgid "Choose the date and time in the panel on the side."
+msgstr "Pilih tanggal dan jam di panel samping."
+
+#. translators: 1: name of the site, 2: how many.
+msgid "[%1$s] Translation suggestions waiting: %2$d"
+msgstr "[%1$s] Saran terjemahan yang menunggu: %2$d"
+
+msgid "Your visitors have suggested better translations. Nothing changes on your site until you approve them."
+msgstr "Pengunjung Anda menyarankan terjemahan yang lebih baik. Tidak ada yang berubah di situs Anda sampai Anda menyetujuinya."
+
+msgid "You asked for this e-mail in TranslateRocket → Visitor suggestions, where you can switch it off."
+msgstr "Anda meminta email ini di TranslateRocket → Saran pengunjung; di sana Anda juga bisa mematikannya."
+
+msgid "Suggest a better translation"
+msgstr "Sarankan terjemahan yang lebih baik"
+
+msgid "Choose on the page the sentence you would improve."
+msgstr "Pilih kalimat di halaman yang ingin Anda perbaiki."
+
+msgid "Previous sentence"
+msgstr "Kalimat sebelumnya"
+
+msgid "Next sentence"
+msgstr "Kalimat berikutnya"
+
+msgid "Choose this sentence"
+msgstr "Pilih kalimat ini"
+
+msgid "On this page there is no sentence you can improve here."
+msgstr "Di halaman ini tidak ada kalimat yang bisa Anda perbaiki di sini."
+
+msgid "You cannot suggest anything for this text. Choose one of the marked sentences."
+msgstr "Anda tidak bisa memberi saran untuk teks ini. Pilih salah satu kalimat yang ditandai."
+
+msgid "Original text"
+msgstr "Teks asli"
+
+msgid "Translation now"
+msgstr "Terjemahan saat ini"
+
+msgid "Not translated yet"
+msgstr "Belum diterjemahkan"
+
+msgid "Your translation"
+msgstr "Terjemahan Anda"
+
+msgid "Keep the numbers in brackets, like [1]: they hold the place of a link or of a formatted word. You can move them."
+msgstr "Pertahankan angka dalam kurung siku, seperti [1]: angka itu menandai tempat tautan atau kata berformat. Anda boleh memindahkannya."
+
+msgid "A note for the site (optional)"
+msgstr "Catatan untuk situs (opsional)"
+
+msgid "Please do not write personal data. You are not asked who you are, and nothing about you is kept with the suggestion."
+msgstr "Mohon jangan menulis data pribadi. Anda tidak ditanya siapa Anda, dan tidak ada informasi tentang Anda yang disimpan bersama saran ini."
+
+msgid "Send the suggestion"
+msgstr "Kirim saran"
+
+msgid "Another sentence"
+msgstr "Kalimat lain"
+
+msgid "Thank you! Whoever runs this site will read your suggestion. The page stays as it is until they approve it."
+msgstr "Terima kasih! Pengelola situs ini akan membaca saran Anda. Halaman tetap seperti sekarang sampai saran itu disetujui."
+
+msgid "Write your translation first."
+msgstr "Tulis terjemahan Anda dahulu."
+
+msgid "This is much longer than the original. Please shorten it."
+msgstr "Ini jauh lebih panjang dari aslinya. Mohon dipersingkat."
+
+msgid "Only plain text, please: no HTML, no code."
+msgstr "Mohon hanya teks biasa: tanpa HTML, tanpa kode."
+
+msgid "Please do not add links or e-mail addresses."
+msgstr "Mohon jangan menambahkan tautan atau alamat email."
+
+msgid "A number in brackets is missing or repeated. Each one must be there exactly as in the original, like [1]…[/1]."
+msgstr "Ada angka dalam kurung siku yang hilang atau berulang. Setiap angka harus ada persis seperti di teks asli, misalnya [1]…[/1]."
+
+#. translators: %s and {name} are examples to be left as they are.
+msgid "Keep the parts like %s or {name} exactly as they are in the original: the site fills them in."
+msgstr "Biarkan bagian seperti %s atau {name} persis seperti di teks asli: situs yang akan mengisinya."
+
+msgid "This is the same as the translation now. Write what you would change."
+msgstr "Ini sama dengan terjemahan saat ini. Tulis apa yang ingin Anda ubah."
+
+msgid "The note is too long."
+msgstr "Catatannya terlalu panjang."
+
+msgid "That was very quick. Wait a few seconds and send it again."
+msgstr "Cepat sekali. Tunggu beberapa detik lalu kirim lagi."
+
+msgid "This sentence has changed, or the page has been open for a long time. Choose the sentence again."
+msgstr "Kalimat ini telah berubah, atau halaman sudah terbuka terlalu lama. Pilih kalimatnya lagi."
+
+msgid "You have sent many suggestions, thank you. Please go on a little later."
+msgstr "Anda sudah mengirim banyak saran, terima kasih. Silakan lanjutkan beberapa saat lagi."
+
+msgid "The site has many suggestions to read for now. Please try again another day."
+msgstr "Saat ini situs punya banyak saran yang harus dibaca. Silakan coba lagi di hari lain."
+
+msgid "It did not work. Please try again."
+msgstr "Tidak berhasil. Silakan coba lagi."
+
+msgid "Visitor suggestions"
+msgstr "Saran pengunjung"
+
+#. translators: %d: number of suggestions
+msgid "Waiting for you: %d"
+msgstr "Menunggu Anda: %d"
+
+msgid "That suggestion is no longer in the list: perhaps somebody already answered it."
+msgstr "Saran itu sudah tidak ada di daftar: mungkin seseorang sudah menanggapinya."
+
+msgid "The original sentence is no longer on your site, so there is nothing to translate. You can discard this suggestion."
+msgstr "Kalimat aslinya sudah tidak ada di situs Anda, jadi tidak ada yang perlu diterjemahkan. Anda bisa membuang saran ini."
+
+msgid "This language is no longer on your site."
+msgstr "Bahasa ini sudah tidak ada di situs Anda."
+
+msgid "You excluded this text from translation, or fixed it in the glossary. Change it there, or discard this suggestion."
+msgstr "Anda mengecualikan teks ini dari terjemahan, atau menetapkannya di glosarium. Ubah di sana, atau buang saran ini."
+
+msgid "The translation changed while you were deciding. It is shown again below as it is now: look at it before approving."
+msgstr "Terjemahannya berubah saat Anda sedang memutuskan. Versi saat ini ditampilkan lagi di bawah: periksa sebelum menyetujui."
+
+msgid "Not saved: every mark such as <1>…</1> must be there once, as in the original, because it holds the place of a link or a formatted word."
+msgstr "Tidak tersimpan: setiap tanda seperti <1>…</1> harus ada satu kali, seperti di teks asli, karena menandai tempat tautan atau kata berformat."
+
+msgid "Approved: your visitors read it from now on."
+msgstr "Disetujui: mulai sekarang pengunjung Anda membaca terjemahan ini."
+
+msgid "Discarded. Your translation stays as it was."
+msgstr "Dibuang. Terjemahan Anda tetap seperti semula."
+
+msgid "Saved. The button is on your translated pages."
+msgstr "Tersimpan. Tombolnya ada di halaman terjemahan Anda."
+
+msgid "Saved. The button is not shown on your site."
+msgstr "Tersimpan. Tombolnya tidak ditampilkan di situs Anda."
+
+#. translators: %d: how many.
+msgid "Approved: %d."
+msgstr "Disetujui: %d."
+
+#. translators: %d: how many.
+msgid "Left in the list: %d. Their translation changed after the suggestion, or something else needs your eyes: look at them one by one."
+msgstr "Tersisa di daftar: %d. Terjemahannya berubah setelah saran dikirim, atau ada hal lain yang perlu Anda lihat: periksa satu per satu."
+
+#. translators: %d: how many.
+msgid "Discarded: %d."
+msgstr "Dibuang: %d."
+
+msgid "Tick at least one suggestion first."
+msgstr "Centang minimal satu saran terlebih dahulu."
+
+msgid "Choose at least one language: until then the button is not shown."
+msgstr "Pilih minimal satu bahasa: sebelum itu tombol tidak ditampilkan."
+
+msgid "This screen had been open for too long. Nothing was changed: please do it again."
+msgstr "Layar ini sudah terbuka terlalu lama. Tidak ada yang berubah: silakan ulangi."
+
+msgid "On your translated pages a small button lets a visitor choose a sentence and write a better translation. No account is needed. The proposals arrive here, and nothing changes on your site until you approve them. Visitors never see what others proposed. No name, e-mail or IP address is kept."
+msgstr "Di halaman terjemahan Anda, tombol kecil memungkinkan pengunjung memilih kalimat dan menulis terjemahan yang lebih baik. Tidak perlu akun. Usulannya masuk ke sini, dan tidak ada yang berubah di situs Anda sampai Anda menyetujuinya. Pengunjung tidak pernah melihat usulan orang lain. Tidak ada nama, email, atau alamat IP yang disimpan."
+
+msgid "Your readers often know their language better than a machine: let them tell you, and decide yourself."
+msgstr "Pembaca Anda sering kali lebih memahami bahasanya daripada mesin: biarkan mereka memberi tahu, lalu Anda yang memutuskan."
+
+msgid "Another translation plugin is active, so visitors do not see your TranslateRocket pages yet, nor this button."
+msgstr "Plugin terjemahan lain sedang aktif, jadi pengunjung belum melihat halaman TranslateRocket Anda, begitu pula tombol ini."
+
+msgid "The button on your site"
+msgstr "Tombol di situs Anda"
+
+msgid "Choose the languages of your site first: the button is shown only on translated pages."
+msgstr "Pilih bahasa situs Anda terlebih dahulu: tombol hanya ditampilkan di halaman terjemahan."
+
+msgid "Let visitors suggest a better translation"
+msgstr "Izinkan pengunjung menyarankan terjemahan yang lebih baik"
+
+msgid "In these languages"
+msgstr "Dalam bahasa ini"
+
+msgid "(offline: visitors do not see it yet)"
+msgstr "(luring: pengunjung belum melihatnya)"
+
+msgid "Corner of the page"
+msgstr "Sudut halaman"
+
+msgid "In a language read from right to left the corners are swapped by themselves. If the language switcher or the chat is in the same corner, the button moves above it."
+msgstr "Pada bahasa yang dibaca dari kanan ke kiri, sudutnya bertukar otomatis. Jika pengalih bahasa atau chat ada di sudut yang sama, tombol pindah ke atasnya."
+
+msgid "Pages without the button (optional)"
+msgstr "Halaman tanpa tombol (opsional)"
+
+msgid "One address per line, without the language: /contact/ counts in every language. An asterisk stands for anything: /shop/* is the shop and all its pages. The cart, the checkout, the account, private pages and pages with a password never have it."
+msgstr "Satu alamat per baris, tanpa bahasa: /contact/ berlaku untuk semua bahasa. Tanda bintang mewakili apa saja: /shop/* berarti toko dan semua halamannya. Keranjang, checkout, akun, halaman privat, dan halaman berkata sandi tidak pernah menampilkannya."
+
+msgid "Send me an e-mail when new suggestions arrive, once a day at most"
+msgstr "Kirimi saya email saat ada saran baru, paling banyak sekali sehari"
+
+msgid "To this address"
+msgstr "Ke alamat ini"
+
+msgid "Empty: the address of the site in Settings → General."
+msgstr "Kosong: alamat situs di Pengaturan → Umum."
+
+#. translators: 1: days, 2: days.
+msgid "Suggestions without an answer are deleted after %1$d days, the answered ones after %2$d."
+msgstr "Saran tanpa jawaban dihapus setelah %1$d hari, yang sudah dijawab setelah %2$d hari."
+
+msgid "Waiting for you"
+msgstr "Menunggu Anda"
+
+msgid "Nothing to read for now. When a visitor suggests a translation you find it here."
+msgstr "Belum ada yang perlu dibaca. Saat pengunjung menyarankan terjemahan, Anda menemukannya di sini."
+
+msgid "Filter by language"
+msgstr "Saring menurut bahasa"
+
+msgid "Select all on this page"
+msgstr "Pilih semua di halaman ini"
+
+msgid "Approve selected"
+msgstr "Setujui yang dipilih"
+
+msgid "Discard selected"
+msgstr "Buang yang dipilih"
+
+#. translators: %d: how many visitors wrote the same words.
+msgid "Proposed %d times"
+msgstr "Diusulkan %d kali"
+
+msgid "See the page"
+msgstr "Lihat halaman"
+
+msgid "The translation has changed since the visitor wrote this. Compare the proposal with the one of today."
+msgstr "Terjemahannya sudah berubah sejak pengunjung menulis ini. Bandingkan usulan dengan terjemahan hari ini."
+
+msgid "Today"
+msgstr "Hari ini"
+
+msgid "When proposed"
+msgstr "Saat diusulkan"
+
+msgid "Proposed"
+msgstr "Usulan"
+
+msgid "Correct it first"
+msgstr "Perbaiki dahulu"
+
+msgid "Your version"
+msgstr "Versi Anda"
+
+msgid "Keep the marks such as <1>…</1>: they hold the place of a link or a formatted word. You can move them."
+msgstr "Pertahankan tanda seperti <1>…</1>: tanda itu menandai tempat tautan atau kata berformat. Anda boleh memindahkannya."
+
+msgid "Save my version"
+msgstr "Simpan versi saya"
+
+msgid "Visitors suggest a better translation"
+msgstr "Pengunjung menyarankan terjemahan yang lebih baik"
+
+msgid "A small button on your translated pages: a visitor who finds a clumsy sentence chooses it and writes a better one, with no account. You find the proposals in a list and approve, correct or discard them. Nothing changes on your site until you approve."
+msgstr "Tombol kecil di halaman terjemahan Anda: pengunjung yang menemukan kalimat janggal memilihnya dan menulis yang lebih baik, tanpa akun. Anda menemukan usulannya dalam daftar, lalu menyetujui, memperbaiki, atau membuangnya. Tidak ada yang berubah di situs Anda sampai Anda setuju."
+
+msgid "On, nothing waiting"
+msgstr "Aktif, tidak ada yang menunggu"
+
+msgid "Off: turn it on when you like"
+msgstr "Nonaktif: aktifkan kapan pun Anda mau"
+
+msgid "Dots"
+msgstr "Titik"
+
+msgid "Your colours"
+msgstr "Warna Anda"
+
+msgid "With your logo"
+msgstr "Dengan logo Anda"
+
+msgid "Framed"
+msgstr "Berbingkai"
+
+msgid "Card to print"
+msgstr "Kartu untuk dicetak"
+
+msgid "With the languages"
+msgstr "Dengan bahasa"
+
+msgid "The colours are too close to each other: phones cannot read this code. Choose a darker colour, or a lighter background."
+msgstr "Warnanya terlalu mirip: ponsel tidak bisa membaca kode ini. Pilih warna yang lebih gelap atau latar belakang yang lebih terang."
+
+msgid "Low contrast: some phones may struggle, above all in poor light. A darker colour is safer."
+msgstr "Kontras rendah: beberapa ponsel mungkin kesulitan, terutama saat cahaya redup. Warna yang lebih gelap lebih aman."
+
+msgid "Light code on a dark background: recent phones read it, older ones and many scanner apps do not. Dark on light is safer."
+msgstr "Kode terang di latar gelap: ponsel baru bisa membacanya, tetapi ponsel lama dan banyak aplikasi pemindai tidak. Gelap di atas terang lebih aman."
+
+msgid "The empty margin is smaller than the standard asks (4 squares). It works only if what is printed around the code is plain and of the same colour as its background."
+msgstr "Margin kosongnya lebih kecil daripada yang diminta standar (4 kotak). Ini hanya berfungsi jika area cetak di sekitar kode polos dan sewarna dengan latarnya."
+
+#. translators: %s: a width in centimetres, e.g. 2.5.
+msgid "At this size the squares are very small. Print it at least %s cm wide."
+msgstr "Pada ukuran ini kotaknya sangat kecil. Cetak dengan lebar minimal %s cm."
+
+#. translators: %s: title of a page.
+msgid "QR code: %s"
+msgstr "Kode QR: %s"
+
+msgid "QR code"
+msgstr "Kode QR"
+
+msgid "Checked: the code has been read back and it is right."
+msgstr "Sudah diperiksa: kode dibaca ulang dan hasilnya benar."
+
+msgid "This picture could not be read back, so it is not offered. Change the colours or the style."
+msgstr "Gambar ini tidak bisa dibaca ulang, jadi tidak ditawarkan. Ubah warna atau gayanya."
+
+msgid "Something went wrong. Reload the page and try again."
+msgstr "Terjadi kesalahan. Muat ulang halaman dan coba lagi."
+
+msgid "No page found."
+msgstr "Halaman tidak ditemukan."
+
+msgid "The code could not be made."
+msgstr "Kode tidak dapat dibuat."
+
+#. translators: 1: width, 2: height in centimetres, 3: a distance in centimetres.
+msgid "%1$s × %2$s cm on paper, read from up to about %3$s cm away."
+msgstr "%1$s × %2$s cm di kertas, terbaca dari jarak hingga sekitar %3$s cm."
+
+#. translators: %d: number of a page.
+msgid "Page %d (no title)"
+msgstr "Halaman %d (tanpa judul)"
+
+#. translators: %s: name of a language.
+msgid "It opens the page in: %s."
+msgstr "Membuka halaman dalam: %s."
+
+#. translators: %s: name of a language.
+msgid "Today it opens the page in %s only: no translation of this page is online yet. The code needs no change when they are."
+msgstr "Hari ini kode membuka halaman hanya dalam %s: belum ada terjemahan halaman ini yang tayang. Kode tidak perlu diubah saat terjemahannya sudah tayang."
+
+#. translators: 1: names of languages, 2: the language of the site.
+msgid "It opens the page in: %1$s. A phone in any other language gets %2$s."
+msgstr "Membuka halaman dalam: %1$s. Ponsel dengan bahasa lain mendapat: %2$s."
+
+#. translators: %s: address of the site.
+msgid "This is a test address (%s): do not print this code, make it again on the real site."
+msgstr "Ini alamat uji coba (%s): jangan cetak kode ini, buat lagi di situs yang sebenarnya."
+
+msgid "This page is not online yet. The code is already the final one: it will work as soon as you publish the page."
+msgstr "Halaman ini belum tayang. Kodenya sudah final: akan berfungsi begitu Anda menerbitkan halaman."
+
+#. translators: %s: name of a language.
+msgid "This page is not online in %s yet: until it is, the code opens the original. No need to print it again later."
+msgstr "Halaman ini belum tayang dalam %s: sampai saat itu, kode membuka versi asli. Nanti tidak perlu dicetak ulang."
+
+msgid "There is no picture to put in the middle: choose one under Advanced, or set the site icon in Settings → General. PNG, JPG or WebP, up to 300 KB."
+msgstr "Tidak ada gambar untuk ditaruh di tengah: pilih satu di Lanjutan, atau atur ikon situs di Pengaturan → Umum. PNG, JPG, atau WebP, maksimal 300 KB."
+
+msgid "A code to print on menus, signs, packaging or business cards. One code is enough for every language: whoever scans it gets the page in the language of their phone. The code is made on your site: no outside service, no expiry, no limit."
+msgstr "Kode untuk dicetak di menu, papan petunjuk, kemasan, atau kartu nama. Satu kode cukup untuk semua bahasa: siapa pun yang memindainya mendapat halaman dalam bahasa ponselnya. Kode dibuat di situs Anda: tanpa layanan luar, tanpa masa berlaku, tanpa batas."
+
+msgid "One code to print, and everybody reads the page in their own language."
+msgstr "Satu kode untuk dicetak, dan setiap orang membaca halaman dalam bahasanya sendiri."
+
+msgid "Publish a page first: its code will be here."
+msgstr "Terbitkan halaman terlebih dahulu: kodenya akan muncul di sini."
+
+msgid "1. The page"
+msgstr "1. Halaman"
+
+msgid "Pages found"
+msgstr "Halaman yang ditemukan"
+
+msgid "Write a few letters of its title."
+msgstr "Tulis beberapa huruf dari judulnya."
+
+msgid "2. The language it opens"
+msgstr "2. Bahasa yang dibuka"
+
+msgid "«The phone's language» is one code for everybody: it opens the best translation there is for each phone, and the original when there is none. A code for one language always opens that one: useful on a sheet already written in that language."
+msgstr "«Bahasa ponsel» adalah satu kode untuk semua orang: membuka terjemahan terbaik yang tersedia untuk setiap ponsel, dan versi asli jika tidak ada. Kode untuk satu bahasa selalu membuka bahasa itu: berguna pada lembar yang sudah ditulis dalam bahasa tersebut."
+
+msgid "The phone's language"
+msgstr "Bahasa ponsel"
+
+msgid "the phone's language, one code for everybody"
+msgstr "bahasa ponsel, satu kode untuk semua orang"
+
+msgid "3. The style"
+msgstr "3. Gaya"
+
+msgid "4. Download"
+msgstr "4. Unduh"
+
+msgid "Before you print many of them"
+msgstr "Sebelum mencetak banyak"
+
+msgid "The code keeps working if you"
+msgstr "Kode tetap berfungsi jika Anda"
+
+msgid "change the title, the text or the address (slug) of the page;"
+msgstr "mengubah judul, teks, atau alamat (slug) halaman;"
+
+msgid "change a translation, or add a language: old codes open the new language too;"
+msgstr "mengubah terjemahan atau menambah bahasa: kode lama juga membuka bahasa baru;"
+
+msgid "deactivate TranslateRocket: the page still opens, but only in the original language."
+msgstr "menonaktifkan TranslateRocket: halaman tetap terbuka, tetapi hanya dalam bahasa asli."
+
+msgid "The code stops working if you"
+msgstr "Kode berhenti berfungsi jika Anda"
+
+msgid "change the domain without sending the old one to the new one;"
+msgstr "mengganti domain tanpa mengarahkan yang lama ke yang baru;"
+
+msgid "delete the page, or make it again as a new page: change the one you have instead;"
+msgstr "menghapus halaman atau membuatnya lagi sebagai halaman baru: ubah saja halaman yang sudah ada;"
+
+msgid "move the content to a new WordPress where the pages get new numbers."
+msgstr "memindahkan konten ke WordPress baru tempat halaman mendapat nomor baru."
+
+msgid "Always print one copy first and scan it with two different phones."
+msgstr "Selalu cetak satu lembar dahulu dan pindai dengan dua ponsel berbeda."
+
+msgid "As in the style"
+msgstr "Seperti pada gaya"
+
+msgid "Low (about 7% can be damaged)"
+msgstr "Rendah (sekitar 7% boleh rusak)"
+
+msgid "Medium (about 15%)"
+msgstr "Sedang (sekitar 15%)"
+
+msgid "High (about 25%)"
+msgstr "Tinggi (sekitar 25%)"
+
+msgid "Highest (about 30%)"
+msgstr "Tertinggi (sekitar 30%)"
+
+msgid "The language of the code"
+msgstr "Bahasa kode"
+
+msgid "Advanced: colours, shapes, words, logo"
+msgstr "Lanjutan: warna, bentuk, tulisan, logo"
+
+msgid "The code"
+msgstr "Kode"
+
+msgid "Corners and frame"
+msgstr "Sudut dan bingkai"
+
+msgid "Back to the colours of the style"
+msgstr "Kembali ke warna gaya"
+
+msgid "Shapes"
+msgstr "Bentuk"
+
+msgid "Squares"
+msgstr "Kotak"
+
+msgid "Corners"
+msgstr "Sudut"
+
+msgid "Round centre"
+msgstr "Bagian tengah bulat"
+
+msgid "Error correction"
+msgstr "Koreksi kesalahan"
+
+msgid "How much of the code can be dirty, scratched or covered and still be read. More correction means more and smaller squares. With a logo it is always the highest."
+msgstr "Seberapa banyak kode boleh kotor, tergores, atau tertutup dan tetap terbaca. Makin tinggi koreksinya, makin banyak dan makin kecil kotaknya. Dengan logo, selalu tertinggi."
+
+msgid "Empty margin (squares)"
+msgstr "Margin kosong (kotak)"
+
+msgid "The empty space around the code tells the phone where it begins. The standard asks for 4 squares: less only on a plain background of the same colour."
+msgstr "Ruang kosong di sekitar kode memberi tahu ponsel di mana kode dimulai. Standar meminta 4 kotak: kurang dari itu hanya di latar polos dengan warna yang sama."
+
+msgid "Words"
+msgstr "Tulisan"
+
+msgid "Words under the code"
+msgstr "Tulisan di bawah kode"
+
+msgid "«Scan me» and the like. Written in the language of your site, they come out translated when your site already has their translation; otherwise write them here in the language you need. A dash (-) means no words."
+msgstr "«Pindai saya» dan sejenisnya. Jika ditulis dalam bahasa situs Anda, tulisan tampil diterjemahkan bila situs sudah punya terjemahannya; jika belum, tulis di sini dalam bahasa yang Anda perlukan. Tanda hubung (-) berarti tanpa tulisan."
+
+msgid "Language of the words"
+msgstr "Bahasa tulisan"
+
+msgid "Title on the card"
+msgstr "Judul di kartu"
+
+msgid "Text on the card"
+msgstr "Teks di kartu"
+
+msgid "Logo in the middle"
+msgstr "Logo di tengah"
+
+msgid "The style «With your logo» uses the icon of your site. Any style can have a picture: it stays small enough for the code to be read."
+msgstr "Gaya «Dengan logo Anda» memakai ikon situs Anda. Gaya apa pun bisa diberi gambar: ukurannya tetap cukup kecil agar kode terbaca."
+
+msgid "Printed width (cm)"
+msgstr "Lebar cetak (cm)"
+
+msgid "Download PNG"
+msgstr "Unduh PNG"
+
+msgid "Download SVG"
+msgstr "Unduh SVG"
+
+msgid "PNG for Word, e-mail and most printers. SVG for a graphic designer or a print shop: sharp at any size."
+msgstr "PNG untuk Word, email, dan sebagian besar printer. SVG untuk desainer grafis atau percetakan: tajam di segala ukuran."
+
+msgid "Show it on a page of the site"
+msgstr "Tampilkan di halaman situs"
+
+msgid "In the block editor add «TranslateRocket QR code», or paste this shortcode:"
+msgstr "Di editor blok tambahkan «Kode QR TranslateRocket», atau tempel shortcode ini:"
+
+msgid "The address inside the code:"
+msgstr "Alamat di dalam kode:"
+
+msgid "Copy the address"
+msgstr "Salin alamat"
+
+msgid "QR code of this page"
+msgstr "Kode QR halaman ini"
+
+msgid "The language it opens"
+msgstr "Bahasa yang dibuka"
+
+msgid "Colours, words, logo and everything else"
+msgstr "Warna, tulisan, logo, dan lainnya"
+
+msgid "TranslateRocket QR code"
+msgstr "Kode QR TranslateRocket"
+
+msgid "A QR code of the page: whoever scans it reads the page in their own language."
+msgstr "Kode QR halaman: siapa pun yang memindainya membaca halaman dalam bahasanya sendiri."
+
+msgid "The language of the page it is on"
+msgstr "Bahasa halaman tempatnya berada"
+
+msgid "A dash (-) means no words."
+msgstr "Tanda hubung (-) berarti tanpa tulisan."
+
+msgid "Number of another page (ID)"
+msgstr "Nomor halaman lain (ID)"
+
+msgid "Empty: the page this block is on."
+msgstr "Kosong: halaman tempat blok ini berada."
+
+msgid "Colour of the code"
+msgstr "Warna kode"
+
+msgid "DeepL: the characters of your plan are used up (quota exceeded). A monthly plan starts again with its next period; the free characters of newer accounts are given once and do not renew."
+msgstr "DeepL: karakter pada paket Anda sudah habis (quota exceeded). Paket bulanan dimulai lagi pada periode berikutnya; karakter gratis untuk akun yang lebih baru hanya diberikan sekali dan tidak diperbarui."

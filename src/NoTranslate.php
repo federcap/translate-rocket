@@ -122,8 +122,18 @@ class NoTranslate {
 	 * pattern. "*" is a wildcard; matching is case-insensitive.
 	 */
 	public static function path_excluded( string $path ): bool {
+		return self::path_matches( $path, self::paths() );
+	}
+
+	/**
+	 * Whether a clean path matches one of these patterns («*» as above).
+	 *
+	 * @param string   $path     Path without the language.
+	 * @param string[] $patterns Patterns.
+	 */
+	public static function path_matches( string $path, array $patterns ): bool {
 		$path = '/' . trim( $path, '/' );
-		foreach ( self::paths() as $pattern ) {
+		foreach ( $patterns as $pattern ) {
 			$pattern = '/' . trim( $pattern, '/' );
 			$regex   = preg_quote( $pattern, '#' );
 			$regex   = str_replace( '/\*', '(?:/.*)?', $regex ); // "/foo/*" also matches "/foo".

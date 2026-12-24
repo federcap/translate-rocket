@@ -1,0 +1,357 @@
+/* TranslateRocket: the «Word explanations» screen. Phone first. */
+.trr-wx .trr-wx-card {
+	max-width: none;
+	box-sizing: border-box;
+}
+.trr-wx .notice.inline {
+	margin: 0 0 14px;
+}
+.trr-wx .trr-wx-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 44px;
+	padding: 4px 16px;
+	font-size: 14px;
+	line-height: 1.3;
+	white-space: normal;
+	text-align: center;
+}
+.trr-wx .trr-wx-btn[hidden],
+.trr-wx-pic img[hidden],
+.trr-wx-demo [hidden] {
+	display: none !important;
+}
+.trr-wx-two {
+	display: grid;
+	grid-template-columns: minmax( 0, 1fr );
+	gap: 20px;
+}
+.trr-wx-field {
+	margin: 0 0 18px;
+	padding: 0;
+	border: 0;
+	min-width: 0;
+}
+.trr-wx-field > label,
+.trr-wx-label {
+	display: block;
+	margin: 0 0 6px;
+	padding: 0;
+	font-size: 14px;
+	font-weight: 600;
+}
+.trr-wx-field input[type="text"],
+.trr-wx-field input[type="url"],
+.trr-wx-field textarea {
+	display: block;
+	box-sizing: border-box;
+	width: 100%;
+	max-width: 100%;
+	margin: 0;
+	padding: 9px 12px;
+	font-size: 16px;
+	line-height: 1.45;
+}
+.trr-wx-field input[type="text"],
+.trr-wx-field input[type="url"] {
+	min-height: 46px;
+}
+.trr-wx-field .description {
+	display: block;
+	margin: 6px 0 0;
+	color: #50575e;
+}
+.trr-wx .trr-info {
+	position: relative;
+}
+/* The ⓘ is small to the eye and 44 px to the finger. */
+.trr-wx .trr-info::before {
+	content: "";
+	position: absolute;
+	inset: -12px;
+}
+.trr-wx-more {
+	margin: 0 0 16px;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	background: #fcfcfe;
+}
+.trr-wx-more > summary {
+	display: flex;
+	align-items: center;
+	min-height: 48px;
+	padding: 0 14px;
+	font-size: 14px;
+	font-weight: 600;
+	cursor: pointer;
+}
+.trr-wx-more > summary::before {
+	content: "\25B8";
+	margin-inline-end: 8px;
+	color: #4f46e5;
+}
+[dir="rtl"] .trr-wx-more > summary::before {
+	content: "\25C2";
+}
+.trr-wx-more[open] > summary::before {
+	content: "\25BE";
+}
+.trr-wx-more > :not( summary ) {
+	margin-inline: 14px;
+}
+.trr-wx-pic {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 10px;
+}
+.trr-wx-pic img {
+	width: auto;
+	max-width: 96px;
+	height: auto;
+	max-height: 72px;
+	border-radius: 6px;
+}
+.trr-wx-lang {
+	margin: 0 14px 14px;
+	padding: 12px 0 0;
+	border: 0;
+	border-top: 1px solid #e4e4ec;
+	min-width: 0;
+}
+.trr-wx-lang legend {
+	float: inline-start;
+	width: 100%;
+	margin: 0 0 8px;
+	padding: 0;
+	font-size: 14px;
+	font-weight: 600;
+}
+.trr-wx-lang-grid {
+	clear: both;
+	display: grid;
+	grid-template-columns: minmax( 0, 1fr );
+	gap: 0 14px;
+}
+.trr-wx-lang .trr-wx-field {
+	margin-bottom: 12px;
+}
+.trr-wx-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	margin: 4px 0;
+}
+
+/* Preview: the visitors' own style, held in place. */
+.trr-wx-demo {
+	box-sizing: border-box;
+	padding: 18px 16px;
+	border: 1px dashed #c3c4c7;
+	border-radius: 10px;
+	background: #fff;
+	max-width: 420px;
+	overflow-wrap: anywhere;
+}
+.trr-wx-demo .trr-wx-line {
+	margin: 0 0 10px;
+	font-size: 16px;
+	line-height: 1.6;
+	color: #1d2327;
+}
+.trr-wx-demo .trrocket-we-box {
+	position: static;
+	max-width: 340px;
+	width: auto;
+	z-index: auto;
+	pointer-events: none;
+}
+.trr-wx-start p {
+	font-size: 14px;
+}
+
+.trr-wx-count {
+	padding: 1px 9px;
+	border-radius: 99px;
+	background: #eef0fb;
+	color: #3a33b5;
+	font-size: 13px;
+}
+.trr-wx-search {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 0 0 6px;
+}
+.trr-wx-search input[type="search"] {
+	flex: 1 1 200px;
+	max-width: 420px;
+	min-height: 44px;
+	margin: 0;
+	font-size: 16px;
+}
+.trr-wx-list,
+.trr-wx-langs {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+.trr-wx-list > li {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px 20px;
+	align-items: flex-start;
+	margin: 0;
+	padding: 14px 0;
+	border-bottom: 1px solid #ececf1;
+}
+.trr-wx-list > li:last-child,
+.trr-wx-langs > li:last-child {
+	border-bottom: 0;
+}
+.trr-wx-what {
+	flex: 1 1 240px;
+	min-width: 0;
+	overflow-wrap: anywhere;
+	font-size: 14px;
+	line-height: 1.5;
+}
+.trr-wx-what strong {
+	font-size: 15px;
+}
+.trr-wx-forms {
+	margin-inline-start: 6px;
+	color: #50575e;
+}
+.trr-wx-text {
+	display: block;
+}
+.trr-wx-chips {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	margin-top: 6px;
+}
+.trr-wx-chip {
+	padding: 1px 8px;
+	border-radius: 99px;
+	background: #f0f0f1;
+	color: #50575e;
+	font-size: 12px;
+}
+.trr-wx-chip.is-ok {
+	background: #e6f4ea;
+	color: #14612a;
+}
+.trr-wx-do {
+	display: flex;
+	gap: 8px;
+}
+.trr-wx-do form {
+	margin: 0;
+}
+.trr-wx .trr-wx-red {
+	border-color: #b32d2e;
+	color: #b32d2e;
+}
+.trr-wx-pages {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin: 12px 0 0;
+}
+.trr-wx-langs > li {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px 16px;
+	margin: 0;
+	padding: 10px 0;
+	border-bottom: 1px solid #ececf1;
+	font-size: 14px;
+}
+.trr-wx-lname {
+	flex: 1 1 130px;
+}
+.trr-wx-ln {
+	flex: 1 1 110px;
+	color: #6b4a00;
+}
+.trr-wx-ln.is-ok {
+	color: #14612a;
+}
+.trr-wx-choices {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+.trr-wx-choice {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	min-height: 44px;
+	padding: 4px 14px;
+	box-sizing: border-box;
+	border: 1px solid #c3c4c7;
+	border-radius: 8px;
+	background: #fff;
+	font-size: 14px;
+	cursor: pointer;
+}
+.trr-wx-choice:has( input:checked ) {
+	border-color: #4f46e5;
+	background: #f6f5ff;
+}
+.trr-wx-choice input[type="radio"] {
+	margin: 0;
+	flex: none;
+}
+.trr-wx-choice .trrocket-we {
+	cursor: pointer;
+}
+.trr-wx-row {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 12px;
+}
+.trr-wx-row form {
+	margin: 0;
+}
+.trr-wx-row input[type="file"] {
+	box-sizing: border-box;
+	flex: 1 1 220px;
+	max-width: 100%;
+	min-width: 0;
+	min-height: 44px;
+	padding: 8px 0;
+}
+.trr-wx-code {
+	display: inline-flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+}
+.trr-wx-code code {
+	padding: 10px 12px;
+	border-radius: 6px;
+	font-size: 14px;
+}
+@media ( min-width: 960px ) {
+	.trr-wx-two {
+		grid-template-columns: minmax( 0, 1fr ) 380px;
+		gap: 32px;
+	}
+	.trr-wx-preview {
+		position: sticky;
+		top: 48px;
+		align-self: start;
+	}
+	.trr-wx-lang-grid {
+		grid-template-columns: minmax( 0, 1fr ) minmax( 0, 1fr );
+	}
+	.trr-wx-wide {
+		grid-column: 1 / -1;
+	}
+}

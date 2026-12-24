@@ -87,11 +87,34 @@
 		}
 		return ( h >>> 0 ).toString( 36 );
 	}
+	// Attributes a script rewrites on an element already in the page (23/12/2026), as in the translation observer:
+	// a few different texts per element, then it is a counter and not a label.
+	var OPTS       = { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ATTRS };
+	var rewrites   = window.WeakMap ? new window.WeakMap() : null;
 	var seen       = {};
 	var pending    = {}; // queued, not sent yet
 	var queue      = [];
 	var sent       = 0;
 	var timer      = null;
+
+	// A word marked by «Word explanations», its box, or a piece of the sentence around a marked word.
+	function marked( el, node ) {
+		if ( ! el.classList ) {
+			return false;
+		}
+		if ( el.classList.contains( 'trrocket-we' ) || el.classList.contains( 'trrocket-we-box' ) ) {
+			return true;
+		}
+		if ( node.nodeType !== 3 || node.parentNode !== el ) {
+			return false;
+		}
+		for ( var c = el.firstElementChild; c; c = c.nextElementSibling ) {
+			if ( c.classList && c.classList.contains( 'trrocket-we' ) ) {
+				return true;
+			}
+		}
+		return false;
+	}
 
 	// Same boundaries as the translation observer: never page chrome, never our own UI.
 	function skip( node ) {
@@ -114,6 +137,11 @@
 			}
 			// Cookie banners (16/10/2026): legal text the provider already has in each language — never collected.
 			if ( el.id && /^(iubenda-cs-banner|iubenda-iframe|CybotCookiebotDialog|CookieDeclaration|usercentrics-root|usercentrics-cmp-ui)/.test( el.id ) ) {
+				return true;
+			}
+			// Word explanations: the words marked in a sentence cut it in pieces, which are not new texts. The server
+			// has read the whole sentence before they were marked.
+			if ( marked( el, node ) ) {
 				return true;
 			}
 			// The «do not translate» marks of other tools (Google's class, TranslatePress, Weglot),
@@ -215,7 +243,7 @@
 			var sr = list[ i ].shadowRoot;
 			if ( sr && roots.indexOf( sr ) < 0 && ! skip( list[ i ] ) ) {
 				roots.push( sr );
-				observer.observe( sr, { childList: true, subtree: true, characterData: true } );
+				observer.observe( sr, OPTS );
 				walk( sr );
 			}
 		}
@@ -306,12 +334,33 @@
 		}
 	}
 
+	// 24/12/2026 (WooCommerce cart block, «Cart totals», «Proceed to Checkout»): a fast script draws its part while the
+	// document is still loading, and those words were taken for the page being parsed and lost. The parser adds a
+	// node and then its children, each with a record of its own; a script adds a part already complete, whose
+	// children have none.
+	function builtByScripts( records ) {
+		var added = [];
+		var i, a;
+		for ( i = 0; i < records.length; i++ ) {
+			for ( a = 0; a < records[ i ].addedNodes.length; a++ ) {
+				added.push( records[ i ].addedNodes[ a ] );
+			}
+		}
+		var known = window.Set ? new window.Set( added ) : null;
+		for ( i = 0; known && i < added.length; i++ ) {
+			if ( added[ i ].nodeType === 1 && added[ i ].firstChild && ! known.has( added[ i ].firstChild ) ) {
+				walk( added[ i ] );
+			}
+		}
+	}
+
 	// Watching starts at once, from the head, not at DOMContentLoaded: consent plugins
 	// (CookieYes among them) build their banner in their own DOMContentLoaded listener,
 	// which may run before ours. While the document is still loading, what arrives is
 	// the page itself being parsed - the engine has already read that on the server.
 	var observer = new window.MutationObserver( function ( records ) {
 		if ( document.readyState === 'loading' ) {
+			builtByScripts( records );
 			return;
 		}
 		var i, a;
@@ -323,12 +372,23 @@
 				walk( records[ i ].target );
 				continue;
 			}
+			if ( records[ i ].type === 'attributes' ) {
+				var el = records[ i ].target;
+				var n  = rewrites ? ( rewrites.get( el ) || 0 ) : 0;
+				if ( n < 10 && ! skip( el ) ) {
+					if ( rewrites ) {
+						rewrites.set( el, n + 1 );
+					}
+					add( el.getAttribute( records[ i ].attributeName ), records[ i ].attributeName, el );
+				}
+				continue;
+			}
 			for ( a = 0; a < records[ i ].addedNodes.length; a++ ) {
 				walk( records[ i ].addedNodes[ a ] );
 			}
 		}
 	} );
-	observer.observe( document.documentElement, { childList: true, subtree: true, characterData: true } );
+	observer.observe( document.documentElement, OPTS );
 	[ 300, 1500, 4000, 8000 ].forEach( function ( ms ) {
 		window.setTimeout( function () {
 			if ( document.body ) {

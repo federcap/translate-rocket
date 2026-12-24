@@ -43,6 +43,19 @@ abstract class OpenAiCompatProvider extends FreeAiProvider {
 		return array( $this->model() ?: $this->default_model() );
 	}
 
+	/**
+	 * The answer without the reasoning some models write before it (<think>…</think>, now and then without the
+	 * opening mark). Only at the start: a translation that talks about such marks stays whole.
+	 */
+	protected static function without_thinking( string $text ): string {
+		$end = stripos( $text, '</think' );
+		if ( ! preg_match( '/^\s*(<think|[^\s\[{`"])/i', $text ) || ( false === $end && ! preg_match( '/^\s*<think(ing)?>/i', $text ) ) ) {
+			return $text;
+		}
+		// Never closed: the model ran out of room while thinking, there is no answer.
+		return false === $end ? '' : (string) preg_replace( '/^<\/think(ing)?>/i', '', substr( $text, $end ) );
+	}
+
 	private function ask( array $messages, int $max_tokens ): array {
 		$ultimo = array( 'error' => $this->label() . ': no model answered.' );
 		foreach ( $this->models_to_try() as $model ) {
@@ -66,13 +79,17 @@ abstract class OpenAiCompatProvider extends FreeAiProvider {
 				if ( 429 === (int) $r['code'] && (int) $r['retry'] > 0 && false === stripos( (string) $r['raw'], 'insufficient_quota' ) ) {
 					$ultimo['rest'] = time() + min( 180, max( 3, (int) $r['retry'] + 1 ) );
 				}
+				if ( ! empty( $r['until'] ) ) {
+					$ultimo['rest'] = (int) $r['until']; // the engine knows when it is worth asking again
+				}
 				if ( in_array( $r['code'], array( 401, 403 ), true ) ) {
 					break; // the key: another model would not help
 				}
 				continue;
 			}
 			FreeUsage::add( $this->id(), (float) ( $r['data']['usage']['total_tokens'] ?? 0 ), 0 );
-			return array( 'text' => (string) ( $r['data']['choices'][0]['message']['content'] ?? '' ), 'finish' => (string) ( $r['data']['choices'][0]['finish_reason'] ?? '' ), 'raw' => (string) ( $r['raw'] ?? '' ) );
+			$testo = $r['data']['choices'][0]['message']['content'] ?? '';
+			return array( 'text' => is_string( $testo ) ? self::without_thinking( $testo ) : '', 'finish' => (string) ( $r['data']['choices'][0]['finish_reason'] ?? '' ), 'raw' => (string) ( $r['raw'] ?? '' ) );
 		}
 		return $ultimo;
 	}
@@ -83,7 +100,7 @@ abstract class OpenAiCompatProvider extends FreeAiProvider {
 			return ! empty( $r['rest'] ) ? TranslationResult::rest( $r['error'], (int) $r['rest'] ) : TranslationResult::fail( $r['error'] );
 		}
 		if ( '' === trim( $r['text'] ) ) {
-			if ( 'content_filter' === ( $r['finish'] ?? '' ) ) {
+			if ( in_array( $r['finish'] ?? '', array( 'content_filter', 'sensitive' ), true ) ) {
 				return TranslationResult::fail( $this->label() . ': blocked by the safety filter (content_filter).' );
 			}
 			return TranslationResult::fail( $this->unreadable( (string) ( $r['raw'] ?? '' ) ) );

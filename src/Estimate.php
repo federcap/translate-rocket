@@ -246,7 +246,7 @@ class Estimate {
 		$ai     = admin_url( 'admin.php?page=translate-rocket-ai' );
 		$detail = sprintf(
 			/* translators: %s: number of characters, e.g. 5,000. */
-			__( 'Without a key the free engine (MyMemory) translates about %s characters a day for the whole site, all languages together: many languages or many pages take long. Faster and still free: start with 1–2 languages, or add a free AI key (Groq, DeepL API Free or Google) in AI Translation. The time is an estimate from the sentences read on your pages so far, for what is still to translate — not a promise.', 'translate-rocket' ),
+			__( 'Without a key the free engine (MyMemory) translates about %s characters a day for the whole site, all languages together: many languages or many pages take long. Faster and still free: start with 1–2 languages, or add a free AI key (Groq, Cloudflare or OpenRouter) in AI Translation. The time is an estimate from the sentences read on your pages so far, for what is still to translate — not a promise.', 'translate-rocket' ),
 			number_format_i18n( $d['mail'] ? $d['dailyMail'] : $d['dailyNo'] )
 		);
 		?>
@@ -258,7 +258,7 @@ class Estimate {
 				<p class="trr-estimate-lead"><?php esc_html_e( 'Faster, still free:', 'translate-rocket' ); ?></p>
 				<ol>
 					<li class="trr-estimate-way-few"><?php esc_html_e( 'Start with 1–2 languages and add the others later.', 'translate-rocket' ); ?></li>
-					<li class="trr-estimate-way-key"><?php esc_html_e( 'Add a free AI key (Groq, DeepL API Free or Google): it translates many sentences at once.', 'translate-rocket' ); ?> <a class="button button-small trr-estimate-key" href="<?php echo esc_url( $ai ); ?>"<?php echo 'languages' === $where ? ' target="_blank" rel="noopener"' : ''; ?>><?php esc_html_e( 'Get a free Groq key: 2 minutes, no card', 'translate-rocket' ); ?></a></li>
+					<li class="trr-estimate-way-key"><?php esc_html_e( 'Add a free AI key (Groq, Cloudflare or OpenRouter): it translates many sentences at once.', 'translate-rocket' ); ?> <a class="button button-small trr-estimate-key" href="<?php echo esc_url( $ai ); ?>"<?php echo 'languages' === $where ? ' target="_blank" rel="noopener"' : ''; ?>><?php esc_html_e( 'Get a free Groq key: 2 minutes, no card', 'translate-rocket' ); ?></a></li>
 					<li class="trr-estimate-way-browser" hidden><?php esc_html_e( 'Open this page in Chrome or Edge on a computer: the browser translates there, free, with no daily limit.', 'translate-rocket' ); ?></li>
 				</ol>
 			</div>
@@ -323,7 +323,7 @@ class Estimate {
 					/* translators: 1: number of languages, 2: number of characters, e.g. 5,000. */
 					'unread'     => __( '%1$s languages with the free engine alone: about %2$s characters a day, for all the languages together. Your pages have not been read yet, so the time is not known — each language makes it longer.', 'translate-rocket' ),
 					/* translators: %s: number of characters, e.g. 5,000. */
-					'detail'     => __( 'Without a key the free engine (MyMemory) translates about %s characters a day for the whole site, all languages together: many languages or many pages take long. Faster and still free: start with 1–2 languages, or add a free AI key (Groq, DeepL API Free or Google) in AI Translation. The time is an estimate from the sentences read on your pages so far, for what is still to translate — not a promise.', 'translate-rocket' ),
+					'detail'     => __( 'Without a key the free engine (MyMemory) translates about %s characters a day for the whole site, all languages together: many languages or many pages take long. Faster and still free: start with 1–2 languages, or add a free AI key (Groq, Cloudflare or OpenRouter) in AI Translation. The time is an estimate from the sentences read on your pages so far, for what is still to translate — not a promise.', 'translate-rocket' ),
 					'wayBrowser' => __( 'Open this page in Chrome or Edge on a computer: the browser translates there, free, with no daily limit.', 'translate-rocket' ),
 				),
 			)

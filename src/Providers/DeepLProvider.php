@@ -151,7 +151,7 @@ class DeepLProvider extends AbstractProvider {
 						$msg .= ' ' . sprintf( __( 'Give them this code: %s.', 'translate-rocket' ), $trace );
 					}
 				} else {
-					$msg = __( 'DeepL: the monthly character allowance is used up (quota exceeded). It resets at the start of your DeepL billing cycle.', 'translate-rocket' );
+					$msg = __( 'DeepL: the characters of your plan are used up (quota exceeded). A monthly plan starts again with its next period; the free characters of newer accounts are given once and do not renew.', 'translate-rocket' );
 				}
 				// 1.8.14 (21/10/2026, Federico: «DeepL ha raggiunto il limite, dovresti ignorarlo finché non si paga»): asked
 				// again every hour, DeepL refused every hour, all night, and filled the log. Each refusal in a row now rests it

@@ -1,0 +1,4 @@
+.trrsw-d-pills .trrsw-l{gap:var(--trrsw-gap,8px);}
+.trrsw-d-pills .trrsw-a{border:var(--trrsw-bw,1px) solid var(--trrsw-bd,rgba(127,127,127,.4));border-radius:var(--trrsw-r,999px);background:var(--trrsw-bg,transparent);}
+.trrsw-d-pills .trrsw-a:hover{background:var(--trrsw-hbg,rgba(127,127,127,.14));}
+.trrsw-d-pills .trrsw-a[aria-current]{border-color:var(--trrsw-cbg,currentColor);background:var(--trrsw-cbg,rgba(127,127,127,.2));}

@@ -165,6 +165,7 @@ class Copies {
 			return false;
 		}
 
+		update_post_meta( $source_id, self::META_COPY . $lang, $copy_id ); // first: CopiedMeta asks the source
 		update_post_meta( $copy_id, self::META_SOURCE, $source_id );
 		update_post_meta( $copy_id, self::META_LANG, $lang );
 		if ( 'draft' !== get_post_status( $copy_id ) ) {
@@ -176,7 +177,6 @@ class Copies {
 			);
 		}
 
-		update_post_meta( $source_id, self::META_COPY . $lang, $copy_id );
 		update_post_meta( $source_id, self::META_SYNCED . $lang, (int) get_post_modified_time( 'U', true, $source_id ) );
 		self::set_active( $source_id, $lang, true );
 		return true;

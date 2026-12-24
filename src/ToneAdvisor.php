@@ -53,7 +53,7 @@ final class ToneAdvisor {
 	public static function engine(): ?FreeAiProvider {
 		// The fallback chain's order first, then any free AI provider that is set up.
 		foreach ( array_merge( Registry::ordered(), Registry::all() ) as $p ) {
-			if ( $p instanceof FreeAiProvider && $p->is_configured() ) {
+			if ( $p instanceof FreeAiProvider && $p->is_configured() && ! ( $p instanceof Providers\ZaiProvider && $p->paid() ) ) {
 				return $p;
 			}
 		}

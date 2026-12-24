@@ -1,6 +1,6 @@
 <?php
 /**
- * SiteGround Speed Optimizer: its file-based page cache and the translated addresses.
+ * Page caches that name their file when the page is finished, and the translated addresses.
  *
  * @package TranslateRocket
  */
@@ -18,8 +18,11 @@ use TranslateRocket\Plugin;
  * copy of /rooftop/, and every visitor of the original page got it in Italian. Its reader, in advanced-cache.php,
  * looks the file up by the address the visitor asked for. Here the address with the language is put back once our
  * own page buffer is closed (Engine::close_buffer, `shutdown` 0) and before WordPress closes SiteGround's (`shutdown` 1).
+ *
+ * 24/12/2026: SpeedyCache (free, 1.4.4) reads the address in the same moment, and /our-rooms/ answered in Arabic to
+ * everybody. No longer for one cache only: whichever closes its buffer after ours finds the visitor's own address.
  */
-class SiteGroundCache {
+class PageCacheAddress {
 
 	/**
 	 * Hooks: front end only.
@@ -42,17 +45,10 @@ class SiteGroundCache {
 	}
 
 	/**
-	 * Is SiteGround's file-based cache on in this request?
-	 */
-	public static function active(): bool {
-		return defined( '\SiteGround_Optimizer\VERSION' ) && (int) get_option( 'siteground_optimizer_file_caching' );
-	}
-
-	/**
-	 * The address as the visitor sent it, for the moment SiteGround names its file.
+	 * The address as the visitor sent it, for the moment a page cache names its file.
 	 */
 	public static function address_back(): void {
-		if ( ! isset( $_SERVER['REQUEST_URI'] ) || ! self::active() || \TranslateRocket\Router::is_frontend_ajax() ) {
+		if ( ! isset( $_SERVER['REQUEST_URI'] ) || \TranslateRocket\Router::is_frontend_ajax() ) {
 			return;
 		}
 		$router = Plugin::instance()->router();

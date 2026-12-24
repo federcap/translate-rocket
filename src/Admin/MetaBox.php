@@ -139,6 +139,7 @@ class MetaBox {
 		$targets = (array) Settings::get()['target_languages'];
 		if ( empty( $targets ) ) {
 			echo '<p class="description">' . esc_html__( 'Add target languages in TranslateRocket settings to start.', 'translate-rocket' ) . '</p>';
+			QrPage::box( $post );
 			return;
 		}
 
@@ -161,6 +162,7 @@ class MetaBox {
 			. ' data-edit-urls="' . esc_attr( (string) wp_json_encode( $edit_urls ) ) . '">'
 			. '<p class="description">' . esc_html__( 'Loading…', 'translate-rocket' ) . '</p>'
 			. '</div>';
+		QrPage::box( $post ); // 24/12/2026: QR code of this page
 	}
 
 	/**

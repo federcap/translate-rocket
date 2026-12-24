@@ -138,6 +138,10 @@ final class FreeUsage {
 	 */
 	public static function line( string $id ): string {
 		$u = self::today( $id );
+		if ( self::limit( $id ) <= 0 ) {
+			/* translators: 1: requests made, 2: sentences */
+			return sprintf( __( 'Requests today: %1$s (sentences: %2$s)', 'translate-rocket' ), \TranslateRocket\Admin\Formati::number( $u['requests'] ), \TranslateRocket\Admin\Formati::number( $u['sentences'] ) );
+		}
 		if ( 'neurons' === ( self::LIMITS[ $id ][1] ?? '' ) ) {
 			/* translators: 1: neurons used, 2: neurons a day, 3: sentences */
 			$r = sprintf( __( '%1$s of %2$s free neurons today (%3$s sentences)', 'translate-rocket' ), \TranslateRocket\Admin\Formati::number( self::used( $id ) ), \TranslateRocket\Admin\Formati::number( self::limit( $id ) ), \TranslateRocket\Admin\Formati::number( $u['sentences'] ) );

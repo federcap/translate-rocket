@@ -57,7 +57,10 @@ class GuestScan {
 		if ( null !== self::$active ) {
 			return self::$active;
 		}
-		self::$active = false;
+		self::$active = \TranslateRocket\Publish\Reader::active(); // «Publish when translated» reads an unpublished page the same way
+		if ( self::$active ) {
+			return true;
+		}
 		if ( empty( $_GET[ self::PARAM ] ) || is_user_logged_in() ) { // phpcs:ignore WordPress.Security.NonceVerification -- the value is itself a signed token.
 			return false;
 		}

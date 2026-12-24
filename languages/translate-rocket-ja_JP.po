@@ -8592,3 +8592,2455 @@ msgstr "WordPress のキー（%s）"
 
 msgid "WordPress blocked this AI request: its AI features are switched off, or another plugin does not allow it."
 msgstr "WordPress がこの AI リクエストをブロックしました。AI 機能がオフか、別のプラグインが許可していません。"
+
+msgid "Choose your language"
+msgstr "言語を選択"
+
+msgid "Search a language"
+msgstr "言語を検索"
+
+msgid "No language found"
+msgstr "言語が見つかりません"
+
+msgid "Square"
+msgstr "四角"
+
+msgid "TranslateRocket A-Z glossary"
+msgstr "TranslateRocket A-Z 用語ページ"
+
+msgid "Every word you explain, from A to Z, in the language of the page."
+msgstr "説明を付けたすべての言葉を、AからZまで、ページの言語で表示します。"
+
+msgid "What it shows"
+msgstr "表示する内容"
+
+msgid "Search field"
+msgstr "検索欄"
+
+msgid "Letters to jump to"
+msgstr "頭文字へのリンク"
+
+msgid "Pictures"
+msgstr "画像"
+
+msgid "Word explanations"
+msgstr "言葉の説明"
+
+msgid "half board"
+msgstr "ハーフボード"
+
+msgid "half-board, HB"
+msgstr "half-board、HB"
+
+msgid "Breakfast and one main meal, usually dinner, are included in the price of the room."
+msgstr "朝食と、もう1回の主な食事（通常は夕食）が宿泊料金に含まれています。"
+
+msgid "A sentence of your page with «%s» in it, as your visitors see it."
+msgstr "「%s」を含むあなたのページの文です。訪問者にはこのように見えます。"
+
+msgid "Choose a picture"
+msgstr "画像を選択"
+
+msgid "Use this picture"
+msgstr "この画像を使う"
+
+msgid "Copied"
+msgstr "コピーしました"
+
+msgid "Delete this word and its explanation?"
+msgstr "この言葉と説明を削除しますか？"
+
+msgid "%d characters left"
+msgstr "残り %d 文字"
+
+msgid "«%s» is in the list. Open a page that contains it to see it underlined."
+msgstr "「%s」は一覧にあります。この言葉を含むページを開くと、下線付きで表示されます。"
+
+msgid "«%s» is saved."
+msgstr "「%s」を保存しました。"
+
+msgid "Word deleted."
+msgstr "言葉を削除しました。"
+
+msgid "Saved. Your pages show the words this way from now on."
+msgstr "保存しました。これからはページの言葉がこの見た目で表示されます。"
+
+msgid "File read: %1$d words added, %2$d updated, %3$d rows left out (no word or no explanation)."
+msgstr "ファイルを読み込みました：追加 %1$d 件、更新 %2$d 件、除外 %3$d 行（言葉または説明がない行）。"
+
+msgid "That word is no longer in the list."
+msgstr "その言葉はもう一覧にありません。"
+
+msgid "The page could not be created. Create it by hand and paste the shortcode in it."
+msgstr "ページを作成できませんでした。手動でページを作り、ショートコードを貼り付けてください。"
+
+msgid "Choose a CSV file first."
+msgstr "先に CSV ファイルを選んでください。"
+
+msgid "The file is too big: 2 MB at most. Split it in two and import both."
+msgstr "ファイルが大きすぎます。上限は 2 MB です。2つに分けて、両方をインポートしてください。"
+
+msgid "This file is not a list of words: the first row must have at least «word» and «explanation». Export your list to see the right columns."
+msgstr "このファイルは言葉の一覧ではありません。最初の行に少なくとも「word」と「explanation」が必要です。一覧をエクスポートすると、正しい列を確認できます。"
+
+msgid "Technical words, abbreviations, terms of your trade: write the word and a short explanation once, and on every page the word gets a light underline that opens the explanation with the mouse, a tap or the keyboard. It works in every language of your site. Your pages and your translations are not changed: the underline is added when the page is shown, and disappears if you delete the word. Not to be confused with the «Glossary», which decides how a term is translated."
+msgstr "専門用語、略語、業界の言葉など。言葉と短い説明を一度書くだけで、すべてのページでその言葉に薄い下線が付き、マウス、タップ、キーボードで説明を開けます。サイトのすべての言語で使えます。ページや翻訳は変更されません。下線はページの表示時に付けられ、言葉を削除すれば消えます。用語の訳し方を決める「用語集」とは別のものです。"
+
+msgid "Explain a word once: your visitors can open its meaning on every page, in their language."
+msgstr "言葉の説明を一度書けば、訪問者はどのページでも自分の言語で意味を開けます。"
+
+msgid "Our winter offer includes %s for two people."
+msgstr "冬の特別プランには、2名様分の%sが含まれています。"
+
+msgid "How it works: an example"
+msgstr "しくみ：例"
+
+msgid "Nothing changes on your site until you add the first word."
+msgstr "最初の言葉を追加するまで、サイトは何も変わりません。"
+
+msgid "Start from this example"
+msgstr "この例から始める"
+
+msgid "Add a word"
+msgstr "言葉を追加"
+
+msgid "Change «%s»"
+msgstr "「%s」を変更"
+
+msgid "Word or expression"
+msgstr "言葉または表現"
+
+msgid "In %s, the language your site is written in."
+msgstr "サイトの元の言語（%s）で書いてください。"
+
+msgid "Other forms (optional)"
+msgstr "別の書き方（任意）"
+
+msgid "The same word written another way: the plural, a synonym, the abbreviation. All of them open the same explanation. An abbreviation in capitals (VAT) is recognised only in capitals, so «IT» is not confused with «it»."
+msgstr "同じ言葉の別の書き方です。複数形、同義語、略語など。どれも同じ説明を開きます。大文字の略語（VAT など）は大文字のときだけ認識されるので、「IT」が「it」と混同されることはありません。"
+
+msgid "plural, synonym, abbreviation"
+msgstr "複数形、同義語、略語"
+
+msgid "Separated by commas."
+msgstr "コンマまたは読点で区切ります。"
+
+msgid "Short explanation"
+msgstr "短い説明"
+
+msgid "One or two sentences, in plain words."
+msgstr "やさしい言葉で、1〜2文。"
+
+msgid "Picture and link (optional)"
+msgstr "画像とリンク（任意）"
+
+msgid "Picture"
+msgstr "画像"
+
+msgid "Choose from the media library"
+msgstr "メディアライブラリから選択"
+
+msgid "«Read more» address"
+msgstr "「続きを読む」のアドレス"
+
+msgid "A page of your site that says more. In each language it leads to that page in the same language."
+msgstr "さらに詳しく書かれた、サイト内のページです。各言語で、同じ言語のページにつながります。"
+
+msgid "In your languages (optional)"
+msgstr "各言語での内容（任意）"
+
+msgid "The word and its explanation are translated together with the rest of your site: leave these fields empty to use that translation. Write here what you want to correct, above all the other forms a language needs: German and Polish change the end of the word."
+msgstr "言葉と説明は、サイトの他の部分と一緒に翻訳されます。その翻訳を使う場合は、ここを空欄のままにしてください。直したいことだけを書きます。特に、その言語に必要な別の書き方です。ドイツ語やポーランド語では語尾が変わります。"
+
+msgid "Read more"
+msgstr "続きを読む"
+
+msgid "Add this word"
+msgstr "この言葉を追加"
+
+msgid "Word"
+msgstr "言葉"
+
+msgid "Other forms"
+msgstr "別の書き方"
+
+msgid "Reading in kana"
+msgstr "よみがな"
+
+msgid "How the word is read. It puts the word under the right letter of the A-Z page; it is not shown on the pages."
+msgstr "言葉の読み方です。A-Z ページで正しい頭文字の下に並べるために使います。サイトのページには表示されません。"
+
+msgid "Explanation"
+msgstr "説明"
+
+msgid "Your words"
+msgstr "登録した言葉"
+
+msgid "Search your words"
+msgstr "言葉を検索"
+
+msgid "No word matches your search."
+msgstr "検索に一致する言葉はありません。"
+
+msgid "%s: shown"
+msgstr "%s：表示中"
+
+msgid "%s: waiting for its translation"
+msgstr "%s：翻訳待ち"
+
+msgid "Pages of the list"
+msgstr "一覧のページ"
+
+msgid "The words and the explanations are among the texts of your site, on the Translations screen, under «Word explanations»: translate them there with the engine you already use, or by hand. In a language where an explanation is not translated yet the word is simply not underlined: nobody finds a box in the wrong language."
+msgstr "言葉と説明は、サイトのテキストとして翻訳画面の「言葉の説明」にあります。いつものエンジンか手動で翻訳してください。説明がまだ翻訳されていない言語では、言葉に下線が付かないだけです。違う言語の説明が表示されることはありません。"
+
+msgid "%1$d of %2$d ready"
+msgstr "%2$d 件中 %1$d 件が準備完了"
+
+msgid "Dotted underline"
+msgstr "点線の下線"
+
+msgid "Thin underline"
+msgstr "細い下線"
+
+msgid "Soft background"
+msgstr "淡い背景色"
+
+msgid "How they show"
+msgstr "見せ方"
+
+msgid "Look of the word"
+msgstr "言葉の見た目"
+
+msgid "How often on a page"
+msgstr "1ページでの回数"
+
+msgid "Only the first time"
+msgstr "最初の1回だけ"
+
+msgid "Every time"
+msgstr "毎回"
+
+msgid "only the first time, the page stays easy to read"
+msgstr "最初の1回だけなら、ページが読みやすいままです"
+
+msgid "Pages without explanations (optional)"
+msgstr "説明を表示しないページ（任意）"
+
+msgid "One address per line, without the language: /contact/ counts in every language. An asterisk stands for anything: /shop/* is the shop and all its pages. Titles, menus, links, buttons, forms and code are always left alone, and so are the cart, the checkout and what you exclude from translation."
+msgstr "1行に1つ、言語を付けずにアドレスを書きます。/contact/ はすべての言語に効きます。アスタリスクは「何でも」の意味で、/shop/* はショップとその下の全ページです。タイトル、メニュー、リンク、ボタン、フォーム、コードには決して付きません。カート、購入手続き、翻訳から除外したものも同様です。"
+
+msgid "Glossary page from A to Z"
+msgstr "A-Z 用語ページ"
+
+msgid "A page with all your words under their letter, with a search field. In each language it shows that language's words, with the letters of its alphabet. Create it here, or add the block «TranslateRocket A-Z glossary» or the shortcode to a page you already have."
+msgstr "すべての言葉を頭文字ごとに並べた、検索欄付きのページです。各言語で、その言語の言葉をその文字順で表示します。ここで作成するか、既存のページにブロック「TranslateRocket A-Z 用語ページ」またはショートコードを追加してください。"
+
+msgid "All your words on one page, with letters and a search, in every language."
+msgstr "すべての言葉を1ページに。頭文字と検索付きで、どの言語でも。"
+
+msgid "Create the page (as a draft)"
+msgstr "ページを作成（下書き）"
+
+msgid "Copy the shortcode"
+msgstr "ショートコードをコピー"
+
+msgid "Many words at once"
+msgstr "多くの言葉をまとめて追加"
+
+msgid "A CSV file, made with Excel, Google Sheets or LibreOffice. The first row names the columns: word, other_forms, explanation, picture, link; for a language add its code, as in word_de, other_forms_de, explanation_de. More forms in a cell are separated by a bar |. A word already in your list is updated, an empty cell changes nothing. A picture is the address of one already in your media library. 2 MB and 2,000 rows at most."
+msgstr "Excel、Google スプレッドシート、LibreOffice で作った CSV ファイルです。最初の行に列名を書きます：word, other_forms, explanation, picture, link。言語ごとの列には、word_de, other_forms_de, explanation_de のように言語コードを付けます。1つのセルに複数の書き方を入れるときは縦棒 | で区切ります。すでに一覧にある言葉は更新され、空のセルは何も変えません。画像は、メディアライブラリにある画像のアドレスです。上限は 2 MB、2,000 行です。"
+
+msgid "CSV file"
+msgstr "CSV ファイル"
+
+msgid "Import the file"
+msgstr "ファイルをインポート"
+
+msgid "Export your words"
+msgstr "言葉をエクスポート"
+
+msgid "The first row must be: word,other_forms,explanation"
+msgstr "最初の行は次のとおりにしてください：word,other_forms,explanation"
+
+msgid "Explain a word to your visitors"
+msgstr "訪問者に言葉を説明する"
+
+msgid "Write a word of your trade and a short explanation: on every page the word gets a light underline that opens its meaning, with the mouse, a tap or the keyboard, in the visitor's language. An A-Z page with all your words is included."
+msgstr "業界の言葉と短い説明を書くと、すべてのページでその言葉に薄い下線が付き、マウス、タップ、キーボードで、訪問者の言語の意味を開けます。すべての言葉を並べた A-Z ページも付いています。"
+
+msgid "Words explained: %d"
+msgstr "説明付きの言葉：%d"
+
+msgid "Add your first word when you like"
+msgstr "好きなときに最初の言葉を追加してください"
+
+msgid "Write the word to explain."
+msgstr "説明する言葉を書いてください。"
+
+msgid "Write a short explanation of the word."
+msgstr "言葉の短い説明を書いてください。"
+
+msgid "«%s» is already in the list: open it and change it there."
+msgstr "「%s」はすでに一覧にあります。開いて、そこで変更してください。"
+
+msgid "The list is full (%d words). Delete one you no longer need."
+msgstr "一覧がいっぱいです（%d 語）。不要な言葉を削除してください。"
+
+msgid "The list is empty for now: add the words on TranslateRocket → Word explanations and they appear here, in every language."
+msgstr "一覧はまだ空です。TranslateRocket → 言葉の説明 で追加すると、すべての言語でここに表示されます。"
+
+msgid "No words found."
+msgstr "言葉が見つかりません。"
+
+msgid "Guide"
+msgstr "ガイド"
+
+msgid "(opens in a new tab)"
+msgstr "（新しいタブで開きます）"
+
+msgid "Find and replace"
+msgstr "検索と置換"
+
+msgid "Simple: change the words"
+msgstr "シンプル：言葉を変える"
+
+msgid "Changes the translations already saved."
+msgstr "保存済みの翻訳を変更します。"
+
+msgid "Find and replace on this page"
+msgstr "このページで検索と置換"
+
+msgid "Replace in the ticked sentences (%s)"
+msgstr "チェックした文で置き換える（%s）"
+
+msgid "Tick at least one sentence"
+msgstr "少なくとも1つの文にチェックを入れてください"
+
+msgid "Looking through your translations…"
+msgstr "翻訳を調べています…"
+
+msgid "Replacing…"
+msgstr "置き換えています…"
+
+msgid "Putting the translations back…"
+msgstr "翻訳を元に戻しています…"
+
+msgid "No page with this name."
+msgstr "この名前のページはありません。"
+
+msgid "For a name that changed, a word translated the wrong way, a phone number: one search instead of opening every page. Links, bold words, codes such as %s and web addresses are never altered. Page addresses do not change either. Each sentence keeps the name of who translated it. The last five replacements can be undone."
+msgstr "名前が変わったとき、訳し間違えた言葉、電話番号など。ページを1つずつ開かなくても、一度の検索で済みます。リンク、太字の言葉、%s のようなコード、ウェブアドレスは決して変わりません。ページのアドレスも変わりません。各文には翻訳した人の名前が残ります。直近5回の置換は元に戻せます。"
+
+msgid "Kind of replacement"
+msgstr "置換の種類"
+
+msgid "Find"
+msgstr "検索する言葉"
+
+msgid "The words as they are now in the translation."
+msgstr "翻訳に今ある言葉をそのまま書きます。"
+
+msgid "Replace with"
+msgstr "置き換える言葉"
+
+msgid "Leave it empty to take the words out."
+msgstr "空欄にすると、言葉を取り除きます。"
+
+msgid "All the languages"
+msgstr "すべての言語"
+
+msgid "More options"
+msgstr "その他のオプション"
+
+msgid "Only on one page"
+msgstr "1つのページだけ"
+
+msgid "The whole site: type here to choose a page"
+msgstr "サイト全体：ページを選ぶにはここに入力"
+
+msgid "Back to the whole site"
+msgstr "サイト全体に戻す"
+
+msgid "A sentence that is also on other pages changes there too."
+msgstr "他のページにもある文は、そちらでも変わります。"
+
+msgid "Whole words only"
+msgstr "単語全体のみ"
+
+msgid "«art» does not change «party». In Chinese, Japanese and Thai, where words are not separated, it makes no difference."
+msgstr "「art」で「party」は変わりません。単語を区切らない中国語、日本語、タイ語では違いはありません。"
+
+msgid "Same capital letters"
+msgstr "大文字と小文字を区別"
+
+msgid "Without this, «hotel» also finds «Hotel» and «HOTEL», and the new word takes the same capitals."
+msgstr "チェックしないと、「hotel」で「Hotel」や「HOTEL」も見つかり、新しい言葉も同じ大文字・小文字になります。"
+
+msgid "Also the translations corrected by hand"
+msgstr "手動で直した翻訳も含める"
+
+msgid "Without this they stay as they are, and you are told how many there are."
+msgstr "チェックしないとそのまま残り、何件あるかをお知らせします。"
+
+msgid "Show me the changes"
+msgstr "変更内容を見る"
+
+msgid "Nothing changes yet."
+msgstr "まだ何も変わりません。"
+
+msgid "This screen needs JavaScript in your browser."
+msgstr "この画面にはブラウザーの JavaScript が必要です。"
+
+msgid "You can close this page: the work goes on by itself, or waits for you to come back."
+msgstr "このページは閉じてもかまいません。作業は自動で続くか、戻ってくるまで待っています。"
+
+msgid "This page has been open for too long: reload it and try again."
+msgstr "このページは長い間開いたままでした。再読み込みして、もう一度お試しください。"
+
+msgid "The database refused this step, and nothing of it was changed. Reload the page to go on from here."
+msgstr "データベースがこの処理を拒否したため、この処理では何も変更されていません。ページを再読み込みすると、ここから続けられます。"
+
+msgid "Write the words to find."
+msgstr "検索する言葉を書いてください。"
+
+msgid "This text is too long: use a shorter one."
+msgstr "テキストが長すぎます。短くしてください。"
+
+msgid "Only plain words here, no HTML tags: the links and the bold of a sentence stay as they are."
+msgstr "ここには HTML タグなしの普通の言葉だけを書いてください。文のリンクと太字はそのまま残ります。"
+
+msgid "The new words are the same as the old ones."
+msgstr "新しい言葉が元の言葉と同じです。"
+
+msgid "Choose one of the site's languages."
+msgstr "サイトの言語から1つ選んでください。"
+
+msgid "Another replacement is in progress on this site: wait for it to end."
+msgstr "このサイトでは別の置換が進行中です。終わるまでお待ちください。"
+
+msgid "This list is no longer the latest one: look again."
+msgstr "この一覧は最新ではありません。もう一度検索してください。"
+
+msgid "Sentences found so far"
+msgstr "これまでに見つかった文"
+
+msgid "Sentences changed so far"
+msgstr "これまでに変更した文"
+
+msgid "Sentences put back so far"
+msgstr "これまでに元に戻した文"
+
+msgid "taken out"
+msgstr "削除"
+
+msgid "One page"
+msgstr "1ページ"
+
+msgid "Sentences that change"
+msgstr "変わる文"
+
+msgid "Corrected by hand, left as they are"
+msgstr "手動で直した文（そのまま残します）"
+
+msgid "Include them"
+msgstr "含める"
+
+msgid "The words are cut by a link or a bold word: to change by hand"
+msgstr "言葉の途中にリンクや太字がある文（手動で変更してください）"
+
+msgid "A code or an address in the sentence would be altered: left as they are"
+msgstr "文中のコードやアドレスが変わってしまう文（そのまま残します）"
+
+msgid "Nothing would be left of the sentence: left as they are"
+msgstr "何も残らなくなる文（そのまま残します）"
+
+msgid "The words are only inside an address or a code: left as they are"
+msgstr "言葉がアドレスやコードの中にしかない文（そのまま残します）"
+
+msgid "Nothing to change."
+msgstr "変更するものはありません。"
+
+msgid "Try again without «Whole words only» in «More options»: the word may be written with a different ending."
+msgstr "「その他のオプション」の「単語全体のみ」を外してもう一度お試しください。語尾が違う形で書かれているかもしれません。"
+
+msgid "Untick all"
+msgstr "すべてのチェックを外す"
+
+msgid "Tick all"
+msgstr "すべてにチェック"
+
+msgid "Take the tick off the sentences you want to leave as they are."
+msgstr "そのまま残したい文のチェックを外してください。"
+
+msgid "Show more sentences"
+msgstr "さらに文を表示"
+
+msgid "The ones not shown are ticked too."
+msgstr "表示されていない文にもチェックが入っています。"
+
+msgid "Corrected by hand"
+msgstr "手動で修正済み"
+
+msgid "Changed since the search: it will be left as it is"
+msgstr "検索後に変更されました。そのまま残します"
+
+msgid "Before:"
+msgstr "変更前："
+
+msgid "After:"
+msgstr "変更後："
+
+msgid "Open its page"
+msgstr "ページを開く"
+
+msgid "These are the first ones."
+msgstr "これは最初の分です。"
+
+msgid "Undone. Sentences back as they were"
+msgstr "元に戻しました。元どおりになった文"
+
+msgid "Done. Sentences changed"
+msgstr "完了しました。変更した文"
+
+msgid "You stopped it: the other sentences were not changed."
+msgstr "停止しました。残りの文は変更されていません。"
+
+msgid "Someone had changed these sentences in the meantime, so they were left as they are"
+msgstr "その間に誰かが変更していたため、そのまま残した文"
+
+msgid "Sentences changed"
+msgstr "変更した文"
+
+msgid "Latest replacements"
+msgstr "最近の置換"
+
+msgid "Change a word or a phrase everywhere. You see every change first, and you can undo it."
+msgstr "言葉やフレーズをサイト全体で変更します。すべての変更を先に確認でき、元に戻すこともできます。"
+
+msgid "Advanced: formatting and HTML"
+msgstr "詳細設定：書式と HTML"
+
+msgid "Bold, colour, links or HTML in place of some words, on the page. Articles and saved translations do not change."
+msgstr "ページ上の特定の言葉を、太字、色、リンク、HTML に置き換えます。記事や保存済みの翻訳は変わりません。"
+
+msgid "«Advanced» works in another way: a rule changes the finished page while it is on, and nothing stays when you switch it off."
+msgstr "「詳細設定」はしくみが違います。ルールはオンの間だけ、できあがったページを変えます。オフにすれば何も残りません。"
+
+msgid "Delete this rule? The page goes back to how it was without it."
+msgstr "このルールを削除しますか？ページはルールがない状態に戻ります。"
+
+msgid "New rule"
+msgstr "新しいルール"
+
+msgid "Change the rule"
+msgstr "ルールを変更"
+
+msgid "The words as a visitor reads them on the page. Whole words only."
+msgstr "ページで訪問者に見えるとおりの言葉を書きます。単語全体のみが対象です。"
+
+msgid "Put this in their place"
+msgstr "代わりに入れる内容"
+
+msgid "Formatting"
+msgstr "書式"
+
+msgid "The words found"
+msgstr "見つかった言葉"
+
+msgid "Address of the link"
+msgstr "リンク先のアドレス"
+
+msgid "Add the link"
+msgstr "リンクを追加"
+
+msgid "Colour of the text"
+msgstr "文字の色"
+
+msgid "Use this colour"
+msgstr "この色を使う"
+
+msgid "%s stands for the words found, as they are written on the page."
+msgstr "%s は、見つかった言葉をページに書かれているとおりに表します。"
+
+msgid "You can also write HTML: scripts and forms are taken out."
+msgstr "HTML も書けます。スクリプトとフォームは取り除かれます。"
+
+msgid "You can use bold, italic, links and line breaks. The other HTML tags are for administrators allowed to write HTML."
+msgstr "太字、斜体、リンク、改行が使えます。その他の HTML タグは、HTML の記述が許可された管理者だけが使えます。"
+
+msgid "How many times on a page"
+msgstr "1ページで何回まで"
+
+msgid "Every time the words appear"
+msgstr "言葉が出てくるたびに"
+
+msgid "With no tick, the rule works in all of them, the original one included."
+msgstr "チェックがなければ、元の言語も含めてすべての言語で有効です。"
+
+msgid "Only on these pages"
+msgstr "このページだけ"
+
+msgid "You can also type an address and press Enter: /shop/* means every page under /shop/."
+msgstr "アドレスを入力して Enter キーを押すこともできます。/shop/* は /shop/ の下の全ページを表します。"
+
+msgid "Without this, «hotel» also finds «Hotel» and «HOTEL»."
+msgstr "チェックしないと、「hotel」で「Hotel」や「HOTEL」も見つかります。"
+
+msgid "Show before and after"
+msgstr "変更前と変更後を見る"
+
+msgid "Save and switch on"
+msgstr "保存してオンにする"
+
+msgid "Save switched off"
+msgstr "オフのまま保存"
+
+msgid "You use «Translate without changing addresses»: on those pages only the rules without formatting work."
+msgstr "「アドレスを変えずに翻訳」を使用中です。そのページでは、書式のないルールだけが働きます。"
+
+msgid "Your rules"
+msgstr "ルール一覧"
+
+msgid "No rules yet."
+msgstr "まだルールはありません。"
+
+msgid "They are applied from the first to the last. When two rules look for the same words, the first one wins."
+msgstr "ルールは上から順に適用されます。2つのルールが同じ言葉を探す場合は、先のルールが優先されます。"
+
+msgid "See it on a page"
+msgstr "ページで見る"
+
+msgid "Saved: the rule is on."
+msgstr "保存しました。ルールはオンです。"
+
+msgid "Saved, switched off: see it on a page before you switch it on."
+msgstr "オフのまま保存しました。オンにする前に、ページで確認してください。"
+
+msgid "In «Find» write only plain words, no HTML tags."
+msgstr "「検索する言葉」には、HTML タグなしの普通の言葉だけを書いてください。"
+
+msgid "Write at least one letter or number to find."
+msgstr "検索する文字か数字を少なくとも1つ書いてください。"
+
+msgid "There are already 100 rules: delete one that you no longer use."
+msgstr "ルールはすでに100個あります。使わなくなったものを削除してください。"
+
+msgid "This rule is no longer there: reload the page."
+msgstr "このルールはもうありません。ページを再読み込みしてください。"
+
+msgid "Some of the HTML is not allowed here and was taken out. The result is the one shown on this page."
+msgstr "ここで使えない HTML があったため、取り除きました。結果はこのページに表示されているとおりです。"
+
+msgid "Before and after"
+msgstr "変更前と変更後"
+
+msgid "No sentence of your site has these words."
+msgstr "サイトにこの言葉を含む文はありません。"
+
+msgid "Check how they are written on the page, and the languages and pages you chose."
+msgstr "ページでの書き方と、選んだ言語とページを確認してください。"
+
+msgid "Some sentences of your site. Nothing is saved and nothing changes yet. The colours and sizes of your theme are seen on the page itself."
+msgstr "サイトの文の一部です。まだ何も保存されず、何も変わりません。テーマの色や文字サイズは、実際のページで確認できます。"
+
+msgid "Preview of a rule: only you see it."
+msgstr "ルールのプレビューです。あなただけに見えています。"
+
+msgid "Changes on this page"
+msgstr "このページの変更箇所"
+
+msgid "Italic"
+msgstr "斜体"
+
+msgid "Link"
+msgstr "リンク"
+
+msgid "original"
+msgstr "元の言語"
+
+msgid "Off"
+msgstr "オフ"
+
+msgid "Switch on"
+msgstr "オンにする"
+
+msgid "Switch off"
+msgstr "オフにする"
+
+msgid "Move up"
+msgstr "上へ"
+
+msgid "Move down"
+msgstr "下へ"
+
+msgid "One of the page addresses is not written correctly: remove it and choose the page again."
+msgstr "ページのアドレスの1つが正しく書かれていません。削除して、もう一度ページを選んでください。"
+
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] "%d 時間"
+
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] "%d 日"
+
+msgid "Publish when translated"
+msgstr "翻訳完了後に公開"
+
+msgid "The page stays unpublished until every language is ready, then it goes online by itself."
+msgstr "すべての言語の準備ができるまで非公開のままで、その後自動で公開されます。"
+
+msgid "TranslateRocket reads the page as a visitor will see it, translates it in the background and publishes it only when every language is complete. Until then nobody can open it, in any language. Sentences marked «keep as they are» and images without a translated version never hold it back. If something stops the work you are told why and what to do; the page is never published half translated unless you press «Publish now anyway»."
+msgstr "TranslateRocket は訪問者に見えるとおりにページを読み、バックグラウンドで翻訳し、すべての言語がそろってから公開します。それまでは、どの言語でも誰も開けません。「そのまま残す」にした文や、翻訳版のない画像が公開を止めることはありません。作業が止まった場合は、理由と対処方法をお知らせします。「今すぐ公開する」を押さない限り、翻訳が途中のまま公開されることはありません。"
+
+msgid "Options"
+msgstr "オプション"
+
+msgid "Languages to wait for"
+msgstr "完了を待つ言語"
+
+msgid "not online yet"
+msgstr "まだ公開されていません"
+
+msgid "Not before (optional)"
+msgstr "この日時より前は公開しない（任意）"
+
+msgid "Time of the site: %s"
+msgstr "サイトの時刻：%s"
+
+msgid "Wait for my review"
+msgstr "自分の確認を待つ"
+
+msgid "Machine translations must be approved, language by language, before the page goes online."
+msgstr "ページを公開する前に、機械翻訳を言語ごとに承認する必要があります。"
+
+msgid "If it is still waiting after"
+msgstr "待ち時間の上限"
+
+msgid "What to do then"
+msgstr "上限を過ぎたら"
+
+msgid "Tell me, keep waiting"
+msgstr "知らせて、待ち続ける"
+
+msgid "Tell me, stop waiting"
+msgstr "知らせて、待つのをやめる"
+
+msgid "Choose at least one language."
+msgstr "少なくとも1つの言語を選んでください。"
+
+msgid "Saving the page…"
+msgstr "ページを保存しています…"
+
+msgid "The page could not be saved, so nothing was started. Save it first, then try again."
+msgstr "ページを保存できなかったため、何も開始していません。先に保存してから、もう一度お試しください。"
+
+msgid "One moment…"
+msgstr "少しお待ちください…"
+
+msgid "The site did not answer. Try again; if it goes on, reload the page."
+msgstr "サイトから応答がありません。もう一度お試しください。続く場合はページを再読み込みしてください。"
+
+msgid "Publish now anyway"
+msgstr "今すぐ公開する"
+
+msgid "Publish now? Visitors will see the original text where a translation is missing."
+msgstr "今すぐ公開しますか？翻訳がない部分は、訪問者に原文が表示されます。"
+
+msgid "Yes, publish"
+msgstr "はい、公開します"
+
+msgid "No, keep waiting"
+msgstr "いいえ、待ち続けます"
+
+msgid "«Cancel» stops waiting: the page stays unpublished and the translations made so far are kept."
+msgstr "「キャンセル」を押すと待つのをやめます。ページは非公開のままで、これまでの翻訳は残ります。"
+
+msgid "Keep waiting"
+msgstr "待ち続ける"
+
+msgid "Read the translations"
+msgstr "翻訳を読む"
+
+msgid "Correct them"
+msgstr "修正する"
+
+msgid "Approve"
+msgstr "承認"
+
+msgid "Still missing"
+msgstr "未翻訳"
+
+msgid "View the page"
+msgstr "ページを表示"
+
+msgid "Waiting: %1$s of %2$s"
+msgstr "待機中：%2$s 中 %1$s"
+
+msgid "Stop waiting"
+msgstr "待つのをやめる"
+
+msgid "Needs you"
+msgstr "対応が必要です"
+
+msgid "The translations changed while you were reading them: look at them once more, then approve."
+msgstr "読んでいる間に翻訳が変わりました。もう一度確認してから承認してください。"
+
+msgid "Published on %1$s, with %2$d of %3$d languages ready."
+msgstr "%1$s に公開しました。%3$d 言語中 %2$d 言語が準備完了でした。"
+
+msgid "This page stopped waiting: its time ran out before the translations were ready. It is still unpublished."
+msgstr "このページは待つのをやめました。翻訳の準備ができる前に時間切れになりました。まだ非公開です。"
+
+msgid "Asked by %1$s on %2$s."
+msgstr "%1$s が %2$s に依頼しました。"
+
+msgid "Not before %s."
+msgstr "%s より前には公開しません。"
+
+msgid "This page is not translated into this language"
+msgstr "このページはこの言語には翻訳されません"
+
+msgid "%1$d of %2$d sentences"
+msgstr "%2$d 文中 %1$d 文"
+
+msgid "Not read yet"
+msgstr "まだ読み取っていません"
+
+msgid "Open the page"
+msgstr "ページを開く"
+
+msgid "stopped waiting: its time ran out before the translations were ready. It is still unpublished."
+msgstr "待つのをやめました。翻訳の準備ができる前に時間切れになりました。まだ非公開です。"
+
+msgid "Pages waiting for their translations:"
+msgstr "翻訳を待っているページ："
+
+msgid "%d page is waiting for its translations: if you deactivate the plugin, it simply stays unpublished"
+msgid_plural "%d pages are waiting for their translations: if you deactivate the plugin, they simply stay unpublished"
+msgstr[0] "%d 件のページが翻訳を待っています。プラグインを無効化すると、非公開のまま残ります"
+
+msgid "Waiting for translations: %1$d of %2$d languages ready"
+msgstr "翻訳待ち：%2$d 言語中 %1$d 言語が準備完了"
+
+msgid "No engine on this site can translate by itself yet. The translator inside Chrome and Edge needs an open page, so the publication would wait for you."
+msgstr "このサイトには、自動で翻訳できるエンジンがまだありません。Chrome と Edge に組み込まれた翻訳機能はページを開いておく必要があるため、公開にはあなたの操作が必要になります。"
+
+msgid "Your unpublished text is sent only to the engine you already use: %s."
+msgstr "未公開のテキストは、すでにお使いのエンジンにだけ送られます：%s。"
+
+msgid "MyMemory is a public service and may keep the sentences it translates."
+msgstr "MyMemory は公共のサービスで、翻訳した文を保存することがあります。"
+
+msgid "This page is already online, so there is nothing to hold back. Nothing was changed: new or edited sentences are translated as usual."
+msgstr "このページはすでに公開されているため、待つ必要がありません。何も変更していません。新しい文や編集した文は、いつもどおり翻訳されます。"
+
+msgid "This page is private: visitors never see it, so there is nothing to wait for."
+msgstr "このページは非公開設定です。訪問者には表示されないため、待つものがありません。"
+
+msgid "Write something and save the page first."
+msgstr "先に何か書いて、ページを保存してください。"
+
+msgid "This page is in the Trash."
+msgstr "このページはゴミ箱にあります。"
+
+msgid "Only someone who may publish this page can do this. Send it for review: the editor who approves it finds this button too."
+msgstr "この操作ができるのは、このページを公開できる人だけです。レビューに送信してください。承認する編集者にもこのボタンが表示されます。"
+
+msgid "No language is online yet: choose at least one language to wait for."
+msgstr "公開中の言語がまだありません。完了を待つ言語を少なくとも1つ選んでください。"
+
+msgid "This kind of page cannot wait for its translations."
+msgstr "この種類のページは、翻訳を待ってからの公開ができません。"
+
+msgid "Add a free AI key"
+msgstr "無料の AI キーを追加"
+
+msgid "Ask the administrator of the site."
+msgstr "サイトの管理者に依頼してください。"
+
+msgid "TranslateRocket was switched off while this page was waiting, so nothing was published. Press «Keep waiting» to go on."
+msgstr "このページの待機中に TranslateRocket がオフになったため、何も公開していません。「待ち続ける」を押すと続行します。"
+
+msgid "The person who pressed the button can no longer publish this page. Someone who can must press «Keep waiting»."
+msgstr "ボタンを押した人は、このページを公開できなくなりました。公開できる人が「待ち続ける」を押す必要があります。"
+
+msgid "The page was changed by someone who may not publish it. Read it again, then press «Keep waiting» to accept the changes."
+msgstr "公開の権限がない人がページを変更しました。もう一度読んでから「待ち続ける」を押すと、変更を承認します。"
+
+msgid "The languages this page was waiting for are no longer on the site, or none is online. Choose the languages again."
+msgstr "このページが待っていた言語がサイトから削除されたか、公開中の言語がありません。言語を選び直してください。"
+
+msgid "The page could not be read as a visitor sees it%s. It is tried again by itself."
+msgstr "訪問者に見える状態のページを読み取れませんでした%s。自動でもう一度試します。"
+
+msgid "Everything is ready, but WordPress did not publish the page: another plugin may have stopped it. It is tried again by itself; you can also press «Publish now anyway»."
+msgstr "準備はすべて整いましたが、WordPress がページを公開しませんでした。別のプラグインが止めた可能性があります。自動でもう一度試します。「今すぐ公開する」を押すこともできます。"
+
+msgid "No engine on this site can translate without an open browser. Translate this page yourself in Chrome or Edge, or add a free AI key: then it goes on by itself."
+msgstr "このサイトには、ブラウザーを開かずに翻訳できるエンジンがありません。Chrome か Edge で自分でこのページを翻訳するか、無料の AI キーを追加してください。その後は自動で進みます。"
+
+msgid "Today's limit of your engine is used up. It goes on by itself after %s. To finish sooner, add another engine."
+msgstr "エンジンの本日の上限に達しました。%s 以降に自動で続きます。早く終えるには、別のエンジンを追加してください。"
+
+msgid "Today's limit of your engine is used up. It goes on by itself tomorrow. To finish sooner, add another engine."
+msgstr "エンジンの本日の上限に達しました。明日、自動で続きます。早く終えるには、別のエンジンを追加してください。"
+
+msgid "Your engine is not answering%s. It is tried again every ten minutes. Check the engine, or add another one."
+msgstr "エンジンが応答しません%s。10分ごとに自動でもう一度試します。エンジンを確認するか、別のエンジンを追加してください。"
+
+msgid "Check the engines"
+msgstr "エンジンを確認"
+
+msgid "Your engine could not translate the sentences below. Write them by hand, or mark them «keep as they are»: then it goes on by itself."
+msgstr "下の文はエンジンで翻訳できませんでした。手動で翻訳するか、「そのまま残す」にしてください。その後は自動で進みます。"
+
+msgid "Everything is translated. Read the translations and approve each language: the page is published after the last one."
+msgstr "すべて翻訳されました。翻訳を読んで、言語ごとに承認してください。最後の承認の後にページが公開されます。"
+
+msgid "Everything is ready. The page goes online on %s, as you asked."
+msgstr "準備がすべて整いました。ご指定どおり、ページは %s に公開されます。"
+
+msgid "Another translation is running on this site: this page is next."
+msgstr "このサイトでは別の翻訳が進行中です。このページはその次です。"
+
+msgid "Translating in the background. You can close this page: it is published by itself when the last language is ready."
+msgstr "バックグラウンドで翻訳しています。このページは閉じてもかまいません。最後の言語の準備ができると自動で公開されます。"
+
+msgid "Reading the page and preparing the translations. You can close this page."
+msgstr "ページを読み取り、翻訳を準備しています。このページは閉じてもかまいません。"
+
+msgid "The scheduled tasks of WordPress are not running on this site, so the work goes on only while this page is open. Keep it open, or ask your hosting to call wp-cron.php every few minutes."
+msgstr "このサイトでは WordPress の予約タスクが動いていないため、このページを開いている間だけ作業が進みます。開いたままにするか、wp-cron.php を数分ごとに呼び出すようホスティング会社に依頼してください。"
+
+msgid "Translate into %s"
+msgstr "%sに翻訳"
+
+msgid "%1$s: %2$d of %3$d sentences"
+msgstr "%1$s：%3$d 文中 %2$d 文"
+
+msgid "[%1$s] «%2$s» was not published: its translations are not ready"
+msgstr "[%1$s] 「%2$s」は公開されませんでした：翻訳の準備ができていません"
+
+msgid "[%1$s] «%2$s» is still waiting for its translations"
+msgstr "[%1$s] 「%2$s」はまだ翻訳を待っています"
+
+msgid "As you asked, the page stopped waiting. It is still unpublished and nothing was lost: you can press «Publish when translated» again."
+msgstr "ご指定どおり、ページは待つのをやめました。まだ非公開で、失われたものはありません。もう一度「翻訳完了後に公開」を押せます。"
+
+msgid "The page is still unpublished and keeps waiting. Open it to see what is missing, publish it anyway or stop waiting:"
+msgstr "ページはまだ非公開で、待ち続けています。開いて、足りないものを確認するか、今すぐ公開するか、待つのをやめてください："
+
+msgid "your site showed another page in its place (a «coming soon» or maintenance page?)"
+msgstr "サイトがこのページの代わりに別のページを表示しました（「近日公開」やメンテナンスのページかもしれません）"
+
+msgid "no text was found on it (HTTP %d)"
+msgstr "ページにテキストが見つかりませんでした（HTTP %d）"
+
+msgid "your server answered HTTP %d"
+msgstr "サーバーが HTTP %d を返しました"
+
+msgid "%s (waiting to be published)"
+msgstr "%s（公開待ち）"
+
+msgid "Next to WordPress' «Publish» there is a second button, «Publish when translated»: the new page stays unpublished, is translated in the background and goes online by itself only when every language is ready. You find it in the editor and in the quick actions of the Posts and Pages lists."
+msgstr "WordPress の「公開」の隣に、2つ目のボタン「翻訳完了後に公開」があります。新しいページは非公開のままバックグラウンドで翻訳され、すべての言語の準備ができてから自動で公開されます。エディターと、投稿・固定ページ一覧のクイック操作にあります。"
+
+msgid "Ready: next to «Publish» in the editor"
+msgstr "準備完了：エディターの「公開」の隣にあります"
+
+msgid "You get one e-mail, and a notice in WordPress. The page is never published only because time ran out."
+msgstr "メールが1通届き、WordPress にもお知らせが表示されます。時間切れだけを理由にページが公開されることはありません。"
+
+msgid "On this site only administrators can use this button. You can still publish as usual."
+msgstr "このサイトでは、管理者だけがこのボタンを使えます。通常の公開はこれまでどおりできます。"
+
+msgid "This button is now for administrators only. An administrator can press «Keep waiting» to go on."
+msgstr "このボタンは管理者専用になりました。管理者が「待ち続ける」を押すと続行できます。"
+
+msgid "Only administrators can use «Publish when translated»"
+msgstr "「翻訳完了後に公開」を管理者だけが使えるようにする"
+
+msgid "Off: everyone who may publish a page can use it, with your translation engine and its credit."
+msgstr "オフ：ページを公開できる人は誰でも使えます。その際、あなたの翻訳エンジンと残高が使われます。"
+
+msgid "Pills"
+msgstr "ピル"
+
+msgid "A rounded button for each language."
+msgstr "言語ごとに丸いボタン。"
+
+msgid "Segmented buttons"
+msgstr "連結ボタン"
+
+msgid "One bar, the current language stands out."
+msgstr "1本のバーで、現在の言語が目立ちます。"
+
+msgid "Tabs"
+msgstr "タブ"
+
+msgid "A line under the current language."
+msgstr "現在の言語の下に線。"
+
+msgid "Plain text"
+msgstr "文字のみ"
+
+msgid "Only the names, like the links of your menu."
+msgstr "メニューのリンクのように、名前だけ。"
+
+msgid "Codes"
+msgstr "コード"
+
+msgid "EN / IT / DE: very little space."
+msgstr "EN / IT / DE：場所をほとんど取りません。"
+
+msgid "Round flags"
+msgstr "丸い国旗"
+
+msgid "Only flags, a ring around the current one."
+msgstr "国旗だけ。現在の言語は輪で囲みます。"
+
+msgid "Two-language switch"
+msgstr "2言語スイッチ"
+
+msgid "One tap to the other language."
+msgstr "ワンタップでもう一方の言語へ。"
+
+msgid "Cards"
+msgstr "カード"
+
+msgid "A tile for each language, for a page."
+msgstr "言語ごとのタイル。ページ内向け。"
+
+msgid "Many languages under each other, for a footer."
+msgstr "多くの言語を縦に並べます。フッター向け。"
+
+msgid "List"
+msgstr "リスト"
+
+msgid "One language per line, for a sidebar."
+msgstr "1行に1言語。サイドバー向け。"
+
+msgid "Drop-down"
+msgstr "ドロップダウン"
+
+msgid "The current language, the others in a list."
+msgstr "現在の言語を表示し、他はリストの中に。"
+
+msgid "Flag and code"
+msgstr "国旗とコード"
+
+msgid "A small button that opens the full names."
+msgstr "小さなボタンから、言語名の一覧が開きます。"
+
+msgid "Globe"
+msgstr "地球儀"
+
+msgid "Only an icon: the smallest of all."
+msgstr "アイコンだけ。いちばん小さい形です。"
+
+msgid "Tab at the edge"
+msgstr "画面端のタブ"
+
+msgid "Always at hand on the side of the screen."
+msgstr "いつでも画面の横にあります。"
+
+msgid "Accordion"
+msgstr "アコーディオン"
+
+msgid "Opens in place, for phone menus and sidebars."
+msgstr "その場で開きます。スマホメニューやサイドバー向け。"
+
+msgid "Full-screen window"
+msgstr "全画面ウィンドウ"
+
+msgid "All the languages on one page, with a search."
+msgstr "すべての言語を1画面に。検索付き。"
+
+msgid "Side panel"
+msgstr "サイドパネル"
+
+msgid "Slides in from the side."
+msgstr "横からスライドして出てきます。"
+
+msgid "Bottom sheet"
+msgstr "ボトムシート"
+
+msgid "Rises from the bottom on phones, a small window on computers."
+msgstr "スマホでは下から出てきて、パソコンでは小さなウィンドウになります。"
+
+msgid "Reset this group"
+msgstr "このグループをリセット"
+
+msgid "With your languages this design opens from a button in this place: there would be no room for all of them in a row."
+msgstr "言語の数が多く、この場所では横一列に収まらないため、このデザインはボタンから開きます。"
+
+msgid "This switch is for two languages. You have more, so «Segmented buttons» is used instead."
+msgstr "このスイッチは2言語用です。言語がそれより多いため、代わりに「連結ボタン」が使われます。"
+
+msgid "The tab lives at the edge of the screen: choose a «Floating» place. In any other place it becomes a drop-down."
+msgstr "このタブは画面の端に表示されます。「フローティング」の配置を選んでください。ほかの配置ではドロップダウンになります。"
+
+msgid "Every language is one tap away. It works without JavaScript."
+msgstr "どの言語もワンタップで選べます。JavaScript なしで動きます。"
+
+msgid "The languages open from a button. Without JavaScript the list opens all the same."
+msgstr "言語はボタンから開きます。JavaScript がなくてもリストは開きます。"
+
+msgid "Opening your home page as on a phone…"
+msgstr "ホームページをスマホと同じ表示で開いています…"
+
+msgid "Good: the languages are in your phone menu. We opened it on your home page and saw them."
+msgstr "問題ありません。言語はスマホメニューに入っています。ホームページで実際に開いて確認しました。"
+
+msgid "Good: on a phone the languages are already in view, without opening the menu."
+msgstr "問題ありません。スマホでは、メニューを開かなくても言語が見えています。"
+
+msgid "Your phone menu opens, but the languages are not in it: your theme shows another menu there."
+msgstr "スマホメニューは開きますが、言語が入っていません。テーマがそこに別のメニューを表示しています。"
+
+msgid "We could not find or open the phone menu of your theme on the home page, so we cannot say if the languages are in it. Look at the page on your phone."
+msgstr "ホームページでテーマのスマホメニューを見つけるか開くことができなかったため、言語が入っているかどうか分かりません。お手元のスマホでページを確認してください。"
+
+msgid "The home page did not load in the check. Look at the page on your phone."
+msgstr "確認中にホームページを読み込めませんでした。お手元のスマホでページを確認してください。"
+
+msgid "What you can do:"
+msgstr "できること："
+
+msgid "Under «Also in these menus», above, tick the menu your theme shows on phones."
+msgstr "上の「次のメニューにも表示」で、テーマがスマホで表示するメニューにチェックを入れます。"
+
+msgid "In Appearance → Menus, add the «Language switcher» item to that menu."
+msgstr "外観 → メニュー で、そのメニューに「言語切替」の項目を追加します。"
+
+msgid "In the Site Editor, look at which Navigation block the phone menu uses, and choose it under «Which menu»."
+msgstr "サイトエディターで、スマホメニューが使うナビゲーションブロックを調べ、「どのメニュー」で選びます。"
+
+msgid "Or let the switcher float on phones: it is always there, whatever the theme does."
+msgstr "または、スマホでは言語切替をフローティング表示にします。テーマに関係なく、いつも表示されます。"
+
+msgid "Float on phones"
+msgstr "スマホでフローティング表示"
+
+msgid "Done: on phones the switcher floats too. Save to keep it."
+msgstr "完了：スマホでは言語切替がフローティングでも表示されます。保存すると確定します。"
+
+msgid "All the languages in view"
+msgstr "すべての言語が見える"
+
+msgid "They open from a button"
+msgstr "ボタンから開く"
+
+msgid "They open in a window"
+msgstr "ウィンドウで開く"
+
+msgid "Design"
+msgstr "デザイン"
+
+msgid "Pick a design, choose the place below, save: done. The live preview shows it before you save."
+msgstr "デザインを選び、下で配置を選んで保存すれば完了です。保存前にライブプレビューで確認できます。"
+
+msgid "Every design is made of real links that visitors and search engines can follow, works with the keyboard and with screen readers, and takes the font of your theme. «Classic» is the switcher as it has always been: choose it to go back."
+msgstr "どのデザインも、訪問者と検索エンジンがたどれる本物のリンクでできています。キーボードとスクリーンリーダーで使え、テーマのフォントに合わせます。「クラシック」はこれまでどおりの言語切替です。元に戻すときに選んでください。"
+
+msgid "Classic"
+msgstr "クラシック"
+
+msgid "The layouts of the «Style» card below."
+msgstr "下の「スタイル」カードのレイアウト。"
+
+msgid "Phone menu (☰)"
+msgstr "スマホメニュー (☰)"
+
+msgid "On phones most themes hide the menu behind the ☰ button. The languages go in there too, with a form made for fingers. The check opens your real home page as a phone does, presses ☰ and looks for the languages: it says honestly what it sees."
+msgstr "スマホでは、ほとんどのテーマがメニューを ☰ ボタンの中に隠します。言語もそこに、指で押しやすい形で入ります。確認ボタンは、実際のホームページをスマホと同じように開き、☰ を押して言語を探し、見えたままを正直に伝えます。"
+
+msgid "Check my phone menu"
+msgstr "スマホメニューを確認"
+
+msgid "Form in the phone menu"
+msgstr "スマホメニューでの形"
+
+msgid "Automatic, from the design"
+msgstr "自動（デザインに合わせる）"
+
+msgid "Row of flags"
+msgstr "国旗を横一列"
+
+msgid "Where in the phone menu"
+msgstr "スマホメニュー内の位置"
+
+msgid "As in the header"
+msgstr "ヘッダーと同じ"
+
+msgid "At the top"
+msgstr "いちばん上"
+
+msgid "At the bottom"
+msgstr "いちばん下"
+
+msgid "After an item…"
+msgstr "項目の後…"
+
+msgid "After this item"
+msgstr "この項目の後"
+
+msgid "Float on phones too"
+msgstr "スマホではフローティングも表示"
+
+msgid "The way out when the theme keeps its phone menu for itself: on phones the switcher also floats in the bottom corner. On computers it stays only in the header."
+msgstr "テーマのスマホメニューに言語を入れられないときの解決策です。スマホでは言語切替が画面下の隅にも浮かびます。パソコンではヘッダーだけに表示されます。"
+
+msgid "What each language shows"
+msgstr "各言語に表示する内容"
+
+msgid "names, code, flag"
+msgstr "名前、コード、国旗"
+
+msgid "Tick what you want to see, in any combination. With nothing ticked, each design shows what suits it."
+msgstr "表示したいものにチェックを入れてください。組み合わせは自由です。何もチェックしなければ、各デザインに合ったものが表示されます。"
+
+msgid "Its own name (Deutsch)"
+msgstr "その言語での名前 (Deutsch)"
+
+msgid "Name in the language of the page (German, Tedesco…)"
+msgstr "ページの言語での名前（ドイツ語、Tedesco…）"
+
+msgid "English name (German)"
+msgstr "英語での名前 (German)"
+
+msgid "Code (DE)"
+msgstr "コード (DE)"
+
+msgid "Your server has no «intl» extension of PHP, so the name in the language of the page is not available: the language’s own name is shown instead."
+msgstr "サーバーに PHP の「intl」拡張がないため、ページの言語での名前は使えません。代わりに、その言語での名前が表示されます。"
+
+msgid "Order and hidden languages"
+msgstr "順番と非表示の言語"
+
+msgid "which come first, which stay out"
+msgstr "先に並べる言語、表示しない言語"
+
+msgid "Drag a language, or use the arrows. Untick one to keep it out of the switcher: its pages stay online and in search engines. The language being read is always shown."
+msgstr "言語をドラッグするか、矢印を使ってください。チェックを外すと言語切替に表示されなくなりますが、そのページは公開されたままで、検索エンジンにも残ります。表示中の言語は必ず表示されます。"
+
+msgid "shape and size"
+msgstr "形と大きさ"
+
+msgid "For every flag of this switcher. Your own flags, chosen in «Languages», take the same shape."
+msgstr "この言語切替のすべての国旗に適用されます。「言語」で選んだ独自の国旗も同じ形になります。"
+
+msgid "Shape"
+msgstr "形"
+
+msgid "As in the design"
+msgstr "デザインに合わせる"
+
+msgid "Rectangle"
+msgstr "長方形"
+
+msgid "Rounded rectangle"
+msgstr "角丸の長方形"
+
+msgid "Circle"
+msgstr "円"
+
+msgid "Width in pixels"
+msgstr "幅（ピクセル）"
+
+msgid "Button and search"
+msgstr "ボタンと検索"
+
+msgid "for the designs that open"
+msgstr "開くタイプのデザイン用"
+
+msgid "What the button says before it is opened, and when a search field helps to find a language."
+msgstr "開く前のボタンに何を表示するか、言語を探す検索欄をいつ表示するかを決めます。"
+
+msgid "The button shows"
+msgstr "ボタンの表示"
+
+msgid "Flag and current language"
+msgstr "国旗と現在の言語"
+
+msgid "Globe only"
+msgstr "地球儀のみ"
+
+msgid "Globe and code"
+msgstr "地球儀とコード"
+
+msgid "Globe and current language"
+msgstr "地球儀と現在の言語"
+
+msgid "Globe and a word"
+msgstr "地球儀と文字"
+
+msgid "A word"
+msgstr "文字"
+
+msgid "The word"
+msgstr "表示する文字"
+
+msgid "Automatic: from 10 languages"
+msgstr "自動：10言語以上で表示"
+
+msgid "Always"
+msgstr "常に表示"
+
+msgid "Never"
+msgstr "表示しない"
+
+msgid "Same as on the computer"
+msgstr "パソコンと同じ"
+
+msgid "Another design on phones"
+msgstr "スマホでは別のデザイン"
+
+msgid "below 783 pixels"
+msgstr "783 ピクセル未満"
+
+msgid "For example a row of names on the computer and a bottom sheet on the phone. In the header the phone has the ☰ menu, with its own form in «Placement»."
+msgstr "たとえば、パソコンでは名前を横一列、スマホではボトムシート。ヘッダーでは、スマホは ☰ メニューになり、その形は「配置」で決めます。"
+
+msgid "Design on phones"
+msgstr "スマホでのデザイン"
+
+msgid "its own colours"
+msgstr "独自の色"
+
+msgid "The language being read stands out by itself. Give it your colours here; if you choose only the background, the text is made readable for you."
+msgstr "表示中の言語は自動で目立つようになっています。ここで好きな色を付けられます。背景だけを選んだ場合、文字は読みやすい色に自動で調整されます。"
+
+msgid "Dark colours"
+msgstr "ダーク用の色"
+
+msgid "for dark sites and dark devices"
+msgstr "暗いサイトとダークモードの端末用"
+
+msgid "«Follow the device» uses these colours when the visitor’s phone or computer is in dark mode: choose it only if your theme turns dark too."
+msgstr "「端末に合わせる」は、訪問者のスマホやパソコンがダークモードのときにこの色を使います。テーマも暗くなる場合だけ選んでください。"
+
+msgid "Use dark colours"
+msgstr "ダーク用の色を使う"
+
+msgid "Follow the device"
+msgstr "端末に合わせる"
+
+msgid "Space"
+msgstr "余白"
+
+msgid "between and inside the languages"
+msgstr "言語の間と内側"
+
+msgid "On phones every language stays at least 44 pixels tall, so it is easy to touch."
+msgstr "スマホでは、どの言語も高さが必ず 44 ピクセル以上あり、押しやすくなっています。"
+
+msgid "Between the languages (pixels)"
+msgstr "言語の間（ピクセル）"
+
+msgid "Inside each language"
+msgstr "各言語の内側"
+
+msgid "Normal"
+msgstr "標準"
+
+msgid "Compact"
+msgstr "狭め"
+
+msgid "Roomy"
+msgstr "広め"
+
+msgid "As on the Switcher screen"
+msgstr "言語切替の画面と同じ"
+
+msgid "%1$s of %2$s free characters this month"
+msgstr "今月は無料枠 %2$s 文字中 %1$s 文字を使用"
+
+msgid "%s characters this month"
+msgstr "今月は %s 文字"
+
+msgid "1,000,000 characters free, once, then paid (older «API Free» keys: 500,000 a month)"
+msgstr "1,000,000 文字まで無料（1回限り）、その後は有料（以前の「API Free」キーは毎月 500,000 文字）"
+
+msgid "2,000,000 characters a month with the free Azure plan «F0», then it stops until the next month"
+msgstr "Azure の無料プラン「F0」で毎月 2,000,000 文字。上限に達すると翌月まで停止します"
+
+msgid "A free Azure account and the key of its Translator"
+msgstr "無料の Azure アカウントと、その Translator のキー"
+
+msgid "A new DeepL developer key gives 1,000,000 characters free, once. Free keys end in “:fx”. With the key saved, the characters used and left show below."
+msgstr "新しい DeepL の開発者キーでは、1回限り 1,000,000 文字を無料で使えます。無料キーの末尾は “:fx” です。キーを保存すると、使用した文字数と残りが下に表示されます。"
+
+msgid "Add a free AI key (Groq, Cloudflare or OpenRouter): it translates many sentences at once."
+msgstr "無料の AI キーを追加（Groq、Cloudflare、OpenRouter）：多くの文をまとめて翻訳します。"
+
+msgid "As pricing tier choose <strong>Free F0</strong>."
+msgstr "価格レベルは <strong>Free F0</strong> を選びます。"
+
+msgid "Azure plan"
+msgstr "Azure プラン"
+
+msgid "Delete the selected copies for good? This cannot be undone. The original pages stay."
+msgstr "選択したコピーを完全に削除しますか？元に戻せません。元のページは残ります。"
+
+msgid "Every step with pictures: %s."
+msgstr "すべての手順を画像付きで：%s。"
+
+msgid "FREE · with a limit"
+msgstr "無料・上限あり"
+
+msgid "Free (F0)"
+msgstr "無料 (F0)"
+
+msgid "Guide to this screen, with pictures"
+msgstr "この画面のガイド（画像付き）"
+
+msgid "Has a free tier with limits: create a key in Google AI Studio. Google does not allow the free tier for sites aimed at the EU, Switzerland or the UK."
+msgstr "上限付きの無料枠があります。Google AI Studio でキーを作成してください。Google は、EU、スイス、英国向けのサイトでの無料枠の利用を認めていません。"
+
+msgid "How to get this key, step by step"
+msgstr "このキーの取得方法（手順付き）"
+
+msgid "Microsoft (Azure)"
+msgstr "Microsoft (Azure)"
+
+msgid "Open %s, sign in with a Microsoft account and create a «Translator» resource."
+msgstr "%s を開き、Microsoft アカウントでサインインして、「Translator」リソースを作成します。"
+
+msgid "Open <strong>Keys and Endpoint</strong> and copy <strong>KEY 1</strong> and the <strong>Location/Region</strong> into the two fields here."
+msgstr "<strong>Keys and Endpoint</strong> を開き、<strong>KEY 1</strong> と <strong>Location/Region</strong> をここの2つの欄にコピーします。"
+
+msgid "PAID"
+msgstr "有料"
+
+msgid "Paid"
+msgstr "有料"
+
+msgid "Paid (S1 or higher)"
+msgstr "有料（S1 以上）"
+
+msgid "Region of your resource (for example swedencentral)"
+msgstr "リソースのリージョン（例：swedencentral）"
+
+msgid "Report a problem"
+msgstr "問題を報告"
+
+msgid "Show the engines by cost"
+msgstr "エンジンを費用別に表示"
+
+msgid "The official translator of Microsoft, with your own Azure key. The free plan «F0» gives 2 million characters a month and then stops by itself. Azure asks for a card to check who you are."
+msgstr "Microsoft の公式翻訳サービスを、ご自身の Azure キーで使います。無料プラン「F0」は毎月 200 万文字まで使え、その後は自動で停止します。Azure では本人確認のためにカードの登録が必要です。"
+
+msgid "TranslateRocket stops a little before 2 million characters a month"
+msgstr "TranslateRocket は毎月 200 万文字の少し手前で停止します"
+
+msgid "Without a key the free engine (MyMemory) translates about %s characters a day for the whole site, all languages together: many languages or many pages take long. Faster and still free: start with 1–2 languages, or add a free AI key (Groq, Cloudflare or OpenRouter) in AI Translation. The time is an estimate from the sentences read on your pages so far, for what is still to translate — not a promise."
+msgstr "キーなしの場合、無料エンジン (MyMemory) が翻訳するのは、サイト全体・全言語の合計で1日約 %s 文字です。言語やページが多いと時間がかかります。無料のまま速くするには、1〜2言語から始めるか、AI翻訳で無料の AI キー（Groq、Cloudflare、OpenRouter）を追加してください。時間は、これまでにページから読み取った文をもとに、残りの翻訳について見積もったもので、約束ではありません。"
+
+msgid "no monthly stop: Microsoft bills what you use"
+msgstr "月ごとの停止なし：使った分が Microsoft から請求されます"
+
+msgid "the Microsoft key guide"
+msgstr "Microsoft キーのガイド"
+
+msgid "the key or the region is not right. Copy both from «Keys and Endpoint» in Azure."
+msgstr "キーまたはリージョンが正しくありません。Azure の「Keys and Endpoint」から両方をコピーしてください。"
+
+msgid "this month's free share is used: the next provider in your chain carries on"
+msgstr "今月の無料枠を使い切りました。次のプロバイダーが引き継ぎます"
+
+msgid "Profile"
+msgstr "プロファイル"
+
+msgid "Automation"
+msgstr "自動化"
+
+msgid "Pro"
+msgstr "Pro"
+
+msgid "Background"
+msgstr "背景"
+
+msgid "Bottom left"
+msgstr "左下"
+
+msgid "Bottom right"
+msgstr "右下"
+
+msgid "Floating switcher"
+msgstr "フローティング切替"
+
+msgid "Hover"
+msgstr "ホバー時"
+
+msgid "Position"
+msgstr "位置"
+
+msgid "Rounded"
+msgstr "角丸"
+
+msgid "Top left"
+msgstr "左上"
+
+msgid "missing"
+msgstr "未翻訳"
+
+msgid "Menu background"
+msgstr "メニューの背景"
+
+msgid "Open this phrase in Google Translate"
+msgstr "このフレーズを Google Translate で開く"
+
+msgid "Results"
+msgstr "結果"
+
+msgid "The other models of Z.ai are paid, so none was chosen for you."
+msgstr "Z.ai のほかのモデルは有料のため、自動では選択していません。"
+
+msgid "free"
+msgstr "無料"
+
+msgid "paid"
+msgstr "有料"
+
+msgid "The free model %s is not in this list. Press «Test this text» to see whether it still answers: every model listed here is paid."
+msgstr "無料モデル %s はこの一覧にありません。「このテキストでテスト」を押して、まだ応答するか確認してください。ここに表示されているモデルはすべて有料です。"
+
+msgid "Save the address of the server and choose a model first."
+msgstr "先にサーバーのアドレスを保存し、モデルを選んでください。"
+
+msgid "With your own Z.ai key. Its model GLM-4.7-Flash is free and takes one request at a time, so a large site needs patience. The other GLM models are paid: TranslateRocket uses one only if you choose it."
+msgstr "ご自身の Z.ai キーを使います。GLM-4.7-Flash モデルは無料ですが、一度に1件のリクエストしか受け付けないため、大きなサイトでは時間がかかります。ほかの GLM モデルは有料で、TranslateRocket はあなたが選んだ場合にだけ使います。"
+
+msgid "Who receives your texts: JINGSHENG HENGXING TECHNOLOGY PTE. LTD., Singapore, which says it generally processes the data in Singapore and does not train its models on texts sent through the API, except to prevent abuse and for safety."
+msgstr "テキストの送信先：JINGSHENG HENGXING TECHNOLOGY PTE. LTD.（シンガポール）。同社は、データを原則としてシンガポールで処理し、不正利用の防止と安全確保の目的を除き、API 経由で送られたテキストをモデルの学習に使わないと表明しています。"
+
+msgid "Open %s and sign in."
+msgstr "%s を開いてログインします。"
+
+msgid "Create an API key and copy it into «API key». Not the key of a «Coding Plan»: that one works only in coding programs."
+msgstr "API キーを作成し、「APIキー」にコピーします。「Coding Plan」のキーは使えません。コーディング用プログラムでしか動作しないためです。"
+
+msgid "Save, then press <strong>Test this text</strong>."
+msgstr "保存してから<strong>このテキストでテスト</strong>を押します。"
+
+msgid "Before you start, read their %1$s and %2$s."
+msgstr "始める前に、提供元の%1$sと%2$sをお読みください。"
+
+msgid "terms"
+msgstr "利用規約"
+
+msgid "Your own AI server"
+msgstr "自分の AI サーバー"
+
+msgid "not set up yet"
+msgstr "未設定"
+
+msgid "A Z.ai key"
+msgstr "Z.ai のキー"
+
+msgid "Z.ai (Singapore)"
+msgstr "Z.ai（シンガポール）"
+
+msgid "An AI program such as Ollama or LM Studio, on a computer your website can reach"
+msgstr "Ollama や LM Studio などの AI プログラム（サイトから接続できるコンピューター上のもの）"
+
+msgid "Your own computer"
+msgstr "自分のコンピューター"
+
+msgid "Free models GLM-4.7-Flash and GLM-4.5-Flash, one request at a time; the other GLM models are paid"
+msgstr "無料モデルは GLM-4.7-Flash と GLM-4.5-Flash（一度に1リクエスト）。ほかの GLM モデルは有料です"
+
+msgid "Runs on your own computer: no bill and no daily limit"
+msgstr "自分のコンピューターで動作：請求も1日の上限もありません"
+
+msgid "You chose a paid model: Z.ai bills what you use"
+msgstr "有料モデルを選択中：使った分だけ Z.ai から請求されます"
+
+msgid "How to set it up, step by step"
+msgstr "設定方法を順番に見る"
+
+msgid "Write the address of the server and save first."
+msgstr "先にサーバーのアドレスを入力して保存してください。"
+
+msgid "The server answers, but it has no model for text yet. Download one in the AI program (Ollama: «ollama pull» and the name; LM Studio: the search page), then test again."
+msgstr "サーバーは応答していますが、テキスト用のモデルがまだありません。AI プログラムで1つダウンロードして（Ollama：「ollama pull」とモデル名、LM Studio：検索ページ）、もう一度テストしてください。"
+
+msgid "The server answers and has %d model. Choose it below and save."
+msgid_plural "The server answers and has %d models. Choose one below and save."
+msgstr[0] "サーバーは応答しており、モデルが %d 個あります。下で1つ選んで保存してください。"
+
+msgid "The server answers, but it does not have the model %s any more. Choose another one below and save."
+msgstr "サーバーは応答していますが、モデル %s はもうありません。下で別のモデルを選んで保存してください。"
+
+msgid "The server answers and has the model %s. Press «Test this text» to try a translation: the first one can take a minute, while the model is loaded."
+msgstr "サーバーは応答しており、モデル %s があります。「このテキストでテスト」を押して翻訳を試してください。最初の1回はモデルの読み込みのため1分ほどかかることがあります。"
+
+msgid "Careful: this address is on the Internet and starts with http, so your texts and your key travel without encryption. Use https."
+msgstr "注意：このアドレスはインターネット上にあり、http で始まっているため、テキストとキーが暗号化されずに送信されます。https を使ってください。"
+
+msgid "Translates with an AI program on a computer of yours: Ollama, LM Studio, vLLM, llama.cpp or another one that speaks the OpenAI format. Your texts go to that computer and nowhere else."
+msgstr "自分のコンピューター上の AI プログラムで翻訳します。Ollama、LM Studio、vLLM、llama.cpp のほか、OpenAI 形式に対応したものが使えます。テキストはそのコンピューターにだけ送られ、ほかには送られません。"
+
+msgid "Your website must be able to reach that computer."
+msgstr "サイトからそのコンピューターに接続できる必要があります。"
+
+msgid "It works when both are on the same machine or on the same network. If your website is at a hosting company and the AI is on your computer at home, it does not work without extra setup."
+msgstr "両方が同じマシン、または同じネットワークにあれば動作します。サイトがホスティング会社にあり、AI が自宅のコンピューターにある場合は、追加の設定なしでは動作しません。"
+
+msgid "Address of the server"
+msgstr "サーバーのアドレス"
+
+msgid "Set by the administrator of the network. Only they can change it."
+msgstr "ネットワーク管理者が設定しています。変更できるのは管理者だけです。"
+
+msgid "Not set. On a network of sites only the administrator of the network can set it."
+msgstr "未設定です。複数サイトのネットワークでは、ネットワーク管理者だけが設定できます。"
+
+msgid "The address was not saved."
+msgstr "アドレスは保存されませんでした。"
+
+msgid "On the same machine as the website:"
+msgstr "サイトと同じマシンの場合："
+
+msgid "On another computer of the same network, its address in place of «localhost»:"
+msgstr "同じネットワークの別のコンピューターの場合は、「localhost」の代わりにそのアドレス："
+
+msgid "Key (only if the server asks for one)"
+msgstr "キー（サーバーが求める場合のみ）"
+
+msgid "Ollama and LM Studio normally have none: leave it empty."
+msgstr "Ollama と LM Studio は通常キーが不要です。空欄のままにしてください。"
+
+msgid "Asking the server…"
+msgstr "サーバーに問い合わせ中…"
+
+msgid "The address or the key changed: save first, the test uses what is saved."
+msgstr "アドレスまたはキーが変更されています。テストには保存済みの内容が使われるため、先に保存してください。"
+
+msgid "The test did not finish. Reload the page and try again."
+msgstr "テストが完了しませんでした。ページを再読み込みして、もう一度お試しください。"
+
+msgid "Test the connection"
+msgstr "接続をテスト"
+
+msgid "The list comes from the server: save the address, press «Test the connection», choose a model and save again."
+msgstr "一覧はサーバーから取得します。アドレスを保存し、「接続をテスト」を押してモデルを選び、もう一度保存してください。"
+
+msgid "Longest wait for an answer"
+msgstr "応答を待つ最長時間"
+
+msgid "%d minute"
+msgid_plural "%d minutes"
+msgstr[0] "%d 分"
+
+msgid "A computer without a powerful graphics card needs time. TranslateRocket sends five sentences at a time."
+msgstr "高性能なグラフィックカードのないコンピューターでは時間がかかります。TranslateRocket は一度に5文ずつ送ります。"
+
+msgid "Requests today: %1$s (sentences: %2$s)"
+msgstr "本日のリクエスト：%1$s（文：%2$s）"
+
+msgid "The address is not right. Write it like this: http://192.168.1.20:11434/v1 — http or https, no user name, no question mark."
+msgstr "アドレスが正しくありません。次のように入力してください：http://192.168.1.20:11434/v1 — http または https で、ユーザー名と疑問符は付けません。"
+
+msgid "This address is not allowed: it is one of those where cloud servers keep their own secrets, or not the address of a computer. For this same machine write localhost."
+msgstr "このアドレスは使えません。クラウドサーバーが機密情報を保管しているアドレスか、コンピューターのアドレスではないためです。このマシン自体を指定する場合は localhost と入力してください。"
+
+msgid "Your website does not know this computer name. Write its IP address instead, for example 192.168.1.20."
+msgstr "サイトからこのコンピューター名が見つかりません。代わりに IP アドレスを入力してください（例：192.168.1.20）。"
+
+msgid "This WordPress does not allow requests to other addresses (WP_HTTP_BLOCK_EXTERNAL in wp-config.php). Add the server to WP_ACCESSIBLE_HOSTS."
+msgstr "この WordPress では、ほかのアドレスへのリクエストが許可されていません（wp-config.php の WP_HTTP_BLOCK_EXTERNAL）。サーバーを WP_ACCESSIBLE_HOSTS に追加してください。"
+
+msgid "The secure connection failed: the certificate of the server is not valid for your website. On your own network you can use http instead of https."
+msgstr "安全な接続に失敗しました。サーバーの証明書がサイトから見て有効ではありません。自分のネットワーク内であれば、https の代わりに http を使えます。"
+
+msgid "Your website cannot reach this server. Check that the AI program is running and that its server is switched on, that the address and the port are right, and that no firewall is in between. If your website is at a hosting company, it cannot see a computer at your home or office without extra setup: see the guide."
+msgstr "サイトからこのサーバーに接続できません。AI プログラムが起動していてサーバー機能がオンになっているか、アドレスとポートが正しいか、途中にファイアウォールがないかを確認してください。サイトがホスティング会社にある場合、追加の設定なしでは自宅やオフィスのコンピューターに接続できません。ガイドをご覧ください。"
+
+msgid "The server is there, but the model did not finish in time. The next request will be smaller. You can also choose a longer wait, or a smaller model."
+msgstr "サーバーはありますが、モデルの処理が時間内に終わりませんでした。次のリクエストは小さくします。待ち時間を長くするか、小さいモデルを選ぶこともできます。"
+
+msgid "This address sends to another one, and TranslateRocket does not follow it. Write the final address of the server."
+msgstr "このアドレスは別のアドレスに転送されますが、TranslateRocket は転送先をたどりません。サーバーの最終的なアドレスを入力してください。"
+
+msgid "The server asks for a key, or refuses this one. Write the key you set when you started the server."
+msgstr "サーバーがキーを求めているか、このキーを拒否しています。サーバーの起動時に設定したキーを入力してください。"
+
+msgid "The server does not have this model. Press «Test the connection» and choose one from its list."
+msgstr "サーバーにこのモデルがありません。「接続をテスト」を押して、一覧から選んでください。"
+
+msgid "Something answers at this address, but not where an AI server should. The address usually ends with /v1."
+msgstr "このアドレスから応答はありますが、AI サーバーが応答するはずの場所ではありません。アドレスは通常 /v1 で終わります。"
+
+msgid "Something answers at this address, but it is not an AI server of the expected type (OpenAI-compatible). Check the address and the port."
+msgstr "このアドレスから応答はありますが、想定した種類の AI サーバー（OpenAI 互換）ではありません。アドレスとポートを確認してください。"
+
+msgid "The server answered without a translation. Some models only «think» and never get to the answer: choose another model, or a longer wait."
+msgstr "サーバーは応答しましたが、翻訳が含まれていません。モデルによっては「思考」だけで回答に至らないことがあります。別のモデルか、長めの待ち時間を選んでください。"
+
+msgid "The answer of the server was far too long and was dropped."
+msgstr "サーバーの応答が長すぎたため、破棄しました。"
+
+msgid "The AI server answered with an error. Look at the window of the AI program: it says why. Often the model is too large for the memory of that computer."
+msgstr "AI サーバーがエラーを返しました。原因は AI プログラムのウィンドウに表示されています。多くの場合、モデルがそのコンピューターのメモリに対して大きすぎます。"
+
+msgid "Z.ai takes one request at a time, and another translation of this site is using it now. Wait a minute and try again."
+msgstr "Z.ai は一度に1件のリクエストしか受け付けず、現在このサイトの別の翻訳が使用中です。1分ほど待ってから、もう一度お試しください。"
+
+msgid "This Z.ai model is paid and your account has no balance. Choose the free model %s, or add credit on Z.ai."
+msgstr "この Z.ai モデルは有料ですが、アカウントに残高がありません。無料モデル %s を選ぶか、Z.ai で残高を追加してください。"
+
+msgid "Z.ai does not offer this model any more, or your key cannot use it. TranslateRocket never moves you to a paid model by itself: choose a model on AI Translation."
+msgstr "Z.ai がこのモデルの提供を終了したか、お使いのキーでは利用できません。TranslateRocket が勝手に有料モデルへ切り替えることはありません。「AI翻訳」でモデルを選んでください。"
+
+msgid "Z.ai does not accept this key for this model. Use a normal API key, not one of a coding plan, and check your account on Z.ai."
+msgstr "Z.ai は、このモデルにこのキーを受け付けません。「coding plan」のキーではなく通常の API キーを使い、Z.ai のアカウントを確認してください。"
+
+msgid "The usage limit of your Z.ai account is reached. TranslateRocket asks again in an hour; meanwhile the next engine in your chain carries on, if there is one."
+msgstr "Z.ai アカウントの利用上限に達しました。TranslateRocket は1時間後にもう一度試します。その間は、設定されていれば次のエンジンが引き継ぎます。"
+
+msgid "Z.ai asks to slow down: its free models take one request at a time, and at busy hours it can be full. Try again in a minute; a translation already running goes on by itself after a short pause."
+msgstr "Z.ai から速度を落とすよう求められました。無料モデルは一度に1件のリクエストしか受け付けず、混雑時には満員になることがあります。1分後にもう一度お試しください。実行中の翻訳は、少し休んでから自動で再開します。"
+
+msgid "The countdown needs a date that exists, written like this: %s. Only people who write on this site see this message."
+msgstr "カウントダウンには実在する日付が必要です。次のように入力してください：%s。このメッセージは、このサイトの執筆者にだけ表示されます。"
+
+msgid "Countdown"
+msgstr "カウントダウン"
+
+msgid "Boxes"
+msgstr "ボックス"
+
+msgid "Large numbers"
+msgstr "大きな数字"
+
+msgid "Inside a sentence"
+msgstr "文の中"
+
+msgid "Flip cards"
+msgstr "フリップカード"
+
+msgid "Rings"
+msgstr "リング"
+
+msgid "Strip at the top"
+msgstr "上部の帯"
+
+msgid "Card with picture"
+msgstr "画像付きカード"
+
+msgid "Small label"
+msgstr "小さなラベル"
+
+msgid "Choose a day and a time."
+msgstr "日付と時刻を選んでください。"
+
+msgid "This moment has already passed: visitors see only the message for when the time is up."
+msgstr "この日時はすでに過ぎています。訪問者には終了時のメッセージだけが表示されます。"
+
+msgid "A countdown to a sale, an event, an opening. The words «days, hours, minutes» and their plurals follow the language of the page by themselves; your sentences are translated with the rest of the page. The date is one, the same for every visitor: it never starts again for each person. With a page cache it stays right."
+msgstr "セール、イベント、オープンまでのカウントダウンです。「日、時間、分」の言葉と複数形は、自動でページの言語に合わせて変わります。あなたの文は、ページのほかの部分と一緒に翻訳されます。日時は訪問者全員に共通で、人ごとに最初からやり直すことはありません。ページキャッシュを使っていても正しく表示されます。"
+
+msgid "Choose a style, a date and a sentence. Copy the shortcode and paste it in any page: it speaks every language of your site."
+msgstr "スタイル、日付、文を選びます。ショートコードをコピーして好きなページに貼り付けると、サイトのすべての言語で表示されます。"
+
+msgid "Date and time"
+msgstr "日付と時刻"
+
+msgid "The sale starts in"
+msgstr "セール開始まで"
+
+msgid "Write {count} where the time goes: «The new menu opens in {count}.»"
+msgstr "時間を入れたい場所に {count} と書きます：「新メニューの開始まであと {count}。」"
+
+msgid "Message when the time is up"
+msgstr "時間になったときのメッセージ"
+
+msgid "The sale is on!"
+msgstr "セール開催中！"
+
+msgid "Leave it empty and the countdown disappears."
+msgstr "空欄にすると、カウントダウンは消えます。"
+
+msgid "Size"
+msgstr "サイズ"
+
+msgid "The colours of the site"
+msgstr "サイトの色"
+
+msgid "As the style"
+msgstr "スタイルに合わせる"
+
+msgid "Start of the line"
+msgstr "行の先頭"
+
+msgid "End of the line"
+msgstr "行の末尾"
+
+msgid "Where the strip goes"
+msgstr "帯の位置"
+
+msgid "Top of the page"
+msgstr "ページの上部"
+
+msgid "Where it is written"
+msgstr "書かれている場所"
+
+msgid "Pick a colour"
+msgstr "色を選ぶ"
+
+msgid "Empty: the colour of the style."
+msgstr "空欄：スタイルの色。"
+
+msgid "Rounded corners (0 to 40)"
+msgstr "角の丸み（0～40）"
+
+msgid "Show the seconds"
+msgstr "秒を表示"
+
+msgid "Show the date below"
+msgstr "下に日付を表示"
+
+msgid "Text of the button"
+msgstr "ボタンのテキスト"
+
+msgid "Address of the button"
+msgstr "ボタンのリンク先"
+
+msgid "Picture: its address, or its number in the media library"
+msgstr "画像：アドレス、またはメディアライブラリの番号"
+
+msgid "See it on a page in"
+msgstr "ページで確認する言語"
+
+msgid "Your sentences are translated later, with the page."
+msgstr "あなたの文は、あとでページと一緒に翻訳されます。"
+
+msgid "Shortcode"
+msgstr "ショートコード"
+
+msgid "In the block editor you can also add the block «TranslateRocket countdown»."
+msgstr "ブロックエディターでは、「TranslateRocket カウントダウン」ブロックを追加することもできます。"
+
+msgid "Open a whole page at a set time"
+msgstr "決めた時刻にページ全体を公開する"
+
+msgid "Until that moment nobody can read the page, in any language: it is still an unpublished page of WordPress, so it is not in the site search, in the feeds, in the sitemap or in the source of the countdown page. Your server opens it at the first visit after the hour."
+msgstr "その時刻までは、どの言語でも誰もページを読めません。WordPress 上ではまだ未公開のページなので、サイト内検索、フィード、サイトマップ、カウントダウンページのソースのいずれにも現れません。時刻を過ぎて最初のアクセスがあったときに、サーバーがページを公開します。"
+
+msgid "A page can show only its title and a countdown until the hour you choose, then open in all your languages together. Write the page, open «Publish when translated» in its editor, choose the date under «Options» and tick «Until then, show the title and a countdown»."
+msgstr "選んだ時刻まではタイトルとカウントダウンだけを表示し、その後すべての言語で同時にページを公開できます。ページを書き、エディターで「翻訳完了後に公開」を開き、「オプション」で日付を選んで「それまではタイトルとカウントダウンを表示」にチェックを入れてください。"
+
+msgid "Write a new page"
+msgstr "新しいページを書く"
+
+msgid "Until then, show the title and a countdown"
+msgstr "それまではタイトルとカウントダウンを表示"
+
+msgid "The countdown starts when every translation is ready. At the hour the page opens in all the languages together; until then nobody can read it."
+msgstr "カウントダウンは、すべての翻訳がそろうと始まります。時刻になると、ページがすべての言語で同時に公開されます。それまでは誰も読めません。"
+
+msgid "Sentence above the countdown (optional)"
+msgstr "カウントダウンの上の文（任意）"
+
+msgid "Style of the countdown"
+msgstr "カウントダウンのスタイル"
+
+msgid "Choose the day and the time under «Not before»: the countdown needs them."
+msgstr "「この日時より前は公開しない」で日付と時刻を選んでください。カウントダウンに必要です。"
+
+msgid "See what visitors see now"
+msgstr "訪問者に今見えている画面を見る"
+
+msgid "Address to share"
+msgstr "共有用のアドレス"
+
+msgid "To open the page with a countdown, choose a day and a time still to come under «Not before»."
+msgstr "カウントダウン付きでページを公開するには、「この日時より前は公開しない」でこれから先の日付と時刻を選んでください。"
+
+msgid "Everything is ready. Visitors see the title and the countdown; the page opens in every language on %s."
+msgstr "準備が整いました。訪問者にはタイトルとカウントダウンが表示されます。ページは %s にすべての言語で公開されます。"
+
+msgid "The countdown is online, but the page has changed and is not complete in every language."
+msgstr "カウントダウンは公開中ですが、ページが変更され、すべての言語ではそろっていません。"
+
+msgid "The countdown has ended, but the page is not complete in every language, so it has not opened."
+msgstr "カウントダウンは終了しましたが、すべての言語でそろっていないため、ページは公開されていません。"
+
+msgid "TranslateRocket countdown"
+msgstr "TranslateRocket カウントダウン"
+
+msgid "Counts down to a date, in the language of each page."
+msgstr "指定した日時までの残り時間を、各ページの言語で表示します。"
+
+msgid "In the time of your site."
+msgstr "サイトの時刻で指定します。"
+
+msgid "Button and picture"
+msgstr "ボタンと画像"
+
+msgid "Choose the date and time in the panel on the side."
+msgstr "横のパネルで日付と時刻を選んでください。"
+
+#. translators: 1: name of the site, 2: how many.
+msgid "[%1$s] Translation suggestions waiting: %2$d"
+msgstr "[%1$s] 確認待ちの翻訳の提案：%2$d 件"
+
+msgid "Your visitors have suggested better translations. Nothing changes on your site until you approve them."
+msgstr "訪問者からより良い翻訳の提案が届いています。承認するまで、サイトは何も変わりません。"
+
+msgid "You asked for this e-mail in TranslateRocket → Visitor suggestions, where you can switch it off."
+msgstr "このメールは、TranslateRocket → 訪問者からの提案 での設定により送信されています。同じ画面でオフにできます。"
+
+msgid "Suggest a better translation"
+msgstr "より良い翻訳を提案する"
+
+msgid "Choose on the page the sentence you would improve."
+msgstr "改善したい文をページ上で選んでください。"
+
+msgid "Previous sentence"
+msgstr "前の文"
+
+msgid "Next sentence"
+msgstr "次の文"
+
+msgid "Choose this sentence"
+msgstr "この文を選ぶ"
+
+msgid "On this page there is no sentence you can improve here."
+msgstr "このページには、ここで改善できる文がありません。"
+
+msgid "You cannot suggest anything for this text. Choose one of the marked sentences."
+msgstr "このテキストには提案できません。印の付いた文から選んでください。"
+
+msgid "Original text"
+msgstr "原文"
+
+msgid "Translation now"
+msgstr "現在の翻訳"
+
+msgid "Not translated yet"
+msgstr "まだ翻訳されていません"
+
+msgid "Your translation"
+msgstr "あなたの翻訳"
+
+msgid "Keep the numbers in brackets, like [1]: they hold the place of a link or of a formatted word. You can move them."
+msgstr "[1] のようなかっこ内の数字は残してください。リンクや書式付きの言葉の位置を示しています。移動してもかまいません。"
+
+msgid "A note for the site (optional)"
+msgstr "サイトへのメモ（任意）"
+
+msgid "Please do not write personal data. You are not asked who you are, and nothing about you is kept with the suggestion."
+msgstr "個人情報は書かないでください。お名前などをお聞きすることはなく、提案と一緒にあなたの情報が保存されることもありません。"
+
+msgid "Send the suggestion"
+msgstr "提案を送る"
+
+msgid "Another sentence"
+msgstr "別の文を選ぶ"
+
+msgid "Thank you! Whoever runs this site will read your suggestion. The page stays as it is until they approve it."
+msgstr "ありがとうございます！サイトの運営者があなたの提案を確認します。承認されるまで、ページは今のままです。"
+
+msgid "Write your translation first."
+msgstr "先に翻訳を入力してください。"
+
+msgid "This is much longer than the original. Please shorten it."
+msgstr "原文よりかなり長くなっています。短くしてください。"
+
+msgid "Only plain text, please: no HTML, no code."
+msgstr "テキストだけを入力してください。HTML やコードは使えません。"
+
+msgid "Please do not add links or e-mail addresses."
+msgstr "リンクやメールアドレスは入れないでください。"
+
+msgid "A number in brackets is missing or repeated. Each one must be there exactly as in the original, like [1]…[/1]."
+msgstr "かっこ内の数字が抜けているか、重複しています。[1]…[/1] のように、原文とまったく同じように入れてください。"
+
+#. translators: %s and {name} are examples to be left as they are.
+msgid "Keep the parts like %s or {name} exactly as they are in the original: the site fills them in."
+msgstr "%s や {name} のような部分は、原文のまま残してください。サイトが自動で内容を入れます。"
+
+msgid "This is the same as the translation now. Write what you would change."
+msgstr "現在の翻訳と同じです。変えたい内容を入力してください。"
+
+msgid "The note is too long."
+msgstr "メモが長すぎます。"
+
+msgid "That was very quick. Wait a few seconds and send it again."
+msgstr "送信が早すぎたようです。数秒待ってから、もう一度送ってください。"
+
+msgid "This sentence has changed, or the page has been open for a long time. Choose the sentence again."
+msgstr "この文が変更されたか、ページを開いてから時間がたっています。もう一度文を選んでください。"
+
+msgid "You have sent many suggestions, thank you. Please go on a little later."
+msgstr "たくさんのご提案をありがとうございます。少し時間をおいてから続けてください。"
+
+msgid "The site has many suggestions to read for now. Please try again another day."
+msgstr "現在、確認待ちの提案がたくさんあります。別の日にもう一度お試しください。"
+
+msgid "It did not work. Please try again."
+msgstr "うまくいきませんでした。もう一度お試しください。"
+
+msgid "Visitor suggestions"
+msgstr "訪問者からの提案"
+
+#. translators: %d: number of suggestions
+msgid "Waiting for you: %d"
+msgstr "確認待ち：%d 件"
+
+msgid "That suggestion is no longer in the list: perhaps somebody already answered it."
+msgstr "その提案はもう一覧にありません。ほかの人がすでに対応した可能性があります。"
+
+msgid "The original sentence is no longer on your site, so there is nothing to translate. You can discard this suggestion."
+msgstr "元の文がサイトにないため、翻訳するものがありません。この提案は破棄してかまいません。"
+
+msgid "This language is no longer on your site."
+msgstr "この言語はもうサイトにありません。"
+
+msgid "You excluded this text from translation, or fixed it in the glossary. Change it there, or discard this suggestion."
+msgstr "このテキストは翻訳対象から除外されているか、用語集で固定されています。そちらで変更するか、この提案を破棄してください。"
+
+msgid "The translation changed while you were deciding. It is shown again below as it is now: look at it before approving."
+msgstr "検討している間に翻訳が変更されました。現在の内容を下に表示し直しています。承認する前に確認してください。"
+
+msgid "Not saved: every mark such as <1>…</1> must be there once, as in the original, because it holds the place of a link or a formatted word."
+msgstr "保存されませんでした。<1>…</1> のような印はリンクや書式付きの言葉の位置を示すため、原文と同じように1回ずつ入れる必要があります。"
+
+msgid "Approved: your visitors read it from now on."
+msgstr "承認しました。これからは訪問者にこの翻訳が表示されます。"
+
+msgid "Discarded. Your translation stays as it was."
+msgstr "破棄しました。翻訳は元のままです。"
+
+msgid "Saved. The button is on your translated pages."
+msgstr "保存しました。翻訳ページにボタンが表示されます。"
+
+msgid "Saved. The button is not shown on your site."
+msgstr "保存しました。ボタンはサイトに表示されません。"
+
+#. translators: %d: how many.
+msgid "Approved: %d."
+msgstr "承認：%d 件。"
+
+#. translators: %d: how many.
+msgid "Left in the list: %d. Their translation changed after the suggestion, or something else needs your eyes: look at them one by one."
+msgstr "一覧に残っているもの：%d 件。提案のあとに翻訳が変わったか、ほかに確認が必要な点があります。1件ずつ確認してください。"
+
+#. translators: %d: how many.
+msgid "Discarded: %d."
+msgstr "破棄：%d 件。"
+
+msgid "Tick at least one suggestion first."
+msgstr "先に提案を1つ以上チェックしてください。"
+
+msgid "Choose at least one language: until then the button is not shown."
+msgstr "言語を1つ以上選んでください。選ぶまでボタンは表示されません。"
+
+msgid "This screen had been open for too long. Nothing was changed: please do it again."
+msgstr "この画面を開いてから時間がたちすぎています。何も変更されていません。もう一度操作してください。"
+
+msgid "On your translated pages a small button lets a visitor choose a sentence and write a better translation. No account is needed. The proposals arrive here, and nothing changes on your site until you approve them. Visitors never see what others proposed. No name, e-mail or IP address is kept."
+msgstr "翻訳ページに小さなボタンを表示し、訪問者が文を選んでより良い翻訳を書けるようにします。アカウントは不要です。提案はここに届き、承認するまでサイトは何も変わりません。ほかの人の提案が訪問者に見えることはありません。名前、メールアドレス、IP アドレスは保存しません。"
+
+msgid "Your readers often know their language better than a machine: let them tell you, and decide yourself."
+msgstr "読者は、自分の言語を機械よりよく知っていることが少なくありません。意見を聞いて、判断はご自身でどうぞ。"
+
+msgid "Another translation plugin is active, so visitors do not see your TranslateRocket pages yet, nor this button."
+msgstr "別の翻訳プラグインが有効になっているため、訪問者には TranslateRocket のページもこのボタンもまだ表示されません。"
+
+msgid "The button on your site"
+msgstr "サイト上のボタン"
+
+msgid "Choose the languages of your site first: the button is shown only on translated pages."
+msgstr "先にサイトの言語を選んでください。ボタンは翻訳ページにだけ表示されます。"
+
+msgid "Let visitors suggest a better translation"
+msgstr "訪問者がより良い翻訳を提案できるようにする"
+
+msgid "In these languages"
+msgstr "対象の言語"
+
+msgid "(offline: visitors do not see it yet)"
+msgstr "（非公開：訪問者にはまだ表示されません）"
+
+msgid "Corner of the page"
+msgstr "ページの隅"
+
+msgid "In a language read from right to left the corners are swapped by themselves. If the language switcher or the chat is in the same corner, the button moves above it."
+msgstr "右から左に読む言語では、左右の隅が自動で入れ替わります。同じ隅に言語切替やチャットがある場合、ボタンはその上に移動します。"
+
+msgid "Pages without the button (optional)"
+msgstr "ボタンを表示しないページ（任意）"
+
+msgid "One address per line, without the language: /contact/ counts in every language. An asterisk stands for anything: /shop/* is the shop and all its pages. The cart, the checkout, the account, private pages and pages with a password never have it."
+msgstr "1行に1つずつ、言語を除いたアドレスを入力します。/contact/ はすべての言語に適用されます。アスタリスクは任意の文字列を表し、/shop/* はショップとその全ページを指します。カート、購入手続き、アカウント、非公開ページ、パスワード付きページには表示されません。"
+
+msgid "Send me an e-mail when new suggestions arrive, once a day at most"
+msgstr "新しい提案が届いたらメールで知らせる（1日1回まで）"
+
+msgid "To this address"
+msgstr "送信先アドレス"
+
+msgid "Empty: the address of the site in Settings → General."
+msgstr "空欄：「設定 → 一般」のサイトのアドレス。"
+
+#. translators: 1: days, 2: days.
+msgid "Suggestions without an answer are deleted after %1$d days, the answered ones after %2$d."
+msgstr "未対応の提案は %1$d 日後、対応済みの提案は %2$d 日後に削除されます。"
+
+msgid "Waiting for you"
+msgstr "確認待ち"
+
+msgid "Nothing to read for now. When a visitor suggests a translation you find it here."
+msgstr "今のところ確認するものはありません。訪問者が翻訳を提案すると、ここに表示されます。"
+
+msgid "Filter by language"
+msgstr "言語で絞り込む"
+
+msgid "Select all on this page"
+msgstr "このページをすべて選択"
+
+msgid "Approve selected"
+msgstr "選択したものを承認"
+
+msgid "Discard selected"
+msgstr "選択したものを破棄"
+
+#. translators: %d: how many visitors wrote the same words.
+msgid "Proposed %d times"
+msgstr "%d 回提案されました"
+
+msgid "See the page"
+msgstr "ページを見る"
+
+msgid "The translation has changed since the visitor wrote this. Compare the proposal with the one of today."
+msgstr "訪問者がこれを書いたあとに翻訳が変わりました。提案と現在の翻訳を比べてください。"
+
+msgid "Today"
+msgstr "現在"
+
+msgid "When proposed"
+msgstr "提案時"
+
+msgid "Proposed"
+msgstr "提案"
+
+msgid "Correct it first"
+msgstr "修正してから承認"
+
+msgid "Your version"
+msgstr "あなたの修正版"
+
+msgid "Keep the marks such as <1>…</1>: they hold the place of a link or a formatted word. You can move them."
+msgstr "<1>…</1> のような印は残してください。リンクや書式付きの言葉の位置を示しています。移動してもかまいません。"
+
+msgid "Save my version"
+msgstr "修正版を保存"
+
+msgid "Visitors suggest a better translation"
+msgstr "訪問者がより良い翻訳を提案"
+
+msgid "A small button on your translated pages: a visitor who finds a clumsy sentence chooses it and writes a better one, with no account. You find the proposals in a list and approve, correct or discard them. Nothing changes on your site until you approve."
+msgstr "翻訳ページに表示される小さなボタンです。不自然な文を見つけた訪問者は、アカウントなしでその文を選び、より良い訳を書けます。提案は一覧に届き、承認、修正、破棄を選べます。承認するまでサイトは何も変わりません。"
+
+msgid "On, nothing waiting"
+msgstr "オン、確認待ちなし"
+
+msgid "Off: turn it on when you like"
+msgstr "オフ：いつでもオンにできます"
+
+msgid "Dots"
+msgstr "ドット"
+
+msgid "Your colours"
+msgstr "お好みの色"
+
+msgid "With your logo"
+msgstr "ロゴ入り"
+
+msgid "Framed"
+msgstr "枠付き"
+
+msgid "Card to print"
+msgstr "印刷用カード"
+
+msgid "With the languages"
+msgstr "言語名付き"
+
+msgid "The colours are too close to each other: phones cannot read this code. Choose a darker colour, or a lighter background."
+msgstr "色が似すぎていて、スマホでこのコードを読み取れません。もっと濃い色か、もっと明るい背景を選んでください。"
+
+msgid "Low contrast: some phones may struggle, above all in poor light. A darker colour is safer."
+msgstr "コントラストが低めです。特に暗い場所では、読み取りにくいスマホがあるかもしれません。濃い色のほうが安心です。"
+
+msgid "Light code on a dark background: recent phones read it, older ones and many scanner apps do not. Dark on light is safer."
+msgstr "暗い背景に明るいコードです。最近のスマホは読み取れますが、古い機種や多くの読み取りアプリでは読み取れません。明るい背景に濃い色のほうが安心です。"
+
+msgid "The empty margin is smaller than the standard asks (4 squares). It works only if what is printed around the code is plain and of the same colour as its background."
+msgstr "余白が規格（4マス）より狭くなっています。コードの周りが、背景と同じ色の無地で印刷される場合にだけ読み取れます。"
+
+#. translators: %s: a width in centimetres, e.g. 2.5.
+msgid "At this size the squares are very small. Print it at least %s cm wide."
+msgstr "このサイズではマスがとても小さくなります。幅 %s cm 以上で印刷してください。"
+
+#. translators: %s: title of a page.
+msgid "QR code: %s"
+msgstr "QRコード：%s"
+
+msgid "QR code"
+msgstr "QRコード"
+
+msgid "Checked: the code has been read back and it is right."
+msgstr "確認済み：コードを読み取り直し、正しいことを確かめました。"
+
+msgid "This picture could not be read back, so it is not offered. Change the colours or the style."
+msgstr "この画像は読み取りを確認できなかったため、表示していません。色かスタイルを変えてください。"
+
+msgid "Something went wrong. Reload the page and try again."
+msgstr "問題が発生しました。ページを再読み込みして、もう一度お試しください。"
+
+msgid "No page found."
+msgstr "ページが見つかりません。"
+
+msgid "The code could not be made."
+msgstr "コードを作成できませんでした。"
+
+#. translators: 1: width, 2: height in centimetres, 3: a distance in centimetres.
+msgid "%1$s × %2$s cm on paper, read from up to about %3$s cm away."
+msgstr "紙の上で %1$s × %2$s cm、約 %3$s cm 離れたところまで読み取れます。"
+
+#. translators: %d: number of a page.
+msgid "Page %d (no title)"
+msgstr "ページ %d（タイトルなし）"
+
+#. translators: %s: name of a language.
+msgid "It opens the page in: %s."
+msgstr "ページを開く言語：%s。"
+
+#. translators: %s: name of a language.
+msgid "Today it opens the page in %s only: no translation of this page is online yet. The code needs no change when they are."
+msgstr "現在、ページが開くのは%sだけです。このページの翻訳はまだ公開されていません。公開後もコードを変える必要はありません。"
+
+#. translators: 1: names of languages, 2: the language of the site.
+msgid "It opens the page in: %1$s. A phone in any other language gets %2$s."
+msgstr "ページを開く言語：%1$s。それ以外の言語のスマホでは%2$sで開きます。"
+
+#. translators: %s: address of the site.
+msgid "This is a test address (%s): do not print this code, make it again on the real site."
+msgstr "これはテスト用のアドレスです（%s）。このコードは印刷せず、本番のサイトで作り直してください。"
+
+msgid "This page is not online yet. The code is already the final one: it will work as soon as you publish the page."
+msgstr "このページはまだ公開されていません。コードはこのまま使えます。ページを公開すると、すぐに機能します。"
+
+#. translators: %s: name of a language.
+msgid "This page is not online in %s yet: until it is, the code opens the original. No need to print it again later."
+msgstr "このページの%s版はまだ公開されていません。公開されるまで、コードは元のページを開きます。あとで印刷し直す必要はありません。"
+
+msgid "There is no picture to put in the middle: choose one under Advanced, or set the site icon in Settings → General. PNG, JPG or WebP, up to 300 KB."
+msgstr "中央に置く画像がありません。「詳細設定」で選ぶか、「設定 → 一般」でサイトアイコンを設定してください。PNG、JPG、WebP、300 KB まで。"
+
+msgid "A code to print on menus, signs, packaging or business cards. One code is enough for every language: whoever scans it gets the page in the language of their phone. The code is made on your site: no outside service, no expiry, no limit."
+msgstr "メニュー、案内板、パッケージ、名刺などに印刷するコードです。1つのコードですべての言語に対応し、読み取った人のスマホの言語でページが開きます。コードはサイト上で作成します。外部サービスなし、有効期限なし、制限なし。"
+
+msgid "One code to print, and everybody reads the page in their own language."
+msgstr "印刷するコードは1つ。誰もが自分の言語でページを読めます。"
+
+msgid "Publish a page first: its code will be here."
+msgstr "先にページを公開してください。ここにコードが表示されます。"
+
+msgid "1. The page"
+msgstr "1. ページ"
+
+msgid "Pages found"
+msgstr "見つかったページ"
+
+msgid "Write a few letters of its title."
+msgstr "タイトルの一部を入力してください。"
+
+msgid "2. The language it opens"
+msgstr "2. 開く言語"
+
+msgid "«The phone's language» is one code for everybody: it opens the best translation there is for each phone, and the original when there is none. A code for one language always opens that one: useful on a sheet already written in that language."
+msgstr "「スマホの言語」は、全員に共通の1つのコードです。スマホごとに最適な翻訳を開き、翻訳がなければ元のページを開きます。1つの言語専用のコードは、いつもその言語で開きます。すでにその言語で書かれた印刷物に便利です。"
+
+msgid "The phone's language"
+msgstr "スマホの言語"
+
+msgid "the phone's language, one code for everybody"
+msgstr "スマホの言語（全員に共通の1つのコード）"
+
+msgid "3. The style"
+msgstr "3. スタイル"
+
+msgid "4. Download"
+msgstr "4. ダウンロード"
+
+msgid "Before you print many of them"
+msgstr "たくさん印刷する前に"
+
+msgid "The code keeps working if you"
+msgstr "次の場合、コードはそのまま使えます"
+
+msgid "change the title, the text or the address (slug) of the page;"
+msgstr "ページのタイトル、本文、アドレス（スラッグ）を変更した場合"
+
+msgid "change a translation, or add a language: old codes open the new language too;"
+msgstr "翻訳を変更したり、言語を追加したりした場合：以前のコードで新しい言語も開きます"
+
+msgid "deactivate TranslateRocket: the page still opens, but only in the original language."
+msgstr "TranslateRocket を無効化した場合：ページは開きますが、元の言語だけになります。"
+
+msgid "The code stops working if you"
+msgstr "次の場合、コードは使えなくなります"
+
+msgid "change the domain without sending the old one to the new one;"
+msgstr "古いドメインから新しいドメインへ転送せずに、ドメインを変更した場合"
+
+msgid "delete the page, or make it again as a new page: change the one you have instead;"
+msgstr "ページを削除したり、新しいページとして作り直したりした場合：代わりに今あるページを編集してください"
+
+msgid "move the content to a new WordPress where the pages get new numbers."
+msgstr "新しい WordPress にコンテンツを移し、ページの番号が変わった場合。"
+
+msgid "Always print one copy first and scan it with two different phones."
+msgstr "必ず先に1枚だけ印刷し、2台の異なるスマホで読み取ってみてください。"
+
+msgid "As in the style"
+msgstr "スタイルに合わせる"
+
+msgid "Low (about 7% can be damaged)"
+msgstr "低（約 7% まで破損可）"
+
+msgid "Medium (about 15%)"
+msgstr "中（約 15%）"
+
+msgid "High (about 25%)"
+msgstr "高（約 25%）"
+
+msgid "Highest (about 30%)"
+msgstr "最高（約 30%）"
+
+msgid "The language of the code"
+msgstr "コードの言語"
+
+msgid "Advanced: colours, shapes, words, logo"
+msgstr "詳細設定：色、形、文字、ロゴ"
+
+msgid "The code"
+msgstr "コード"
+
+msgid "Corners and frame"
+msgstr "隅と枠"
+
+msgid "Back to the colours of the style"
+msgstr "スタイルの色に戻す"
+
+msgid "Shapes"
+msgstr "形"
+
+msgid "Squares"
+msgstr "マス"
+
+msgid "Corners"
+msgstr "隅"
+
+msgid "Round centre"
+msgstr "丸い中心"
+
+msgid "Error correction"
+msgstr "誤り訂正"
+
+msgid "How much of the code can be dirty, scratched or covered and still be read. More correction means more and smaller squares. With a logo it is always the highest."
+msgstr "コードがどのくらい汚れたり、傷ついたり、隠れたりしても読み取れるかを表します。訂正レベルを上げるほど、マスは多く、小さくなります。ロゴ入りの場合は常に最高です。"
+
+msgid "Empty margin (squares)"
+msgstr "余白（マス）"
+
+msgid "The empty space around the code tells the phone where it begins. The standard asks for 4 squares: less only on a plain background of the same colour."
+msgstr "コードの周りの余白は、コードの始まりをスマホに伝えます。規格では4マス必要です。それより狭くできるのは、同じ色の無地の背景だけです。"
+
+msgid "Words"
+msgstr "文字"
+
+msgid "Words under the code"
+msgstr "コードの下の文字"
+
+msgid "«Scan me» and the like. Written in the language of your site, they come out translated when your site already has their translation; otherwise write them here in the language you need. A dash (-) means no words."
+msgstr "「読み取ってね」などの言葉です。サイトの言語で書くと、サイトに翻訳がある場合は翻訳されて表示されます。ない場合は、必要な言語でここに入力してください。ハイフン（-）を入れると文字なしになります。"
+
+msgid "Language of the words"
+msgstr "文字の言語"
+
+msgid "Title on the card"
+msgstr "カードのタイトル"
+
+msgid "Text on the card"
+msgstr "カードのテキスト"
+
+msgid "Logo in the middle"
+msgstr "中央のロゴ"
+
+msgid "The style «With your logo» uses the icon of your site. Any style can have a picture: it stays small enough for the code to be read."
+msgstr "「ロゴ入り」スタイルは、サイトのアイコンを使います。どのスタイルにも画像を入れられます。コードが読み取れるよう、画像は小さめに保たれます。"
+
+msgid "Printed width (cm)"
+msgstr "印刷時の幅（cm）"
+
+msgid "Download PNG"
+msgstr "PNG をダウンロード"
+
+msgid "Download SVG"
+msgstr "SVG をダウンロード"
+
+msgid "PNG for Word, e-mail and most printers. SVG for a graphic designer or a print shop: sharp at any size."
+msgstr "PNG は Word、メール、ほとんどのプリンター向け。SVG はデザイナーや印刷会社向けで、どのサイズでも鮮明です。"
+
+msgid "Show it on a page of the site"
+msgstr "サイトのページに表示する"
+
+msgid "In the block editor add «TranslateRocket QR code», or paste this shortcode:"
+msgstr "ブロックエディターで「TranslateRocket QRコード」を追加するか、このショートコードを貼り付けてください："
+
+msgid "The address inside the code:"
+msgstr "コードに含まれるアドレス："
+
+msgid "Copy the address"
+msgstr "アドレスをコピー"
+
+msgid "QR code of this page"
+msgstr "このページのQRコード"
+
+msgid "The language it opens"
+msgstr "開く言語"
+
+msgid "Colours, words, logo and everything else"
+msgstr "色、文字、ロゴ、その他すべて"
+
+msgid "TranslateRocket QR code"
+msgstr "TranslateRocket QRコード"
+
+msgid "A QR code of the page: whoever scans it reads the page in their own language."
+msgstr "ページのQRコードです。読み取った人は、自分の言語でページを読めます。"
+
+msgid "The language of the page it is on"
+msgstr "設置したページの言語"
+
+msgid "A dash (-) means no words."
+msgstr "ハイフン（-）を入れると文字なしになります。"
+
+msgid "Number of another page (ID)"
+msgstr "別のページの番号（ID）"
+
+msgid "Empty: the page this block is on."
+msgstr "空欄：このブロックがあるページ。"
+
+msgid "Colour of the code"
+msgstr "コードの色"
+
+msgid "DeepL: the characters of your plan are used up (quota exceeded). A monthly plan starts again with its next period; the free characters of newer accounts are given once and do not renew."
+msgstr "DeepL: ご利用プランの文字数を使い切りました(quota exceeded)。月額プランは次の期間から再び使えます。新しいアカウントの無料文字数は一度だけ付与され、更新されません。"

@@ -72,6 +72,54 @@ class Sitemap {
 		// 21/10/2026 (The SEO Framework, banco): its /sitemap.xml is one list, not an index, so our sitemap had no way in
 		// and the translated pages were in no sitemap Google is given. Its own filter takes extra addresses.
 		add_filter( 'the_seo_framework_sitemap_additional_urls', array( $this, 'tsf_urls' ), 10, 2 );
+		// 24/12/2026 (XML Sitemap Generator for Google and SiteSEO, reproduced): their index is the one people give to
+		// Google, and the translated pages were not in it. The first has an action for it; the others that print an
+		// index without a filter get our line in the finished file.
+		add_action( 'sm_build_index', array( $this, 'gsg_index' ), 20 );
+		add_action( 'template_redirect', array( $this, 'watch_index' ), -1 );
+	}
+
+	/**
+	 * XML Sitemap Generator for Google: our files among the ones of its index.
+	 *
+	 * @param mixed $gsg Its generator.
+	 */
+	public function gsg_index( $gsg ): void {
+		if ( Preview::hidden() || \TranslateRocket\Coexistence::on() || ! is_object( $gsg ) || ! is_callable( array( $gsg, 'add_element' ) ) || ! class_exists( '\GoogleSitemapGeneratorSitemapEntry' ) ) {
+			return;
+		}
+		foreach ( self::file_urls() as $loc ) {
+			$gsg->add_element( new \GoogleSitemapGeneratorSitemapEntry( $loc, time() ) );
+		}
+	}
+
+	/**
+	 * A «…sitemap….xml» address answered by a plugin that has no filter for its index: when what comes out is a sitemap
+	 * index without ours, ours is added. WordPress' own sitemap is left alone: it lists the translated pages itself.
+	 */
+	public function watch_index(): void {
+		// phpcs:ignore WordPress.Security.ValidatedSanitizedInput, WordPress.Security.NonceVerification.Recommended
+		$path = isset( $_SERVER['REQUEST_URI'] ) ? (string) strtok( (string) wp_unslash( $_SERVER['REQUEST_URI'] ), '?' ) : '';
+		if ( ! preg_match( '#sitemap[^/]*\.xml$#i', $path ) || '' !== (string) get_query_var( 'sitemap' ) || Preview::hidden() || \TranslateRocket\Coexistence::on() ) {
+			return;
+		}
+		ob_start( array( __CLASS__, 'into_index' ) );
+	}
+
+	/**
+	 * @param string $xml What the page printed.
+	 */
+	public static function into_index( $xml ): string {
+		$xml = (string) $xml;
+		$end = strripos( $xml, '</sitemapindex>' );
+		if ( false === $end || false !== strpos( $xml, 'translaterocket-sitemap' ) ) {
+			return $xml;
+		}
+		$ours = '';
+		foreach ( self::file_urls() as $loc ) {
+			$ours .= "<sitemap>\n<loc>" . esc_url( $loc ) . "</loc>\n<lastmod>" . esc_html( gmdate( 'c' ) ) . "</lastmod>\n</sitemap>\n";
+		}
+		return substr( $xml, 0, $end ) . $ours . substr( $xml, $end );
 	}
 
 	/**

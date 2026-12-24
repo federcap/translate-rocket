@@ -43,12 +43,20 @@ class Switcher {
 	 * @param array<string,mixed> $s Profile settings.
 	 */
 	private function dd_setup( array $s ): void {
+		$this->prof = $s;
 		$this->dd = array(
 			'label' => 'word' === ( $s['dd_label'] ?? '' ) ? 'word' : 'current',
 			'text'  => trim( (string) ( $s['dd_label_text'] ?? '' ) ),
 			'cols'  => max( 1, min( 6, (int) ( $s['dd_cols'] ?? 1 ) ) ),
 		);
 	}
+
+	/**
+	 * The profile being drawn (languages order, hidden ones, names).
+	 *
+	 * @var array<string,mixed>
+	 */
+	private $prof = array();
 
 	/**
 	 * Draw only the languages visitors can see (the live preview).
@@ -69,6 +77,9 @@ class Switcher {
 	/** The phone menu of the theme got the languages on this page. */
 	private $in_mobile_done = false;
 
+	/** The floating switcher is waiting for the end of the page (see floating()). */
+	private $float_last = false;
+
 	/**
 	 * How many times the languages went into a menu on this page (desktop header, phone panel…).
 	 *
@@ -84,6 +95,7 @@ class Switcher {
 	private $placeholder_done = false;
 
 	public function boot(): void {
+		new SwitcherMenu( $this ); // 23/12/2026: the ready designs inside the theme's menu
 		add_shortcode( 'translaterocket_switcher', array( $this, 'render' ) );
 		add_action( 'wp_enqueue_scripts', array( $this, 'assets' ) );
 		add_action( 'wp_footer', array( $this, 'floating' ) );
@@ -139,13 +151,21 @@ class Switcher {
 		if ( Preview::hidden() ) {
 			return;
 		}
+		// 23/12/2026: a site that uses only the ready designs gets their CSS alone, and no script unless a design opens.
+		$designs = self::designs_css();
+		if ( ! self::classic_in_use() ) {
+			wp_register_style( 'trrocket-switcher-designs', false, array(), TRROCKET_VERSION );
+			wp_enqueue_style( 'trrocket-switcher-designs' );
+			wp_add_inline_style( 'trrocket-switcher-designs', $designs . self::css() );
+			return;
+		}
 		wp_enqueue_style(
 			'trrocket-frontend',
 			TRROCKET_URL . 'assets/css/frontend.css',
 			array(),
 			Plugin::asset_ver( 'assets/css/frontend.css' )
 		);
-		$css = self::css();
+		$css = $designs . self::css();
 		if ( '' !== $css ) {
 			wp_add_inline_style( 'trrocket-frontend', $css );
 		}
@@ -157,6 +177,39 @@ class Switcher {
 			Plugin::asset_ver( 'assets/js/switcher.js' ),
 			true
 		);
+	}
+
+	/**
+	 * Is any profile still drawn by the classic layouts?
+	 */
+	private static function classic_in_use(): bool {
+		$all   = array_filter( (array) ( Settings::get()['switchers'] ?? array() ), 'is_array' );
+		$all[] = self::settings();
+		foreach ( $all as $p ) {
+			if ( '' === SwitcherDesigns::clean( $p['design'] ?? '' ) ) {
+				return true;
+			}
+		}
+		return false;
+	}
+
+	/**
+	 * The CSS of the designs this page is about to draw, for its head. A shortcode or a block brings its own.
+	 */
+	private static function designs_css(): string {
+		$n = count( Plugin::instance()->router()->public_languages() );
+		$d = self::settings();
+		if ( SwitcherDesigns::used( $d ) && ( ! empty( $d['floating'] ) || ! empty( $d['in_spot'] ) || ! empty( $d['in_menu'] ) ) ) {
+			SwitcherDesigns::need( SwitcherDesigns::files( $d, $n, ! empty( $d['in_spot'] ) ? 'spot' : 'float' ) );
+		}
+		if ( self::in_menu() && SwitcherMenu::handles( self::menu_settings() ) ) {
+			SwitcherMenu::need( self::menu_settings(), $n );
+		}
+		$f = self::footer_settings();
+		if ( SwitcherDesigns::used( $f ) ) {
+			SwitcherDesigns::need( SwitcherDesigns::files( $f, $n, 'foot' ) );
+		}
+		return SwitcherDesigns::css_pending();
 	}
 
 	/**
@@ -230,14 +283,14 @@ class Switcher {
 		$d = self::settings();
 		$t = self::trying();
 		if ( null !== $t && 'default' !== $t['profile'] && ! empty( $t['sw']['in_menu'] ) ) {
-			return array_merge( $d, $t['sw'] );
+			return SwitcherDesigns::over( $d, $t['sw'] );
 		}
 		if ( ! empty( $d['in_menu'] ) ) {
 			return $d;
 		}
 		foreach ( (array) ( Settings::get()['switchers'] ?? array() ) as $p ) {
 			if ( is_array( $p ) && ! empty( $p['in_menu'] ) ) {
-				return array_merge( $d, $p );
+				return SwitcherDesigns::over( $d, $p );
 			}
 		}
 		return $d;
@@ -254,7 +307,7 @@ class Switcher {
 		$d = self::settings();
 		$t = self::trying();
 		if ( null !== $t && 'default' !== $t['profile'] && ! empty( $t['sw']['footer_row'] ) ) {
-			return array_merge( $d, $t['sw'] );
+			return SwitcherDesigns::over( $d, $t['sw'] );
 		}
 		if ( ! empty( $d['footer_row'] ) ) {
 			return $d;
@@ -262,13 +315,13 @@ class Switcher {
 		if ( null === $t || 'default' === $t['profile'] ) {
 			foreach ( (array) ( Settings::get()['switchers'] ?? array() ) as $p ) {
 				if ( is_array( $p ) && ! empty( $p['footer_row'] ) ) {
-					return array_merge( $d, $p );
+					return SwitcherDesigns::over( $d, $p );
 				}
 			}
 		} else {
 			foreach ( (array) ( Settings::get()['switchers'] ?? array() ) as $id => $p ) {
 				if ( (string) $id !== $t['profile'] && is_array( $p ) && ! empty( $p['footer_row'] ) ) {
-					return array_merge( $d, $p );
+					return SwitcherDesigns::over( $d, $p );
 				}
 			}
 		}
@@ -347,11 +400,17 @@ class Switcher {
 			}
 		}
 		if ( self::in_menu() ) {
-			$out .= self::menu_css( self::menu_settings() );
+			$m    = self::menu_settings();
+			$out .= '' === SwitcherDesigns::clean( $m['design'] ?? '' ) ? self::menu_css( $m ) : '';
+			$out .= SwitcherMenu::handles( $m ) ? SwitcherDesigns::vars( '.trrsw-in-menu', array_merge( $m, array( 'device' => 'both' ) ) ) : '';
+		} elseif ( SwitcherMenu::handles( self::settings() ) ) { // the «Language switcher» item of Appearance → Menus
+			$out .= SwitcherDesigns::vars( '.trrsw-in-menu', array_merge( self::settings(), array( 'device' => 'both' ) ) );
 		}
 		// The bottom row takes the text colours of its profile (6/10/2026: the preview showed them, the site did not).
 		$d = self::footer_settings();
-		if ( ! empty( $d['footer_row'] ) ) {
+		if ( SwitcherDesigns::used( $d ) ) {
+			$out .= SwitcherDesigns::vars( '.trrsw-in-foot', $d );
+		} elseif ( ! empty( $d['footer_row'] ) ) {
 			foreach ( array( 'text_color' => '.trrocket-footer-row a,.trrocket-footer-row span', 'hover_color' => '.trrocket-footer-row a:hover,.trrocket-footer-row a:focus' ) as $k => $sel ) {
 				$c = trim( (string) ( $d[ $k ] ?? '' ) );
 				if ( '' !== $c && preg_match( '/^(#[0-9a-f]{3,8}|rgba?\([0-9.,\s%]+\)|[a-z]+)$/i', $c ) ) {
@@ -504,6 +563,9 @@ class Switcher {
 
 	private static function css_for( string $id, array $s ): string {
 		$scope  = '.trrocket-sw-' . preg_replace( '/[^a-z0-9_-]/i', '', $id );
+		if ( '' !== SwitcherDesigns::clean( $s['design'] ?? '' ) ) {
+			return SwitcherDesigns::vars( $scope, $s );
+		}
 		$text   = trim( (string) ( $s['text_color'] ?? '' ) );
 		$bg     = trim( (string) ( $s['bg_color'] ?? '' ) );
 		$bg_op  = max( 0, min( 100, (int) ( $s['bg_opacity'] ?? 100 ) ) );
@@ -689,6 +751,8 @@ class Switcher {
 		if ( '' !== $wval ) {
 			$out .= $scope . ' .trrocket-scroll-viewport{width:' . $wval . ';max-width:100%;}';
 		}
+		$out .= SwitcherDesigns::classic_css( $scope, $s );
+		$out .= SwitcherDesigns::used( $s ) ? SwitcherDesigns::vars( $scope, $s ) : '';
 
 		return $out;
 	}
@@ -707,11 +771,26 @@ class Switcher {
 		$atts = is_array( $atts ) ? $atts : array();
 		$id   = isset( $atts['id'] ) ? sanitize_key( $atts['id'] ) : 'default';
 		$s    = self::profile_settings( $id );
+		$own  = $s;
+		// 23/12/2026: [translaterocket_switcher design="pills" phone="sheet"]; design="classic" keeps the old layouts.
+		$here = isset( $atts['design'] ) && is_string( $atts['design'] ) && '' !== $atts['design'] ? sanitize_key( $atts['design'] ) : '';
+		if ( '' !== $here && ( 'classic' === $here || '' !== SwitcherDesigns::clean( $here ) ) ) {
+			$s['design']       = 'classic' === $here ? '' : $here;
+			$s['design_phone'] = '';
+			if ( ( $own['design'] ?? '' ) !== $s['design'] ) {
+				$s = array_merge( $s, array( 'radius' => '', 'shadow' => '', 'gap' => '', 'btn' => '' ) ); // the look of the other design stays there
+			}
+		} else {
+			$here = '';
+		}
+		if ( isset( $atts['phone'] ) && is_string( $atts['phone'] ) && '' !== SwitcherDesigns::clean( sanitize_key( $atts['phone'] ) ) ) {
+			$s['design_phone'] = sanitize_key( $atts['phone'] );
+		}
 		$this->divider = (string) ( $s['divider'] ?? 'none' );
 		$this->dd_setup( $s );
 		// Placement is one either/or choice: if the default switcher is floating,
 		// don't also output its inline shortcode/block, so the page never shows two.
-		if ( 'default' === $id && ! empty( $s['floating'] ) ) {
+		if ( 'default' === $id && ! empty( $s['floating'] ) && '' === $here ) {
 			return '';
 		}
 		$atts = shortcode_atts(
@@ -726,6 +805,21 @@ class Switcher {
 			$atts,
 			'translaterocket_switcher'
 		);
+		if ( SwitcherDesigns::used( $s ) ) {
+			$s['current'] = (string) $atts['current'];
+			$html         = $this->design( $s, 'page', $atts );
+			if ( '' === $html ) {
+				return '';
+			}
+			// Colours for a design asked for only here: the page's head knows the saved ones.
+			$css = SwitcherDesigns::used( $own ) && ( $own['design'] ?? '' ) === ( $s['design'] ?? '' ) ? '' : SwitcherDesigns::vars( '.trrsw-own-' . $id, $s );
+			return SwitcherDesigns::css_late() . ( '' !== $css ? '<style>' . $css . '</style>' : '' )
+				. '<div class="trrocket-sw ' . ( '' !== $css ? 'trrsw-own-' : 'trrocket-sw-' ) . esc_attr( $id ) . '" translate="no">' . $html . '</div>';
+		}
+		if ( 'classic' === $here && ! wp_style_is( 'trrocket-frontend' ) ) {
+			wp_enqueue_style( 'trrocket-frontend', TRROCKET_URL . 'assets/css/frontend.css', array(), Plugin::asset_ver( 'assets/css/frontend.css' ) );
+			wp_enqueue_script( 'trrocket-switcher', TRROCKET_URL . 'assets/js/switcher.js', array(), Plugin::asset_ver( 'assets/js/switcher.js' ), true );
+		}
 		$html = $this->build( $atts, ! empty( $s['english_names'] ) );
 		if ( '' === $html ) {
 			return '';
@@ -733,6 +827,68 @@ class Switcher {
 		// translate="no" keeps the language names (Italiano, English…) out of the
 		// translation engine — they must never be collected or translated.
 		return '<div class="trrocket-sw trrocket-sw-' . esc_attr( $id ) . '" translate="no">' . $html . '</div>';
+	}
+
+	/**
+	 * A ready design, filtered. The classic layout is drawn too when only the phone has a design.
+	 *
+	 * @param array<string,mixed>      $s     Profile.
+	 * @param string                   $place See SwitcherDesigns::resolve().
+	 * @param array<string,mixed>|null $atts  Options of the classic layout.
+	 */
+	private function design( array $s, string $place, ?array $atts = null ): string {
+		$classic = '';
+		if ( '' === SwitcherDesigns::clean( $s['design'] ?? '' ) ) {
+			$classic = $this->build( $atts ?? self::classic_atts( $s ), ! empty( $s['english_names'] ) );
+		}
+		return SwitcherDesigns::kses( SwitcherDesigns::html( $this->menu_entries( $s ), $s, $place, $classic ) );
+	}
+
+	/**
+	 * The options of the classic layouts, from a profile.
+	 *
+	 * @param array<string,mixed> $s Profile.
+	 * @return array<string,string>
+	 */
+	private static function classic_atts( array $s ): array {
+		return array(
+			'type'    => (string) ( $s['type'] ?? 'inline' ),
+			'show'    => (string) ( $s['show'] ?? 'both' ),
+			'current' => (string) ( $s['current'] ?? 'show' ),
+			'trigger' => (string) ( $s['dd_trigger'] ?? 'click' ),
+			'caret'   => empty( $s['dd_caret'] ) ? '0' : '1',
+		);
+	}
+
+	/**
+	 * The languages for a design: the current one is always among them (SwitcherDesigns leaves it out where asked).
+	 *
+	 * @param array<string,mixed> $s Profile.
+	 * @return array<int,array<string,mixed>>
+	 */
+	public function menu_entries( array $s ): array {
+		$this->prof = $s;
+		return $this->entries( array( 'type' => 'dropdown', 'current' => 'show' ), ! empty( $s['english_names'] ) );
+	}
+
+	/**
+	 * The languages are in a menu of this page (else they float, see floating()).
+	 *
+	 * @param bool $phone The phone menu has them too.
+	 */
+	public function menu_drawn( bool $phone ): void {
+		$this->in_menu_done   = true;
+		$this->in_mobile_done = $this->in_mobile_done || $phone;
+		++$this->in_menu_times;
+	}
+
+	/**
+	 * PT, or PT-BR when another language of the site shares the first letters.
+	 *
+	 * @param array<string,mixed> $entry Language.
+	 */
+	public static function short_code( array $entry ): string {
+		return self::label_text( $entry, 'code' );
 	}
 
 	/**
@@ -767,8 +923,16 @@ class Switcher {
 		// (the preview listed Deutsch while visitors never saw it — 30/09/2026).
 		$this->solo_pubbliche = true;
 		$html                 = $this->build( $atts, ! empty( $s['english_names'] ) );
-		$this->solo_pubbliche = false;
 		$css                  = self::css_for( 'preview', $s );
+		// 23/12/2026: a ready design, as it is in the place chosen: header or phone menu, floating, footer, page.
+		$disegno = SwitcherDesigns::preview( $this->menu_entries( $s ), $s, $view );
+		if ( null !== $disegno ) {
+			$html          = $disegno['html'];
+			$css           = $disegno['css'] . $css;
+			$atts['type']  = 'design';
+			$this->dd_setup( array() );
+		}
+		$this->solo_pubbliche = false;
 		$router               = Plugin::instance()->router();
 		$nascoste             = array();
 		foreach ( $router->offline_languages() as $code ) {
@@ -819,6 +983,7 @@ class Switcher {
 			. '<style id="trr-live">' . wp_strip_all_tags( $parts['css'] ) . '</style>'
 			. '</head><body><div id="trr-root" data-type="' . esc_attr( $parts['type'] ) . '">' . $body . '</div>'
 			. '<script src="' . esc_url( TRROCKET_URL . 'assets/js/switcher.js?ver=' . Plugin::asset_ver( 'assets/js/switcher.js' ) ) . '"></script>'
+			. '<script src="' . esc_url( TRROCKET_URL . 'assets/js/switcher-designs.js?ver=' . Plugin::asset_ver( 'assets/js/switcher-designs.js' ) ) . '"></script>'
 			// A language link leads nowhere in here: it only closes the menu, like the site would.
 			. '<script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a");if(a){e.preventDefault();}},true);</script>'
 			. '</body></html>';
@@ -852,6 +1017,13 @@ class Switcher {
 			return;
 		}
 		$s = self::settings();
+		// 23/12/2026: some themes (Kadence) draw the phone menu at the end of the page, after this: a design waits for it,
+		// so the languages are not both in the menu and floating.
+		if ( ! empty( $s['in_menu'] ) && ! $this->float_last && SwitcherDesigns::used( $s ) ) {
+			$this->float_last = true;
+			add_action( 'wp_footer', array( $this, 'floating' ), 9999 );
+			return;
+		}
 		// In the menu: floating only on a page where that menu was not drawn (a landing page
 		// without header, a template that leaves the menu out), so the switcher never vanishes.
 		$ripiego = ! empty( $s['in_menu'] ) && ! $this->in_menu_done;
@@ -862,6 +1034,7 @@ class Switcher {
 			// phone menu left out by the owner: the phone still has the languages if the chosen menu was drawn twice
 			// (header + phone panel, as Blocksy does when the panel shows that menu); once only, they float on phones.
 			&& ( self::in_phone_menu() || $this->in_menu_times < 2 );
+		$solo_telefono = $solo_telefono || ( ! empty( $s['in_menu'] ) && ! empty( $s['phone_float'] ) && ! $ripiego ); // 23/12/2026: the owner's way out for a phone menu out of reach
 		if ( empty( $s['floating'] ) && ! $ripiego && ! $solo_telefono ) {
 			return;
 		}
@@ -906,6 +1079,12 @@ class Switcher {
 				}
 			}
 		}
+		if ( SwitcherDesigns::used( $s ) ) {
+			$classic = '' === SwitcherDesigns::clean( $s['design'] ?? '' ) ? $html : '';
+			$out     = SwitcherDesigns::floating( $this->menu_entries( $s ), $s, $pos, $style, ! empty( $solo_telefono ), $classic );
+			echo SwitcherDesigns::css_late() . $out; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- filtered by SwitcherDesigns::kses(), CSS of the plugin.
+			return;
+		}
 		$dd_extra = ( 'dropdown' === ( $s['type'] ?? '' ) ) ? ' trrocket-floating-dd' : '';
 		if ( ! empty( $solo_telefono ) ) {
 			$dd_extra .= ' trrocket-only-phone';
@@ -930,8 +1109,19 @@ class Switcher {
 		if ( empty( $s['footer_row'] ) || Preview::hidden() || \TranslateRocket\BuilderMode::active() ) {
 			return;
 		}
+		if ( SwitcherDesigns::used( $s ) ) {
+			$this->dd_setup( $s );
+			$this->divider = (string) ( $s['divider'] ?? 'none' );
+			$html          = $this->design( $s, 'foot' );
+			$align         = in_array( (string) ( $s['footer_align'] ?? 'center' ), array( 'left', 'right' ), true ) ? ' trrsw-foot-' . $s['footer_align'] : '';
+			if ( '' !== $html ) {
+				echo SwitcherDesigns::css_late() . '<div class="trrsw-foot trrsw-in-foot' . esc_attr( $align ) . '" translate="no">' . $html . '</div>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- filtered by SwitcherDesigns::kses(), CSS of the plugin.
+			}
+			return;
+		}
 		$this->divider = 'none';
 		$this->dd_setup( array() );
+		$this->prof    = $s;
 		$entries       = $this->entries( array( 'type' => 'inline', 'current' => 'show' ), ! empty( $s['english_names'] ) );
 		if ( count( $entries ) < 2 ) {
 			return;
@@ -1029,12 +1219,18 @@ class Switcher {
 			return;
 		}
 		$html = wp_kses( $html, \TranslateRocket\Kses::html_rules() );
+		$used = SwitcherDesigns::used( $s );
+		if ( $used ) {
+			$html = $this->design( $s, 'spot' );
+			echo SwitcherDesigns::css_late(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- CSS of the plugin.
+		}
 		if ( $picking ) {
 			// the picker shows the real switcher where the owner clicks
 			echo '<template id="trrocket-spot-tpl" class="trrocket-spot-tpl">' . $html . '</template>'; // phpcs:ignore WordPress.Security.EscapingOutput.OutputNotEscaped -- filtered by wp_kses above.
 			return;
 		}
 		$float = 'trrocket-floating trrocket-pos-bottom-right' . ( 'dropdown' === $type ? ' trrocket-floating-dd trrocket-dd-up' : '' );
+		$float = $used ? 'trrsw-float trrsw-pos-bottom-right' : $float;
 		echo '<div id="trrocket-spot" class="trrocket-sw trrocket-sw-default trrocket-spot" translate="no" hidden data-sel="' . esc_attr( self::clean_selector( (string) ( $s['spot_selector'] ?? '' ) ) ) . '" data-where="' . ( 'start' === ( $s['spot_where'] ?? 'end' ) ? 'start' : 'end' ) . '" data-float="' . esc_attr( $float ) . '">' . $html . '</div>'; // phpcs:ignore WordPress.Security.EscapingOutput.OutputNotEscaped -- $html filtered by wp_kses above.
 		?>
 <script>( function () { var w = document.getElementById( 'trrocket-spot' ); if ( ! w ) { return; } var base = w.className, sel = w.getAttribute( 'data-sel' ), start = 'start' === w.getAttribute( 'data-where' ), fl = w.getAttribute( 'data-float' ); function place() { var t = null; try { t = sel ? document.querySelector( sel ) : null; } catch ( e ) { t = null; } var ok = t && t.getClientRects().length && 'hidden' !== getComputedStyle( t ).visibility; if ( ok ) { if ( w.parentNode !== t ) { if ( start ) { t.insertBefore( w, t.firstChild ); } else { t.appendChild( w ); } } w.className = base; } else { if ( w.parentNode !== document.body ) { document.body.appendChild( w ); } w.className = base + ' ' + fl; } w.hidden = false; } place(); var r; window.addEventListener( 'resize', function () { clearTimeout( r ); r = setTimeout( place, 200 ); } ); }() );</script>
@@ -1211,9 +1407,10 @@ class Switcher {
 		if ( null === $segnaposto && ( ! self::in_menu() || is_admin() || Preview::hidden() || \TranslateRocket\BuilderMode::active() || ! self::is_wanted_menu( $args ) ) ) {
 			return $items;
 		}
-		$s             = null !== $segnaposto ? array_merge( self::settings(), self::in_menu() ? self::menu_settings() : array() ) : self::menu_settings();
+		$s             = null !== $segnaposto ? SwitcherDesigns::over( self::settings(), self::in_menu() ? self::menu_settings() : self::settings() ) : self::menu_settings();
 		$this->divider = (string) ( $s['divider'] ?? 'none' );
 		$this->dd_setup( $s );
+		$disegni       = SwitcherMenu::handles( $s ); // 23/12/2026: a ready design in the header, in the phone menu or in both
 		$show          = (string) ( $s['show'] ?? 'both' );
 		$dropdown      = 'dropdown' === ( $s['type'] ?? '' );
 		$entries       = $this->entries( array( 'type' => $dropdown ? 'dropdown' : 'inline', 'current' => $s['current'] ?? 'show' ), ! empty( $s['english_names'] ) );
@@ -1290,6 +1487,18 @@ class Switcher {
 				$nuove[] = $make( $e, $root, $e['current'] ? array( 'trrocket-lang-current' ) : array() );
 			}
 		}
+		if ( $disegni ) {
+			$tutte = $this->menu_entries( $s );
+			if ( count( $tutte ) < 2 ) {
+				return $items;
+			}
+			$panel = isset( $args->theme_location ) && in_array( (string) $args->theme_location, self::mobile_locations(), true );
+			$at    = null === $segnaposto ? null : (int) array_search( $segnaposto, array_keys( $items ), true );
+			$items = SwitcherMenu::insert( $items, $s, $tutte, $panel, $at, $root, '' === SwitcherDesigns::clean( $s['design'] ?? '' ) ? $nuove : array() );
+			$this->menu_drawn( $panel );
+			$this->placeholder_done = $this->placeholder_done || null !== $segnaposto;
+			return $items;
+		}
 		// The walkers draw the items in the order of this array: first or last in the menu (and in the
 		// phone menu, which is the same menu or the theme's own one).
 		if ( null !== $segnaposto ) {
@@ -1349,6 +1558,9 @@ class Switcher {
 		if ( ! is_array( $hooked ) || ! $ok || is_admin() || ! self::in_menu() || ! function_exists( 'wp_is_block_theme' ) || ! wp_is_block_theme() ) {
 			return $hooked;
 		}
+		if ( '' !== SwitcherDesigns::clean( self::menu_settings()['design'] ?? '' ) ) {
+			return $hooked; // a ready design: SwitcherMenu::navigation()
+		}
 		$loc = (string) ( self::menu_settings()['menu_location'] ?? 'auto' );
 		if ( 0 === strpos( $loc, 'nav:' ) && ! ( $context instanceof \WP_Post && (int) substr( $loc, 4 ) === (int) $context->ID ) ) {
 			return $hooked;
@@ -1373,7 +1585,8 @@ class Switcher {
 		if ( null === $parsed || Preview::hidden() ) {
 			return $parsed;
 		}
-		$s = self::menu_settings();
+		$s          = self::menu_settings();
+		$this->prof = $s;
 		if ( 'after' === $position ) {
 			if ( 'after' !== ( $s['menu_pos'] ?? 'end' ) || false !== strpos( (string) ( $anchor['attrs']['className'] ?? '' ), 'trrocket-' )
 				|| ! self::same_label( (string) ( $anchor['attrs']['label'] ?? ( 'core/home-link' === ( $anchor['blockName'] ?? '' ) ? __( 'Home' ) : '' ) ), (string) ( $s['menu_after'] ?? '' ) ) ) { // phpcs:ignore WordPress.WP.I18n.MissingArgDomain -- the core label.
@@ -1576,6 +1789,10 @@ class Switcher {
 
 		$current = $router->current_language();
 		$post_id = ( function_exists( 'is_singular' ) && is_singular() ) ? (int) get_queried_object_id() : 0;
+		$langs   = SwitcherDesigns::arrange( $langs, $current, $this->prof ); // the owner's order, the languages kept out
+		if ( count( $langs ) < 2 ) {
+			return array();
+		}
 
 		$entries = array();
 		foreach ( $langs as $code ) {
@@ -1602,7 +1819,7 @@ class Switcher {
 			$emoji = ( '' !== $cust && 0 !== strpos( $cust, 'svg:' ) ) ? $cust : "\xF0\x9F\x8C\x90";
 			$entries[] = array(
 				'code'    => $code,
-				'name'    => $english ? Languages::english_label( $code ) : Languages::label( $code ),
+				'name'    => SwitcherDesigns::name( $english ? Languages::english_label( $code ) : Languages::label( $code ), $code, $current, $this->prof ),
 				'emoji'   => $emoji,
 				'svg'     => Flags::markup( $code, $cust ),
 				'href'    => $href,

@@ -1,0 +1,22 @@
+/* The languages inside the theme's menu: one entry for the header, one for the phone (burger) menu. The page decides
+   which one from how the menu is really drawn (switcher-designs.js), the width of the screen is the first guess. */
+.trrsw-slot{align-items:center;list-style:none;}
+.trrsw-slot::before,.trrsw-slot::after,.trrsw-slot::marker{content:none;}
+.trrsw-only-burger{display:none;}
+.trrsw-only-burger.trrsw-always{display:block;}
+.trrsw-only-bar.trrsw-slot{display:inline-flex;vertical-align:middle;}
+@media(max-width:782.98px){.trrsw-only-bar.trrsw-only-bar{display:none;}.trrsw-only-burger{display:block;}}
+.trrsw-mode-bar>.trrsw-only-bar.trrsw-slot{display:inline-flex;vertical-align:middle;}
+.trrsw-mode-bar>.trrsw-only-burger.trrsw-only-burger{display:none;}
+.trrsw-mode-burger>.trrsw-only-bar.trrsw-only-bar{display:none;}
+.trrsw-mode-burger>.trrsw-only-burger.trrsw-only-burger{display:block;width:100%;height:auto;border-inline:0;}
+.wp-block-navigation__responsive-container.is-menu-open .trrsw-only-bar.trrsw-only-bar{display:none;}
+.wp-block-navigation__responsive-container.is-menu-open .trrsw-only-burger.trrsw-only-burger{display:block;width:100%;}
+.trrsw-at-bar,.trrsw-at-burger{font-family:var(--trrsw-aff,inherit);font-weight:var(--trrsw-afw,inherit);letter-spacing:inherit;text-transform:inherit;}
+.trrsw-at-bar{margin-inline:var(--trrsw-ind,8px);}
+.trrsw-at-bar .trrsw-l{flex-wrap:nowrap;}
+.trrsw-at-burger{padding:8px var(--trrsw-ind,0px);}
+.trrsw-at-burger.trrsw-d-list,.trrsw-at-burger.trrsw-d-accordion{padding-block:4px;}
+.trrsw-at-burger.trrsw-d-segmented .trrsw-l{display:flex;}
+.items-justified-right .is-menu-open .trrsw-at-burger .trrsw-l{justify-content:flex-end;}
+.items-justified-center .is-menu-open .trrsw-at-burger .trrsw-l{justify-content:center;}

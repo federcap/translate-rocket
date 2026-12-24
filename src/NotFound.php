@@ -61,7 +61,18 @@ class NotFound {
 		// After the Router's own redirects (1), before WordPress' old-slug redirect and its guess by similar name (10):
 		// an exact match comes first.
 		add_action( 'template_redirect', array( $this, 'maybe_redirect' ), 2 );
+		add_action( 'wp', array( $this, 'before_the_catch_all' ), 9 );
 		add_action( 'template_redirect', array( $this, 'still_not_found' ), PHP_INT_MAX );
+	}
+
+	/**
+	 * 23/12/2026 (All 404 Redirect to Homepage, reproduced): it sends every 404 to the home page already at «wp» 10, so
+	 * an old or another language's address never reached its own page. The exact match comes first there too.
+	 */
+	public function before_the_catch_all(): void {
+		if ( false !== has_action( 'wp', 'p404_redirect' ) ) {
+			$this->maybe_redirect();
+		}
 	}
 
 	/**

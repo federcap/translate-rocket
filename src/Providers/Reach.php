@@ -45,11 +45,16 @@ class Reach {
 			'groq'       => 'https://api.groq.com/openai/v1/models',
 			'openrouter' => 'https://openrouter.ai/api/v1/models',
 			'deepseek'   => 'https://api.deepseek.com/models',
+			'zai'        => ZaiProvider::BASE . '/models',
+			'microsoft'  => MicrosoftProvider::ENDPOINT . '/languages?api-version=3.0&scope=translation',
 			'qwen'       => 'https://' . QwenProvider::REGIONS[ $qwen->region() ] . '/compatible-mode/v1/models',
 			// 1.8.74 (6/12/2026, the fa_IR deactivation: a server that could not reach MyMemory learnt it only after the
 			// click): the free engine of «Translate my site» is checked before the click. Its home answers without text.
 			MyMemoryProvider::ID => 'https://api.mymemory.translated.net/',
 		);
+		if ( ! ZaiProvider::offered() ) {
+			unset( $urls[ ZaiProvider::ID ] );
+		}
 		/**
 		 * The address used to check that the server reaches an engine (no key is sent).
 		 *

@@ -404,6 +404,7 @@ msgstr ""
 
 #: src/Admin/Admin.php:1534
 #: src/Admin/Admin.php:1636
+#: assets/js/switcher-block.js
 msgid "Default"
 msgstr ""
 
@@ -429,6 +430,7 @@ msgstr ""
 
 #: src/Admin/Admin.php:1563
 #: assets/js/switcher-block.js:49
+#: assets/js/switcher-block.js
 msgid "Style"
 msgstr ""
 
@@ -438,16 +440,19 @@ msgstr ""
 
 #: src/Admin/Admin.php:1567
 #: assets/js/switcher-block.js:52
+#: assets/js/switcher-block.js
 msgid "Inline (horizontal)"
 msgstr ""
 
 #: src/Admin/Admin.php:1568
 #: assets/js/switcher-block.js:53
+#: assets/js/switcher-block.js
 msgid "List (vertical)"
 msgstr ""
 
 #: src/Admin/Admin.php:1569
 #: assets/js/switcher-block.js:54
+#: assets/js/switcher-block.js
 msgid "Dropdown"
 msgstr ""
 
@@ -459,31 +464,37 @@ msgstr ""
 #: src/Admin/Admin.php:1582
 #: assets/js/switcher-block.js:59
 #: assets/js/switcher-block.js:72
+#: assets/js/switcher-block.js
 msgid "Show"
 msgstr ""
 
 #: src/Admin/Admin.php:1575
 #: assets/js/switcher-block.js:62
+#: assets/js/switcher-block.js
 msgid "Flag + name"
 msgstr ""
 
 #: src/Admin/Admin.php:1576
 #: assets/js/switcher-block.js:63
+#: assets/js/switcher-block.js
 msgid "Flag only"
 msgstr ""
 
 #: src/Admin/Admin.php:1577
 #: assets/js/switcher-block.js:64
+#: assets/js/switcher-block.js
 msgid "Name only"
 msgstr ""
 
 #: src/Admin/Admin.php:1580
 #: assets/js/switcher-block.js:69
+#: assets/js/switcher-block.js
 msgid "Current language"
 msgstr ""
 
 #: src/Admin/Admin.php:1583
 #: assets/js/switcher-block.js:73
+#: assets/js/switcher-block.js
 msgid "Hide"
 msgstr ""
 
@@ -5072,6 +5083,7 @@ msgid "Flags and names side by side under your footer, as many sites do: handy w
 msgstr ""
 
 #: src/Admin/Admin.php
+#: assets/js/switcher-block.js
 msgid "Grid (a table of languages)"
 msgstr ""
 
@@ -6600,7 +6612,7 @@ msgid "Give them this code: %s."
 msgstr ""
 
 #: src/Providers/DeepLProvider.php
-msgid "DeepL: the monthly character allowance is used up (quota exceeded). It resets at the start of your DeepL billing cycle."
+msgid "DeepL: the characters of your plan are used up (quota exceeded). A monthly plan starts again with its next period; the free characters of newer accounts are given once and do not renew."
 msgstr ""
 
 #: src/Providers/DeepLProvider.php
@@ -8668,4 +8680,3989 @@ msgid "WordPress key (%s)"
 msgstr ""
 
 msgid "WordPress blocked this AI request: its AI features are switched off, or another plugin does not allow it."
+msgstr ""
+
+#: assets/js/glossary-block.js
+msgid "TranslateRocket A-Z glossary"
+msgstr ""
+
+#: assets/js/glossary-block.js
+msgid "Every word you explain, from A to Z, in the language of the page."
+msgstr ""
+
+#: assets/js/glossary-block.js
+msgid "What it shows"
+msgstr ""
+
+#: assets/js/glossary-block.js
+msgid "Search field"
+msgstr ""
+
+#: assets/js/glossary-block.js
+msgid "Letters to jump to"
+msgstr ""
+
+#: assets/js/glossary-block.js
+msgid "Pictures"
+msgstr ""
+
+msgid "Word explanations"
+msgstr ""
+
+msgid "Details"
+msgstr ""
+
+msgid "half board"
+msgstr ""
+
+msgid "half-board, HB"
+msgstr ""
+
+msgid "Breakfast and one main meal, usually dinner, are included in the price of the room."
+msgstr ""
+
+#, php-format
+msgid "A sentence of your page with «%s» in it, as your visitors see it."
+msgstr ""
+
+msgid "Choose a picture"
+msgstr ""
+
+msgid "Use this picture"
+msgstr ""
+
+msgid "Copied"
+msgstr ""
+
+msgid "Delete this word and its explanation?"
+msgstr ""
+
+#, php-format
+msgid "%d characters left"
+msgstr ""
+
+#, php-format
+msgid "«%s» is in the list. Open a page that contains it to see it underlined."
+msgstr ""
+
+#, php-format
+msgid "«%s» is saved."
+msgstr ""
+
+msgid "Word deleted."
+msgstr ""
+
+msgid "Saved. Your pages show the words this way from now on."
+msgstr ""
+
+#, php-format
+msgid "File read: %1$d words added, %2$d updated, %3$d rows left out (no word or no explanation)."
+msgstr ""
+
+msgid "That word is no longer in the list."
+msgstr ""
+
+msgid "The page could not be created. Create it by hand and paste the shortcode in it."
+msgstr ""
+
+msgid "Choose a CSV file first."
+msgstr ""
+
+msgid "The file is too big: 2 MB at most. Split it in two and import both."
+msgstr ""
+
+msgid "This file is not a list of words: the first row must have at least «word» and «explanation». Export your list to see the right columns."
+msgstr ""
+
+msgid "Technical words, abbreviations, terms of your trade: write the word and a short explanation once, and on every page the word gets a light underline that opens the explanation with the mouse, a tap or the keyboard. It works in every language of your site. Your pages and your translations are not changed: the underline is added when the page is shown, and disappears if you delete the word. Not to be confused with the «Glossary», which decides how a term is translated."
+msgstr ""
+
+msgid "Explain a word once: your visitors can open its meaning on every page, in their language."
+msgstr ""
+
+#, php-format
+msgid "Our winter offer includes %s for two people."
+msgstr ""
+
+msgid "How it works: an example"
+msgstr ""
+
+msgid "Nothing changes on your site until you add the first word."
+msgstr ""
+
+msgid "Start from this example"
+msgstr ""
+
+msgid "Add a word"
+msgstr ""
+
+#, php-format
+msgid "Change «%s»"
+msgstr ""
+
+msgid "Word or expression"
+msgstr ""
+
+#, php-format
+msgid "In %s, the language your site is written in."
+msgstr ""
+
+msgid "Other forms (optional)"
+msgstr ""
+
+msgid "The same word written another way: the plural, a synonym, the abbreviation. All of them open the same explanation. An abbreviation in capitals (VAT) is recognised only in capitals, so «IT» is not confused with «it»."
+msgstr ""
+
+msgid "plural, synonym, abbreviation"
+msgstr ""
+
+msgid "Separated by commas."
+msgstr ""
+
+msgid "Short explanation"
+msgstr ""
+
+msgid "One or two sentences, in plain words."
+msgstr ""
+
+msgid "Picture and link (optional)"
+msgstr ""
+
+msgid "Picture"
+msgstr ""
+
+msgid "Choose from the media library"
+msgstr ""
+
+msgid "«Read more» address"
+msgstr ""
+
+msgid "A page of your site that says more. In each language it leads to that page in the same language."
+msgstr ""
+
+msgid "In your languages (optional)"
+msgstr ""
+
+msgid "The word and its explanation are translated together with the rest of your site: leave these fields empty to use that translation. Write here what you want to correct, above all the other forms a language needs: German and Polish change the end of the word."
+msgstr ""
+
+msgid "Read more"
+msgstr ""
+
+msgid "Add this word"
+msgstr ""
+
+msgid "Word"
+msgstr ""
+
+msgid "Other forms"
+msgstr ""
+
+msgid "Reading in kana"
+msgstr ""
+
+msgid "How the word is read. It puts the word under the right letter of the A-Z page; it is not shown on the pages."
+msgstr ""
+
+msgid "Explanation"
+msgstr ""
+
+msgid "Your words"
+msgstr ""
+
+msgid "Search your words"
+msgstr ""
+
+msgid "No word matches your search."
+msgstr ""
+
+#, php-format
+msgid "%s: shown"
+msgstr ""
+
+#, php-format
+msgid "%s: waiting for its translation"
+msgstr ""
+
+msgid "Delete"
+msgstr ""
+
+msgid "Pages of the list"
+msgstr ""
+
+msgid "The words and the explanations are among the texts of your site, on the Translations screen, under «Word explanations»: translate them there with the engine you already use, or by hand. In a language where an explanation is not translated yet the word is simply not underlined: nobody finds a box in the wrong language."
+msgstr ""
+
+#, php-format
+msgid "%1$d of %2$d ready"
+msgstr ""
+
+msgid "Dotted underline"
+msgstr ""
+
+msgid "Thin underline"
+msgstr ""
+
+msgid "Soft background"
+msgstr ""
+
+msgid "How they show"
+msgstr ""
+
+msgid "Look of the word"
+msgstr ""
+
+msgid "How often on a page"
+msgstr ""
+
+msgid "Only the first time"
+msgstr ""
+
+msgid "Every time"
+msgstr ""
+
+msgid "only the first time, the page stays easy to read"
+msgstr ""
+
+msgid "Pages without explanations (optional)"
+msgstr ""
+
+msgid "One address per line, without the language: /contact/ counts in every language. An asterisk stands for anything: /shop/* is the shop and all its pages. Titles, menus, links, buttons, forms and code are always left alone, and so are the cart, the checkout and what you exclude from translation."
+msgstr ""
+
+msgid "Glossary page from A to Z"
+msgstr ""
+
+msgid "A page with all your words under their letter, with a search field. In each language it shows that language's words, with the letters of its alphabet. Create it here, or add the block «TranslateRocket A-Z glossary» or the shortcode to a page you already have."
+msgstr ""
+
+msgid "All your words on one page, with letters and a search, in every language."
+msgstr ""
+
+msgid "Create the page (as a draft)"
+msgstr ""
+
+msgid "Copy the shortcode"
+msgstr ""
+
+msgid "Many words at once"
+msgstr ""
+
+msgid "A CSV file, made with Excel, Google Sheets or LibreOffice. The first row names the columns: word, other_forms, explanation, picture, link; for a language add its code, as in word_de, other_forms_de, explanation_de. More forms in a cell are separated by a bar |. A word already in your list is updated, an empty cell changes nothing. A picture is the address of one already in your media library. 2 MB and 2,000 rows at most."
+msgstr ""
+
+msgid "CSV file"
+msgstr ""
+
+msgid "Import the file"
+msgstr ""
+
+msgid "Export your words"
+msgstr ""
+
+msgid "The first row must be: word,other_forms,explanation"
+msgstr ""
+
+msgid "Explain a word to your visitors"
+msgstr ""
+
+msgid "Write a word of your trade and a short explanation: on every page the word gets a light underline that opens its meaning, with the mouse, a tap or the keyboard, in the visitor's language. An A-Z page with all your words is included."
+msgstr ""
+
+#, php-format
+msgid "Words explained: %d"
+msgstr ""
+
+msgid "Add your first word when you like"
+msgstr ""
+
+msgid "Write the word to explain."
+msgstr ""
+
+msgid "Write a short explanation of the word."
+msgstr ""
+
+#, php-format
+msgid "«%s» is already in the list: open it and change it there."
+msgstr ""
+
+#, php-format
+msgid "The list is full (%d words). Delete one you no longer need."
+msgstr ""
+
+msgid "The list is empty for now: add the words on TranslateRocket → Word explanations and they appear here, in every language."
+msgstr ""
+
+msgid "No words found."
+msgstr ""
+
+msgid "Guide"
+msgstr ""
+
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Find and replace"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Simple: change the words"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Changes the translations already saved."
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Find and replace on this page"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+#, php-format
+msgid "Replace in the ticked sentences (%s)"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Tick at least one sentence"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Looking through your translations…"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Replacing…"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Putting the translations back…"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "No page with this name."
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "For a name that changed, a word translated the wrong way, a phone number: one search instead of opening every page. Links, bold words, codes such as %s and web addresses are never altered. Page addresses do not change either. Each sentence keeps the name of who translated it. The last five replacements can be undone."
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Kind of replacement"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Find"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "The words as they are now in the translation."
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Replace with"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Leave it empty to take the words out."
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "All the languages"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "More options"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Only on one page"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "The whole site: type here to choose a page"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Back to the whole site"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "A sentence that is also on other pages changes there too."
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Whole words only"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "«art» does not change «party». In Chinese, Japanese and Thai, where words are not separated, it makes no difference."
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Same capital letters"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Without this, «hotel» also finds «Hotel» and «HOTEL», and the new word takes the same capitals."
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Also the translations corrected by hand"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Without this they stay as they are, and you are told how many there are."
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Show me the changes"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Nothing changes yet."
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "This screen needs JavaScript in your browser."
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "You can close this page: the work goes on by itself, or waits for you to come back."
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "This page has been open for too long: reload it and try again."
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "The database refused this step, and nothing of it was changed. Reload the page to go on from here."
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Write the words to find."
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "This text is too long: use a shorter one."
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Only plain words here, no HTML tags: the links and the bold of a sentence stay as they are."
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "The new words are the same as the old ones."
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Choose one of the site's languages."
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Another replacement is in progress on this site: wait for it to end."
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "This list is no longer the latest one: look again."
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Sentences found so far"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Sentences changed so far"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Sentences put back so far"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "taken out"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "One page"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Sentences that change"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Corrected by hand, left as they are"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Include them"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "The words are cut by a link or a bold word: to change by hand"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "A code or an address in the sentence would be altered: left as they are"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Nothing would be left of the sentence: left as they are"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "The words are only inside an address or a code: left as they are"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Nothing to change."
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Try again without «Whole words only» in «More options»: the word may be written with a different ending."
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Untick all"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Tick all"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Take the tick off the sentences you want to leave as they are."
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Show more sentences"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "The ones not shown are ticked too."
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Corrected by hand"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Changed since the search: it will be left as it is"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Before:"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "After:"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Open its page"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "These are the first ones."
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Undone. Sentences back as they were"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Done. Sentences changed"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "You stopped it: the other sentences were not changed."
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Someone had changed these sentences in the meantime, so they were left as they are"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Sentences changed"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Latest replacements"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Change a word or a phrase everywhere. You see every change first, and you can undo it."
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Advanced: formatting and HTML"
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "Bold, colour, links or HTML in place of some words, on the page. Articles and saved translations do not change."
+msgstr ""
+
+#: src/Admin/FindReplacePage.php
+msgid "«Advanced» works in another way: a rule changes the finished page while it is on, and nothing stays when you switch it off."
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "Delete this rule? The page goes back to how it was without it."
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "New rule"
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "Change the rule"
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "The words as a visitor reads them on the page. Whole words only."
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "Put this in their place"
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "Formatting"
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "The words found"
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "Address of the link"
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "Add the link"
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "Colour of the text"
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "Use this colour"
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+#, php-format
+msgid "%s stands for the words found, as they are written on the page."
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "You can also write HTML: scripts and forms are taken out."
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "You can use bold, italic, links and line breaks. The other HTML tags are for administrators allowed to write HTML."
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "How many times on a page"
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "Every time the words appear"
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "With no tick, the rule works in all of them, the original one included."
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "Only on these pages"
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "You can also type an address and press Enter: /shop/* means every page under /shop/."
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "Without this, «hotel» also finds «Hotel» and «HOTEL»."
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "Show before and after"
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "Save and switch on"
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "Save switched off"
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "You use «Translate without changing addresses»: on those pages only the rules without formatting work."
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "Your rules"
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "No rules yet."
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "They are applied from the first to the last. When two rules look for the same words, the first one wins."
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "The whole site"
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "See it on a page"
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "Saved: the rule is on."
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "Saved, switched off: see it on a page before you switch it on."
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "In «Find» write only plain words, no HTML tags."
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "Write at least one letter or number to find."
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "There are already 100 rules: delete one that you no longer use."
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "This rule is no longer there: reload the page."
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "Some of the HTML is not allowed here and was taken out. The result is the one shown on this page."
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "Before and after"
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "No sentence of your site has these words."
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "Check how they are written on the page, and the languages and pages you chose."
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "Some sentences of your site. Nothing is saved and nothing changes yet. The colours and sizes of your theme are seen on the page itself."
+msgstr ""
+
+#: src/Frontend/RulesOnPage.php
+msgid "Preview of a rule: only you see it."
+msgstr ""
+
+#: src/Frontend/RulesOnPage.php
+msgid "Changes on this page"
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "Italic"
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "Link"
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "Colour"
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "original"
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "Off"
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "Switch on"
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "Switch off"
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "Move up"
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "Move down"
+msgstr ""
+
+#: src/Admin/PageRulesPage.php
+msgid "One of the page addresses is not written correctly: remove it and choose the page again."
+msgstr ""
+
+#, php-format
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] ""
+msgstr[1] ""
+
+#, php-format
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Publish when translated"
+msgstr ""
+
+msgid "The page stays unpublished until every language is ready, then it goes online by itself."
+msgstr ""
+
+msgid "TranslateRocket reads the page as a visitor will see it, translates it in the background and publishes it only when every language is complete. Until then nobody can open it, in any language. Sentences marked «keep as they are» and images without a translated version never hold it back. If something stops the work you are told why and what to do; the page is never published half translated unless you press «Publish now anyway»."
+msgstr ""
+
+msgid "Options"
+msgstr ""
+
+msgid "Languages to wait for"
+msgstr ""
+
+msgid "not online yet"
+msgstr ""
+
+msgid "Not before (optional)"
+msgstr ""
+
+#, php-format
+msgid "Time of the site: %s"
+msgstr ""
+
+msgid "Wait for my review"
+msgstr ""
+
+msgid "Machine translations must be approved, language by language, before the page goes online."
+msgstr ""
+
+msgid "If it is still waiting after"
+msgstr ""
+
+msgid "What to do then"
+msgstr ""
+
+msgid "Tell me, keep waiting"
+msgstr ""
+
+msgid "Tell me, stop waiting"
+msgstr ""
+
+msgid "Choose at least one language."
+msgstr ""
+
+msgid "Saving the page…"
+msgstr ""
+
+msgid "The page could not be saved, so nothing was started. Save it first, then try again."
+msgstr ""
+
+msgid "One moment…"
+msgstr ""
+
+msgid "The site did not answer. Try again; if it goes on, reload the page."
+msgstr ""
+
+msgid "Publish now anyway"
+msgstr ""
+
+msgid "Publish now? Visitors will see the original text where a translation is missing."
+msgstr ""
+
+msgid "Yes, publish"
+msgstr ""
+
+msgid "No, keep waiting"
+msgstr ""
+
+msgid "«Cancel» stops waiting: the page stays unpublished and the translations made so far are kept."
+msgstr ""
+
+msgid "Keep waiting"
+msgstr ""
+
+msgid "Read the translations"
+msgstr ""
+
+msgid "Correct them"
+msgstr ""
+
+msgid "Approve"
+msgstr ""
+
+msgid "Still missing"
+msgstr ""
+
+msgid "View the page"
+msgstr ""
+
+#, php-format
+msgid "Waiting: %1$s of %2$s"
+msgstr ""
+
+msgid "Stop waiting"
+msgstr ""
+
+msgid "Needs you"
+msgstr ""
+
+msgid "The translations changed while you were reading them: look at them once more, then approve."
+msgstr ""
+
+#, php-format
+msgid "Published on %1$s, with %2$d of %3$d languages ready."
+msgstr ""
+
+msgid "This page stopped waiting: its time ran out before the translations were ready. It is still unpublished."
+msgstr ""
+
+#, php-format
+msgid "Asked by %1$s on %2$s."
+msgstr ""
+
+#, php-format
+msgid "Not before %s."
+msgstr ""
+
+msgid "This page is not translated into this language"
+msgstr ""
+
+#, php-format
+msgid "%1$d of %2$d sentences"
+msgstr ""
+
+msgid "Not read yet"
+msgstr ""
+
+msgid "Open the page"
+msgstr ""
+
+msgid "stopped waiting: its time ran out before the translations were ready. It is still unpublished."
+msgstr ""
+
+msgid "Pages waiting for their translations:"
+msgstr ""
+
+#, php-format
+msgid "%d page is waiting for its translations: if you deactivate the plugin, it simply stays unpublished"
+msgid_plural "%d pages are waiting for their translations: if you deactivate the plugin, they simply stay unpublished"
+msgstr[0] ""
+msgstr[1] ""
+
+#, php-format
+msgid "Waiting for translations: %1$d of %2$d languages ready"
+msgstr ""
+
+msgid "No engine on this site can translate by itself yet. The translator inside Chrome and Edge needs an open page, so the publication would wait for you."
+msgstr ""
+
+#, php-format
+msgid "Your unpublished text is sent only to the engine you already use: %s."
+msgstr ""
+
+msgid "MyMemory is a public service and may keep the sentences it translates."
+msgstr ""
+
+msgid "This page is already online, so there is nothing to hold back. Nothing was changed: new or edited sentences are translated as usual."
+msgstr ""
+
+msgid "This page is private: visitors never see it, so there is nothing to wait for."
+msgstr ""
+
+msgid "Write something and save the page first."
+msgstr ""
+
+msgid "This page is in the Trash."
+msgstr ""
+
+msgid "Only someone who may publish this page can do this. Send it for review: the editor who approves it finds this button too."
+msgstr ""
+
+msgid "No language is online yet: choose at least one language to wait for."
+msgstr ""
+
+msgid "This kind of page cannot wait for its translations."
+msgstr ""
+
+msgid "Add a free AI key"
+msgstr ""
+
+msgid "Ask the administrator of the site."
+msgstr ""
+
+msgid "TranslateRocket was switched off while this page was waiting, so nothing was published. Press «Keep waiting» to go on."
+msgstr ""
+
+msgid "The person who pressed the button can no longer publish this page. Someone who can must press «Keep waiting»."
+msgstr ""
+
+msgid "The page was changed by someone who may not publish it. Read it again, then press «Keep waiting» to accept the changes."
+msgstr ""
+
+msgid "The languages this page was waiting for are no longer on the site, or none is online. Choose the languages again."
+msgstr ""
+
+#, php-format
+msgid "The page could not be read as a visitor sees it%s. It is tried again by itself."
+msgstr ""
+
+msgid "Everything is ready, but WordPress did not publish the page: another plugin may have stopped it. It is tried again by itself; you can also press «Publish now anyway»."
+msgstr ""
+
+msgid "No engine on this site can translate without an open browser. Translate this page yourself in Chrome or Edge, or add a free AI key: then it goes on by itself."
+msgstr ""
+
+#, php-format
+msgid "Today's limit of your engine is used up. It goes on by itself after %s. To finish sooner, add another engine."
+msgstr ""
+
+msgid "Today's limit of your engine is used up. It goes on by itself tomorrow. To finish sooner, add another engine."
+msgstr ""
+
+#, php-format
+msgid "Your engine is not answering%s. It is tried again every ten minutes. Check the engine, or add another one."
+msgstr ""
+
+msgid "Check the engines"
+msgstr ""
+
+msgid "Your engine could not translate the sentences below. Write them by hand, or mark them «keep as they are»: then it goes on by itself."
+msgstr ""
+
+msgid "Everything is translated. Read the translations and approve each language: the page is published after the last one."
+msgstr ""
+
+#, php-format
+msgid "Everything is ready. The page goes online on %s, as you asked."
+msgstr ""
+
+msgid "Another translation is running on this site: this page is next."
+msgstr ""
+
+msgid "Translating in the background. You can close this page: it is published by itself when the last language is ready."
+msgstr ""
+
+msgid "Reading the page and preparing the translations. You can close this page."
+msgstr ""
+
+msgid "The scheduled tasks of WordPress are not running on this site, so the work goes on only while this page is open. Keep it open, or ask your hosting to call wp-cron.php every few minutes."
+msgstr ""
+
+#, php-format
+msgid "Translate into %s"
+msgstr ""
+
+#, php-format
+msgid "%1$s: %2$d of %3$d sentences"
+msgstr ""
+
+#, php-format
+msgid "[%1$s] «%2$s» was not published: its translations are not ready"
+msgstr ""
+
+#, php-format
+msgid "[%1$s] «%2$s» is still waiting for its translations"
+msgstr ""
+
+msgid "As you asked, the page stopped waiting. It is still unpublished and nothing was lost: you can press «Publish when translated» again."
+msgstr ""
+
+msgid "The page is still unpublished and keeps waiting. Open it to see what is missing, publish it anyway or stop waiting:"
+msgstr ""
+
+msgid "your site showed another page in its place (a «coming soon» or maintenance page?)"
+msgstr ""
+
+#, php-format
+msgid "no text was found on it (HTTP %d)"
+msgstr ""
+
+#, php-format
+msgid "your server answered HTTP %d"
+msgstr ""
+
+#, php-format
+msgid "%s (waiting to be published)"
+msgstr ""
+
+msgid "Next to WordPress' «Publish» there is a second button, «Publish when translated»: the new page stays unpublished, is translated in the background and goes online by itself only when every language is ready. You find it in the editor and in the quick actions of the Posts and Pages lists."
+msgstr ""
+
+msgid "Ready: next to «Publish» in the editor"
+msgstr ""
+
+msgid "You get one e-mail, and a notice in WordPress. The page is never published only because time ran out."
+msgstr ""
+
+msgid "On this site only administrators can use this button. You can still publish as usual."
+msgstr ""
+
+msgid "This button is now for administrators only. An administrator can press «Keep waiting» to go on."
+msgstr ""
+
+msgid "Only administrators can use «Publish when translated»"
+msgstr ""
+
+msgid "Off: everyone who may publish a page can use it, with your translation engine and its credit."
+msgstr ""
+
+msgid "Choose your language"
+msgstr ""
+
+msgid "Search a language"
+msgstr ""
+
+msgid "No language found"
+msgstr ""
+
+msgid "Pills"
+msgstr ""
+
+msgid "A rounded button for each language."
+msgstr ""
+
+msgid "Segmented buttons"
+msgstr ""
+
+msgid "One bar, the current language stands out."
+msgstr ""
+
+msgid "Tabs"
+msgstr ""
+
+msgid "A line under the current language."
+msgstr ""
+
+msgid "Plain text"
+msgstr ""
+
+msgid "Only the names, like the links of your menu."
+msgstr ""
+
+msgid "Codes"
+msgstr ""
+
+msgid "EN / IT / DE: very little space."
+msgstr ""
+
+msgid "Round flags"
+msgstr ""
+
+msgid "Only flags, a ring around the current one."
+msgstr ""
+
+msgid "Two-language switch"
+msgstr ""
+
+msgid "One tap to the other language."
+msgstr ""
+
+msgid "Cards"
+msgstr ""
+
+msgid "A tile for each language, for a page."
+msgstr ""
+
+msgid "Many languages under each other, for a footer."
+msgstr ""
+
+msgid "List"
+msgstr ""
+
+msgid "One language per line, for a sidebar."
+msgstr ""
+
+msgid "Drop-down"
+msgstr ""
+
+msgid "The current language, the others in a list."
+msgstr ""
+
+msgid "Flag and code"
+msgstr ""
+
+msgid "A small button that opens the full names."
+msgstr ""
+
+msgid "Globe"
+msgstr ""
+
+msgid "Only an icon: the smallest of all."
+msgstr ""
+
+msgid "Tab at the edge"
+msgstr ""
+
+msgid "Always at hand on the side of the screen."
+msgstr ""
+
+msgid "Accordion"
+msgstr ""
+
+msgid "Opens in place, for phone menus and sidebars."
+msgstr ""
+
+msgid "Full-screen window"
+msgstr ""
+
+msgid "All the languages on one page, with a search."
+msgstr ""
+
+msgid "Side panel"
+msgstr ""
+
+msgid "Slides in from the side."
+msgstr ""
+
+msgid "Bottom sheet"
+msgstr ""
+
+msgid "Rises from the bottom on phones, a small window on computers."
+msgstr ""
+
+msgid "Reset this group"
+msgstr ""
+
+msgid "With your languages this design opens from a button in this place: there would be no room for all of them in a row."
+msgstr ""
+
+msgid "This switch is for two languages. You have more, so «Segmented buttons» is used instead."
+msgstr ""
+
+msgid "The tab lives at the edge of the screen: choose a «Floating» place. In any other place it becomes a drop-down."
+msgstr ""
+
+msgid "Every language is one tap away. It works without JavaScript."
+msgstr ""
+
+msgid "The languages open from a button. Without JavaScript the list opens all the same."
+msgstr ""
+
+msgid "Opening your home page as on a phone…"
+msgstr ""
+
+msgid "Good: the languages are in your phone menu. We opened it on your home page and saw them."
+msgstr ""
+
+msgid "Good: on a phone the languages are already in view, without opening the menu."
+msgstr ""
+
+msgid "Your phone menu opens, but the languages are not in it: your theme shows another menu there."
+msgstr ""
+
+msgid "We could not find or open the phone menu of your theme on the home page, so we cannot say if the languages are in it. Look at the page on your phone."
+msgstr ""
+
+msgid "The home page did not load in the check. Look at the page on your phone."
+msgstr ""
+
+msgid "What you can do:"
+msgstr ""
+
+msgid "Under «Also in these menus», above, tick the menu your theme shows on phones."
+msgstr ""
+
+msgid "In Appearance → Menus, add the «Language switcher» item to that menu."
+msgstr ""
+
+msgid "In the Site Editor, look at which Navigation block the phone menu uses, and choose it under «Which menu»."
+msgstr ""
+
+msgid "Or let the switcher float on phones: it is always there, whatever the theme does."
+msgstr ""
+
+msgid "Float on phones"
+msgstr ""
+
+msgid "Done: on phones the switcher floats too. Save to keep it."
+msgstr ""
+
+msgid "All the languages in view"
+msgstr ""
+
+msgid "They open from a button"
+msgstr ""
+
+msgid "They open in a window"
+msgstr ""
+
+#: assets/js/switcher-block.js
+msgid "Design"
+msgstr ""
+
+msgid "Pick a design, choose the place below, save: done. The live preview shows it before you save."
+msgstr ""
+
+msgid "Every design is made of real links that visitors and search engines can follow, works with the keyboard and with screen readers, and takes the font of your theme. «Classic» is the switcher as it has always been: choose it to go back."
+msgstr ""
+
+#: assets/js/switcher-block.js
+msgid "Classic"
+msgstr ""
+
+msgid "The layouts of the «Style» card below."
+msgstr ""
+
+msgid "Phone menu (☰)"
+msgstr ""
+
+msgid "On phones most themes hide the menu behind the ☰ button. The languages go in there too, with a form made for fingers. The check opens your real home page as a phone does, presses ☰ and looks for the languages: it says honestly what it sees."
+msgstr ""
+
+msgid "Check my phone menu"
+msgstr ""
+
+msgid "Form in the phone menu"
+msgstr ""
+
+msgid "Automatic, from the design"
+msgstr ""
+
+msgid "Row of flags"
+msgstr ""
+
+msgid "Where in the phone menu"
+msgstr ""
+
+msgid "As in the header"
+msgstr ""
+
+msgid "At the top"
+msgstr ""
+
+msgid "At the bottom"
+msgstr ""
+
+msgid "After an item…"
+msgstr ""
+
+msgid "After this item"
+msgstr ""
+
+msgid "Float on phones too"
+msgstr ""
+
+msgid "The way out when the theme keeps its phone menu for itself: on phones the switcher also floats in the bottom corner. On computers it stays only in the header."
+msgstr ""
+
+msgid "What each language shows"
+msgstr ""
+
+msgid "names, code, flag"
+msgstr ""
+
+msgid "Tick what you want to see, in any combination. With nothing ticked, each design shows what suits it."
+msgstr ""
+
+msgid "Its own name (Deutsch)"
+msgstr ""
+
+msgid "Name in the language of the page (German, Tedesco…)"
+msgstr ""
+
+msgid "English name (German)"
+msgstr ""
+
+msgid "Code (DE)"
+msgstr ""
+
+msgid "Your server has no «intl» extension of PHP, so the name in the language of the page is not available: the language’s own name is shown instead."
+msgstr ""
+
+msgid "Order and hidden languages"
+msgstr ""
+
+msgid "which come first, which stay out"
+msgstr ""
+
+msgid "Drag a language, or use the arrows. Untick one to keep it out of the switcher: its pages stay online and in search engines. The language being read is always shown."
+msgstr ""
+
+msgid "shape and size"
+msgstr ""
+
+msgid "For every flag of this switcher. Your own flags, chosen in «Languages», take the same shape."
+msgstr ""
+
+msgid "Shape"
+msgstr ""
+
+msgid "As in the design"
+msgstr ""
+
+msgid "Rectangle"
+msgstr ""
+
+msgid "Rounded rectangle"
+msgstr ""
+
+msgid "Square"
+msgstr ""
+
+msgid "Circle"
+msgstr ""
+
+msgid "Width in pixels"
+msgstr ""
+
+msgid "Button and search"
+msgstr ""
+
+msgid "for the designs that open"
+msgstr ""
+
+msgid "What the button says before it is opened, and when a search field helps to find a language."
+msgstr ""
+
+msgid "The button shows"
+msgstr ""
+
+msgid "Flag and current language"
+msgstr ""
+
+msgid "Globe only"
+msgstr ""
+
+msgid "Globe and code"
+msgstr ""
+
+msgid "Globe and current language"
+msgstr ""
+
+msgid "Globe and a word"
+msgstr ""
+
+msgid "A word"
+msgstr ""
+
+msgid "The word"
+msgstr ""
+
+msgid "Automatic: from 10 languages"
+msgstr ""
+
+msgid "Always"
+msgstr ""
+
+msgid "Never"
+msgstr ""
+
+#: assets/js/switcher-block.js
+msgid "Same as on the computer"
+msgstr ""
+
+msgid "Another design on phones"
+msgstr ""
+
+msgid "below 783 pixels"
+msgstr ""
+
+msgid "For example a row of names on the computer and a bottom sheet on the phone. In the header the phone has the ☰ menu, with its own form in «Placement»."
+msgstr ""
+
+#: assets/js/switcher-block.js
+msgid "Design on phones"
+msgstr ""
+
+msgid "its own colours"
+msgstr ""
+
+msgid "The language being read stands out by itself. Give it your colours here; if you choose only the background, the text is made readable for you."
+msgstr ""
+
+msgid "Dark colours"
+msgstr ""
+
+msgid "for dark sites and dark devices"
+msgstr ""
+
+msgid "«Follow the device» uses these colours when the visitor’s phone or computer is in dark mode: choose it only if your theme turns dark too."
+msgstr ""
+
+msgid "Use dark colours"
+msgstr ""
+
+msgid "Follow the device"
+msgstr ""
+
+msgid "Space"
+msgstr ""
+
+msgid "between and inside the languages"
+msgstr ""
+
+msgid "On phones every language stays at least 44 pixels tall, so it is easy to touch."
+msgstr ""
+
+msgid "Between the languages (pixels)"
+msgstr ""
+
+msgid "Inside each language"
+msgstr ""
+
+msgid "Normal"
+msgstr ""
+
+msgid "Compact"
+msgstr ""
+
+msgid "Roomy"
+msgstr ""
+
+#: assets/js/switcher-block.js
+msgid "Profile"
+msgstr ""
+
+#: assets/js/switcher-block.js
+msgid "As on the Switcher screen"
+msgstr ""
+
+#. translators: 1: name of the site, 2: how many.
+#: src/Suggestions.php
+#, php-format
+msgid "[%1$s] Translation suggestions waiting: %2$d"
+msgstr ""
+
+#: src/Suggestions.php
+msgid "Your visitors have suggested better translations. Nothing changes on your site until you approve them."
+msgstr ""
+
+#: src/Suggestions.php
+msgid "You asked for this e-mail in TranslateRocket → Visitor suggestions, where you can switch it off."
+msgstr ""
+
+#: src/Frontend/SuggestButton.php
+msgid "Suggest a better translation"
+msgstr ""
+
+#: src/Frontend/SuggestButton.php
+msgid "Choose on the page the sentence you would improve."
+msgstr ""
+
+#: src/Frontend/SuggestButton.php
+msgid "Previous sentence"
+msgstr ""
+
+#: src/Frontend/SuggestButton.php
+msgid "Next sentence"
+msgstr ""
+
+#: src/Frontend/SuggestButton.php
+msgid "Choose this sentence"
+msgstr ""
+
+#: src/Frontend/SuggestButton.php
+msgid "On this page there is no sentence you can improve here."
+msgstr ""
+
+#: src/Frontend/SuggestButton.php
+msgid "You cannot suggest anything for this text. Choose one of the marked sentences."
+msgstr ""
+
+#: src/Frontend/SuggestButton.php
+msgid "Original text"
+msgstr ""
+
+#: src/Frontend/SuggestButton.php
+msgid "Translation now"
+msgstr ""
+
+#: src/Frontend/SuggestButton.php
+msgid "Not translated yet"
+msgstr ""
+
+#: src/Frontend/SuggestButton.php
+msgid "Your translation"
+msgstr ""
+
+#: src/Frontend/SuggestButton.php
+msgid "Keep the numbers in brackets, like [1]: they hold the place of a link or of a formatted word. You can move them."
+msgstr ""
+
+#: src/Frontend/SuggestButton.php
+msgid "A note for the site (optional)"
+msgstr ""
+
+#: src/Frontend/SuggestButton.php
+msgid "Please do not write personal data. You are not asked who you are, and nothing about you is kept with the suggestion."
+msgstr ""
+
+#: src/Frontend/SuggestButton.php
+msgid "Send the suggestion"
+msgstr ""
+
+#: src/Frontend/SuggestButton.php
+msgid "Another sentence"
+msgstr ""
+
+#: src/Frontend/SuggestButton.php
+msgid "Thank you! Whoever runs this site will read your suggestion. The page stays as it is until they approve it."
+msgstr ""
+
+#: src/Frontend/SuggestButton.php
+msgid "Write your translation first."
+msgstr ""
+
+#: src/Frontend/SuggestButton.php
+msgid "This is much longer than the original. Please shorten it."
+msgstr ""
+
+#: src/Frontend/SuggestButton.php
+msgid "Only plain text, please: no HTML, no code."
+msgstr ""
+
+#: src/Frontend/SuggestButton.php
+msgid "Please do not add links or e-mail addresses."
+msgstr ""
+
+#: src/Frontend/SuggestButton.php
+msgid "A number in brackets is missing or repeated. Each one must be there exactly as in the original, like [1]…[/1]."
+msgstr ""
+
+#. translators: %s and {name} are examples to be left as they are.
+#: src/Frontend/SuggestButton.php
+msgid "Keep the parts like %s or {name} exactly as they are in the original: the site fills them in."
+msgstr ""
+
+#: src/Frontend/SuggestButton.php
+msgid "This is the same as the translation now. Write what you would change."
+msgstr ""
+
+#: src/Frontend/SuggestButton.php
+msgid "The note is too long."
+msgstr ""
+
+#: src/Frontend/SuggestButton.php
+msgid "That was very quick. Wait a few seconds and send it again."
+msgstr ""
+
+#: src/Frontend/SuggestButton.php
+msgid "This sentence has changed, or the page has been open for a long time. Choose the sentence again."
+msgstr ""
+
+#: src/Frontend/SuggestButton.php
+msgid "You have sent many suggestions, thank you. Please go on a little later."
+msgstr ""
+
+#: src/Frontend/SuggestButton.php
+msgid "The site has many suggestions to read for now. Please try again another day."
+msgstr ""
+
+#: src/Frontend/SuggestButton.php
+msgid "It did not work. Please try again."
+msgstr ""
+
+#: src/Admin/SuggestionsPage.php
+msgid "Visitor suggestions"
+msgstr ""
+
+#. translators: %d: number of suggestions
+#: src/Admin/SuggestionsPage.php
+#, php-format
+msgid "Waiting for you: %d"
+msgstr ""
+
+#: src/Admin/SuggestionsPage.php
+msgid "That suggestion is no longer in the list: perhaps somebody already answered it."
+msgstr ""
+
+#: src/Admin/SuggestionsPage.php
+msgid "The original sentence is no longer on your site, so there is nothing to translate. You can discard this suggestion."
+msgstr ""
+
+#: src/Admin/SuggestionsPage.php
+msgid "This language is no longer on your site."
+msgstr ""
+
+#: src/Admin/SuggestionsPage.php
+msgid "You excluded this text from translation, or fixed it in the glossary. Change it there, or discard this suggestion."
+msgstr ""
+
+#: src/Admin/SuggestionsPage.php
+msgid "The translation changed while you were deciding. It is shown again below as it is now: look at it before approving."
+msgstr ""
+
+#: src/Admin/SuggestionsPage.php
+msgid "Not saved: every mark such as <1>…</1> must be there once, as in the original, because it holds the place of a link or a formatted word."
+msgstr ""
+
+#: src/Admin/SuggestionsPage.php
+msgid "Approved: your visitors read it from now on."
+msgstr ""
+
+#: src/Admin/SuggestionsPage.php
+msgid "Discarded. Your translation stays as it was."
+msgstr ""
+
+#: src/Admin/SuggestionsPage.php
+msgid "Saved. The button is on your translated pages."
+msgstr ""
+
+#: src/Admin/SuggestionsPage.php
+msgid "Saved. The button is not shown on your site."
+msgstr ""
+
+#. translators: %d: how many.
+#: src/Admin/SuggestionsPage.php
+#, php-format
+msgid "Approved: %d."
+msgstr ""
+
+#. translators: %d: how many.
+#: src/Admin/SuggestionsPage.php
+#, php-format
+msgid "Left in the list: %d. Their translation changed after the suggestion, or something else needs your eyes: look at them one by one."
+msgstr ""
+
+#. translators: %d: how many.
+#: src/Admin/SuggestionsPage.php
+#, php-format
+msgid "Discarded: %d."
+msgstr ""
+
+#: src/Admin/SuggestionsPage.php
+msgid "Tick at least one suggestion first."
+msgstr ""
+
+#: src/Admin/SuggestionsPage.php
+msgid "Choose at least one language: until then the button is not shown."
+msgstr ""
+
+#: src/Admin/SuggestionsPage.php
+msgid "This screen had been open for too long. Nothing was changed: please do it again."
+msgstr ""
+
+#: src/Admin/SuggestionsPage.php
+msgid "On your translated pages a small button lets a visitor choose a sentence and write a better translation. No account is needed. The proposals arrive here, and nothing changes on your site until you approve them. Visitors never see what others proposed. No name, e-mail or IP address is kept."
+msgstr ""
+
+#: src/Admin/SuggestionsPage.php
+msgid "Your readers often know their language better than a machine: let them tell you, and decide yourself."
+msgstr ""
+
+#: src/Admin/SuggestionsPage.php
+msgid "Another translation plugin is active, so visitors do not see your TranslateRocket pages yet, nor this button."
+msgstr ""
+
+#: src/Admin/SuggestionsPage.php
+msgid "The button on your site"
+msgstr ""
+
+#: src/Admin/SuggestionsPage.php
+msgid "Choose the languages of your site first: the button is shown only on translated pages."
+msgstr ""
+
+#: src/Admin/SuggestionsPage.php
+msgid "Let visitors suggest a better translation"
+msgstr ""
+
+#: src/Admin/SuggestionsPage.php
+msgid "In these languages"
+msgstr ""
+
+#: src/Admin/SuggestionsPage.php
+msgid "(offline: visitors do not see it yet)"
+msgstr ""
+
+#: src/Admin/SuggestionsPage.php
+msgid "Corner of the page"
+msgstr ""
+
+#: src/Admin/SuggestionsPage.php
+msgid "In a language read from right to left the corners are swapped by themselves. If the language switcher or the chat is in the same corner, the button moves above it."
+msgstr ""
+
+#: src/Admin/SuggestionsPage.php
+msgid "Pages without the button (optional)"
+msgstr ""
+
+#: src/Admin/SuggestionsPage.php
+msgid "One address per line, without the language: /contact/ counts in every language. An asterisk stands for anything: /shop/* is the shop and all its pages. The cart, the checkout, the account, private pages and pages with a password never have it."
+msgstr ""
+
+#: src/Admin/SuggestionsPage.php
+msgid "Send me an e-mail when new suggestions arrive, once a day at most"
+msgstr ""
+
+#: src/Admin/SuggestionsPage.php
+msgid "To this address"
+msgstr ""
+
+#: src/Admin/SuggestionsPage.php
+msgid "Empty: the address of the site in Settings → General."
+msgstr ""
+
+#. translators: 1: days, 2: days.
+#: src/Admin/SuggestionsPage.php
+#, php-format
+msgid "Suggestions without an answer are deleted after %1$d days, the answered ones after %2$d."
+msgstr ""
+
+#: src/Admin/SuggestionsPage.php
+msgid "Waiting for you"
+msgstr ""
+
+#: src/Admin/SuggestionsPage.php
+msgid "Nothing to read for now. When a visitor suggests a translation you find it here."
+msgstr ""
+
+#: src/Admin/SuggestionsPage.php
+msgid "Filter by language"
+msgstr ""
+
+#: src/Admin/SuggestionsPage.php
+msgid "Select all on this page"
+msgstr ""
+
+#: src/Admin/SuggestionsPage.php
+msgid "Approve selected"
+msgstr ""
+
+#: src/Admin/SuggestionsPage.php
+msgid "Discard selected"
+msgstr ""
+
+#. translators: %d: how many visitors wrote the same words.
+#: src/Admin/SuggestionsPage.php
+#, php-format
+msgid "Proposed %d times"
+msgstr ""
+
+#: src/Admin/SuggestionsPage.php
+msgid "See the page"
+msgstr ""
+
+#: src/Admin/SuggestionsPage.php
+msgid "The translation has changed since the visitor wrote this. Compare the proposal with the one of today."
+msgstr ""
+
+#: src/Admin/SuggestionsPage.php
+msgid "Today"
+msgstr ""
+
+#: src/Admin/SuggestionsPage.php
+msgid "When proposed"
+msgstr ""
+
+#: src/Admin/SuggestionsPage.php
+msgid "Proposed"
+msgstr ""
+
+#: src/Admin/SuggestionsPage.php
+msgid "Correct it first"
+msgstr ""
+
+#: src/Admin/SuggestionsPage.php
+msgid "Your version"
+msgstr ""
+
+#: src/Admin/SuggestionsPage.php
+msgid "Keep the marks such as <1>…</1>: they hold the place of a link or a formatted word. You can move them."
+msgstr ""
+
+#: src/Admin/SuggestionsPage.php
+msgid "Save my version"
+msgstr ""
+
+#: src/Admin/Overview.php
+msgid "Visitors suggest a better translation"
+msgstr ""
+
+#: src/Admin/Overview.php
+msgid "A small button on your translated pages: a visitor who finds a clumsy sentence chooses it and writes a better one, with no account. You find the proposals in a list and approve, correct or discard them. Nothing changes on your site until you approve."
+msgstr ""
+
+#: src/Admin/Overview.php
+msgid "On, nothing waiting"
+msgstr ""
+
+#: src/Admin/Overview.php
+msgid "Off: turn it on when you like"
+
+#: assets/js/qr-block.js src/Admin/QrPage.php src/Qr/Style.php
+msgid "Dots"
+msgstr ""
+
+#: src/Qr/Style.php
+msgid "Your colours"
+msgstr ""
+
+#: src/Qr/Style.php
+msgid "With your logo"
+msgstr ""
+
+#: src/Qr/Style.php
+msgid "Framed"
+msgstr ""
+
+#: src/Qr/Style.php
+msgid "Card to print"
+msgstr ""
+
+#: src/Qr/Style.php
+msgid "With the languages"
+msgstr ""
+
+#: src/Qr/Picture.php
+msgid "The colours are too close to each other: phones cannot read this code. Choose a darker colour, or a lighter background."
+msgstr ""
+
+#: src/Qr/Picture.php
+msgid "Low contrast: some phones may struggle, above all in poor light. A darker colour is safer."
+msgstr ""
+
+#: src/Qr/Picture.php
+msgid "Light code on a dark background: recent phones read it, older ones and many scanner apps do not. Dark on light is safer."
+msgstr ""
+
+#: src/Qr/Picture.php
+msgid "The empty margin is smaller than the standard asks (4 squares). It works only if what is printed around the code is plain and of the same colour as its background."
+msgstr ""
+
+#. translators: %s: a width in centimetres, e.g. 2.5.
+#: src/Qr/Picture.php
+#, php-format
+msgid "At this size the squares are very small. Print it at least %s cm wide."
+msgstr ""
+
+#. translators: %s: title of a page.
+#: src/Frontend/QrCode.php
+#, php-format
+msgid "QR code: %s"
+msgstr ""
+
+#: assets/js/qr-block.js src/Admin/Admin.php src/Admin/QrPage.php
+msgid "QR code"
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "Checked: the code has been read back and it is right."
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "This picture could not be read back, so it is not offered. Change the colours or the style."
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "Something went wrong. Reload the page and try again."
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "No page found."
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "The code could not be made."
+msgstr ""
+
+#. translators: 1: width, 2: height in centimetres, 3: a distance in centimetres.
+#: src/Admin/QrPage.php
+#, php-format
+msgid "%1$s × %2$s cm on paper, read from up to about %3$s cm away."
+msgstr ""
+
+#. translators: %d: number of a page.
+#: src/Admin/QrPage.php
+#, php-format
+msgid "Page %d (no title)"
+msgstr ""
+
+#. translators: %s: name of a language.
+#: src/Admin/QrPage.php
+#, php-format
+msgid "It opens the page in: %s."
+msgstr ""
+
+#. translators: %s: name of a language.
+#: src/Admin/QrPage.php
+#, php-format
+msgid "Today it opens the page in %s only: no translation of this page is online yet. The code needs no change when they are."
+msgstr ""
+
+#. translators: 1: names of languages, 2: the language of the site.
+#: src/Admin/QrPage.php
+#, php-format
+msgid "It opens the page in: %1$s. A phone in any other language gets %2$s."
+msgstr ""
+
+#. translators: %s: address of the site.
+#: src/Admin/QrPage.php
+#, php-format
+msgid "This is a test address (%s): do not print this code, make it again on the real site."
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "This page is not online yet. The code is already the final one: it will work as soon as you publish the page."
+msgstr ""
+
+#. translators: %s: name of a language.
+#: src/Admin/QrPage.php
+#, php-format
+msgid "This page is not online in %s yet: until it is, the code opens the original. No need to print it again later."
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "There is no picture to put in the middle: choose one under Advanced, or set the site icon in Settings → General. PNG, JPG or WebP, up to 300 KB."
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "A code to print on menus, signs, packaging or business cards. One code is enough for every language: whoever scans it gets the page in the language of their phone. The code is made on your site: no outside service, no expiry, no limit."
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "One code to print, and everybody reads the page in their own language."
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "Publish a page first: its code will be here."
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "1. The page"
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "Pages found"
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "Write a few letters of its title."
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "2. The language it opens"
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "«The phone's language» is one code for everybody: it opens the best translation there is for each phone, and the original when there is none. A code for one language always opens that one: useful on a sheet already written in that language."
+msgstr ""
+
+#: assets/js/qr-block.js src/Admin/QrPage.php
+msgid "The phone's language"
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "the phone's language, one code for everybody"
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "3. The style"
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "4. Download"
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "Before you print many of them"
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "The code keeps working if you"
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "change the title, the text or the address (slug) of the page;"
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "change a translation, or add a language: old codes open the new language too;"
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "deactivate TranslateRocket: the page still opens, but only in the original language."
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "The code stops working if you"
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "change the domain without sending the old one to the new one;"
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "delete the page, or make it again as a new page: change the one you have instead;"
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "move the content to a new WordPress where the pages get new numbers."
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "Always print one copy first and scan it with two different phones."
+msgstr ""
+
+#: assets/js/qr-block.js src/Admin/QrPage.php
+msgid "As in the style"
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "Low (about 7% can be damaged)"
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "Medium (about 15%)"
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "High (about 25%)"
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "Highest (about 30%)"
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "The language of the code"
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "Advanced: colours, shapes, words, logo"
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "The code"
+msgstr ""
+
+#: assets/js/qr-block.js src/Admin/QrPage.php
+msgid "Corners and frame"
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "Back to the colours of the style"
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "Shapes"
+msgstr ""
+
+#: assets/js/qr-block.js src/Admin/QrPage.php
+msgid "Squares"
+msgstr ""
+
+#: assets/js/qr-block.js src/Admin/QrPage.php
+msgid "Corners"
+msgstr ""
+
+#: assets/js/qr-block.js src/Admin/QrPage.php
+msgid "Round centre"
+msgstr ""
+
+#: assets/js/qr-block.js src/Admin/QrPage.php
+msgid "Error correction"
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "How much of the code can be dirty, scratched or covered and still be read. More correction means more and smaller squares. With a logo it is always the highest."
+msgstr ""
+
+#: assets/js/qr-block.js src/Admin/QrPage.php
+msgid "Empty margin (squares)"
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "The empty space around the code tells the phone where it begins. The standard asks for 4 squares: less only on a plain background of the same colour."
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "Words"
+msgstr ""
+
+#: assets/js/qr-block.js src/Admin/QrPage.php
+msgid "Words under the code"
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "«Scan me» and the like. Written in the language of your site, they come out translated when your site already has their translation; otherwise write them here in the language you need. A dash (-) means no words."
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "Language of the words"
+msgstr ""
+
+#: assets/js/qr-block.js src/Admin/QrPage.php
+msgid "Title on the card"
+msgstr ""
+
+#: assets/js/qr-block.js src/Admin/QrPage.php
+msgid "Text on the card"
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "Logo in the middle"
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "The style «With your logo» uses the icon of your site. Any style can have a picture: it stays small enough for the code to be read."
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "Printed width (cm)"
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "Download PNG"
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "Download SVG"
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "PNG for Word, e-mail and most printers. SVG for a graphic designer or a print shop: sharp at any size."
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "Show it on a page of the site"
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "In the block editor add «TranslateRocket QR code», or paste this shortcode:"
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "The address inside the code:"
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "Copy the address"
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "QR code of this page"
+msgstr ""
+
+#: assets/js/qr-block.js src/Admin/QrPage.php
+msgid "The language it opens"
+msgstr ""
+
+#: src/Admin/QrPage.php
+msgid "Colours, words, logo and everything else"
+msgstr ""
+
+#: assets/js/qr-block.js
+msgid "TranslateRocket QR code"
+msgstr ""
+
+#: assets/js/qr-block.js
+msgid "A QR code of the page: whoever scans it reads the page in their own language."
+msgstr ""
+
+#: assets/js/qr-block.js
+msgid "The language of the page it is on"
+msgstr ""
+
+#: assets/js/qr-block.js
+msgid "A dash (-) means no words."
+msgstr ""
+
+#: assets/js/qr-block.js
+msgid "Number of another page (ID)"
+msgstr ""
+
+#: assets/js/qr-block.js
+msgid "Empty: the page this block is on."
+msgstr ""
+
+#: assets/js/qr-block.js
+msgid "Colour of the code"
+
+msgstr ""
+
+#: src/RunGuard.php
+msgid "Automation"
+msgstr ""
+
+#: src/Cache.php
+msgid "Pro"
+msgstr ""
+
+#: assets/js/countdown-block.js
+msgid "Background"
+msgstr ""
+
+#: src/Admin/SuggestionsPage.php
+msgid "Bottom left"
+msgstr ""
+
+#: src/Admin/SuggestionsPage.php
+msgid "Bottom right"
+msgstr ""
+
+#: src/Frontend/Switcher.php
+msgid "Floating switcher"
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "Hover"
+msgstr ""
+
+#: src/Cli.php
+msgid "Position"
+msgstr ""
+
+#: src/Admin/CountdownPage.php
+msgid "Rounded"
+msgstr ""
+
+#: src/Qr/Picture.php
+msgid "Top left"
+msgstr ""
+
+#: src/Cache.php
+msgid "missing"
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "Menu background"
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "Open this phrase in Google Translate"
+msgstr ""
+
+#: src/Frontend/Search.php
+msgid "Results"
+msgstr ""
+
+#: src/Translator.php
+msgid "MyMemory's free daily limit is reached. The rest is translated when you press the button again tomorrow — or now, in Chrome or Edge on a computer, or with a free AI key."
+msgstr ""
+
+#: src/Admin/OneClick.php
+msgid "No language could be translated yet: the free daily limit was already reached."
+msgstr ""
+
+#: src/Admin/OneClick.php
+msgid "Online now: %1$s. %2$s languages wait for the next run and stay hidden from visitors until then."
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "The AI took too long to answer a large request: the translation goes on by itself with smaller requests. Keep this page open."
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "The engine asked for a short pause (its limit of requests per minute): the translation goes on by itself in %d seconds. Keep this page open."
+msgstr ""
+
+#: src/Admin/OneClick.php
+msgid "Saving the translations…"
+msgstr ""
+
+#: src/Admin/OneClick.php
+msgid "Done: translated into %1$s. Only you can see it for now, with Preview: %2$s still runs the languages of your public site. Deactivate %2$s and one button puts these translations online."
+msgstr ""
+
+#: src/Coexistence.php
+msgid "%s has no language set up, so TranslateRocket has taken over the translated pages — visible only to administrators for now."
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "%s already runs the languages of this site."
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "While it is active, TranslateRocket works side by side: it translates, but only you see the result, with Preview. Your visitors keep seeing %s."
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "Its languages now: %s."
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "Two ways: import its translations into TranslateRocket, or deactivate %s and let TranslateRocket put your languages online."
+msgstr ""
+
+#: src/Admin/OneClick.php
+msgid "Shows you a preview"
+msgstr ""
+
+#: src/Admin/OneClick.php
+msgid "%s keeps your public site"
+msgstr ""
+
+#: src/Admin/OneClick.php
+msgid "A big site: about %s pages."
+msgstr ""
+
+#: src/Admin/OneClick.php
+msgid "About %1$s sentences are still to translate. The translator in this browser does one sentence at a time and works only while this tab is open: roughly %2$s hours."
+msgstr ""
+
+#: src/Admin/OneClick.php
+msgid "The translator in this browser does one sentence at a time and works only while this tab is open: for a site this size, many hours, often days."
+msgstr ""
+
+#: src/Admin/OneClick.php
+msgid "Much faster: a free AI key translates many sentences at once."
+msgstr ""
+
+#: src/Admin/OneClick.php
+msgid "Each language goes online as soon as it is finished; until then your visitors see the site as it is now."
+msgstr ""
+
+#: src/Admin/OneClick.php
+msgid "Your pages were read less than a day ago: going straight to translating."
+msgstr ""
+
+#: src/Admin/OneClick.php
+msgid "about %s minutes left at this pace"
+msgstr ""
+
+#: src/Admin/OneClick.php
+msgid "about %s hours left at this pace, with this tab open"
+msgstr ""
+
+#: src/Admin/OneClick.php
+msgid "about %s minutes to read the other pages"
+msgstr ""
+
+#: src/Admin/OneClick.php
+msgid "about %s hours to read the other pages, then the translation starts"
+msgstr ""
+
+#: src/Admin/OneClick.php
+msgid "%s is translated: see it with Preview."
+msgstr ""
+
+#: src/Admin/OneClick.php
+msgid "%s is online: your visitors can see it now."
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "Your site has about %s pages, so the free way without a key takes a long time — many hours, with the tab open. A free AI key in «More options» goes much faster."
+msgstr ""
+
+#: src/Frontend/Preview.php
+msgid "Preview: %s is not online yet. Only you see this page in this language; visitors still get your site as before."
+msgstr ""
+
+#: src/Admin/PremiumNote.php
+msgid "For companies and agencies: a history of every change with the way back, external collaborators without an account, a temporary support access with a log, a domain for each language, and OVHcloud AI, hosted in Europe, with no key."
+msgstr ""
+
+#: src/Admin/PremiumNote.php
+msgid "Working with a translator or an agency? With Premium you send them a secret link: no account, only the pages you choose, and nothing goes online before you approve it."
+msgstr ""
+
+#: src/Admin/PremiumNote.php
+msgid "With Premium each language can have its own domain: mysite.de instead of mysite.com/de/."
+msgstr ""
+
+#: src/Admin/PremiumNote.php
+msgid "With Premium you can give support a temporary access that opens only the translation tools and keeps a log of every visit: no password to share."
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "Address not translated yet"
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "It works in the background with WP-Cron: it starts about a minute after you switch this on and save, makes the addresses a few seconds at a time until every page is done, then looks again every hour for pages translated since. A page gets its address once its title is translated; a title that stays the same in a language (a name) keeps the original address. WP-Cron runs when someone opens the site. The Translations list shows each page's address."
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "WP-Cron is switched off on this site (DISABLE_WP_CRON): the addresses are made only when your server runs wp-cron.php."
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "The last pass is more than two hours late: WP-Cron does not seem to run on this site."
+msgstr ""
+
+#: src/Admin/AutoPage.php
+msgid "Stop the translation running now"
+msgstr ""
+
+#: src/Admin/OneClick.php
+msgid "Your site is now in %s, but not all of it yet."
+msgstr ""
+
+#: src/Admin/OneClick.php
+msgid "To finish today, for free: an AI key translates the rest in a few minutes."
+msgstr ""
+
+#: src/Admin/OneClick.php
+msgid "TranslateRocket reads your pages the way a visitor opens them. A security plugin, a firewall of your hosting or a maintenance mode can stop it. Open your home page in a new tab to check that it shows, then press «Translate my site» again. If it still finds nothing, write to us with «Help» and we will look at it."
+msgstr ""
+
+#: src/Admin/PremiumNote.php
+msgid "Double-checked translation"
+msgstr ""
+
+#: src/Admin/PremiumNote.php
+msgid "Two or three translators of different families on every sentence, with your own keys"
+msgstr ""
+
+#: src/Admin/PremiumNote.php
+msgid "Free checks on every version: numbers, prices, opening times, links, e-mail addresses, HTML, protected names, glossary, form of address"
+msgstr ""
+
+#: src/Admin/PremiumNote.php
+msgid "An AI judge only for the sentences where the translators disagree, with the reason"
+msgstr ""
+
+#: src/Admin/PremiumNote.php
+msgid "A confidence score for every sentence: the doubtful ones wait for you in a «To review» list"
+msgstr ""
+
+#: src/Admin/PremiumNote.php
+msgid "The site translated by itself"
+msgstr ""
+
+#: src/Admin/PremiumNote.php
+msgid "A page translated in the background as soon as you publish or update it"
+msgstr ""
+
+#: src/Admin/PremiumNote.php
+msgid "The whole site kept translated, with a weekly report"
+msgstr ""
+
+#: src/Admin/PremiumNote.php
+msgid "The cost shown before you translate, and a recheck of what is already translated"
+msgstr ""
+
+#: src/Admin/PremiumNote.php
+msgid "The AI built into Chrome, with no key"
+msgstr ""
+
+#: src/Admin/PremiumNote.php
+msgid "It weighs the sentences in «To review» and helps you choose"
+msgstr ""
+
+#: src/Admin/PremiumNote.php
+msgid "It points out typos in your original texts"
+msgstr ""
+
+#: src/Admin/PremiumNote.php
+msgid "It runs on your computer: the texts do not leave it"
+msgstr ""
+
+#: src/Admin/PremiumNote.php
+msgid "SEO and addresses"
+msgstr ""
+
+#: src/Admin/PremiumNote.php
+msgid "Addresses not found, per language: a similar page proposed, and a 301 in one click"
+msgstr ""
+
+#: src/Admin/PremiumNote.php
+msgid "A domain for each language: mysite.de instead of mysite.com/de/"
+msgstr ""
+
+#: src/Admin/PremiumNote.php
+msgid "For companies and agencies"
+msgstr ""
+
+#: src/Admin/PremiumNote.php
+msgid "A history of every change, with «Put back»"
+msgstr ""
+
+#: src/Admin/PremiumNote.php
+msgid "External translators with a secret link: no account, only the pages you choose"
+msgstr ""
+
+#: src/Admin/PremiumNote.php
+msgid "A temporary access for support, with a log of every visit"
+msgstr ""
+
+#: src/Admin/PremiumNote.php
+msgid "OVHcloud AI, hosted in Europe, with no key"
+msgstr ""
+
+#: src/Admin/PremiumNote.php
+msgid "What TranslateRocket Premium adds"
+msgstr ""
+
+#: src/Admin/PremiumNote.php
+msgid "Premium is a separate plugin that works next to this one, with your own keys. Nothing is taken away from the free plugin: it stays free, with everything it has today."
+msgstr ""
+
+#: src/Admin/PremiumNote.php
+msgid "With Premium, the translated addresses that answered «not found» are listed for each language, with a similar page proposed: one click and the address leads there with a 301."
+msgstr ""
+
+#: src/Admin/PremiumNote.php
+msgid "With Premium, two or three translators translate every sentence, free checks compare numbers, prices, links and names, and only the sentences in doubt wait for you in a «To review» list."
+msgstr ""
+
+#: src/Admin/PremiumNote.php
+msgid "The engine each language starts with: DeepL for German, an AI for Japanese, your choice"
+msgstr ""
+
+#: src/Admin/PremiumNote.php
+msgid "A monthly spending limit: when it is reached the paid engines stop until the 1st, the free ones go on"
+msgstr ""
+
+#: src/Admin/PremiumNote.php
+msgid "If you turn it on, it puts the best version on the site by itself, and every change can be undone with one click"
+msgstr ""
+
+#: src/Admin/PremiumNote.php
+msgid "It shortens SEO titles and descriptions that are too long for Google; nothing is saved until you click"
+msgstr ""
+
+#: src/Admin/PremiumNote.php
+msgid "Work files for professional translators (XLIFF, for Trados, memoQ, Phrase, OmegaT): download a language, upload it back"
+msgstr ""
+
+#: src/Admin/PremiumNote.php
+msgid "AI assistants (WordPress abilities, MCP) can read what is missing in each language and, if you allow it, save translations"
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "Text added by scripts"
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "A pop-up, a message after a click, a booking widget: some text is written by JavaScript only for visitors, so you never see it and it stays untranslated. With this on, the browser of a visitor reports such text from the pages in the language of your site, and it joins the sentences to translate once two different visitors reported the same one. Nothing with a number, an «@» or a link is taken, never from someone who is logged in, never on the cart, the checkout or the account. No translation engine is called."
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "Also collect the text that scripts show only to visitors"
+msgstr ""
+
+#: src/Admin/PremiumNote.php
+msgid "Languages your site does not have, translated in the browser of the visitor who asks for them: off until you turn it on"
+msgstr ""
+
+#: src/Admin/PremiumNote.php
+msgid "A one-line snippet for sites that are not WordPress (Shopify, Wix, static pages): this site translates them, with a daily cap and your spending limit"
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "Connection code"
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "The code your agency gave you for this site. Stored on your site only: it signs each request, and its secret part is never sent."
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "For a site looked after by a web agency. The agency runs TranslateRocket Premium on its own WordPress site and gives you a connection code: paste it here. Your sentences go to the agency's site, which translates them with its own engines and checks, and come back here. The translated pages stay on your site, each with its own address. Nothing is sent to translaterocket.com."
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "What your agency set for this site"
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "A connection code from your agency"
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "The WordPress site of your agency, and the engines it uses"
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "Server: %s."
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "Characters left this month: %s."
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "The server translates from %1$s, but this site is written in %2$s: it cannot translate it."
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "The server does not offer these languages of your site: %s. Ask your agency to add them, or they go to your next engine."
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "How it works for agencies ↗"
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "The translation server is busy: nothing is lost, the translation goes on by itself. You can close this page: it continues in the background."
+msgstr ""
+
+#: src/Admin/OneClick.php
+msgid "No language could be translated yet: your server could not reach the free translation service."
+msgstr ""
+
+#: src/Admin/OneClick.php
+msgid "The answer was: «%s». It is not a daily limit, so waiting until tomorrow will not change it: usually the hosting, a firewall or the country of the server blocks the connection. Two free ways do not need it: this page in Chrome or Edge on a computer, where the browser translates, or a free AI key."
+msgstr ""
+
+#: src/Admin/OneClick.php
+msgid "%s sentences are still waiting."
+msgstr ""
+
+#: src/Admin/OneClick.php
+msgid "Before you start: your server cannot reach the free translation service right now («%s»). Waiting will not help: usually the hosting, a firewall or the country of the server blocks the connection."
+msgstr ""
+
+#: src/Admin/OneClick.php
+msgid "Two free ways work without it: open this page in Chrome or Edge on a computer, where the browser translates, or use a free AI key."
+msgstr ""
+
+#: src/Admin/OneClick.php
+msgid "Help us fix it: send this error to the TranslateRocket developer."
+msgstr ""
+
+#: src/ModelWatch.php
+msgid "Only the error, the plugin, WordPress and PHP versions, the theme and the names of the other active plugins are sent. No site address, no content, no e-mail."
+msgstr ""
+
+#: src/ModelWatch.php
+msgid "Send the error"
+msgstr ""
+
+#: src/ModelWatch.php
+msgid "Sent, thank you. We read every report."
+msgstr ""
+
+#: src/ModelWatch.php
+msgid "It could not be sent. You can write to us with «Help»."
+msgstr ""
+
+#: src/Admin/OneClick.php
+msgid "Translate now, for free: let MyMemory know my e-mail (%s)"
+msgstr ""
+
+#: src/Admin/OneClick.php
+msgid "The free share of your server is used up for today, often by other sites on the same hosting. With your e-mail MyMemory gives you a share of your own, about 50,000 characters a day, starting now. Only the address is sent, with each sentence; you can remove it from this card at any time."
+msgstr ""
+
+#: src/Admin/OneClick.php
+msgid "Saved. Translating again now…"
+msgstr ""
+
+#: src/Admin/ConvertBox.php
+msgid "Check what would change"
+msgstr ""
+
+#: src/Admin/ConvertBox.php
+msgid "Convert this page"
+msgstr ""
+
+#: src/Plugin.php
+msgid "Convert to another language"
+msgstr ""
+
+#: src/Admin/ConvertBox.php
+msgid "Converted to %1$s on %2$s."
+msgstr ""
+
+#: src/Admin/ConvertBox.php
+msgid "For a site that must be in ONE language: the translation is written into the page itself, in place of the original text."
+msgstr ""
+
+#: src/Admin/ConvertBox.php
+msgid "Language to write"
+msgstr ""
+
+#: src/Admin/ConvertBox.php
+msgid "Nothing to replace yet: this page has no saved translation in this language. Translate it first, then come back."
+msgstr ""
+
+#: src/Admin/ConvertBox.php
+msgid "One page at a time here. The whole site in one go — products, categories, menus, widgets — is in TranslateRocket Premium."
+msgstr ""
+
+#: src/Admin/ConvertBox.php
+msgid "Put the original back"
+msgstr ""
+
+#: src/Admin/ConvertBox.php
+msgid "Put the original text back? What was written by the conversion is removed."
+msgstr ""
+
+#: src/Admin/ConvertBox.php
+msgid "Replace the original text of this page? A copy of the original is kept."
+msgstr ""
+
+#: src/Admin/ConvertBox.php
+msgid "Save or discard your changes first: the editor would write the old text back."
+msgstr ""
+
+#: src/Admin/ConvertBox.php
+msgid "The content has markup this function cannot rewrite safely: it will stay as it is."
+msgstr ""
+
+#: src/Admin/ConvertBox.php
+msgid "The original is back. Reloading the editor…"
+msgstr ""
+
+#: src/Admin/ConvertBox.php
+msgid "Tip: translate the page first, so nothing is left behind."
+msgstr ""
+
+#: src/Admin/ConvertBox.php
+msgid "Useful when you imported a template or products in another language and want this page to be in yours — not a second version of it. Only translations already saved are used (nothing is sent to a translation service now), your tags, links and images stay as they are, and a copy of the original is kept on the page: «Put the original back» restores it exactly. Texts that come from the theme, the menus or the widgets are not part of the page and are not changed here."
+msgstr ""
+
+#: src/Admin/ConvertBox.php
+msgid "Yes, put the original back"
+msgstr ""
+
+#: src/Admin/ConvertBox.php
+msgid "Yes, replace the text"
+msgstr ""
+
+#: src/Admin/OneClick.php
+msgid "At the pace of the free engine, what is left takes %s."
+msgstr ""
+
+#: src/Admin/OneClick.php
+msgid "at the pace of the free engine: %s"
+msgstr ""
+
+#: src/Convert.php
+msgid "Choose one of the languages of your site."
+msgstr ""
+
+#: src/Convert.php
+msgid "The copy of the original could not be saved: nothing was changed."
+msgstr ""
+
+#: src/Convert.php
+msgid "There is no copy of the original for this page."
+msgstr ""
+
+#: src/Convert.php
+msgid "This is an independent copy in one language already: edit it directly."
+msgstr ""
+
+#: src/Convert.php
+msgid "This page cannot be converted."
+msgstr ""
+
+#: src/Convert.php
+msgid "Your server lacks the PHP «dom» extension, which this function needs."
+msgstr ""
+
+#: src/Estimate.php
+msgid "%1$s language × %2$s sentences with the free engine alone: %3$s."
+msgstr ""
+
+#: src/Estimate.php
+msgid "%1$s languages with the free engine alone: about %2$s characters a day, for all the languages together. Your pages have not been read yet, so the time is not known — each language makes it longer."
+msgstr ""
+
+#: src/Estimate.php
+msgid "%1$s languages × %2$s sentences with the free engine alone: %3$s."
+msgstr ""
+
+#: src/Estimate.php
+msgid "Faster, still free:"
+msgstr ""
+
+#: src/Estimate.php
+msgid "Open this page in Chrome or Edge on a computer: the browser translates there, free, with no daily limit."
+msgstr ""
+
+#: src/Estimate.php
+msgid "Start with 1–2 languages and add the others later."
+msgstr ""
+
+#: src/Estimate.php
+msgid "about %s day"
+msgid_plural "about %s days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Estimate.php
+msgid "about %s week"
+msgid_plural "about %s weeks"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Estimate.php
+msgid "more than %s month"
+msgid_plural "more than %s months"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Estimate.php
+msgid "more than a year"
+msgstr ""
+
+#: src/ModelWatch.php
+msgid "Model watch: once a day, and whenever a translation fails because of the model, TranslateRocket asks each AI engine you use which models your key can still use. If the model you chose was retired, it moves to the recommended one, so translations do not stop, and tells you here. A model that still exists is never replaced. «Send the error» sends only the engine, the model and the engine's answer: never your API key."
+msgstr ""
+
+#: src/ModelWatch.php
+msgid "%1$s retired the model %2$s. TranslateRocket could not find a replacement by itself."
+msgstr ""
+
+#: src/ModelWatch.php
+msgid "%1$s retired the model %2$s: TranslateRocket now uses %3$s."
+msgstr ""
+
+#: src/ModelWatch.php
+msgid "%1$s: a newer model is available, %2$s (you use %3$s)."
+msgstr ""
+
+#: src/ModelWatch.php
+msgid "Choose a model"
+msgstr ""
+
+#: src/ModelWatch.php
+msgid "Choose another"
+msgstr ""
+
+#: src/ModelWatch.php
+msgid "Model watch: %1$s no longer offers %2$s and no replacement was found."
+msgstr ""
+
+#: src/ModelWatch.php
+msgid "Model watch: %1$s no longer offers %2$s, now using %3$s."
+msgstr ""
+
+#: src/Admin/ConvertBox.php
+msgid "%d text has no translation yet and will stay as it is:"
+msgid_plural "%d texts have no translation yet and will stay as they are:"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/ConvertBox.php
+msgid "%d text of this page has a translation and will be replaced."
+msgid_plural "%d texts of this page have a translation and will be replaced."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/ConvertBox.php
+msgid "Done: %d text replaced. Reloading the editor…"
+msgid_plural "Done: %d texts replaced. Reloading the editor…"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Chat.php
+msgid "Chat"
+msgstr ""
+
+#: src/Chat.php
+msgid "Chat with us"
+msgstr ""
+
+#: src/Chat.php
+msgid "Close the chat"
+msgstr ""
+
+#: src/Chat.php
+msgid "Your e-mail (optional: to be told when we answer)"
+msgstr ""
+
+#: src/Chat.php
+msgid "You write in"
+msgstr ""
+
+#: src/Chat.php
+msgid "Your message"
+msgstr ""
+
+#: src/Chat.php
+msgid "Your message may be translated automatically and is kept so that we can answer you."
+msgstr ""
+
+#: src/Chat.php
+msgid "Privacy"
+msgstr ""
+
+#: src/Activator.php
+msgid "Send"
+msgstr ""
+
+#: src/Chat.php
+msgid "Write here…"
+msgstr ""
+
+#: src/Chat.php
+msgid "Start a new conversation"
+msgstr ""
+
+#: src/Chat.php
+msgid "The message did not go through. Try again."
+msgstr ""
+
+#: src/Chat.php
+msgid "Too many messages in a short time: wait a moment."
+msgstr ""
+
+#: src/Chat.php
+msgid "Write your name and your message."
+msgstr ""
+
+#: src/Chat.php
+msgid "Sent. We answer here as soon as we can: you can come back to this page later."
+msgstr ""
+
+#: src/Chat.php
+msgid "This conversation is closed."
+msgstr ""
+
+#: src/Chat.php
+msgid "Show the original"
+msgstr ""
+
+#: src/Chat.php
+msgid "Show the translation"
+msgstr ""
+
+#: src/AutoSlugs.php
+msgid "not translated"
+msgstr ""
+
+#: src/Chat.php
+msgid "This conversation is no longer here."
+msgstr ""
+
+#: src/Chat.php
+msgid "[%1$s] Chat: %2$s wrote to you (%3$s)"
+msgstr ""
+
+#: src/Chat.php
+msgid "As written, in %s:"
+msgstr ""
+
+#: src/Chat.php
+msgid "Answer here:"
+msgstr ""
+
+#: src/Chat.php
+msgid "From the phone, without logging in (a private link: do not forward it):"
+msgstr ""
+
+#: src/Chat.php
+msgid "Their e-mail:"
+msgstr ""
+
+#: src/Chat.php
+msgid "TranslateRocket: chat"
+msgstr ""
+
+#: src/Chat.php
+msgid "Messages"
+msgstr ""
+
+#: src/Chat.php
+msgid "Chat with visitors"
+msgstr ""
+
+#: src/Chat.php
+msgid "A small chat at the bottom of your pages. Choose one foreign language: whoever writes in it, you read in yours, and your answers reach them in theirs. Messages in other languages arrive as they were written."
+msgstr ""
+
+#: src/Chat.php
+msgid "TranslateRocket Premium is active: its chat, in every language, is the one your visitors see. This one is off."
+msgstr ""
+
+#: src/Chat.php
+msgid "Conversation deleted."
+msgstr ""
+
+#: src/Chat.php
+msgid "No translation engine is set up yet: messages arrive as they were written. Add one on %s (several are free)."
+msgstr ""
+
+#: src/Chat.php
+msgid "Conversations"
+msgstr ""
+
+#: src/Chat.php
+msgid "No conversation yet. When a visitor writes, it appears here and you are told by e-mail."
+msgstr ""
+
+#: src/Chat.php
+msgid "closed"
+msgstr ""
+
+#: src/Chat.php
+msgid "You"
+msgstr ""
+
+#: src/Chat.php
+msgid "the page they wrote from"
+msgstr ""
+
+#: src/Chat.php
+msgid "This visitor writes in a language the chat does not translate (it translates %s): their messages and your answers go as they are written. TranslateRocket Premium translates every language."
+msgstr ""
+
+#: src/Chat.php
+msgid "Open it again"
+msgstr ""
+
+#: src/Chat.php
+msgid "Close the conversation"
+msgstr ""
+
+#: src/Chat.php
+msgid "Delete this conversation and all its messages? It cannot be undone."
+msgstr ""
+
+#: src/Chat.php
+msgid "Answer from the phone"
+msgstr ""
+
+#: src/Chat.php
+msgid "A private link to this conversation, without logging in. Do not forward it: whoever has it can answer as you."
+msgstr ""
+
+#: src/Chat.php
+msgid "Private link"
+msgstr ""
+
+#: src/Chat.php
+msgid "Choose a conversation to read it and answer."
+msgstr ""
+
+#: src/Chat.php
+msgid "Turn the chat on"
+msgstr ""
+
+#: src/Chat.php
+msgid "Where visitors see it"
+msgstr ""
+
+#: src/Chat.php
+msgid "A button at the bottom of every page"
+msgstr ""
+
+#: src/Chat.php
+msgid "Only where I put the shortcode [translaterocket_chat]"
+msgstr ""
+
+#: src/Chat.php
+msgid "The language you read and answer in"
+msgstr ""
+
+#: src/Chat.php
+msgid "The foreign language the chat translates"
+msgstr ""
+
+#: src/Chat.php
+msgid "Add a language to your site first"
+msgstr ""
+
+#: src/Chat.php
+msgid "The language most of your foreign visitors speak. Messages in it are translated both ways; the others arrive as written. TranslateRocket Premium translates every language."
+msgstr ""
+
+#: src/Chat.php
+msgid "The line of welcome (write it in the language of your site: it is translated with the pages)"
+msgstr ""
+
+#: src/Chat.php
+msgid "Side of the screen"
+msgstr ""
+
+#: src/Chat.php
+msgid "Tell me by e-mail when a visitor writes"
+msgstr ""
+
+#: src/Chat.php
+msgid "E-mail address"
+msgstr ""
+
+#: src/Chat.php
+msgid "Ask the visitor for an e-mail (optional for them), to tell them when you answer"
+msgstr ""
+
+#: src/Chat.php
+msgid "Delete conversations after so many days without messages"
+msgstr ""
+
+#: src/Frontend/SearchBox.php
+msgid "See all results"
+msgstr ""
+
+#: src/Admin/OneClick.php
+msgid "Try Premium free for 14 days"
+msgstr ""
+
+#: src/Admin/PremiumNote.php
+msgid "Everything in Premium, for 14 days. A card is asked at the start; cancel before the end and you pay nothing. Your translations stay on your site either way."
+msgstr ""
+
+#: src/Estimate.php
+msgid "Want it done for you? TranslateRocket Premium has an AI hosted in Europe with no key, double-checked translation, and keeps the site translated by itself."
+msgstr ""
+
+#: src/Admin/OneClick.php
+msgid "This browser has no translator built in, so TranslateRocket cannot use it to translate for free."
+msgstr ""
+
+#: src/Admin/OneClick.php
+msgid "Safari has more limits here than Chrome and Edge: for a whole site, Chrome or Edge on a computer work best."
+msgstr ""
+
+#: src/Admin/OneClick.php
+msgid "Choose how to translate for free:"
+msgstr ""
+
+#: src/Admin/OneClick.php
+msgid "MyMemory: starts now, about 5,000 characters a day (about 10 times more if you tick the box with your e-mail below)."
+msgstr ""
+
+#: src/Admin/OneClick.php
+msgid "A free AI key: recommended for a whole site."
+msgstr ""
+
+#: src/Admin/OneClick.php
+msgid "Open this page in Chrome or Edge on a computer: no daily limit."
+msgstr ""
+
+#: src/Admin/OneClick.php
+msgid "Copy the address of this page"
+msgstr ""
+
+#: src/Admin/OneClick.php
+msgid "Copied: paste it in Chrome or Edge."
+msgstr ""
+
+#: src/Admin/OneClick.php
+msgid "MyMemory has already used up the free limit of today for this server, so option 1 would translate nothing until tomorrow: choose option 2 or 3."
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "%d translated item found (pages, terms or strings)."
+msgid_plural "%d translated items found (pages, terms or strings)."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/OneClick.php
+msgid "Online now: %s. One more language waits for the next run and stays hidden from visitors until then."
+msgstr ""
+
+#: src/Admin/OneClick.php
+msgid "Chrome needs one more click to download the %s translator (once, it stays on this computer)."
+msgstr ""
+
+#: src/Admin/OneClick.php
+msgid "Download the %s translator"
+msgstr ""
+
+#: src/Admin/OneClick.php
+msgid "Use the free online service instead"
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "It answered: %s."
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "It shows the page in the original language."
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "Plain permalinks are on: the language addresses (/it/, /de/…) cannot work."
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "The address %s does not work on this site."
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "Choose another structure in Settings → Permalinks. If you cannot, the languages can still be shown on the same address: search engines will index the original language only."
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "Something in front of WordPress (a server rule, a firewall, a cache) stops it, so visitors cannot open the languages. If you cannot change that, the languages can still be shown on the same address: search engines will index the original language only."
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "Turn on «Translate without changing addresses»"
+msgstr ""
+
+#: src/Plugin.php
+msgid "Translate without changing addresses"
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "For a site that cannot serve the language addresses (/it/, /de/…): a server rule or a firewall answers them, or the permalinks are plain. The visitor stays on the same address and the language changes on the page, with the same translations, engines and memory as always. The choice is kept in the visitor's browser only. Search engines see one address, so they index the original language only: when the language addresses work, leave this off. «Only these pages» is for a page that the usual translation breaks: that page changes language on the spot, the rest of the site keeps its addresses."
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "Off: every language has its own address"
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "Only these pages"
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "Pages translated on the spot, one address per line:"
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "With «The whole site» the languages have no address of their own: search engines index your original language only."
+msgstr ""
+
+#: src/AutoSlugs.php
+msgid "off"
+msgstr ""
+
+#: src/Providers/MicrosoftProvider.php
+msgid "%1$s of %2$s free characters this month"
+msgstr ""
+
+#: src/Providers/MicrosoftProvider.php
+msgid "%s characters this month"
+msgstr ""
+
+#: src/Admin/EngineCost.php
+msgid "1,000,000 characters free, once, then paid (older «API Free» keys: 500,000 a month)"
+msgstr ""
+
+#: src/Admin/EngineCost.php
+msgid "2,000,000 characters a month with the free Azure plan «F0», then it stops until the next month"
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "A free Azure account and the key of its Translator"
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "A new DeepL developer key gives 1,000,000 characters free, once. Free keys end in “:fx”. With the key saved, the characters used and left show below."
+msgstr ""
+
+#: src/Estimate.php
+msgid "Add a free AI key (Groq, Cloudflare or OpenRouter): it translates many sentences at once."
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "As pricing tier choose <strong>Free F0</strong>."
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "Azure plan"
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "Delete the selected copies for good? This cannot be undone. The original pages stay."
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "Every step with pictures: %s."
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "FREE · with a limit"
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "Free (F0)"
+msgstr ""
+
+#: src/Admin/Guides.php
+msgid "Guide to this screen, with pictures"
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "Has a free tier with limits: create a key in Google AI Studio. Google does not allow the free tier for sites aimed at the EU, Switzerland or the UK."
+msgstr ""
+
+#: src/Admin/Guides.php
+msgid "How to get this key, step by step"
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "Microsoft (Azure)"
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "Open %s, sign in with a Microsoft account and create a «Translator» resource."
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "Open <strong>Keys and Endpoint</strong> and copy <strong>KEY 1</strong> and the <strong>Location/Region</strong> into the two fields here."
+msgstr ""
+
+#: src/Admin/EngineCost.php
+msgid "PAID"
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "Paid"
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "Paid (S1 or higher)"
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "Region of your resource (for example swedencentral)"
+msgstr ""
+
+#: src/Admin/Guides.php
+msgid "Report a problem"
+msgstr ""
+
+#: src/Admin/EngineCost.php
+msgid "Show the engines by cost"
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "The official translator of Microsoft, with your own Azure key. The free plan «F0» gives 2 million characters a month and then stops by itself. Azure asks for a card to check who you are."
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "TranslateRocket stops a little before 2 million characters a month"
+msgstr ""
+
+#: src/Estimate.php
+msgid "Without a key the free engine (MyMemory) translates about %s characters a day for the whole site, all languages together: many languages or many pages take long. Faster and still free: start with 1–2 languages, or add a free AI key (Groq, Cloudflare or OpenRouter) in AI Translation. The time is an estimate from the sentences read on your pages so far, for what is still to translate — not a promise."
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "no monthly stop: Microsoft bills what you use"
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "the Microsoft key guide"
+msgstr ""
+
+#: src/Providers/MicrosoftProvider.php
+msgid "the key or the region is not right. Copy both from «Keys and Endpoint» in Azure."
+msgstr ""
+
+#: src/Providers/MicrosoftProvider.php
+msgid "this month's free share is used: the next provider in your chain carries on"
+msgstr ""
+
+#: src/ModelWatch.php
+msgid "The other models of Z.ai are paid, so none was chosen for you."
+msgstr ""
+
+#: translate-rocket.php
+msgid "free"
+msgstr ""
+
+#: src/AiUsage.php
+msgid "paid"
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "The free model %s is not in this list. Press «Test this text» to see whether it still answers: every model listed here is paid."
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "Save the address of the server and choose a model first."
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "With your own Z.ai key. Its model GLM-4.7-Flash is free and takes one request at a time, so a large site needs patience. The other GLM models are paid: TranslateRocket uses one only if you choose it."
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "Who receives your texts: JINGSHENG HENGXING TECHNOLOGY PTE. LTD., Singapore, which says it generally processes the data in Singapore and does not train its models on texts sent through the API, except to prevent abuse and for safety."
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "Open %s and sign in."
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "Create an API key and copy it into «API key». Not the key of a «Coding Plan»: that one works only in coding programs."
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "Save, then press <strong>Test this text</strong>."
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "Before you start, read their %1$s and %2$s."
+msgstr ""
+
+#: translate-rocket.php
+msgid "terms"
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "Your own AI server"
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "not set up yet"
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "A Z.ai key"
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "Z.ai (Singapore)"
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "An AI program such as Ollama or LM Studio, on a computer your website can reach"
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "Your own computer"
+msgstr ""
+
+#: src/Admin/EngineCost.php
+msgid "Free models GLM-4.7-Flash and GLM-4.5-Flash, one request at a time; the other GLM models are paid"
+msgstr ""
+
+#: src/Admin/EngineCost.php
+msgid "Runs on your own computer: no bill and no daily limit"
+msgstr ""
+
+#: src/Admin/EngineCost.php
+msgid "You chose a paid model: Z.ai bills what you use"
+msgstr ""
+
+#: src/Admin/Guides.php
+msgid "How to set it up, step by step"
+msgstr ""
+
+#: src/Admin/OwnServerCard.php
+msgid "Write the address of the server and save first."
+msgstr ""
+
+#: src/Admin/OwnServerCard.php
+msgid "The server answers, but it has no model for text yet. Download one in the AI program (Ollama: «ollama pull» and the name; LM Studio: the search page), then test again."
+msgstr ""
+
+#: src/Admin/OwnServerCard.php
+msgid "The server answers and has %d model. Choose it below and save."
+msgid_plural "The server answers and has %d models. Choose one below and save."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/OwnServerCard.php
+msgid "The server answers, but it does not have the model %s any more. Choose another one below and save."
+msgstr ""
+
+#: src/Admin/OwnServerCard.php
+msgid "The server answers and has the model %s. Press «Test this text» to try a translation: the first one can take a minute, while the model is loaded."
+msgstr ""
+
+#: src/Admin/OwnServerCard.php
+msgid "Careful: this address is on the Internet and starts with http, so your texts and your key travel without encryption. Use https."
+msgstr ""
+
+#: src/Admin/OwnServerCard.php
+msgid "Translates with an AI program on a computer of yours: Ollama, LM Studio, vLLM, llama.cpp or another one that speaks the OpenAI format. Your texts go to that computer and nowhere else."
+msgstr ""
+
+#: src/Admin/OwnServerCard.php
+msgid "Your website must be able to reach that computer."
+msgstr ""
+
+#: src/Admin/OwnServerCard.php
+msgid "It works when both are on the same machine or on the same network. If your website is at a hosting company and the AI is on your computer at home, it does not work without extra setup."
+msgstr ""
+
+#: src/Admin/OwnServerCard.php
+msgid "Address of the server"
+msgstr ""
+
+#: src/Admin/OwnServerCard.php
+msgid "Set by the administrator of the network. Only they can change it."
+msgstr ""
+
+#: src/Admin/OwnServerCard.php
+msgid "Not set. On a network of sites only the administrator of the network can set it."
+msgstr ""
+
+#: src/Admin/OwnServerCard.php
+msgid "The address was not saved."
+msgstr ""
+
+#: src/Admin/OwnServerCard.php
+msgid "On the same machine as the website:"
+msgstr ""
+
+#: src/Admin/OwnServerCard.php
+msgid "On another computer of the same network, its address in place of «localhost»:"
+msgstr ""
+
+#: src/Admin/OwnServerCard.php
+msgid "Key (only if the server asks for one)"
+msgstr ""
+
+#: src/Admin/OwnServerCard.php
+msgid "Ollama and LM Studio normally have none: leave it empty."
+msgstr ""
+
+#: src/Admin/OwnServerCard.php
+msgid "Asking the server…"
+msgstr ""
+
+#: src/Admin/OwnServerCard.php
+msgid "The address or the key changed: save first, the test uses what is saved."
+msgstr ""
+
+#: src/Admin/OwnServerCard.php
+msgid "The test did not finish. Reload the page and try again."
+msgstr ""
+
+#: src/Admin/OwnServerCard.php
+msgid "Test the connection"
+msgstr ""
+
+#: src/Admin/OwnServerCard.php
+msgid "The list comes from the server: save the address, press «Test the connection», choose a model and save again."
+msgstr ""
+
+#: src/Admin/OwnServerCard.php
+msgid "Longest wait for an answer"
+msgstr ""
+
+#: src/Admin/OwnServerCard.php
+msgid "%d minute"
+msgid_plural "%d minutes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/OwnServerCard.php
+msgid "A computer without a powerful graphics card needs time. TranslateRocket sends five sentences at a time."
+msgstr ""
+
+#: src/Providers/FreeUsage.php
+msgid "Requests today: %1$s (sentences: %2$s)"
+msgstr ""
+
+#: src/Providers/OwnServerProvider.php
+msgid "The address is not right. Write it like this: http://192.168.1.20:11434/v1 — http or https, no user name, no question mark."
+msgstr ""
+
+#: src/Providers/OwnServerProvider.php
+msgid "This address is not allowed: it is one of those where cloud servers keep their own secrets, or not the address of a computer. For this same machine write localhost."
+msgstr ""
+
+#: src/Providers/OwnServerProvider.php
+msgid "Your website does not know this computer name. Write its IP address instead, for example 192.168.1.20."
+msgstr ""
+
+#: src/Providers/OwnServerProvider.php
+msgid "This WordPress does not allow requests to other addresses (WP_HTTP_BLOCK_EXTERNAL in wp-config.php). Add the server to WP_ACCESSIBLE_HOSTS."
+msgstr ""
+
+#: src/Providers/OwnServerProvider.php
+msgid "The secure connection failed: the certificate of the server is not valid for your website. On your own network you can use http instead of https."
+msgstr ""
+
+#: src/Providers/OwnServerProvider.php
+msgid "Your website cannot reach this server. Check that the AI program is running and that its server is switched on, that the address and the port are right, and that no firewall is in between. If your website is at a hosting company, it cannot see a computer at your home or office without extra setup: see the guide."
+msgstr ""
+
+#: src/Providers/OwnServerProvider.php
+msgid "The server is there, but the model did not finish in time. The next request will be smaller. You can also choose a longer wait, or a smaller model."
+msgstr ""
+
+#: src/Providers/OwnServerProvider.php
+msgid "This address sends to another one, and TranslateRocket does not follow it. Write the final address of the server."
+msgstr ""
+
+#: src/Providers/OwnServerProvider.php
+msgid "The server asks for a key, or refuses this one. Write the key you set when you started the server."
+msgstr ""
+
+#: src/Providers/OwnServerProvider.php
+msgid "The server does not have this model. Press «Test the connection» and choose one from its list."
+msgstr ""
+
+#: src/Providers/OwnServerProvider.php
+msgid "Something answers at this address, but not where an AI server should. The address usually ends with /v1."
+msgstr ""
+
+#: src/Providers/OwnServerProvider.php
+msgid "Something answers at this address, but it is not an AI server of the expected type (OpenAI-compatible). Check the address and the port."
+msgstr ""
+
+#: src/Providers/OwnServerProvider.php
+msgid "The server answered without a translation. Some models only «think» and never get to the answer: choose another model, or a longer wait."
+msgstr ""
+
+#: src/Providers/OwnServerProvider.php
+msgid "The answer of the server was far too long and was dropped."
+msgstr ""
+
+#: src/Providers/OwnServerProvider.php
+msgid "The AI server answered with an error. Look at the window of the AI program: it says why. Often the model is too large for the memory of that computer."
+msgstr ""
+
+#: src/Providers/ZaiProvider.php
+msgid "Z.ai takes one request at a time, and another translation of this site is using it now. Wait a minute and try again."
+msgstr ""
+
+#: src/Providers/ZaiProvider.php
+msgid "This Z.ai model is paid and your account has no balance. Choose the free model %s, or add credit on Z.ai."
+msgstr ""
+
+#: src/Providers/ZaiProvider.php
+msgid "Z.ai does not offer this model any more, or your key cannot use it. TranslateRocket never moves you to a paid model by itself: choose a model on AI Translation."
+msgstr ""
+
+#: src/Providers/ZaiProvider.php
+msgid "Z.ai does not accept this key for this model. Use a normal API key, not one of a coding plan, and check your account on Z.ai."
+msgstr ""
+
+#: src/Providers/ZaiProvider.php
+msgid "The usage limit of your Z.ai account is reached. TranslateRocket asks again in an hour; meanwhile the next engine in your chain carries on, if there is one."
+msgstr ""
+
+#: src/Providers/ZaiProvider.php
+msgid "Z.ai asks to slow down: its free models take one request at a time, and at busy hours it can be full. Try again in a minute; a translation already running goes on by itself after a short pause."
+msgstr ""
+
+#: src/Frontend/Countdown.php
+msgid "The countdown needs a date that exists, written like this: %s. Only people who write on this site see this message."
+msgstr ""
+
+#: assets/js/countdown-block.js
+msgid "Countdown"
+msgstr ""
+
+#: assets/js/countdown-block.js
+msgid "Boxes"
+msgstr ""
+
+#: assets/js/countdown-block.js
+msgid "Large numbers"
+msgstr ""
+
+#: assets/js/countdown-block.js
+msgid "Inside a sentence"
+msgstr ""
+
+#: assets/js/countdown-block.js
+msgid "Flip cards"
+msgstr ""
+
+#: assets/js/countdown-block.js
+msgid "Rings"
+msgstr ""
+
+#: assets/js/countdown-block.js
+msgid "Strip at the top"
+msgstr ""
+
+#: assets/js/countdown-block.js
+msgid "Card with picture"
+msgstr ""
+
+#: assets/js/countdown-block.js
+msgid "Small label"
+msgstr ""
+
+#: src/Admin/CountdownPage.php
+msgid "Choose a day and a time."
+msgstr ""
+
+#: src/Admin/CountdownPage.php
+msgid "This moment has already passed: visitors see only the message for when the time is up."
+msgstr ""
+
+#: src/Admin/CountdownPage.php
+msgid "A countdown to a sale, an event, an opening. The words «days, hours, minutes» and their plurals follow the language of the page by themselves; your sentences are translated with the rest of the page. The date is one, the same for every visitor: it never starts again for each person. With a page cache it stays right."
+msgstr ""
+
+#: src/Admin/CountdownPage.php
+msgid "Choose a style, a date and a sentence. Copy the shortcode and paste it in any page: it speaks every language of your site."
+msgstr ""
+
+#: assets/js/countdown-block.js
+msgid "Date and time"
+msgstr ""
+
+#: src/Admin/CountdownPage.php
+msgid "The sale starts in"
+msgstr ""
+
+#: assets/js/countdown-block.js
+msgid "Write {count} where the time goes: «The new menu opens in {count}.»"
+msgstr ""
+
+#: assets/js/countdown-block.js
+msgid "Message when the time is up"
+msgstr ""
+
+#: src/Admin/CountdownPage.php
+msgid "The sale is on!"
+msgstr ""
+
+#: assets/js/countdown-block.js
+msgid "Leave it empty and the countdown disappears."
+msgstr ""
+
+#: assets/js/countdown-block.js
+msgid "Size"
+msgstr ""
+
+#: assets/js/countdown-block.js
+msgid "The colours of the site"
+msgstr ""
+
+#: assets/js/countdown-block.js
+msgid "As the style"
+msgstr ""
+
+#: assets/js/countdown-block.js
+msgid "Start of the line"
+msgstr ""
+
+#: assets/js/countdown-block.js
+msgid "End of the line"
+msgstr ""
+
+#: assets/js/countdown-block.js
+msgid "Where the strip goes"
+msgstr ""
+
+#: assets/js/countdown-block.js
+msgid "Top of the page"
+msgstr ""
+
+#: assets/js/countdown-block.js
+msgid "Where it is written"
+msgstr ""
+
+#: src/Admin/CountdownPage.php
+msgid "Pick a colour"
+msgstr ""
+
+#: src/Admin/CountdownPage.php
+msgid "Empty: the colour of the style."
+msgstr ""
+
+#: assets/js/countdown-block.js
+msgid "Rounded corners (0 to 40)"
+msgstr ""
+
+#: assets/js/countdown-block.js
+msgid "Show the seconds"
+msgstr ""
+
+#: assets/js/countdown-block.js
+msgid "Show the date below"
+msgstr ""
+
+#: assets/js/countdown-block.js
+msgid "Text of the button"
+msgstr ""
+
+#: assets/js/countdown-block.js
+msgid "Address of the button"
+msgstr ""
+
+#: assets/js/countdown-block.js
+msgid "Picture: its address, or its number in the media library"
+msgstr ""
+
+#: src/Admin/CountdownPage.php
+msgid "See it on a page in"
+msgstr ""
+
+#: src/Admin/CountdownPage.php
+msgid "Your sentences are translated later, with the page."
+msgstr ""
+
+#: src/Convert.php
+msgid "Shortcode"
+msgstr ""
+
+#: src/Admin/CountdownPage.php
+msgid "In the block editor you can also add the block «TranslateRocket countdown»."
+msgstr ""
+
+#: src/Admin/CountdownPage.php
+msgid "Open a whole page at a set time"
+msgstr ""
+
+#: src/Admin/CountdownPage.php
+msgid "Until that moment nobody can read the page, in any language: it is still an unpublished page of WordPress, so it is not in the site search, in the feeds, in the sitemap or in the source of the countdown page. Your server opens it at the first visit after the hour."
+msgstr ""
+
+#: src/Admin/CountdownPage.php
+msgid "A page can show only its title and a countdown until the hour you choose, then open in all your languages together. Write the page, open «Publish when translated» in its editor, choose the date under «Options» and tick «Until then, show the title and a countdown»."
+msgstr ""
+
+#: src/Admin/CountdownPage.php
+msgid "Write a new page"
+msgstr ""
+
+#: src/Admin/CountdownPage.php
+msgid "Until then, show the title and a countdown"
+msgstr ""
+
+#: src/Admin/PublishWait.php
+msgid "The countdown starts when every translation is ready. At the hour the page opens in all the languages together; until then nobody can read it."
+msgstr ""
+
+#: src/Admin/PublishWait.php
+msgid "Sentence above the countdown (optional)"
+msgstr ""
+
+#: src/Admin/PublishWait.php
+msgid "Style of the countdown"
+msgstr ""
+
+#: src/Admin/PublishWait.php
+msgid "Choose the day and the time under «Not before»: the countdown needs them."
+msgstr ""
+
+#: src/Admin/PublishWait.php
+msgid "See what visitors see now"
+msgstr ""
+
+#: src/Admin/PublishWait.php
+msgid "Address to share"
+msgstr ""
+
+#: src/Publish/Words.php
+msgid "To open the page with a countdown, choose a day and a time still to come under «Not before»."
+msgstr ""
+
+#: src/Publish/Words.php
+msgid "Everything is ready. Visitors see the title and the countdown; the page opens in every language on %s."
+msgstr ""
+
+#: src/Publish/Words.php
+msgid "The countdown is online, but the page has changed and is not complete in every language."
+msgstr ""
+
+#: src/Publish/Words.php
+msgid "The countdown has ended, but the page is not complete in every language, so it has not opened."
+msgstr ""
+
+#: assets/js/countdown-block.js
+msgid "TranslateRocket countdown"
+msgstr ""
+
+#: assets/js/countdown-block.js
+msgid "Counts down to a date, in the language of each page."
+msgstr ""
+
+#: assets/js/countdown-block.js
+msgid "In the time of your site."
+msgstr ""
+
+#: assets/js/countdown-block.js
+msgid "Button and picture"
+msgstr ""
+
+#: assets/js/countdown-block.js
+msgid "Choose the date and time in the panel on the side."
 msgstr ""

@@ -96,6 +96,11 @@ final class Plugin {
 		// Language switcher Gutenberg block + block-based widget.
 		( new \TranslateRocket\Frontend\SwitcherBlock() )->register();
 		( new \TranslateRocket\Frontend\SearchBox() )->register(); // 1.8.8: shortcode, block, menu entry
+		( new \TranslateRocket\Frontend\ExplanationList() )->register(); // word explanations: the A-Z page, shortcode and block
+		( new \TranslateRocket\Frontend\Countdown() )->register(); // 24/12/2026: countdown, shortcode and block
+		( new \TranslateRocket\Frontend\QrCode() )->register(); // 24/12/2026: QR code of the page, its shortcode, block and link
+		add_action( 'update_option_trrocket_settings', array( 'TranslateRocket\\Explanations', 'languages_changed' ), 10, 2 );
+		\TranslateRocket\Suggestions::boot(); // visitors suggest a better translation: the daily round
 		\TranslateRocket\Chat::boot(); // 1.8.80: chat with visitors in one foreign language (Premium: every language)
 
 		if ( ! $coexist ) {
@@ -137,17 +142,25 @@ final class Plugin {
 		// REST API, where is_admin() is false — hooking it there would miss
 		// exactly the edits people make most.
 		\TranslateRocket\Rescan::boot();
+		\TranslateRocket\CopiedMeta::boot(); // 24/12/2026: a duplicated page does not take the original's translated address
 		// Visits per language (1.8.6): the receiver answers visitors' browsers, so it is booted outside the admin branch.
 		( new \TranslateRocket\Stats() )->register();
 		( new \TranslateRocket\CacheWarmup() )->register(); // 1.8.18: pages ready again a minute after a flush
 		( new \TranslateRocket\AutoSlugs() )->register(); // 1.8.21: page addresses from their translated titles
 		( new \TranslateRocket\ServerQueue() )->register(); // 1.8.72: «TranslateRocket server» busy → the work waits and goes on by itself
+		( new \TranslateRocket\Publish\Wait() )->register(); // 23/12/2026: «Publish when translated»
 		( new \TranslateRocket\ModelWatch() )->register(); // 9/12/2026: a retired AI model is replaced, daily and at the first refusal
 		( new \TranslateRocket\UrlBases() )->register(); // 1.8.37: translated URL bases (/it/prodotto/…)
 		if ( ! $coexist && ! is_admin() ) {
 			( new \TranslateRocket\NotFound() )->register(); // 1.8.59: a 404 with another language's slug, or an old one, moves to its page
 		}
+		\TranslateRocket\FindReplace::boot(); // «Find and replace»: goes on by WP-Cron when its page is closed
+		if ( ! $coexist && ! is_admin() ) {
+			( new \TranslateRocket\Frontend\RulesOnPage() )->boot(); // «Find and replace»: its rules, on the finished page
+		}
 		if ( is_admin() ) {
+			( new \TranslateRocket\Admin\FindReplacePage() )->register();
+			( new \TranslateRocket\Admin\PageRulesPage() )->register();
 			( new \TranslateRocket\Admin\NavMenuSwitcher() )->register(); // 1.8.21: «Language switcher» in Appearance → Menus
 			( new \TranslateRocket\Admin\ExternalAiPage() )->register(); // 1.8.21: translate with ChatGPT, Gemini, Claude… through a file
 		}
@@ -176,6 +189,9 @@ final class Plugin {
 		foreach ( array( 'rest_after_save_widget', 'customize_save_after', 'wp_update_nav_menu', 'woocommerce_update_product', 'woocommerce_new_product', 'switch_theme' ) as $gancio ) {
 			add_action( $gancio, array( 'TranslateRocket\\Cache', 'content_changed' ) );
 		}
+		// 23/12/2026: maintenance / coming soon switched on or off changes every page at once.
+		add_action( 'updated_option', array( 'TranslateRocket\\Cache', 'switch_changed' ) );
+		add_action( 'added_option', array( 'TranslateRocket\\Cache', 'switch_changed' ) );
 		// WP Rocket asks multilingual plugins it does not know through filters: answer
 		// them, or it takes the site for single-language (see Integrations\WpRocket).
 		( new \TranslateRocket\Integrations\WpRocket() )->boot();
@@ -184,9 +200,13 @@ final class Plugin {
 		\TranslateRocket\Integrations\OEmbed::boot(); // 1.8.24: oEmbed of translated addresses
 		\TranslateRocket\Integrations\Brizy::boot(); // 1.8.24: Brizy photos and links on translated pages
 		\TranslateRocket\Integrations\Themify::boot(); // 1.8.26: Themify's page cache, one file per language
-		\TranslateRocket\Integrations\SiteGroundCache::boot(); // 8/12/2026: SiteGround's file cache, one file per language
+		\TranslateRocket\Integrations\PageCacheAddress::boot(); // 8 and 24/12/2026: file caches, one file per language
 		\TranslateRocket\Integrations\SuperCache::boot(); // 1.8.86: WP Super Cache clears the translated pages of a saved post too
 		\TranslateRocket\Integrations\ConsentBanners::boot(); // 1.8.18: Complianz consent on the whole site, not per language
+		if ( ! $coexist ) {
+			\TranslateRocket\Integrations\CartAbandonment::boot(); // 23/12/2026: cart reminders in the customer's language
+		}
+		\TranslateRocket\Integrations\EpsRedirects::boot(); // 23/12/2026: «301 Redirects» (EPS), rules written with a language, no loop
 		\TranslateRocket\Integrations\RedirectionPlugin::boot(); // 1.8.65: Redirection's rules written with a language, no loop
 		// The CDN purge (NitroPack, Cloudflare), a minute after the last change.
 		add_action( Cache::REMOTE_EVENT, array( 'TranslateRocket\\Cache', 'purge_remote' ) );
@@ -240,6 +260,7 @@ final class Plugin {
 			( new \TranslateRocket\Admin\CopyAdmin() )->register();
 			( new \TranslateRocket\Admin\CopyCleanupAdmin() )->register();
 			( new \TranslateRocket\Admin\EditorButton() )->register();
+			( new \TranslateRocket\Admin\PublishWait() )->register(); // 23/12/2026: «Publish when translated»
 			// 1.8.79 (9/12/2026): «Convert to another language» — the translation written into the page itself.
 			( new \TranslateRocket\Admin\ConvertBox() )->register();
 			( new \TranslateRocket\Admin\Growth() )->register();
@@ -263,6 +284,10 @@ final class Plugin {
 			( new \TranslateRocket\Admin\BrowserEngine() )->register();
 			( new \TranslateRocket\Admin\OneClick() )->register(); // 5/11/2026: «Translate my site», one button
 			( new \TranslateRocket\Admin\View() )->register(); // 1.8.8: Simple / Advanced
+			( new \TranslateRocket\Admin\ExplanationsPage() )->register(); // word explanations
+			( new \TranslateRocket\Admin\CountdownPage() )->register(); // 24/12/2026: countdown
+			( new \TranslateRocket\Admin\SuggestionsPage() )->register(); // what visitors suggest
+			( new \TranslateRocket\Admin\QrPage() )->register(); // 24/12/2026: QR code of the page
 			( new \TranslateRocket\Admin\SearchPage() )->register(); // 1.8.8: the search box, its own screen with profiles
 		} elseif ( $coexist ) {
 			// Side by side: nothing reaches visitors. Only the administrator's
@@ -279,6 +304,10 @@ final class Plugin {
 			( new \TranslateRocket\Frontend\CopyServer() )->boot();
 			// Old addresses of Polylang/WPML/Bogo pages tidied up after an import -> 301.
 			( new \TranslateRocket\Frontend\MovedCopies() )->boot();
+			// Word explanations: marks the words in the finished page, outside the engine's work.
+			( new \TranslateRocket\Frontend\Explain() )->boot();
+			// «Suggest a better translation»: the button on translated pages, and its answers.
+			( new \TranslateRocket\Frontend\SuggestButton() )->boot();
 			// Detect strings (admin) and replace them per language.
 			( new \TranslateRocket\Frontend\Engine() )->boot();
 			// Interface (menus, buttons, theme/plugin labels): use WordPress' own

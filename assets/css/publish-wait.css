@@ -1,0 +1,77 @@
+/* TranslateRocket — «Publish when translated». Written for a phone first: 44px targets, nothing wider than its box. */
+.trr-pw, .trr-pw * { box-sizing: border-box; }
+.trr-pw { font-size: 13px; line-height: 1.5; color: #1e1e1e; overflow-wrap: anywhere; text-align: start; }
+.trr-pw p { margin: 0 0 10px; font-size: 13px; }
+.trr-pw .trr-pw-small { color: #50575e; font-size: 12px; }
+.trr-pw .trr-pw-line { font-size: 14px; font-weight: 600; }
+.trr-pw .trr-pw-why { padding: 8px 10px; border-inline-start: 4px solid #2271b1; background: #f0f6fc; }
+.trr-pw .trr-pw-why.is-act { border-color: #996800; background: #fcf9e8; }
+.trr-pw .trr-pw-why.is-ok { border-color: #007017; background: #edfaef; }
+.trr-pw .trr-pw-links { display: flex; flex-wrap: wrap; gap: 0 16px; }
+.trr-pw .trr-pw-links a, .trr-pw .trr-pw-guide { display: inline-flex; align-items: center; min-height: 44px; }
+
+.trr-pw .trr-pw-actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 10px; }
+.trr-pw .trr-pw-btn.button,
+.trr-pw-btn.components-button { display: inline-flex; align-items: center; justify-content: center; flex: 1 1 auto; min-height: 44px; height: auto; margin: 0; padding: 6px 14px; white-space: normal; line-height: 1.3; text-align: center; font-size: 13px; }
+.trr-pw .trr-pw-ask { flex: 1 0 100%; margin: 0; font-weight: 600; }
+
+.trr-pw .trr-pw-langs { list-style: none; margin: 0 0 10px; padding: 0; }
+.trr-pw .trr-pw-lang { margin: 0 0 12px; padding: 0; }
+.trr-pw .trr-pw-langhead { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 10px; }
+.trr-pw .trr-pw-n { color: #50575e; }
+.trr-pw .is-ready .trr-pw-n { color: #007017; }
+.trr-pw .trr-pw-bar { height: 6px; margin: 4px 0 6px; border-radius: 3px; background: #dcdcde; overflow: hidden; }
+.trr-pw .trr-pw-bar span { display: block; height: 100%; background: #2271b1; }
+.trr-pw .is-ready .trr-pw-bar span { background: #007017; }
+.trr-pw .trr-pw-miss { color: #50575e; font-size: 12px; }
+.trr-pw .trr-pw-miss ul { margin: 2px 0 6px; padding-inline-start: 18px; list-style: disc; }
+.trr-pw .trr-pw-miss li { margin: 0 0 2px; }
+.trr-pw .trr-pw-pairs { max-height: 320px; overflow: auto; margin: 6px 0 10px; border: 1px solid #dcdcde; border-radius: 4px; background: #fff; }
+.trr-pw .trr-pw-pairs p { margin: 0; padding: 8px 10px; border-bottom: 1px solid #f0f0f1; }
+.trr-pw .trr-pw-pairs span, .trr-pw .trr-pw-pairs b { display: block; font-weight: 400; }
+.trr-pw .trr-pw-pairs span { color: #50575e; font-size: 12px; }
+
+.trr-pw .trr-pw-options { margin: 0 0 10px; border: 1px solid #dcdcde; border-radius: 4px; background: #fff; }
+.trr-pw .trr-pw-options summary { display: flex; align-items: center; min-height: 44px; padding: 0 12px; cursor: pointer; font-weight: 600; }
+.trr-pw .trr-pw-options summary::before { content: "\25B8"; margin-inline-end: 8px; }
+.trr-pw .trr-pw-options[open] summary::before { content: "\25BE"; }
+.trr-pw .trr-pw-options fieldset, .trr-pw .trr-pw-field { margin: 0; padding: 10px 12px 0; border: 0; border-top: 1px solid #f0f0f1; min-width: 0; }
+.trr-pw .trr-pw-options legend { float: inline-start; width: 100%; margin: 0; padding: 0; font-weight: 600; }
+.trr-pw .trr-pw-options legend + * { clear: both; }
+.trr-pw .trr-pw-field > label:not(.trr-pw-check) { display: block; margin: 0 0 4px; font-weight: 600; }
+.trr-pw .trr-pw-door > div label { display: block; margin: 0 0 4px; font-weight: 600; }
+.trr-pw .trr-pw-field input[type="datetime-local"], .trr-pw .trr-pw-field input[type="text"], .trr-pw .trr-pw-field select { width: 100%; max-width: 100%; min-width: 0; min-height: 44px; margin: 0 0 6px; font-size: 16px; }
+.trr-pw .trr-pw-check { display: flex; align-items: center; gap: 10px; min-height: 44px; }
+.trr-pw .trr-pw-check input[type="checkbox"] { flex: none; margin: 0; }
+
+.trr-pw .trr-pw-msg:empty { display: none; }
+.trr-pw .trr-pw-msg.is-bad, .trr-pw-alert { color: #b32d2e; font-weight: 600; }
+.trr-pw .trr-pw-help { display: flex; align-items: center; gap: 8px; }
+.trr-pw .trr-pw-i { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; margin: 0; margin-inline-start: -12px; padding: 0; border: 0; border-radius: 50%; background: none; color: #50575e; cursor: pointer; }
+.trr-pw .trr-pw-i:hover, .trr-pw .trr-pw-i:focus-visible { color: #4f46e5; background: #eef0fb; }
+.trr-pw .trr-pw-infotext { padding: 10px 12px; border-radius: 4px; background: #f6f7f7; }
+.trr-pw [hidden] { display: none; }
+
+/* Over the page: a sheet from the bottom on a phone, a window on a computer. */
+.trr-pw-veil { position: fixed; inset: 0; z-index: 160000; display: flex; align-items: flex-end; justify-content: center; background: rgba( 0, 0, 0, 0.5 ); }
+.trr-pw-win { box-sizing: border-box; width: 100%; max-width: 480px; max-height: 92vh; overflow: auto; padding: 0 16px 16px; border-radius: 12px 12px 0 0; background: #fff; box-shadow: 0 8px 40px rgba( 0, 0, 0, 0.3 ); }
+.trr-pw-top { position: sticky; top: 0; z-index: 1; display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px; background: #fff; }
+.trr-pw-top h2 { margin: 0; padding: 0; font-size: 16px; line-height: 1.3; overflow-wrap: anywhere; }
+.trr-pw-x { flex: none; width: 44px; height: 44px; margin-inline-end: -12px; border: 0; background: none; font-size: 26px; line-height: 1; cursor: pointer; }
+@media ( min-width: 600px ) {
+	.trr-pw-veil { align-items: center; }
+	.trr-pw-win { border-radius: 12px; }
+}
+
+/* The button beside «Publish»: from the width where the bar has room for both. */
+.trr-pw-header.components-button { display: none; white-space: nowrap; }
+@media ( min-width: 960px ) {
+	.trr-pw-header.components-button:not([hidden]) { display: inline-flex; }
+}
+.trr-pw-header.is-waiting { font-weight: 600; }
+
+.trr-pw-classic { border-top: 1px solid #dcdcde; }
+.trr-pw-look { display: inline-block; padding: 0 6px; border-radius: 3px; background: #996800; color: #fff; font-size: 12px; font-weight: 600; }
+@media ( max-width: 782px ) {
+	.row-actions .trr-pw-open { display: inline-block; min-height: 44px; line-height: 44px; }
+}

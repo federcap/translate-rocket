@@ -1,0 +1,6 @@
+.trrsw-d-segmented .trrsw-l{display:inline-flex;gap:var(--trrsw-gap,2px);max-width:100%;padding:3px;border:var(--trrsw-bw,1px) solid var(--trrsw-bd,rgba(127,127,127,.25));border-radius:min(var(--trrsw-r,10px),24px);background:var(--trrsw-bg,rgba(127,127,127,.16));}
+.trrsw-d-segmented .trrsw-i{flex:1 1 auto;}
+.trrsw-d-segmented .trrsw-a{display:flex;border-radius:max(0px,calc(min(var(--trrsw-r,10px),24px) - 3px));}
+.trrsw-d-segmented .trrsw-a[aria-current]{background:var(--trrsw-cbg,#fff);color:var(--trrsw-cur,var(--trrsw-curd,#111827));box-shadow:0 1px 3px rgba(0,0,0,.2);}
+.trrsw-d-segmented.trrsw-at-float{padding:0;border:0;background:none;}
+.trrsw-d-segmented.trrsw-at-float .trrsw-l{background:var(--trrsw-bg,#eceef1);}

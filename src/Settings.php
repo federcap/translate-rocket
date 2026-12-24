@@ -64,6 +64,8 @@ class Settings {
 			'offline_languages'        => array(),
 			// 9/10/2026: put a language online by itself when it is fully translated (Automatic translation).
 			'auto_online'              => 0,
+			// 24/12/2026: «Publish when translated» only for administrators (0 = everyone who may publish the page).
+			'publish_wait_admins'      => 0,
 			'custom_languages'         => array(),
 			// 1.8.49: the country flag chosen for a language spoken in several countries: code => country (Flags::variants()).
 			'flag_choice'              => array(),
@@ -98,6 +100,21 @@ class Settings {
 					'api_key' => '',
 					'model'   => 'qwen3.8-flash',
 					'region'  => 'intl',
+				),
+				'zai'       => array(
+					'api_key' => '',
+					'model'   => 'glm-4.7-flash',
+				),
+				'ownai'     => array(
+					'address' => '',
+					'api_key' => '',
+					'model'   => '',
+					'wait'    => 120,
+				),
+				'microsoft' => array(
+					'api_key' => '',
+					'region'  => '',
+					'plan'    => 'free',
 				),
 			),
 			'serve_mode'               => 'everyone',

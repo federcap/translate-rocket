@@ -468,6 +468,7 @@ class AutoPage {
 		}
 		$s                = Settings::get();
 		$s['auto_online'] = ! empty( $_POST['auto_online'] ) ? 1 : 0;
+		$s['publish_wait_admins'] = ! empty( $_POST['publish_wait_admins'] ) ? 1 : 0;
 		Settings::update( $s );
 		$motori = array();
 		foreach ( (array) ( $_POST['engine'] ?? array() ) as $id => $v ) { // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized
@@ -573,7 +574,7 @@ class AutoPage {
 		$chiavi     = array();
 		$incompleti = array();
 		foreach ( (array) ( $s['providers'] ?? array() ) as $pid => $conf ) {
-			if ( is_array( $conf ) && ( ! empty( $conf['api_key'] ) || ( 'wpai' === $pid && ! empty( $conf['on'] ) ) ) ) {
+			if ( is_array( $conf ) && ( ! empty( $conf['api_key'] ) || ( 'wpai' === $pid && ! empty( $conf['on'] ) ) || ( 'ownai' === $pid && ! empty( $conf['address'] ) ) ) ) {
 				$prov = \TranslateRocket\Providers\Registry::get( (string) $pid );
 				if ( $prov && $prov->is_configured() ) {
 					$chiavi[] = (string) $pid;
@@ -649,6 +650,11 @@ class AutoPage {
 						<?php esc_html_e( 'Put each language online by itself when it is fully translated', 'translate-rocket' ); ?>
 						<span class="description"><?php esc_html_e( 'Until then visitors and Google do not see it. With the whole site running, it waits for every page to be read first.', 'translate-rocket' ); ?></span>
 					</label>
+					<label class="trr-auto-check">
+						<input type="checkbox" name="publish_wait_admins" value="1" <?php checked( ! empty( $s['publish_wait_admins'] ) ); ?>>
+						<?php esc_html_e( 'Only administrators can use «Publish when translated»', 'translate-rocket' ); ?>
+						<span class="description"><?php esc_html_e( 'Off: everyone who may publish a page can use it, with your translation engine and its credit.', 'translate-rocket' ); ?></span>
+					</label>
 				</div>
 
 				<div class="trrocket-card">
@@ -701,7 +707,7 @@ class AutoPage {
 								<li class="<?php echo $ordine ? 'is-on' : 'is-todo'; ?>" data-trr-eng="keys">
 									<span class="trr-ov-dot" aria-hidden="true"><?php echo (int) ++$trr_pos; ?></span>
 									<span class="trr-auto-chain-txt">
-										<strong><?php esc_html_e( 'Your AI keys', 'translate-rocket' ); ?></strong> <span class="trr-busy" hidden>⏳</span> <span class="description"><?php esc_html_e( 'On your server', 'translate-rocket' ); ?></span><br>
+										<strong><?php esc_html_e( 'Your AI keys', 'translate-rocket' ); ?></strong> <span class="trr-busy" hidden>⏳</span> <span class="description">· <?php esc_html_e( 'On your server', 'translate-rocket' ); ?></span><br>
 										<?php if ( ! $ordine ) : ?>
 											<a href="<?php echo esc_url( admin_url( 'admin.php?page=translate-rocket-ai' ) ); ?>"><?php esc_html_e( 'Get a free Groq key: 2 minutes, no card', 'translate-rocket' ); ?></a>
 										<?php endif; ?>
@@ -798,7 +804,7 @@ class AutoPage {
 				if ( ! f ) { return; }
 				f.addEventListener( 'change', function ( e ) {
 					var n = ( e.target && e.target.name ) || '';
-					if ( ! /^(engine\[|auto_on$|auto_online$|unofficial_ack$|run_where$|pace$)/.test( n ) ) { return; }
+					if ( ! /^(engine\[|auto_on$|auto_online$|publish_wait_admins$|unofficial_ack$|run_where$|pace$)/.test( n ) ) { return; }
 					var li = e.target.closest( 'li' );
 					if ( li ) { li.className = e.target.checked ? 'is-on' : 'is-off'; }
 					// 1.8.28: an unofficial engine ticked before its conditions were accepted would be saved and come back

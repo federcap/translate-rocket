@@ -9437,3 +9437,2455 @@ msgstr "WordPress 密钥（%s）"
 
 msgid "WordPress blocked this AI request: its AI features are switched off, or another plugin does not allow it."
 msgstr "WordPress 阻止了此 AI 请求：其 AI 功能已关闭，或其他插件不允许。"
+
+msgid "Choose your language"
+msgstr "选择语言"
+
+msgid "Search a language"
+msgstr "搜索语言"
+
+msgid "No language found"
+msgstr "未找到语言"
+
+msgid "Square"
+msgstr "方形"
+
+msgid "TranslateRocket A-Z glossary"
+msgstr "TranslateRocket A-Z 词汇表"
+
+msgid "Every word you explain, from A to Z, in the language of the page."
+msgstr "您解释的每个词，从 A 到 Z，以页面的语言显示。"
+
+msgid "What it shows"
+msgstr "显示内容"
+
+msgid "Search field"
+msgstr "搜索框"
+
+msgid "Letters to jump to"
+msgstr "字母快速跳转"
+
+msgid "Pictures"
+msgstr "图片"
+
+msgid "Word explanations"
+msgstr "词语解释"
+
+msgid "half board"
+msgstr "半食宿"
+
+msgid "half-board, HB"
+msgstr "half-board，HB"
+
+msgid "Breakfast and one main meal, usually dinner, are included in the price of the room."
+msgstr "房价包含早餐和一顿正餐，通常是晚餐。"
+
+msgid "A sentence of your page with «%s» in it, as your visitors see it."
+msgstr "您页面中含有“%s”的一个句子，访客看到的就是这样。"
+
+msgid "Choose a picture"
+msgstr "选择图片"
+
+msgid "Use this picture"
+msgstr "使用此图片"
+
+msgid "Copied"
+msgstr "已复制"
+
+msgid "Delete this word and its explanation?"
+msgstr "删除这个词及其解释？"
+
+msgid "%d characters left"
+msgstr "还可输入 %d 个字符"
+
+msgid "«%s» is in the list. Open a page that contains it to see it underlined."
+msgstr "“%s”已在列表中。打开含有它的页面，即可看到下划线。"
+
+msgid "«%s» is saved."
+msgstr "“%s”已保存。"
+
+msgid "Word deleted."
+msgstr "词语已删除。"
+
+msgid "Saved. Your pages show the words this way from now on."
+msgstr "已保存。从现在起，您的页面会以这种样式显示这些词。"
+
+msgid "File read: %1$d words added, %2$d updated, %3$d rows left out (no word or no explanation)."
+msgstr "文件已读取：添加 %1$d 个词，更新 %2$d 个，跳过 %3$d 行（没有词或没有解释）。"
+
+msgid "That word is no longer in the list."
+msgstr "该词已不在列表中。"
+
+msgid "The page could not be created. Create it by hand and paste the shortcode in it."
+msgstr "无法创建页面。请手动创建，并把短代码粘贴进去。"
+
+msgid "Choose a CSV file first."
+msgstr "请先选择 CSV 文件。"
+
+msgid "The file is too big: 2 MB at most. Split it in two and import both."
+msgstr "文件太大：最多 2 MB。请分成两个文件分别导入。"
+
+msgid "This file is not a list of words: the first row must have at least «word» and «explanation». Export your list to see the right columns."
+msgstr "此文件不是词语列表：第一行至少要有“word”和“explanation”。导出您的列表即可查看正确的列。"
+
+msgid "Technical words, abbreviations, terms of your trade: write the word and a short explanation once, and on every page the word gets a light underline that opens the explanation with the mouse, a tap or the keyboard. It works in every language of your site. Your pages and your translations are not changed: the underline is added when the page is shown, and disappears if you delete the word. Not to be confused with the «Glossary», which decides how a term is translated."
+msgstr "专业词汇、缩写、行业术语：只需写一次词语和简短解释，每个页面上的这个词就会带有浅浅的下划线，用鼠标、点按或键盘即可打开解释。它适用于您网站的每种语言。您的页面和翻译不会改变：下划线在页面显示时添加，删除该词后就会消失。请勿与“术语表”混淆，后者决定术语如何翻译。"
+
+msgid "Explain a word once: your visitors can open its meaning on every page, in their language."
+msgstr "一个词只需解释一次：访客可以在每个页面上用自己的语言查看含义。"
+
+msgid "Our winter offer includes %s for two people."
+msgstr "我们的冬季优惠包含双人%s。"
+
+msgid "How it works: an example"
+msgstr "使用方法：示例"
+
+msgid "Nothing changes on your site until you add the first word."
+msgstr "在您添加第一个词之前，网站不会有任何变化。"
+
+msgid "Start from this example"
+msgstr "从此示例开始"
+
+msgid "Add a word"
+msgstr "添加词语"
+
+msgid "Change «%s»"
+msgstr "更改“%s”"
+
+msgid "Word or expression"
+msgstr "词语或表达"
+
+msgid "In %s, the language your site is written in."
+msgstr "使用%s，即您网站的原始语言。"
+
+msgid "Other forms (optional)"
+msgstr "其他形式（可选）"
+
+msgid "The same word written another way: the plural, a synonym, the abbreviation. All of them open the same explanation. An abbreviation in capitals (VAT) is recognised only in capitals, so «IT» is not confused with «it»."
+msgstr "同一个词的其他写法：复数、同义词、缩写。它们都会打开同一条解释。大写缩写（VAT）只在大写时识别，因此“IT”不会与“it”混淆。"
+
+msgid "plural, synonym, abbreviation"
+msgstr "复数，同义词，缩写"
+
+msgid "Separated by commas."
+msgstr "用逗号分隔。"
+
+msgid "Short explanation"
+msgstr "简短解释"
+
+msgid "One or two sentences, in plain words."
+msgstr "用通俗的话写一两句。"
+
+msgid "Picture and link (optional)"
+msgstr "图片和链接（可选）"
+
+msgid "Picture"
+msgstr "图片"
+
+msgid "Choose from the media library"
+msgstr "从媒体库选择"
+
+msgid "«Read more» address"
+msgstr "“阅读更多”地址"
+
+msgid "A page of your site that says more. In each language it leads to that page in the same language."
+msgstr "您网站上内容更详细的页面。在每种语言中，都会链接到该页面的相同语言版本。"
+
+msgid "In your languages (optional)"
+msgstr "各语言内容（可选）"
+
+msgid "The word and its explanation are translated together with the rest of your site: leave these fields empty to use that translation. Write here what you want to correct, above all the other forms a language needs: German and Polish change the end of the word."
+msgstr "词语及其解释会随网站其他内容一起翻译：留空即使用该翻译。在这里填写您想更正的内容，尤其是某种语言需要的其他形式：德语和波兰语的词尾会变化。"
+
+msgid "Read more"
+msgstr "阅读更多"
+
+msgid "Add this word"
+msgstr "添加此词"
+
+msgid "Word"
+msgstr "词语"
+
+msgid "Other forms"
+msgstr "其他形式"
+
+msgid "Reading in kana"
+msgstr "假名读音"
+
+msgid "How the word is read. It puts the word under the right letter of the A-Z page; it is not shown on the pages."
+msgstr "这个词的读音。用于在 A-Z 页面上把它归到正确的字母下；不会显示在页面上。"
+
+msgid "Explanation"
+msgstr "解释"
+
+msgid "Your words"
+msgstr "您的词语"
+
+msgid "Search your words"
+msgstr "搜索您的词语"
+
+msgid "No word matches your search."
+msgstr "没有与搜索匹配的词语。"
+
+msgid "%s: shown"
+msgstr "%s：已显示"
+
+msgid "%s: waiting for its translation"
+msgstr "%s：等待翻译"
+
+msgid "Pages of the list"
+msgstr "列表页面"
+
+msgid "The words and the explanations are among the texts of your site, on the Translations screen, under «Word explanations»: translate them there with the engine you already use, or by hand. In a language where an explanation is not translated yet the word is simply not underlined: nobody finds a box in the wrong language."
+msgstr "词语和解释属于您网站的文本，位于翻译页面的“词语解释”下：在那里用您已在使用的引擎或手动翻译。在解释尚未翻译的语言中，该词只是不带下划线：没有人会看到语言不对的提示框。"
+
+msgid "%1$d of %2$d ready"
+msgstr "%2$d 个中 %1$d 个已就绪"
+
+msgid "Dotted underline"
+msgstr "点状下划线"
+
+msgid "Thin underline"
+msgstr "细下划线"
+
+msgid "Soft background"
+msgstr "柔和背景"
+
+msgid "How they show"
+msgstr "显示方式"
+
+msgid "Look of the word"
+msgstr "词语外观"
+
+msgid "How often on a page"
+msgstr "每页显示几次"
+
+msgid "Only the first time"
+msgstr "仅第一次"
+
+msgid "Every time"
+msgstr "每一次"
+
+msgid "only the first time, the page stays easy to read"
+msgstr "仅第一次，页面保持易读"
+
+msgid "Pages without explanations (optional)"
+msgstr "不显示解释的页面（可选）"
+
+msgid "One address per line, without the language: /contact/ counts in every language. An asterisk stands for anything: /shop/* is the shop and all its pages. Titles, menus, links, buttons, forms and code are always left alone, and so are the cart, the checkout and what you exclude from translation."
+msgstr "每行一个地址，不含语言：/contact/ 适用于每种语言。星号代表任意内容：/shop/* 即商店及其所有页面。标题、菜单、链接、按钮、表单和代码始终不受影响，购物车、结账页以及您排除翻译的内容也是如此。"
+
+msgid "Glossary page from A to Z"
+msgstr "A-Z 词汇表页面"
+
+msgid "A page with all your words under their letter, with a search field. In each language it shows that language's words, with the letters of its alphabet. Create it here, or add the block «TranslateRocket A-Z glossary» or the shortcode to a page you already have."
+msgstr "按字母排列所有词语的页面，带搜索框。在每种语言中显示该语言的词语，并使用其字母顺序。可在此创建，或把“TranslateRocket A-Z 词汇表”区块或短代码添加到您已有的页面。"
+
+msgid "All your words on one page, with letters and a search, in every language."
+msgstr "所有词语集中在一个页面，带字母索引和搜索，适用于每种语言。"
+
+msgid "Create the page (as a draft)"
+msgstr "创建页面（作为草稿）"
+
+msgid "Copy the shortcode"
+msgstr "复制短代码"
+
+msgid "Many words at once"
+msgstr "一次添加多个词语"
+
+msgid "A CSV file, made with Excel, Google Sheets or LibreOffice. The first row names the columns: word, other_forms, explanation, picture, link; for a language add its code, as in word_de, other_forms_de, explanation_de. More forms in a cell are separated by a bar |. A word already in your list is updated, an empty cell changes nothing. A picture is the address of one already in your media library. 2 MB and 2,000 rows at most."
+msgstr "用 Excel、Google 表格或 LibreOffice 制作的 CSV 文件。第一行为列名：word, other_forms, explanation, picture, link；对于某种语言，请加上其代码，例如 word_de, other_forms_de, explanation_de。单元格中的多个形式用竖线 | 分隔。列表中已有的词会更新，空单元格不会改变任何内容。图片填写媒体库中已有图片的地址。最多 2 MB、2,000 行。"
+
+msgid "CSV file"
+msgstr "CSV 文件"
+
+msgid "Import the file"
+msgstr "导入文件"
+
+msgid "Export your words"
+msgstr "导出您的词语"
+
+msgid "The first row must be: word,other_forms,explanation"
+msgstr "第一行必须是：word,other_forms,explanation"
+
+msgid "Explain a word to your visitors"
+msgstr "向访客解释词语"
+
+msgid "Write a word of your trade and a short explanation: on every page the word gets a light underline that opens its meaning, with the mouse, a tap or the keyboard, in the visitor's language. An A-Z page with all your words is included."
+msgstr "写下一个行业术语和简短解释：每个页面上的这个词都会带有浅浅的下划线，用鼠标、点按或键盘即可用访客的语言打开含义。还包含一个列出所有词语的 A-Z 页面。"
+
+msgid "Words explained: %d"
+msgstr "已解释的词语：%d"
+
+msgid "Add your first word when you like"
+msgstr "随时可以添加您的第一个词"
+
+msgid "Write the word to explain."
+msgstr "请写下要解释的词。"
+
+msgid "Write a short explanation of the word."
+msgstr "请写下该词的简短解释。"
+
+msgid "«%s» is already in the list: open it and change it there."
+msgstr "“%s”已在列表中：打开它并在那里更改。"
+
+msgid "The list is full (%d words). Delete one you no longer need."
+msgstr "列表已满（%d 个词）。请删除一个不再需要的词。"
+
+msgid "The list is empty for now: add the words on TranslateRocket → Word explanations and they appear here, in every language."
+msgstr "列表目前为空：在 TranslateRocket → 词语解释 中添加词语，它们就会以每种语言显示在这里。"
+
+msgid "No words found."
+msgstr "未找到词语。"
+
+msgid "Guide"
+msgstr "指南"
+
+msgid "(opens in a new tab)"
+msgstr "（在新标签页中打开）"
+
+msgid "Find and replace"
+msgstr "查找和替换"
+
+msgid "Simple: change the words"
+msgstr "简单：更改词语"
+
+msgid "Changes the translations already saved."
+msgstr "更改已保存的翻译。"
+
+msgid "Find and replace on this page"
+msgstr "在此页面查找和替换"
+
+msgid "Replace in the ticked sentences (%s)"
+msgstr "在勾选的句子中替换（%s）"
+
+msgid "Tick at least one sentence"
+msgstr "请至少勾选一个句子"
+
+msgid "Looking through your translations…"
+msgstr "正在检查您的翻译…"
+
+msgid "Replacing…"
+msgstr "正在替换…"
+
+msgid "Putting the translations back…"
+msgstr "正在恢复翻译…"
+
+msgid "No page with this name."
+msgstr "没有叫这个名称的页面。"
+
+msgid "For a name that changed, a word translated the wrong way, a phone number: one search instead of opening every page. Links, bold words, codes such as %s and web addresses are never altered. Page addresses do not change either. Each sentence keeps the name of who translated it. The last five replacements can be undone."
+msgstr "名称变更、译错的词、电话号码：只需搜索一次，不必打开每个页面。链接、粗体词、%s 之类的代码和网址永远不会被改动。页面地址也不会改变。每个句子都会保留译者的名字。最近五次替换可以撤销。"
+
+msgid "Kind of replacement"
+msgstr "替换类型"
+
+msgid "Find"
+msgstr "查找"
+
+msgid "The words as they are now in the translation."
+msgstr "翻译中现有的词语。"
+
+msgid "Replace with"
+msgstr "替换为"
+
+msgid "Leave it empty to take the words out."
+msgstr "留空则删除这些词语。"
+
+msgid "All the languages"
+msgstr "所有语言"
+
+msgid "More options"
+msgstr "更多选项"
+
+msgid "Only on one page"
+msgstr "仅一个页面"
+
+msgid "The whole site: type here to choose a page"
+msgstr "整个网站：在此输入以选择页面"
+
+msgid "Back to the whole site"
+msgstr "返回整个网站"
+
+msgid "A sentence that is also on other pages changes there too."
+msgstr "如果句子也出现在其他页面，那里也会一起更改。"
+
+msgid "Whole words only"
+msgstr "仅完整单词"
+
+msgid "«art» does not change «party». In Chinese, Japanese and Thai, where words are not separated, it makes no difference."
+msgstr "“art”不会更改“party”。在词与词之间没有空格的中文、日语和泰语中，此选项没有区别。"
+
+msgid "Same capital letters"
+msgstr "区分大小写"
+
+msgid "Without this, «hotel» also finds «Hotel» and «HOTEL», and the new word takes the same capitals."
+msgstr "不勾选时，“hotel”也会找到“Hotel”和“HOTEL”，新词会沿用相同的大小写。"
+
+msgid "Also the translations corrected by hand"
+msgstr "也包括手动更正的翻译"
+
+msgid "Without this they stay as they are, and you are told how many there are."
+msgstr "不勾选时，它们保持原样，并会告诉您有多少条。"
+
+msgid "Show me the changes"
+msgstr "显示更改内容"
+
+msgid "Nothing changes yet."
+msgstr "目前还不会更改任何内容。"
+
+msgid "This screen needs JavaScript in your browser."
+msgstr "此页面需要浏览器启用 JavaScript。"
+
+msgid "You can close this page: the work goes on by itself, or waits for you to come back."
+msgstr "您可以关闭此页面：工作会自动继续，或等您回来。"
+
+msgid "This page has been open for too long: reload it and try again."
+msgstr "此页面打开太久了：请刷新页面后重试。"
+
+msgid "The database refused this step, and nothing of it was changed. Reload the page to go on from here."
+msgstr "数据库拒绝了这一步，这一步没有更改任何内容。刷新页面即可从这里继续。"
+
+msgid "Write the words to find."
+msgstr "请写下要查找的词语。"
+
+msgid "This text is too long: use a shorter one."
+msgstr "文本太长：请使用较短的文本。"
+
+msgid "Only plain words here, no HTML tags: the links and the bold of a sentence stay as they are."
+msgstr "此处只能填写普通文字，不能有 HTML 标签：句子中的链接和粗体保持不变。"
+
+msgid "The new words are the same as the old ones."
+msgstr "新词语与旧词语相同。"
+
+msgid "Choose one of the site's languages."
+msgstr "请选择网站的一种语言。"
+
+msgid "Another replacement is in progress on this site: wait for it to end."
+msgstr "此网站正在进行另一次替换：请等待它结束。"
+
+msgid "This list is no longer the latest one: look again."
+msgstr "此列表已不是最新的：请重新查找。"
+
+msgid "Sentences found so far"
+msgstr "目前找到的句子"
+
+msgid "Sentences changed so far"
+msgstr "目前已更改的句子"
+
+msgid "Sentences put back so far"
+msgstr "目前已恢复的句子"
+
+msgid "taken out"
+msgstr "已删除"
+
+msgid "One page"
+msgstr "一个页面"
+
+msgid "Sentences that change"
+msgstr "将更改的句子"
+
+msgid "Corrected by hand, left as they are"
+msgstr "手动更正过，保持原样"
+
+msgid "Include them"
+msgstr "包括它们"
+
+msgid "The words are cut by a link or a bold word: to change by hand"
+msgstr "词语被链接或粗体隔断：需手动更改"
+
+msgid "A code or an address in the sentence would be altered: left as they are"
+msgstr "句子中的代码或地址会被改动：保持原样"
+
+msgid "Nothing would be left of the sentence: left as they are"
+msgstr "句子会变成空的：保持原样"
+
+msgid "The words are only inside an address or a code: left as they are"
+msgstr "词语只出现在地址或代码中：保持原样"
+
+msgid "Nothing to change."
+msgstr "没有可更改的内容。"
+
+msgid "Try again without «Whole words only» in «More options»: the word may be written with a different ending."
+msgstr "请在“更多选项”中取消“仅完整单词”后重试：该词的词尾可能写法不同。"
+
+msgid "Untick all"
+msgstr "全部取消勾选"
+
+msgid "Tick all"
+msgstr "全部勾选"
+
+msgid "Take the tick off the sentences you want to leave as they are."
+msgstr "想保持原样的句子，请取消勾选。"
+
+msgid "Show more sentences"
+msgstr "显示更多句子"
+
+msgid "The ones not shown are ticked too."
+msgstr "未显示的句子也已勾选。"
+
+msgid "Corrected by hand"
+msgstr "手动更正过"
+
+msgid "Changed since the search: it will be left as it is"
+msgstr "搜索后已被更改：将保持原样"
+
+msgid "Before:"
+msgstr "更改前："
+
+msgid "After:"
+msgstr "更改后："
+
+msgid "Open its page"
+msgstr "打开所在页面"
+
+msgid "These are the first ones."
+msgstr "这些是最前面的几条。"
+
+msgid "Undone. Sentences back as they were"
+msgstr "已撤销。恢复原样的句子"
+
+msgid "Done. Sentences changed"
+msgstr "完成。已更改的句子"
+
+msgid "You stopped it: the other sentences were not changed."
+msgstr "您已停止：其余句子未更改。"
+
+msgid "Someone had changed these sentences in the meantime, so they were left as they are"
+msgstr "期间有人更改过、因此保持原样的句子"
+
+msgid "Sentences changed"
+msgstr "已更改的句子"
+
+msgid "Latest replacements"
+msgstr "最近的替换"
+
+msgid "Change a word or a phrase everywhere. You see every change first, and you can undo it."
+msgstr "在所有地方更改一个词或短语。您会先看到每处更改，也可以撤销。"
+
+msgid "Advanced: formatting and HTML"
+msgstr "高级：格式和 HTML"
+
+msgid "Bold, colour, links or HTML in place of some words, on the page. Articles and saved translations do not change."
+msgstr "在页面上用粗体、颜色、链接或 HTML 代替某些词语。文章和已保存的翻译不会改变。"
+
+msgid "«Advanced» works in another way: a rule changes the finished page while it is on, and nothing stays when you switch it off."
+msgstr "“高级”的工作方式不同：规则开启时会更改最终页面，关闭后不留下任何痕迹。"
+
+msgid "Delete this rule? The page goes back to how it was without it."
+msgstr "删除此规则？页面会恢复到没有该规则时的样子。"
+
+msgid "New rule"
+msgstr "新规则"
+
+msgid "Change the rule"
+msgstr "更改规则"
+
+msgid "The words as a visitor reads them on the page. Whole words only."
+msgstr "访客在页面上看到的词语。仅匹配完整单词。"
+
+msgid "Put this in their place"
+msgstr "替换成以下内容"
+
+msgid "Formatting"
+msgstr "格式"
+
+msgid "The words found"
+msgstr "找到的词语"
+
+msgid "Address of the link"
+msgstr "链接地址"
+
+msgid "Add the link"
+msgstr "添加链接"
+
+msgid "Colour of the text"
+msgstr "文字颜色"
+
+msgid "Use this colour"
+msgstr "使用此颜色"
+
+msgid "%s stands for the words found, as they are written on the page."
+msgstr "%s 代表找到的词语，与页面上的写法一致。"
+
+msgid "You can also write HTML: scripts and forms are taken out."
+msgstr "您也可以写 HTML：脚本和表单会被移除。"
+
+msgid "You can use bold, italic, links and line breaks. The other HTML tags are for administrators allowed to write HTML."
+msgstr "您可以使用粗体、斜体、链接和换行。其他 HTML 标签仅供有权编写 HTML 的管理员使用。"
+
+msgid "How many times on a page"
+msgstr "每页替换多少次"
+
+msgid "Every time the words appear"
+msgstr "每次出现时"
+
+msgid "With no tick, the rule works in all of them, the original one included."
+msgstr "不勾选任何语言时，规则适用于所有语言，包括原文语言。"
+
+msgid "Only on these pages"
+msgstr "仅在这些页面"
+
+msgid "You can also type an address and press Enter: /shop/* means every page under /shop/."
+msgstr "您也可以输入地址并按 Enter：/shop/* 表示 /shop/ 下的每个页面。"
+
+msgid "Without this, «hotel» also finds «Hotel» and «HOTEL»."
+msgstr "不勾选时，“hotel”也会找到“Hotel”和“HOTEL”。"
+
+msgid "Show before and after"
+msgstr "显示更改前后"
+
+msgid "Save and switch on"
+msgstr "保存并开启"
+
+msgid "Save switched off"
+msgstr "保存但不开启"
+
+msgid "You use «Translate without changing addresses»: on those pages only the rules without formatting work."
+msgstr "您正在使用“不更改地址进行翻译”：在这些页面上，只有不带格式的规则有效。"
+
+msgid "Your rules"
+msgstr "您的规则"
+
+msgid "No rules yet."
+msgstr "还没有规则。"
+
+msgid "They are applied from the first to the last. When two rules look for the same words, the first one wins."
+msgstr "规则按从上到下的顺序应用。两条规则查找相同词语时，以靠前的为准。"
+
+msgid "See it on a page"
+msgstr "在页面上查看"
+
+msgid "Saved: the rule is on."
+msgstr "已保存：规则已开启。"
+
+msgid "Saved, switched off: see it on a page before you switch it on."
+msgstr "已保存，未开启：开启前请先在页面上查看。"
+
+msgid "In «Find» write only plain words, no HTML tags."
+msgstr "“查找”中只能填写普通文字，不能有 HTML 标签。"
+
+msgid "Write at least one letter or number to find."
+msgstr "请至少写一个要查找的字母或数字。"
+
+msgid "There are already 100 rules: delete one that you no longer use."
+msgstr "已有 100 条规则：请删除一条不再使用的。"
+
+msgid "This rule is no longer there: reload the page."
+msgstr "此规则已不存在：请刷新页面。"
+
+msgid "Some of the HTML is not allowed here and was taken out. The result is the one shown on this page."
+msgstr "部分 HTML 在此不允许使用，已被移除。结果即此页面上显示的内容。"
+
+msgid "Before and after"
+msgstr "更改前后"
+
+msgid "No sentence of your site has these words."
+msgstr "您的网站上没有含这些词语的句子。"
+
+msgid "Check how they are written on the page, and the languages and pages you chose."
+msgstr "请检查它们在页面上的写法，以及您选择的语言和页面。"
+
+msgid "Some sentences of your site. Nothing is saved and nothing changes yet. The colours and sizes of your theme are seen on the page itself."
+msgstr "您网站上的部分句子。目前不会保存或更改任何内容。主题的颜色和字号请在页面上查看。"
+
+msgid "Preview of a rule: only you see it."
+msgstr "规则预览：只有您能看到。"
+
+msgid "Changes on this page"
+msgstr "此页面上的更改"
+
+msgid "Italic"
+msgstr "斜体"
+
+msgid "Link"
+msgstr "链接"
+
+msgid "original"
+msgstr "原文"
+
+msgid "Off"
+msgstr "已关闭"
+
+msgid "Switch on"
+msgstr "开启"
+
+msgid "Switch off"
+msgstr "关闭"
+
+msgid "Move up"
+msgstr "上移"
+
+msgid "Move down"
+msgstr "下移"
+
+msgid "One of the page addresses is not written correctly: remove it and choose the page again."
+msgstr "有一个页面地址写得不正确：请移除它并重新选择页面。"
+
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] "%d 小时"
+
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] "%d 天"
+
+msgid "Publish when translated"
+msgstr "翻译完成后发布"
+
+msgid "The page stays unpublished until every language is ready, then it goes online by itself."
+msgstr "页面在所有语言就绪前保持未发布，之后自动上线。"
+
+msgid "TranslateRocket reads the page as a visitor will see it, translates it in the background and publishes it only when every language is complete. Until then nobody can open it, in any language. Sentences marked «keep as they are» and images without a translated version never hold it back. If something stops the work you are told why and what to do; the page is never published half translated unless you press «Publish now anyway»."
+msgstr "TranslateRocket 按访客看到的样子读取页面，在后台翻译，并且只在每种语言都完成后才发布。在此之前，任何语言的页面都无法打开。标记为“保持原样”的句子和没有翻译版本的图片绝不会妨碍发布。如果工作中断，会告诉您原因和处理方法；除非您点击“仍然立即发布”，否则页面绝不会在只翻译了一半时发布。"
+
+msgid "Options"
+msgstr "选项"
+
+msgid "Languages to wait for"
+msgstr "要等待的语言"
+
+msgid "not online yet"
+msgstr "尚未上线"
+
+msgid "Not before (optional)"
+msgstr "不早于（可选）"
+
+msgid "Time of the site: %s"
+msgstr "网站时间：%s"
+
+msgid "Wait for my review"
+msgstr "等待我审核"
+
+msgid "Machine translations must be approved, language by language, before the page goes online."
+msgstr "页面上线前，机器翻译必须逐个语言获得批准。"
+
+msgid "If it is still waiting after"
+msgstr "如果等待超过"
+
+msgid "What to do then"
+msgstr "届时如何处理"
+
+msgid "Tell me, keep waiting"
+msgstr "通知我，继续等待"
+
+msgid "Tell me, stop waiting"
+msgstr "通知我，停止等待"
+
+msgid "Choose at least one language."
+msgstr "请至少选择一种语言。"
+
+msgid "Saving the page…"
+msgstr "正在保存页面…"
+
+msgid "The page could not be saved, so nothing was started. Save it first, then try again."
+msgstr "页面无法保存，因此未开始任何操作。请先保存，然后重试。"
+
+msgid "One moment…"
+msgstr "请稍候…"
+
+msgid "The site did not answer. Try again; if it goes on, reload the page."
+msgstr "网站没有响应。请重试；如果仍然如此，请刷新页面。"
+
+msgid "Publish now anyway"
+msgstr "仍然立即发布"
+
+msgid "Publish now? Visitors will see the original text where a translation is missing."
+msgstr "立即发布？缺少翻译的地方，访客会看到原文。"
+
+msgid "Yes, publish"
+msgstr "是，发布"
+
+msgid "No, keep waiting"
+msgstr "否，继续等待"
+
+msgid "«Cancel» stops waiting: the page stays unpublished and the translations made so far are kept."
+msgstr "“取消”会停止等待：页面保持未发布，已完成的翻译会保留。"
+
+msgid "Keep waiting"
+msgstr "继续等待"
+
+msgid "Read the translations"
+msgstr "阅读翻译"
+
+msgid "Correct them"
+msgstr "更正翻译"
+
+msgid "Approve"
+msgstr "批准"
+
+msgid "Still missing"
+msgstr "仍缺少"
+
+msgid "View the page"
+msgstr "查看页面"
+
+msgid "Waiting: %1$s of %2$s"
+msgstr "等待中：%1$s/%2$s"
+
+msgid "Stop waiting"
+msgstr "停止等待"
+
+msgid "Needs you"
+msgstr "需要您处理"
+
+msgid "The translations changed while you were reading them: look at them once more, then approve."
+msgstr "您阅读期间翻译发生了变化：请再看一遍，然后批准。"
+
+msgid "Published on %1$s, with %2$d of %3$d languages ready."
+msgstr "发布于 %1$s，%3$d 种语言中有 %2$d 种已就绪。"
+
+msgid "This page stopped waiting: its time ran out before the translations were ready. It is still unpublished."
+msgstr "此页面已停止等待：翻译就绪前时间已到。页面仍未发布。"
+
+msgid "Asked by %1$s on %2$s."
+msgstr "由 %1$s 于 %2$s 请求。"
+
+msgid "Not before %s."
+msgstr "不早于 %s。"
+
+msgid "This page is not translated into this language"
+msgstr "此页面不翻译成该语言"
+
+msgid "%1$d of %2$d sentences"
+msgstr "%2$d 个句子中的 %1$d 个"
+
+msgid "Not read yet"
+msgstr "尚未读取"
+
+msgid "Open the page"
+msgstr "打开页面"
+
+msgid "stopped waiting: its time ran out before the translations were ready. It is still unpublished."
+msgstr "已停止等待：翻译就绪前时间已到。页面仍未发布。"
+
+msgid "Pages waiting for their translations:"
+msgstr "等待翻译的页面："
+
+msgid "%d page is waiting for its translations: if you deactivate the plugin, it simply stays unpublished"
+msgid_plural "%d pages are waiting for their translations: if you deactivate the plugin, they simply stay unpublished"
+msgstr[0] "%d 个页面正在等待翻译：如果停用插件，它们只会保持未发布状态"
+
+msgid "Waiting for translations: %1$d of %2$d languages ready"
+msgstr "等待翻译：%2$d 种语言中有 %1$d 种已就绪"
+
+msgid "No engine on this site can translate by itself yet. The translator inside Chrome and Edge needs an open page, so the publication would wait for you."
+msgstr "此网站还没有能自动翻译的引擎。Chrome 和 Edge 内置的翻译功能需要保持页面打开，因此发布需要等您操作。"
+
+msgid "Your unpublished text is sent only to the engine you already use: %s."
+msgstr "您未发布的文本只会发送给您已在使用的引擎：%s。"
+
+msgid "MyMemory is a public service and may keep the sentences it translates."
+msgstr "MyMemory 是公共服务，可能会保留它翻译的句子。"
+
+msgid "This page is already online, so there is nothing to hold back. Nothing was changed: new or edited sentences are translated as usual."
+msgstr "此页面已上线，因此无需等待。没有更改任何内容：新增或编辑的句子会照常翻译。"
+
+msgid "This page is private: visitors never see it, so there is nothing to wait for."
+msgstr "此页面是私密的：访客永远看不到，因此无需等待。"
+
+msgid "Write something and save the page first."
+msgstr "请先写点内容并保存页面。"
+
+msgid "This page is in the Trash."
+msgstr "此页面在回收站中。"
+
+msgid "Only someone who may publish this page can do this. Send it for review: the editor who approves it finds this button too."
+msgstr "只有有权发布此页面的人才能执行此操作。请提交审核：批准页面的编辑也能看到此按钮。"
+
+msgid "No language is online yet: choose at least one language to wait for."
+msgstr "还没有语言上线：请至少选择一种要等待的语言。"
+
+msgid "This kind of page cannot wait for its translations."
+msgstr "此类页面无法等待翻译。"
+
+msgid "Add a free AI key"
+msgstr "添加免费 AI 密钥"
+
+msgid "Ask the administrator of the site."
+msgstr "请联系网站管理员。"
+
+msgid "TranslateRocket was switched off while this page was waiting, so nothing was published. Press «Keep waiting» to go on."
+msgstr "此页面等待期间 TranslateRocket 被关闭，因此没有发布任何内容。点击“继续等待”以继续。"
+
+msgid "The person who pressed the button can no longer publish this page. Someone who can must press «Keep waiting»."
+msgstr "点击按钮的人已无权发布此页面。需要由有权发布的人点击“继续等待”。"
+
+msgid "The page was changed by someone who may not publish it. Read it again, then press «Keep waiting» to accept the changes."
+msgstr "页面被无权发布的人更改了。请重新阅读，然后点击“继续等待”以接受更改。"
+
+msgid "The languages this page was waiting for are no longer on the site, or none is online. Choose the languages again."
+msgstr "此页面等待的语言已不在网站上，或没有一种已上线。请重新选择语言。"
+
+msgid "The page could not be read as a visitor sees it%s. It is tried again by itself."
+msgstr "无法按访客看到的样子读取页面%s。系统会自动重试。"
+
+msgid "Everything is ready, but WordPress did not publish the page: another plugin may have stopped it. It is tried again by itself; you can also press «Publish now anyway»."
+msgstr "一切就绪，但 WordPress 没有发布页面：可能被其他插件阻止了。系统会自动重试；您也可以点击“仍然立即发布”。"
+
+msgid "No engine on this site can translate without an open browser. Translate this page yourself in Chrome or Edge, or add a free AI key: then it goes on by itself."
+msgstr "此网站没有无需打开浏览器即可翻译的引擎。请在 Chrome 或 Edge 中自行翻译此页面，或添加免费 AI 密钥：之后会自动继续。"
+
+msgid "Today's limit of your engine is used up. It goes on by itself after %s. To finish sooner, add another engine."
+msgstr "您的引擎今日额度已用完。%s 之后会自动继续。想更快完成，请添加其他引擎。"
+
+msgid "Today's limit of your engine is used up. It goes on by itself tomorrow. To finish sooner, add another engine."
+msgstr "您的引擎今日额度已用完。明天会自动继续。想更快完成，请添加其他引擎。"
+
+msgid "Your engine is not answering%s. It is tried again every ten minutes. Check the engine, or add another one."
+msgstr "您的引擎没有响应%s。系统每十分钟重试一次。请检查引擎，或添加其他引擎。"
+
+msgid "Check the engines"
+msgstr "检查引擎"
+
+msgid "Your engine could not translate the sentences below. Write them by hand, or mark them «keep as they are»: then it goes on by itself."
+msgstr "您的引擎无法翻译以下句子。请手动翻译，或标记为“保持原样”：之后会自动继续。"
+
+msgid "Everything is translated. Read the translations and approve each language: the page is published after the last one."
+msgstr "全部已翻译。请阅读翻译并逐个批准语言：最后一种批准后页面就会发布。"
+
+msgid "Everything is ready. The page goes online on %s, as you asked."
+msgstr "一切就绪。页面将按您的要求于 %s 上线。"
+
+msgid "Another translation is running on this site: this page is next."
+msgstr "此网站正在进行另一项翻译：接下来就是此页面。"
+
+msgid "Translating in the background. You can close this page: it is published by itself when the last language is ready."
+msgstr "正在后台翻译。您可以关闭此页面：最后一种语言就绪后会自动发布。"
+
+msgid "Reading the page and preparing the translations. You can close this page."
+msgstr "正在读取页面并准备翻译。您可以关闭此页面。"
+
+msgid "The scheduled tasks of WordPress are not running on this site, so the work goes on only while this page is open. Keep it open, or ask your hosting to call wp-cron.php every few minutes."
+msgstr "此网站的 WordPress 计划任务没有运行，因此只有在此页面打开时工作才会继续。请保持页面打开，或请主机商每隔几分钟调用一次 wp-cron.php。"
+
+msgid "Translate into %s"
+msgstr "翻译成%s"
+
+msgid "%1$s: %2$d of %3$d sentences"
+msgstr "%1$s：%3$d 个句子中的 %2$d 个"
+
+msgid "[%1$s] «%2$s» was not published: its translations are not ready"
+msgstr "[%1$s] “%2$s”未发布：翻译尚未就绪"
+
+msgid "[%1$s] «%2$s» is still waiting for its translations"
+msgstr "[%1$s] “%2$s”仍在等待翻译"
+
+msgid "As you asked, the page stopped waiting. It is still unpublished and nothing was lost: you can press «Publish when translated» again."
+msgstr "页面已按您的要求停止等待。它仍未发布，也没有丢失任何内容：您可以再次点击“翻译完成后发布”。"
+
+msgid "The page is still unpublished and keeps waiting. Open it to see what is missing, publish it anyway or stop waiting:"
+msgstr "页面仍未发布，并会继续等待。打开它可以查看缺少什么、直接发布或停止等待："
+
+msgid "your site showed another page in its place (a «coming soon» or maintenance page?)"
+msgstr "您的网站在该位置显示了另一个页面（“即将上线”或维护页面？）"
+
+msgid "no text was found on it (HTTP %d)"
+msgstr "页面上未找到文本（HTTP %d）"
+
+msgid "your server answered HTTP %d"
+msgstr "您的服务器返回了 HTTP %d"
+
+msgid "%s (waiting to be published)"
+msgstr "%s（等待发布）"
+
+msgid "Next to WordPress' «Publish» there is a second button, «Publish when translated»: the new page stays unpublished, is translated in the background and goes online by itself only when every language is ready. You find it in the editor and in the quick actions of the Posts and Pages lists."
+msgstr "WordPress 的“发布”旁边有第二个按钮“翻译完成后发布”：新页面保持未发布，在后台翻译，只有每种语言都就绪后才会自动上线。您可以在编辑器以及文章和页面列表的快捷操作中找到它。"
+
+msgid "Ready: next to «Publish» in the editor"
+msgstr "已就绪：在编辑器的“发布”旁边"
+
+msgid "You get one e-mail, and a notice in WordPress. The page is never published only because time ran out."
+msgstr "您会收到一封电子邮件，WordPress 中也会显示通知。页面绝不会仅仅因为时间已到而发布。"
+
+msgid "On this site only administrators can use this button. You can still publish as usual."
+msgstr "在此网站上，只有管理员可以使用此按钮。您仍可照常发布。"
+
+msgid "This button is now for administrators only. An administrator can press «Keep waiting» to go on."
+msgstr "此按钮现在仅供管理员使用。管理员可以点击“继续等待”以继续。"
+
+msgid "Only administrators can use «Publish when translated»"
+msgstr "仅管理员可以使用“翻译完成后发布”"
+
+msgid "Off: everyone who may publish a page can use it, with your translation engine and its credit."
+msgstr "关闭：所有有权发布页面的人都可以使用此按钮，会用到您的翻译引擎及其余额。"
+
+msgid "Pills"
+msgstr "胶囊"
+
+msgid "A rounded button for each language."
+msgstr "每种语言一个圆角按钮。"
+
+msgid "Segmented buttons"
+msgstr "分段按钮"
+
+msgid "One bar, the current language stands out."
+msgstr "一整条，当前语言突出显示。"
+
+msgid "Tabs"
+msgstr "标签"
+
+msgid "A line under the current language."
+msgstr "当前语言下方有一条线。"
+
+msgid "Plain text"
+msgstr "纯文字"
+
+msgid "Only the names, like the links of your menu."
+msgstr "只有名称，像菜单中的链接。"
+
+msgid "Codes"
+msgstr "代码"
+
+msgid "EN / IT / DE: very little space."
+msgstr "EN / IT / DE：占用空间极小。"
+
+msgid "Round flags"
+msgstr "圆形国旗"
+
+msgid "Only flags, a ring around the current one."
+msgstr "只有国旗，当前语言带圆环。"
+
+msgid "Two-language switch"
+msgstr "双语开关"
+
+msgid "One tap to the other language."
+msgstr "点一下即可切换到另一种语言。"
+
+msgid "Cards"
+msgstr "卡片"
+
+msgid "A tile for each language, for a page."
+msgstr "每种语言一个方块，适合放在页面中。"
+
+msgid "Many languages under each other, for a footer."
+msgstr "多种语言依次向下排列，适合页脚。"
+
+msgid "List"
+msgstr "列表"
+
+msgid "One language per line, for a sidebar."
+msgstr "每行一种语言，适合侧边栏。"
+
+msgid "Drop-down"
+msgstr "下拉菜单"
+
+msgid "The current language, the others in a list."
+msgstr "显示当前语言，其他语言在列表中。"
+
+msgid "Flag and code"
+msgstr "国旗和代码"
+
+msgid "A small button that opens the full names."
+msgstr "小按钮，点开显示完整名称。"
+
+msgid "Globe"
+msgstr "地球图标"
+
+msgid "Only an icon: the smallest of all."
+msgstr "只有一个图标：最小的样式。"
+
+msgid "Tab at the edge"
+msgstr "边缘标签"
+
+msgid "Always at hand on the side of the screen."
+msgstr "始终在屏幕侧边，触手可及。"
+
+msgid "Accordion"
+msgstr "折叠面板"
+
+msgid "Opens in place, for phone menus and sidebars."
+msgstr "就地展开，适合手机菜单和侧边栏。"
+
+msgid "Full-screen window"
+msgstr "全屏窗口"
+
+msgid "All the languages on one page, with a search."
+msgstr "所有语言在一个页面上，带搜索。"
+
+msgid "Side panel"
+msgstr "侧边面板"
+
+msgid "Slides in from the side."
+msgstr "从侧边滑入。"
+
+msgid "Bottom sheet"
+msgstr "底部面板"
+
+msgid "Rises from the bottom on phones, a small window on computers."
+msgstr "在手机上从底部升起，在电脑上是一个小窗口。"
+
+msgid "Reset this group"
+msgstr "重置此组"
+
+msgid "With your languages this design opens from a button in this place: there would be no room for all of them in a row."
+msgstr "您的语言较多，此设计在这个位置会通过按钮打开：一行放不下所有语言。"
+
+msgid "This switch is for two languages. You have more, so «Segmented buttons» is used instead."
+msgstr "此开关适用于两种语言。您的语言更多，因此改用“分段按钮”。"
+
+msgid "The tab lives at the edge of the screen: choose a «Floating» place. In any other place it becomes a drop-down."
+msgstr "此标签位于屏幕边缘：请选择“浮动”位置。在其他位置它会变成下拉菜单。"
+
+msgid "Every language is one tap away. It works without JavaScript."
+msgstr "点一下即可选择任何语言。无需 JavaScript 也能使用。"
+
+msgid "The languages open from a button. Without JavaScript the list opens all the same."
+msgstr "语言通过按钮打开。没有 JavaScript 时列表同样可以打开。"
+
+msgid "Opening your home page as on a phone…"
+msgstr "正在像手机一样打开您的首页…"
+
+msgid "Good: the languages are in your phone menu. We opened it on your home page and saw them."
+msgstr "很好：语言在您的手机菜单中。我们在您的首页上打开了菜单，并看到了它们。"
+
+msgid "Good: on a phone the languages are already in view, without opening the menu."
+msgstr "很好：在手机上无需打开菜单就能看到语言。"
+
+msgid "Your phone menu opens, but the languages are not in it: your theme shows another menu there."
+msgstr "您的手机菜单可以打开，但里面没有语言：您的主题在那里显示的是另一个菜单。"
+
+msgid "We could not find or open the phone menu of your theme on the home page, so we cannot say if the languages are in it. Look at the page on your phone."
+msgstr "我们无法在首页找到或打开您主题的手机菜单，因此无法判断语言是否在其中。请用手机查看页面。"
+
+msgid "The home page did not load in the check. Look at the page on your phone."
+msgstr "检查时首页未能加载。请用手机查看页面。"
+
+msgid "What you can do:"
+msgstr "您可以这样做："
+
+msgid "Under «Also in these menus», above, tick the menu your theme shows on phones."
+msgstr "在上方“同时显示在这些菜单中”下，勾选您的主题在手机上显示的菜单。"
+
+msgid "In Appearance → Menus, add the «Language switcher» item to that menu."
+msgstr "在外观 → 菜单中，把“语言切换器”项目添加到该菜单。"
+
+msgid "In the Site Editor, look at which Navigation block the phone menu uses, and choose it under «Which menu»."
+msgstr "在站点编辑器中，查看手机菜单使用哪个导航区块，然后在“哪个菜单”中选择它。"
+
+msgid "Or let the switcher float on phones: it is always there, whatever the theme does."
+msgstr "或者让切换器在手机上浮动：无论主题如何，它始终可见。"
+
+msgid "Float on phones"
+msgstr "在手机上浮动"
+
+msgid "Done: on phones the switcher floats too. Save to keep it."
+msgstr "完成：切换器在手机上也会浮动。保存以保留此设置。"
+
+msgid "All the languages in view"
+msgstr "所有语言直接可见"
+
+msgid "They open from a button"
+msgstr "通过按钮打开"
+
+msgid "They open in a window"
+msgstr "在窗口中打开"
+
+msgid "Design"
+msgstr "设计"
+
+msgid "Pick a design, choose the place below, save: done. The live preview shows it before you save."
+msgstr "选择设计，在下方选择位置，保存：完成。保存前可在实时预览中查看。"
+
+msgid "Every design is made of real links that visitors and search engines can follow, works with the keyboard and with screen readers, and takes the font of your theme. «Classic» is the switcher as it has always been: choose it to go back."
+msgstr "每种设计都由访客和搜索引擎可以访问的真实链接组成，支持键盘和屏幕阅读器，并使用您主题的字体。“经典”就是一直以来的切换器：选择它即可恢复。"
+
+msgid "Classic"
+msgstr "经典"
+
+msgid "The layouts of the «Style» card below."
+msgstr "下方“样式”卡片中的布局。"
+
+msgid "Phone menu (☰)"
+msgstr "手机菜单（☰）"
+
+msgid "On phones most themes hide the menu behind the ☰ button. The languages go in there too, with a form made for fingers. The check opens your real home page as a phone does, presses ☰ and looks for the languages: it says honestly what it sees."
+msgstr "在手机上，大多数主题把菜单收在 ☰ 按钮后面。语言也会放进去，并采用适合手指点按的样式。检查功能会像手机一样打开您的真实首页，点击 ☰ 并查找语言，然后如实告诉您看到了什么。"
+
+msgid "Check my phone menu"
+msgstr "检查我的手机菜单"
+
+msgid "Form in the phone menu"
+msgstr "手机菜单中的样式"
+
+msgid "Automatic, from the design"
+msgstr "自动，跟随设计"
+
+msgid "Row of flags"
+msgstr "一排国旗"
+
+msgid "Where in the phone menu"
+msgstr "在手机菜单中的位置"
+
+msgid "As in the header"
+msgstr "与页眉相同"
+
+msgid "At the top"
+msgstr "顶部"
+
+msgid "At the bottom"
+msgstr "底部"
+
+msgid "After an item…"
+msgstr "在某个项目之后…"
+
+msgid "After this item"
+msgstr "在此项目之后"
+
+msgid "Float on phones too"
+msgstr "在手机上也浮动"
+
+msgid "The way out when the theme keeps its phone menu for itself: on phones the switcher also floats in the bottom corner. On computers it stays only in the header."
+msgstr "当主题不让其他内容进入手机菜单时的解决办法：在手机上，切换器也会浮动在底部角落。在电脑上只显示在页眉中。"
+
+msgid "What each language shows"
+msgstr "每种语言显示的内容"
+
+msgid "names, code, flag"
+msgstr "名称、代码、国旗"
+
+msgid "Tick what you want to see, in any combination. With nothing ticked, each design shows what suits it."
+msgstr "勾选您想显示的内容，可任意组合。都不勾选时，每种设计会显示适合它的内容。"
+
+msgid "Its own name (Deutsch)"
+msgstr "该语言自己的名称（Deutsch）"
+
+msgid "Name in the language of the page (German, Tedesco…)"
+msgstr "以页面语言显示的名称（德语、Tedesco…）"
+
+msgid "English name (German)"
+msgstr "英文名称（German）"
+
+msgid "Code (DE)"
+msgstr "代码（DE）"
+
+msgid "Your server has no «intl» extension of PHP, so the name in the language of the page is not available: the language’s own name is shown instead."
+msgstr "您的服务器没有 PHP 的“intl”扩展，因此无法使用页面语言显示名称：改为显示该语言自己的名称。"
+
+msgid "Order and hidden languages"
+msgstr "顺序和隐藏的语言"
+
+msgid "which come first, which stay out"
+msgstr "哪些在前，哪些不显示"
+
+msgid "Drag a language, or use the arrows. Untick one to keep it out of the switcher: its pages stay online and in search engines. The language being read is always shown."
+msgstr "拖动语言，或使用箭头。取消勾选即可让它不出现在切换器中：其页面仍然在线，并保留在搜索引擎中。正在阅读的语言始终显示。"
+
+msgid "shape and size"
+msgstr "形状和大小"
+
+msgid "For every flag of this switcher. Your own flags, chosen in «Languages», take the same shape."
+msgstr "适用于此切换器的每面国旗。您在“语言”中选择的自定义旗帜也采用相同形状。"
+
+msgid "Shape"
+msgstr "形状"
+
+msgid "As in the design"
+msgstr "跟随设计"
+
+msgid "Rectangle"
+msgstr "矩形"
+
+msgid "Rounded rectangle"
+msgstr "圆角矩形"
+
+msgid "Circle"
+msgstr "圆形"
+
+msgid "Width in pixels"
+msgstr "宽度（像素）"
+
+msgid "Button and search"
+msgstr "按钮和搜索"
+
+msgid "for the designs that open"
+msgstr "适用于可展开的设计"
+
+msgid "What the button says before it is opened, and when a search field helps to find a language."
+msgstr "设置按钮打开前显示什么，以及何时用搜索框帮助查找语言。"
+
+msgid "The button shows"
+msgstr "按钮显示"
+
+msgid "Flag and current language"
+msgstr "国旗和当前语言"
+
+msgid "Globe only"
+msgstr "仅地球图标"
+
+msgid "Globe and code"
+msgstr "地球图标和代码"
+
+msgid "Globe and current language"
+msgstr "地球图标和当前语言"
+
+msgid "Globe and a word"
+msgstr "地球图标和文字"
+
+msgid "A word"
+msgstr "文字"
+
+msgid "The word"
+msgstr "显示的文字"
+
+msgid "Automatic: from 10 languages"
+msgstr "自动：10 种语言起"
+
+msgid "Always"
+msgstr "始终"
+
+msgid "Never"
+msgstr "从不"
+
+msgid "Same as on the computer"
+msgstr "与电脑相同"
+
+msgid "Another design on phones"
+msgstr "手机上使用其他设计"
+
+msgid "below 783 pixels"
+msgstr "低于 783 像素"
+
+msgid "For example a row of names on the computer and a bottom sheet on the phone. In the header the phone has the ☰ menu, with its own form in «Placement»."
+msgstr "例如，在电脑上显示一排名称，在手机上使用底部面板。在页眉中，手机使用 ☰ 菜单，其样式在“位置”中单独设置。"
+
+msgid "Design on phones"
+msgstr "手机上的设计"
+
+msgid "its own colours"
+msgstr "专属颜色"
+
+msgid "The language being read stands out by itself. Give it your colours here; if you choose only the background, the text is made readable for you."
+msgstr "正在阅读的语言会自动突出显示。在此设置您的颜色；如果只选择背景，文字会自动调整为清晰易读的颜色。"
+
+msgid "Dark colours"
+msgstr "深色配色"
+
+msgid "for dark sites and dark devices"
+msgstr "适用于深色网站和深色模式设备"
+
+msgid "«Follow the device» uses these colours when the visitor’s phone or computer is in dark mode: choose it only if your theme turns dark too."
+msgstr "当访客的手机或电脑处于深色模式时，“跟随设备”会使用这些颜色：仅当您的主题也会变为深色时才选择它。"
+
+msgid "Use dark colours"
+msgstr "使用深色配色"
+
+msgid "Follow the device"
+msgstr "跟随设备"
+
+msgid "Space"
+msgstr "间距"
+
+msgid "between and inside the languages"
+msgstr "语言之间和内部"
+
+msgid "On phones every language stays at least 44 pixels tall, so it is easy to touch."
+msgstr "在手机上，每种语言的高度至少为 44 像素，便于点按。"
+
+msgid "Between the languages (pixels)"
+msgstr "语言之间（像素）"
+
+msgid "Inside each language"
+msgstr "每种语言内部"
+
+msgid "Normal"
+msgstr "正常"
+
+msgid "Compact"
+msgstr "紧凑"
+
+msgid "Roomy"
+msgstr "宽松"
+
+msgid "As on the Switcher screen"
+msgstr "与切换器页面相同"
+
+msgid "%1$s of %2$s free characters this month"
+msgstr "本月免费 %2$s 个字符中已用 %1$s 个"
+
+msgid "%s characters this month"
+msgstr "本月 %s 个字符"
+
+msgid "1,000,000 characters free, once, then paid (older «API Free» keys: 500,000 a month)"
+msgstr "免费 1,000,000 个字符（仅一次），之后付费（旧的“API Free”密钥：每月 500,000 个）"
+
+msgid "2,000,000 characters a month with the free Azure plan «F0», then it stops until the next month"
+msgstr "使用 Azure 免费套餐“F0”，每月 2,000,000 个字符，用完后停止，直到下个月"
+
+msgid "A free Azure account and the key of its Translator"
+msgstr "免费 Azure 账户及其 Translator 的密钥"
+
+msgid "A new DeepL developer key gives 1,000,000 characters free, once. Free keys end in “:fx”. With the key saved, the characters used and left show below."
+msgstr "新的 DeepL 开发者密钥免费提供 1,000,000 个字符，仅一次。免费密钥以“:fx”结尾。保存密钥后，下方会显示已用和剩余的字符数。"
+
+msgid "Add a free AI key (Groq, Cloudflare or OpenRouter): it translates many sentences at once."
+msgstr "添加免费的 AI 密钥（Groq、Cloudflare 或 OpenRouter）：它能一次翻译许多句子。"
+
+msgid "As pricing tier choose <strong>Free F0</strong>."
+msgstr "定价层请选择 <strong>Free F0</strong>。"
+
+msgid "Azure plan"
+msgstr "Azure 套餐"
+
+msgid "Delete the selected copies for good? This cannot be undone. The original pages stay."
+msgstr "永久删除所选副本？此操作无法撤销。原始页面会保留。"
+
+msgid "Every step with pictures: %s."
+msgstr "每一步都有图片：%s。"
+
+msgid "FREE · with a limit"
+msgstr "免费 · 有限额"
+
+msgid "Free (F0)"
+msgstr "免费（F0）"
+
+msgid "Guide to this screen, with pictures"
+msgstr "此页面的图文指南"
+
+msgid "Has a free tier with limits: create a key in Google AI Studio. Google does not allow the free tier for sites aimed at the EU, Switzerland or the UK."
+msgstr "有带限额的免费层级：请在 Google AI Studio 中创建密钥。Google 不允许面向欧盟、瑞士或英国的网站使用免费层级。"
+
+msgid "How to get this key, step by step"
+msgstr "如何获取此密钥，分步说明"
+
+msgid "Microsoft (Azure)"
+msgstr "Microsoft（Azure）"
+
+msgid "Open %s, sign in with a Microsoft account and create a «Translator» resource."
+msgstr "打开 %s，用 Microsoft 账户登录，然后创建“Translator”资源。"
+
+msgid "Open <strong>Keys and Endpoint</strong> and copy <strong>KEY 1</strong> and the <strong>Location/Region</strong> into the two fields here."
+msgstr "打开 <strong>Keys and Endpoint</strong>，把 <strong>KEY 1</strong> 和 <strong>Location/Region</strong> 复制到这里的两个输入框中。"
+
+msgid "PAID"
+msgstr "付费"
+
+msgid "Paid"
+msgstr "付费"
+
+msgid "Paid (S1 or higher)"
+msgstr "付费（S1 或更高）"
+
+msgid "Region of your resource (for example swedencentral)"
+msgstr "您资源所在的区域（例如 swedencentral）"
+
+msgid "Report a problem"
+msgstr "报告问题"
+
+msgid "Show the engines by cost"
+msgstr "按费用显示引擎"
+
+msgid "The official translator of Microsoft, with your own Azure key. The free plan «F0» gives 2 million characters a month and then stops by itself. Azure asks for a card to check who you are."
+msgstr "Microsoft 的官方翻译服务，使用您自己的 Azure 密钥。免费套餐“F0”每月提供 200 万个字符，用完后自动停止。Azure 会要求提供银行卡以核实您的身份。"
+
+msgid "TranslateRocket stops a little before 2 million characters a month"
+msgstr "TranslateRocket 会在每月接近 200 万个字符时提前停止"
+
+msgid "Without a key the free engine (MyMemory) translates about %s characters a day for the whole site, all languages together: many languages or many pages take long. Faster and still free: start with 1–2 languages, or add a free AI key (Groq, Cloudflare or OpenRouter) in AI Translation. The time is an estimate from the sentences read on your pages so far, for what is still to translate — not a promise."
+msgstr "没有密钥时，免费引擎（MyMemory）每天为整个网站翻译约 %s 个字符，所有语言合计：语言或页面多时需要很长时间。想更快且仍然免费：先从 1–2 种语言开始，或在 AI 翻译中添加免费的 AI 密钥（Groq、Cloudflare 或 OpenRouter）。所示时间是根据目前从您页面读取的句子对剩余翻译量的估算——并非承诺。"
+
+msgid "no monthly stop: Microsoft bills what you use"
+msgstr "每月不会自动停止：Microsoft 按用量收费"
+
+msgid "the Microsoft key guide"
+msgstr "Microsoft 密钥指南"
+
+msgid "the key or the region is not right. Copy both from «Keys and Endpoint» in Azure."
+msgstr "密钥或区域不正确。请从 Azure 的“Keys and Endpoint”中复制这两项。"
+
+msgid "this month's free share is used: the next provider in your chain carries on"
+msgstr "本月免费额度已用完：由链路中的下一个提供商接手"
+
+msgid "Profile"
+msgstr "配置"
+
+msgid "Automation"
+msgstr "自动化"
+
+msgid "Pro"
+msgstr "Pro"
+
+msgid "Background"
+msgstr "背景"
+
+msgid "Bottom left"
+msgstr "左下角"
+
+msgid "Bottom right"
+msgstr "右下角"
+
+msgid "Floating switcher"
+msgstr "浮动切换器"
+
+msgid "Hover"
+msgstr "悬停时"
+
+msgid "Position"
+msgstr "位置"
+
+msgid "Rounded"
+msgstr "圆角"
+
+msgid "Top left"
+msgstr "左上角"
+
+msgid "missing"
+msgstr "缺失"
+
+msgid "Menu background"
+msgstr "菜单背景"
+
+msgid "Open this phrase in Google Translate"
+msgstr "在 Google Translate 中打开这句话"
+
+msgid "Results"
+msgstr "结果"
+
+msgid "The other models of Z.ai are paid, so none was chosen for you."
+msgstr "Z.ai 的其他模型均为付费模型，因此没有替您选择。"
+
+msgid "free"
+msgstr "免费"
+
+msgid "paid"
+msgstr "付费"
+
+msgid "The free model %s is not in this list. Press «Test this text» to see whether it still answers: every model listed here is paid."
+msgstr "免费模型 %s 不在此列表中。请点击“测试此文本”，看看它是否仍能响应：此处列出的模型均为付费模型。"
+
+msgid "Save the address of the server and choose a model first."
+msgstr "请先保存服务器地址并选择模型。"
+
+msgid "With your own Z.ai key. Its model GLM-4.7-Flash is free and takes one request at a time, so a large site needs patience. The other GLM models are paid: TranslateRocket uses one only if you choose it."
+msgstr "使用您自己的 Z.ai 密钥。其 GLM-4.7-Flash 模型免费，但一次只接受一个请求，因此大型网站需要耐心等待。其他 GLM 模型为付费模型：只有您选择后，TranslateRocket 才会使用。"
+
+msgid "Who receives your texts: JINGSHENG HENGXING TECHNOLOGY PTE. LTD., Singapore, which says it generally processes the data in Singapore and does not train its models on texts sent through the API, except to prevent abuse and for safety."
+msgstr "接收您文本的公司：JINGSHENG HENGXING TECHNOLOGY PTE. LTD.（新加坡）。该公司声明，数据通常在新加坡处理，且不会用通过 API 发送的文本训练模型，防止滥用和保障安全的情况除外。"
+
+msgid "Open %s and sign in."
+msgstr "打开 %s 并登录。"
+
+msgid "Create an API key and copy it into «API key». Not the key of a «Coding Plan»: that one works only in coding programs."
+msgstr "创建一个 API 密钥，并复制到“API 密钥”中。不要使用“Coding Plan”的密钥：它只能在编程软件中使用。"
+
+msgid "Save, then press <strong>Test this text</strong>."
+msgstr "保存，然后点击<strong>测试此文本</strong>。"
+
+msgid "Before you start, read their %1$s and %2$s."
+msgstr "开始之前，请阅读其%1$s和%2$s。"
+
+msgid "terms"
+msgstr "条款"
+
+msgid "Your own AI server"
+msgstr "您自己的 AI 服务器"
+
+msgid "not set up yet"
+msgstr "尚未设置"
+
+msgid "A Z.ai key"
+msgstr "Z.ai 密钥"
+
+msgid "Z.ai (Singapore)"
+msgstr "Z.ai（新加坡）"
+
+msgid "An AI program such as Ollama or LM Studio, on a computer your website can reach"
+msgstr "Ollama 或 LM Studio 等 AI 程序，运行在您的网站能够访问的电脑上"
+
+msgid "Your own computer"
+msgstr "您自己的电脑"
+
+msgid "Free models GLM-4.7-Flash and GLM-4.5-Flash, one request at a time; the other GLM models are paid"
+msgstr "免费模型 GLM-4.7-Flash 和 GLM-4.5-Flash，一次一个请求；其他 GLM 模型需付费"
+
+msgid "Runs on your own computer: no bill and no daily limit"
+msgstr "在您自己的电脑上运行：没有账单，没有每日限额"
+
+msgid "You chose a paid model: Z.ai bills what you use"
+msgstr "您选择了付费模型：Z.ai 将按使用量收费"
+
+msgid "How to set it up, step by step"
+msgstr "分步设置说明"
+
+msgid "Write the address of the server and save first."
+msgstr "请先填写服务器地址并保存。"
+
+msgid "The server answers, but it has no model for text yet. Download one in the AI program (Ollama: «ollama pull» and the name; LM Studio: the search page), then test again."
+msgstr "服务器有响应，但还没有文本模型。请在 AI 程序中下载一个（Ollama：“ollama pull”加模型名称；LM Studio：搜索页面），然后重新测试。"
+
+msgid "The server answers and has %d model. Choose it below and save."
+msgid_plural "The server answers and has %d models. Choose one below and save."
+msgstr[0] "服务器有响应，共有 %d 个模型。请在下方选择一个并保存。"
+
+msgid "The server answers, but it does not have the model %s any more. Choose another one below and save."
+msgstr "服务器有响应，但已没有模型 %s。请在下方选择其他模型并保存。"
+
+msgid "The server answers and has the model %s. Press «Test this text» to try a translation: the first one can take a minute, while the model is loaded."
+msgstr "服务器有响应，并且有模型 %s。点击“测试此文本”试译一下：首次翻译需要加载模型，可能要一分钟。"
+
+msgid "Careful: this address is on the Internet and starts with http, so your texts and your key travel without encryption. Use https."
+msgstr "注意：此地址位于互联网上，且以 http 开头，您的文本和密钥将在未加密的情况下传输。请使用 https。"
+
+msgid "Translates with an AI program on a computer of yours: Ollama, LM Studio, vLLM, llama.cpp or another one that speaks the OpenAI format. Your texts go to that computer and nowhere else."
+msgstr "使用您自己电脑上的 AI 程序翻译：Ollama、LM Studio、vLLM、llama.cpp 或其他支持 OpenAI 格式的程序。您的文本只会发送到那台电脑，不会发往别处。"
+
+msgid "Your website must be able to reach that computer."
+msgstr "您的网站必须能够访问那台电脑。"
+
+msgid "It works when both are on the same machine or on the same network. If your website is at a hosting company and the AI is on your computer at home, it does not work without extra setup."
+msgstr "两者在同一台机器或同一网络中时即可使用。如果您的网站在主机商那里，而 AI 在您家中的电脑上，则需要额外设置才能使用。"
+
+msgid "Address of the server"
+msgstr "服务器地址"
+
+msgid "Set by the administrator of the network. Only they can change it."
+msgstr "由网络管理员设置，只有网络管理员可以更改。"
+
+msgid "Not set. On a network of sites only the administrator of the network can set it."
+msgstr "尚未设置。在站点网络中，只有网络管理员可以设置。"
+
+msgid "The address was not saved."
+msgstr "地址未保存。"
+
+msgid "On the same machine as the website:"
+msgstr "与网站在同一台机器上："
+
+msgid "On another computer of the same network, its address in place of «localhost»:"
+msgstr "在同一网络的另一台电脑上，用其地址代替“localhost”："
+
+msgid "Key (only if the server asks for one)"
+msgstr "密钥（仅在服务器要求时填写）"
+
+msgid "Ollama and LM Studio normally have none: leave it empty."
+msgstr "Ollama 和 LM Studio 通常没有密钥：请留空。"
+
+msgid "Asking the server…"
+msgstr "正在询问服务器…"
+
+msgid "The address or the key changed: save first, the test uses what is saved."
+msgstr "地址或密钥已更改：请先保存，测试使用的是已保存的内容。"
+
+msgid "The test did not finish. Reload the page and try again."
+msgstr "测试未完成。请重新加载页面再试一次。"
+
+msgid "Test the connection"
+msgstr "测试连接"
+
+msgid "The list comes from the server: save the address, press «Test the connection», choose a model and save again."
+msgstr "列表来自服务器：保存地址，点击“测试连接”，选择模型，然后再次保存。"
+
+msgid "Longest wait for an answer"
+msgstr "最长等待响应时间"
+
+msgid "%d minute"
+msgid_plural "%d minutes"
+msgstr[0] "%d 分钟"
+
+msgid "A computer without a powerful graphics card needs time. TranslateRocket sends five sentences at a time."
+msgstr "没有强劲显卡的电脑需要更多时间。TranslateRocket 每次发送五个句子。"
+
+msgid "Requests today: %1$s (sentences: %2$s)"
+msgstr "今天的请求：%1$s（句子：%2$s）"
+
+msgid "The address is not right. Write it like this: http://192.168.1.20:11434/v1 — http or https, no user name, no question mark."
+msgstr "地址不正确。请这样填写：http://192.168.1.20:11434/v1 — 使用 http 或 https，不带用户名，不带问号。"
+
+msgid "This address is not allowed: it is one of those where cloud servers keep their own secrets, or not the address of a computer. For this same machine write localhost."
+msgstr "不允许使用此地址：它是云服务器存放自身机密信息的地址之一，或者不是电脑的地址。如果是本机，请填写 localhost。"
+
+msgid "Your website does not know this computer name. Write its IP address instead, for example 192.168.1.20."
+msgstr "您的网站无法识别此电脑名称。请改填其 IP 地址，例如 192.168.1.20。"
+
+msgid "This WordPress does not allow requests to other addresses (WP_HTTP_BLOCK_EXTERNAL in wp-config.php). Add the server to WP_ACCESSIBLE_HOSTS."
+msgstr "此 WordPress 不允许向其他地址发送请求（wp-config.php 中的 WP_HTTP_BLOCK_EXTERNAL）。请将服务器添加到 WP_ACCESSIBLE_HOSTS。"
+
+msgid "The secure connection failed: the certificate of the server is not valid for your website. On your own network you can use http instead of https."
+msgstr "安全连接失败：服务器的证书对您的网站无效。在您自己的网络中，可以使用 http 代替 https。"
+
+msgid "Your website cannot reach this server. Check that the AI program is running and that its server is switched on, that the address and the port are right, and that no firewall is in between. If your website is at a hosting company, it cannot see a computer at your home or office without extra setup: see the guide."
+msgstr "您的网站无法连接此服务器。请检查 AI 程序是否正在运行、其服务器是否已开启、地址和端口是否正确，以及中间是否有防火墙。如果您的网站在主机商那里，没有额外设置就无法访问您家中或办公室的电脑：请查看指南。"
+
+msgid "The server is there, but the model did not finish in time. The next request will be smaller. You can also choose a longer wait, or a smaller model."
+msgstr "服务器在线，但模型未能及时完成。下一个请求会更小。您也可以选择更长的等待时间或更小的模型。"
+
+msgid "This address sends to another one, and TranslateRocket does not follow it. Write the final address of the server."
+msgstr "此地址会跳转到另一个地址，而 TranslateRocket 不会跟随跳转。请填写服务器的最终地址。"
+
+msgid "The server asks for a key, or refuses this one. Write the key you set when you started the server."
+msgstr "服务器要求提供密钥，或拒绝了此密钥。请填写您启动服务器时设置的密钥。"
+
+msgid "The server does not have this model. Press «Test the connection» and choose one from its list."
+msgstr "服务器没有此模型。请点击“测试连接”，从列表中选择一个。"
+
+msgid "Something answers at this address, but not where an AI server should. The address usually ends with /v1."
+msgstr "此地址有响应，但不是 AI 服务器应有的位置。地址通常以 /v1 结尾。"
+
+msgid "Something answers at this address, but it is not an AI server of the expected type (OpenAI-compatible). Check the address and the port."
+msgstr "此地址有响应，但不是预期类型的 AI 服务器（兼容 OpenAI）。请检查地址和端口。"
+
+msgid "The server answered without a translation. Some models only «think» and never get to the answer: choose another model, or a longer wait."
+msgstr "服务器已响应，但没有给出翻译。有些模型只会“思考”，始终得不出答案：请选择其他模型或更长的等待时间。"
+
+msgid "The answer of the server was far too long and was dropped."
+msgstr "服务器的响应过长，已被丢弃。"
+
+msgid "The AI server answered with an error. Look at the window of the AI program: it says why. Often the model is too large for the memory of that computer."
+msgstr "AI 服务器返回了错误。请查看 AI 程序的窗口，那里会说明原因。常见原因是模型太大，超出了那台电脑的内存。"
+
+msgid "Z.ai takes one request at a time, and another translation of this site is using it now. Wait a minute and try again."
+msgstr "Z.ai 一次只接受一个请求，此网站的另一项翻译正在使用它。请等一分钟再试。"
+
+msgid "This Z.ai model is paid and your account has no balance. Choose the free model %s, or add credit on Z.ai."
+msgstr "此 Z.ai 模型为付费模型，而您的账户没有余额。请选择免费模型 %s，或在 Z.ai 上充值。"
+
+msgid "Z.ai does not offer this model any more, or your key cannot use it. TranslateRocket never moves you to a paid model by itself: choose a model on AI Translation."
+msgstr "Z.ai 不再提供此模型，或您的密钥无法使用它。TranslateRocket 绝不会擅自将您切换到付费模型：请在“AI 翻译”中选择模型。"
+
+msgid "Z.ai does not accept this key for this model. Use a normal API key, not one of a coding plan, and check your account on Z.ai."
+msgstr "Z.ai 不接受将此密钥用于此模型。请使用普通 API 密钥，而不是“coding plan”的密钥，并检查您的 Z.ai 账户。"
+
+msgid "The usage limit of your Z.ai account is reached. TranslateRocket asks again in an hour; meanwhile the next engine in your chain carries on, if there is one."
+msgstr "您的 Z.ai 账户已达到使用上限。TranslateRocket 会在一小时后重试；在此期间，如果链路中有下一个引擎，将由它继续。"
+
+msgid "Z.ai asks to slow down: its free models take one request at a time, and at busy hours it can be full. Try again in a minute; a translation already running goes on by itself after a short pause."
+msgstr "Z.ai 要求放慢速度：其免费模型一次只接受一个请求，高峰时段可能已满。请一分钟后重试；正在进行的翻译会在短暂暂停后自动继续。"
+
+msgid "The countdown needs a date that exists, written like this: %s. Only people who write on this site see this message."
+msgstr "倒计时需要一个真实存在的日期，格式如下：%s。只有在本网站撰写内容的人才能看到此消息。"
+
+msgid "Countdown"
+msgstr "倒计时"
+
+msgid "Boxes"
+msgstr "方框"
+
+msgid "Large numbers"
+msgstr "大号数字"
+
+msgid "Inside a sentence"
+msgstr "句子中"
+
+msgid "Flip cards"
+msgstr "翻页卡片"
+
+msgid "Rings"
+msgstr "圆环"
+
+msgid "Strip at the top"
+msgstr "顶部横条"
+
+msgid "Card with picture"
+msgstr "带图卡片"
+
+msgid "Small label"
+msgstr "小标签"
+
+msgid "Choose a day and a time."
+msgstr "请选择日期和时间。"
+
+msgid "This moment has already passed: visitors see only the message for when the time is up."
+msgstr "这个时间已经过去：访客只会看到倒计时结束后的消息。"
+
+msgid "A countdown to a sale, an event, an opening. The words «days, hours, minutes» and their plurals follow the language of the page by themselves; your sentences are translated with the rest of the page. The date is one, the same for every visitor: it never starts again for each person. With a page cache it stays right."
+msgstr "用于促销、活动或开业的倒计时。“天、小时、分钟”等词及其复数形式会自动跟随页面语言；您的句子会随页面其余内容一起翻译。日期只有一个，对所有访客都相同：不会为每个人重新开始。启用页面缓存时也能保持准确。"
+
+msgid "Choose a style, a date and a sentence. Copy the shortcode and paste it in any page: it speaks every language of your site."
+msgstr "选择样式、日期和句子。复制短代码并粘贴到任意页面：它会以您网站的所有语言显示。"
+
+msgid "Date and time"
+msgstr "日期和时间"
+
+msgid "The sale starts in"
+msgstr "距离促销开始还有"
+
+msgid "Write {count} where the time goes: «The new menu opens in {count}.»"
+msgstr "在要显示时间的位置写 {count}：“新菜单将在 {count} 后推出。”"
+
+msgid "Message when the time is up"
+msgstr "时间到后的消息"
+
+msgid "The sale is on!"
+msgstr "促销开始了！"
+
+msgid "Leave it empty and the countdown disappears."
+msgstr "留空则倒计时会消失。"
+
+msgid "Size"
+msgstr "大小"
+
+msgid "The colours of the site"
+msgstr "网站的颜色"
+
+msgid "As the style"
+msgstr "按样式"
+
+msgid "Start of the line"
+msgstr "行首"
+
+msgid "End of the line"
+msgstr "行尾"
+
+msgid "Where the strip goes"
+msgstr "横条位置"
+
+msgid "Top of the page"
+msgstr "页面顶部"
+
+msgid "Where it is written"
+msgstr "插入的位置"
+
+msgid "Pick a colour"
+msgstr "选择颜色"
+
+msgid "Empty: the colour of the style."
+msgstr "留空：使用样式的颜色。"
+
+msgid "Rounded corners (0 to 40)"
+msgstr "圆角（0 到 40）"
+
+msgid "Show the seconds"
+msgstr "显示秒数"
+
+msgid "Show the date below"
+msgstr "在下方显示日期"
+
+msgid "Text of the button"
+msgstr "按钮文字"
+
+msgid "Address of the button"
+msgstr "按钮地址"
+
+msgid "Picture: its address, or its number in the media library"
+msgstr "图片：其地址，或在媒体库中的编号"
+
+msgid "See it on a page in"
+msgstr "在页面上查看，语言："
+
+msgid "Your sentences are translated later, with the page."
+msgstr "您的句子稍后会随页面一起翻译。"
+
+msgid "Shortcode"
+msgstr "短代码"
+
+msgid "In the block editor you can also add the block «TranslateRocket countdown»."
+msgstr "在区块编辑器中，您还可以添加“TranslateRocket 倒计时”区块。"
+
+msgid "Open a whole page at a set time"
+msgstr "在指定时间开放整个页面"
+
+msgid "Until that moment nobody can read the page, in any language: it is still an unpublished page of WordPress, so it is not in the site search, in the feeds, in the sitemap or in the source of the countdown page. Your server opens it at the first visit after the hour."
+msgstr "在那之前，任何人都无法以任何语言阅读该页面：对 WordPress 来说它仍是未发布的页面，因此不会出现在站内搜索、Feed、站点地图或倒计时页面的源代码中。到点后，您的服务器会在首次访问时开放它。"
+
+msgid "A page can show only its title and a countdown until the hour you choose, then open in all your languages together. Write the page, open «Publish when translated» in its editor, choose the date under «Options» and tick «Until then, show the title and a countdown»."
+msgstr "页面可以在您选择的时间之前只显示标题和倒计时，然后以所有语言同时开放。撰写页面，在其编辑器中打开“翻译完成后发布”，在“选项”中选择日期，并勾选“在此之前，显示标题和倒计时”。"
+
+msgid "Write a new page"
+msgstr "撰写新页面"
+
+msgid "Until then, show the title and a countdown"
+msgstr "在此之前，显示标题和倒计时"
+
+msgid "The countdown starts when every translation is ready. At the hour the page opens in all the languages together; until then nobody can read it."
+msgstr "所有翻译准备就绪后，倒计时开始。到点后，页面会以所有语言同时开放；在此之前任何人都无法阅读。"
+
+msgid "Sentence above the countdown (optional)"
+msgstr "倒计时上方的句子（可选）"
+
+msgid "Style of the countdown"
+msgstr "倒计时样式"
+
+msgid "Choose the day and the time under «Not before»: the countdown needs them."
+msgstr "请在“不早于”中选择日期和时间：倒计时需要它们。"
+
+msgid "See what visitors see now"
+msgstr "查看访客现在看到的内容"
+
+msgid "Address to share"
+msgstr "用于分享的地址"
+
+msgid "To open the page with a countdown, choose a day and a time still to come under «Not before»."
+msgstr "要以倒计时方式开放页面，请在“不早于”中选择一个尚未到来的日期和时间。"
+
+msgid "Everything is ready. Visitors see the title and the countdown; the page opens in every language on %s."
+msgstr "一切就绪。访客会看到标题和倒计时；页面将于 %s 以所有语言开放。"
+
+msgid "The countdown is online, but the page has changed and is not complete in every language."
+msgstr "倒计时已上线，但页面有改动，尚未在所有语言中完成。"
+
+msgid "The countdown has ended, but the page is not complete in every language, so it has not opened."
+msgstr "倒计时已结束，但页面尚未在所有语言中完成，因此没有开放。"
+
+msgid "TranslateRocket countdown"
+msgstr "TranslateRocket 倒计时"
+
+msgid "Counts down to a date, in the language of each page."
+msgstr "以每个页面的语言，显示距离某个日期的剩余时间。"
+
+msgid "In the time of your site."
+msgstr "以您网站的时间为准。"
+
+msgid "Button and picture"
+msgstr "按钮和图片"
+
+msgid "Choose the date and time in the panel on the side."
+msgstr "请在侧边面板中选择日期和时间。"
+
+#. translators: 1: name of the site, 2: how many.
+msgid "[%1$s] Translation suggestions waiting: %2$d"
+msgstr "[%1$s] 待处理的翻译建议：%2$d"
+
+msgid "Your visitors have suggested better translations. Nothing changes on your site until you approve them."
+msgstr "您的访客提出了更好的翻译建议。在您批准之前，网站不会有任何变化。"
+
+msgid "You asked for this e-mail in TranslateRocket → Visitor suggestions, where you can switch it off."
+msgstr "这封邮件是您在 TranslateRocket → 访客建议 中要求发送的，您可以在那里关闭。"
+
+msgid "Suggest a better translation"
+msgstr "建议更好的翻译"
+
+msgid "Choose on the page the sentence you would improve."
+msgstr "请在页面上选择您想改进的句子。"
+
+msgid "Previous sentence"
+msgstr "上一句"
+
+msgid "Next sentence"
+msgstr "下一句"
+
+msgid "Choose this sentence"
+msgstr "选择这句话"
+
+msgid "On this page there is no sentence you can improve here."
+msgstr "此页面上没有可以在这里改进的句子。"
+
+msgid "You cannot suggest anything for this text. Choose one of the marked sentences."
+msgstr "无法为这段文字提出建议。请选择带有标记的句子。"
+
+msgid "Original text"
+msgstr "原文"
+
+msgid "Translation now"
+msgstr "当前翻译"
+
+msgid "Not translated yet"
+msgstr "尚未翻译"
+
+msgid "Your translation"
+msgstr "您的翻译"
+
+msgid "Keep the numbers in brackets, like [1]: they hold the place of a link or of a formatted word. You can move them."
+msgstr "请保留方括号中的数字，例如 [1]：它们代表链接或带格式文字的位置。您可以移动它们。"
+
+msgid "A note for the site (optional)"
+msgstr "给网站的留言（可选）"
+
+msgid "Please do not write personal data. You are not asked who you are, and nothing about you is kept with the suggestion."
+msgstr "请不要填写个人信息。我们不会询问您是谁，也不会随建议保存任何与您有关的信息。"
+
+msgid "Send the suggestion"
+msgstr "发送建议"
+
+msgid "Another sentence"
+msgstr "换一句"
+
+msgid "Thank you! Whoever runs this site will read your suggestion. The page stays as it is until they approve it."
+msgstr "谢谢！网站管理者会阅读您的建议。在获得批准之前，页面保持不变。"
+
+msgid "Write your translation first."
+msgstr "请先写下您的翻译。"
+
+msgid "This is much longer than the original. Please shorten it."
+msgstr "这比原文长得多，请缩短一些。"
+
+msgid "Only plain text, please: no HTML, no code."
+msgstr "请只输入纯文本：不要包含 HTML 或代码。"
+
+msgid "Please do not add links or e-mail addresses."
+msgstr "请不要添加链接或电子邮件地址。"
+
+msgid "A number in brackets is missing or repeated. Each one must be there exactly as in the original, like [1]…[/1]."
+msgstr "方括号中的某个数字缺失或重复。每个数字都必须与原文完全一致，例如 [1]…[/1]。"
+
+#. translators: %s and {name} are examples to be left as they are.
+msgid "Keep the parts like %s or {name} exactly as they are in the original: the site fills them in."
+msgstr "请保留 %s 或 {name} 这类内容，与原文完全一致：网站会自动填充。"
+
+msgid "This is the same as the translation now. Write what you would change."
+msgstr "这与当前翻译相同。请写下您想修改的内容。"
+
+msgid "The note is too long."
+msgstr "留言太长了。"
+
+msgid "That was very quick. Wait a few seconds and send it again."
+msgstr "您发送得太快了。请等几秒再发送。"
+
+msgid "This sentence has changed, or the page has been open for a long time. Choose the sentence again."
+msgstr "这句话已更改，或者页面打开的时间太久了。请重新选择句子。"
+
+msgid "You have sent many suggestions, thank you. Please go on a little later."
+msgstr "您已发送了很多建议，谢谢。请稍后再继续。"
+
+msgid "The site has many suggestions to read for now. Please try again another day."
+msgstr "网站目前有很多建议待阅读。请改天再试。"
+
+msgid "It did not work. Please try again."
+msgstr "没有成功，请重试。"
+
+msgid "Visitor suggestions"
+msgstr "访客建议"
+
+#. translators: %d: number of suggestions
+msgid "Waiting for you: %d"
+msgstr "等待您处理：%d"
+
+msgid "That suggestion is no longer in the list: perhaps somebody already answered it."
+msgstr "该建议已不在列表中：可能已有人处理。"
+
+msgid "The original sentence is no longer on your site, so there is nothing to translate. You can discard this suggestion."
+msgstr "原句已不在您的网站上，因此没有可翻译的内容。您可以放弃此建议。"
+
+msgid "This language is no longer on your site."
+msgstr "此语言已不在您的网站上。"
+
+msgid "You excluded this text from translation, or fixed it in the glossary. Change it there, or discard this suggestion."
+msgstr "您已将这段文字排除在翻译之外，或在术语表中固定了译法。请在那里修改，或放弃此建议。"
+
+msgid "The translation changed while you were deciding. It is shown again below as it is now: look at it before approving."
+msgstr "在您做决定期间，翻译发生了变化。下方重新显示了当前内容：请查看后再批准。"
+
+msgid "Not saved: every mark such as <1>…</1> must be there once, as in the original, because it holds the place of a link or a formatted word."
+msgstr "未保存：<1>…</1> 这类标记代表链接或带格式文字的位置，每个标记都必须像原文一样出现一次。"
+
+msgid "Approved: your visitors read it from now on."
+msgstr "已批准：访客从现在起会看到这个翻译。"
+
+msgid "Discarded. Your translation stays as it was."
+msgstr "已放弃。您的翻译保持不变。"
+
+msgid "Saved. The button is on your translated pages."
+msgstr "已保存。按钮已显示在您的翻译页面上。"
+
+msgid "Saved. The button is not shown on your site."
+msgstr "已保存。按钮不会显示在您的网站上。"
+
+#. translators: %d: how many.
+msgid "Approved: %d."
+msgstr "已批准：%d。"
+
+#. translators: %d: how many.
+msgid "Left in the list: %d. Their translation changed after the suggestion, or something else needs your eyes: look at them one by one."
+msgstr "仍在列表中：%d。这些翻译在建议提出后有改动，或有其他内容需要您查看：请逐条检查。"
+
+#. translators: %d: how many.
+msgid "Discarded: %d."
+msgstr "已放弃：%d。"
+
+msgid "Tick at least one suggestion first."
+msgstr "请先至少勾选一条建议。"
+
+msgid "Choose at least one language: until then the button is not shown."
+msgstr "请至少选择一种语言：在此之前按钮不会显示。"
+
+msgid "This screen had been open for too long. Nothing was changed: please do it again."
+msgstr "此界面打开的时间太久了。没有任何更改：请重新操作。"
+
+msgid "On your translated pages a small button lets a visitor choose a sentence and write a better translation. No account is needed. The proposals arrive here, and nothing changes on your site until you approve them. Visitors never see what others proposed. No name, e-mail or IP address is kept."
+msgstr "翻译页面上的一个小按钮，让访客可以选择一个句子并写出更好的翻译。无需账户。建议会送到这里，在您批准之前，网站不会有任何变化。访客永远看不到其他人的建议。不保存姓名、电子邮件或 IP 地址。"
+
+msgid "Your readers often know their language better than a machine: let them tell you, and decide yourself."
+msgstr "读者往往比机器更懂自己的语言：听听他们的意见，由您来决定。"
+
+msgid "Another translation plugin is active, so visitors do not see your TranslateRocket pages yet, nor this button."
+msgstr "另一个翻译插件处于启用状态，因此访客还看不到您的 TranslateRocket 页面，也看不到此按钮。"
+
+msgid "The button on your site"
+msgstr "网站上的按钮"
+
+msgid "Choose the languages of your site first: the button is shown only on translated pages."
+msgstr "请先选择网站的语言：按钮只显示在翻译页面上。"
+
+msgid "Let visitors suggest a better translation"
+msgstr "允许访客建议更好的翻译"
+
+msgid "In these languages"
+msgstr "适用语言"
+
+msgid "(offline: visitors do not see it yet)"
+msgstr "（离线：访客还看不到）"
+
+msgid "Corner of the page"
+msgstr "页面角落"
+
+msgid "In a language read from right to left the corners are swapped by themselves. If the language switcher or the chat is in the same corner, the button moves above it."
+msgstr "对于从右向左阅读的语言，左右角落会自动对调。如果语言切换器或聊天位于同一角落，按钮会移到其上方。"
+
+msgid "Pages without the button (optional)"
+msgstr "不显示按钮的页面（可选）"
+
+msgid "One address per line, without the language: /contact/ counts in every language. An asterisk stands for anything: /shop/* is the shop and all its pages. The cart, the checkout, the account, private pages and pages with a password never have it."
+msgstr "每行一个地址，不含语言：/contact/ 适用于所有语言。星号代表任意内容：/shop/* 表示商店及其所有页面。购物车、结账、账户、私密页面和受密码保护的页面永远不会显示按钮。"
+
+msgid "Send me an e-mail when new suggestions arrive, once a day at most"
+msgstr "有新建议时给我发邮件，每天最多一次"
+
+msgid "To this address"
+msgstr "发送到此地址"
+
+msgid "Empty: the address of the site in Settings → General."
+msgstr "留空：使用“设置 → 常规”中的网站地址。"
+
+#. translators: 1: days, 2: days.
+msgid "Suggestions without an answer are deleted after %1$d days, the answered ones after %2$d."
+msgstr "未处理的建议会在 %1$d 天后删除，已处理的会在 %2$d 天后删除。"
+
+msgid "Waiting for you"
+msgstr "等待您处理"
+
+msgid "Nothing to read for now. When a visitor suggests a translation you find it here."
+msgstr "目前没有需要阅读的内容。访客建议翻译后，您会在这里看到。"
+
+msgid "Filter by language"
+msgstr "按语言筛选"
+
+msgid "Select all on this page"
+msgstr "选择本页全部"
+
+msgid "Approve selected"
+msgstr "批准所选"
+
+msgid "Discard selected"
+msgstr "放弃所选"
+
+#. translators: %d: how many visitors wrote the same words.
+msgid "Proposed %d times"
+msgstr "被建议 %d 次"
+
+msgid "See the page"
+msgstr "查看页面"
+
+msgid "The translation has changed since the visitor wrote this. Compare the proposal with the one of today."
+msgstr "自访客写下此建议后，翻译已有变化。请将建议与现在的翻译进行比较。"
+
+msgid "Today"
+msgstr "现在"
+
+msgid "When proposed"
+msgstr "提出建议时"
+
+msgid "Proposed"
+msgstr "建议"
+
+msgid "Correct it first"
+msgstr "先修改"
+
+msgid "Your version"
+msgstr "您的版本"
+
+msgid "Keep the marks such as <1>…</1>: they hold the place of a link or a formatted word. You can move them."
+msgstr "请保留 <1>…</1> 这类标记：它们代表链接或带格式文字的位置。您可以移动它们。"
+
+msgid "Save my version"
+msgstr "保存我的版本"
+
+msgid "Visitors suggest a better translation"
+msgstr "访客建议更好的翻译"
+
+msgid "A small button on your translated pages: a visitor who finds a clumsy sentence chooses it and writes a better one, with no account. You find the proposals in a list and approve, correct or discard them. Nothing changes on your site until you approve."
+msgstr "翻译页面上的一个小按钮：访客发现不通顺的句子时，无需账户即可选中它并写出更好的译文。您会在列表中看到这些建议，可以批准、修改或放弃。在您批准之前，网站不会有任何变化。"
+
+msgid "On, nothing waiting"
+msgstr "已开启，没有待处理的建议"
+
+msgid "Off: turn it on when you like"
+msgstr "已关闭：可随时开启"
+
+msgid "Dots"
+msgstr "圆点"
+
+msgid "Your colours"
+msgstr "您的颜色"
+
+msgid "With your logo"
+msgstr "带您的徽标"
+
+msgid "Framed"
+msgstr "带边框"
+
+msgid "Card to print"
+msgstr "可打印卡片"
+
+msgid "With the languages"
+msgstr "带语言"
+
+msgid "The colours are too close to each other: phones cannot read this code. Choose a darker colour, or a lighter background."
+msgstr "颜色太接近：手机无法读取此码。请选择更深的颜色或更浅的背景。"
+
+msgid "Low contrast: some phones may struggle, above all in poor light. A darker colour is safer."
+msgstr "对比度低：部分手机可能难以读取，尤其是在光线较暗时。使用更深的颜色更稳妥。"
+
+msgid "Light code on a dark background: recent phones read it, older ones and many scanner apps do not. Dark on light is safer."
+msgstr "深色背景上的浅色码：较新的手机可以读取，较旧的手机和许多扫码应用则不行。浅底深色更稳妥。"
+
+msgid "The empty margin is smaller than the standard asks (4 squares). It works only if what is printed around the code is plain and of the same colour as its background."
+msgstr "空白边距小于标准要求（4 个方格）。只有当码周围印刷的是与其背景同色的纯色时才有效。"
+
+#. translators: %s: a width in centimetres, e.g. 2.5.
+msgid "At this size the squares are very small. Print it at least %s cm wide."
+msgstr "在此尺寸下，方格非常小。打印宽度请至少为 %s 厘米。"
+
+#. translators: %s: title of a page.
+msgid "QR code: %s"
+msgstr "二维码：%s"
+
+msgid "QR code"
+msgstr "二维码"
+
+msgid "Checked: the code has been read back and it is right."
+msgstr "已检查：重新读取了此码，结果正确。"
+
+msgid "This picture could not be read back, so it is not offered. Change the colours or the style."
+msgstr "此图片无法重新读取，因此不提供。请更改颜色或样式。"
+
+msgid "Something went wrong. Reload the page and try again."
+msgstr "出了点问题。请重新加载页面再试一次。"
+
+msgid "No page found."
+msgstr "未找到页面。"
+
+msgid "The code could not be made."
+msgstr "无法生成此码。"
+
+#. translators: 1: width, 2: height in centimetres, 3: a distance in centimetres.
+msgid "%1$s × %2$s cm on paper, read from up to about %3$s cm away."
+msgstr "纸上尺寸 %1$s × %2$s 厘米，最远约 %3$s 厘米处可读取。"
+
+#. translators: %d: number of a page.
+msgid "Page %d (no title)"
+msgstr "页面 %d（无标题）"
+
+#. translators: %s: name of a language.
+msgid "It opens the page in: %s."
+msgstr "打开页面的语言：%s。"
+
+#. translators: %s: name of a language.
+msgid "Today it opens the page in %s only: no translation of this page is online yet. The code needs no change when they are."
+msgstr "目前只会以%s打开页面：此页面还没有已上线的翻译。翻译上线后，无需更改此码。"
+
+#. translators: 1: names of languages, 2: the language of the site.
+msgid "It opens the page in: %1$s. A phone in any other language gets %2$s."
+msgstr "打开页面的语言：%1$s。使用其他语言的手机会看到：%2$s。"
+
+#. translators: %s: address of the site.
+msgid "This is a test address (%s): do not print this code, make it again on the real site."
+msgstr "这是测试地址（%s）：请勿打印此码，请在正式网站上重新生成。"
+
+msgid "This page is not online yet. The code is already the final one: it will work as soon as you publish the page."
+msgstr "此页面尚未上线。此码已是最终版本：页面一发布即可使用。"
+
+#. translators: %s: name of a language.
+msgid "This page is not online in %s yet: until it is, the code opens the original. No need to print it again later."
+msgstr "此页面的%s版本尚未上线：在此之前，此码会打开原文页面。以后无需重新打印。"
+
+msgid "There is no picture to put in the middle: choose one under Advanced, or set the site icon in Settings → General. PNG, JPG or WebP, up to 300 KB."
+msgstr "没有可放在中间的图片：请在“高级”中选择一张，或在“设置 → 常规”中设置站点图标。PNG、JPG 或 WebP，最大 300 KB。"
+
+msgid "A code to print on menus, signs, packaging or business cards. One code is enough for every language: whoever scans it gets the page in the language of their phone. The code is made on your site: no outside service, no expiry, no limit."
+msgstr "可印在菜单、标牌、包装或名片上的二维码。一个码就能满足所有语言：扫码的人会看到其手机语言的页面。二维码在您的网站上生成：无外部服务、不会过期、没有限制。"
+
+msgid "One code to print, and everybody reads the page in their own language."
+msgstr "只需打印一个码，每个人都能用自己的语言阅读页面。"
+
+msgid "Publish a page first: its code will be here."
+msgstr "请先发布一个页面：其二维码会显示在这里。"
+
+msgid "1. The page"
+msgstr "1. 页面"
+
+msgid "Pages found"
+msgstr "找到的页面"
+
+msgid "Write a few letters of its title."
+msgstr "输入标题中的几个字。"
+
+msgid "2. The language it opens"
+msgstr "2. 打开的语言"
+
+msgid "«The phone's language» is one code for everybody: it opens the best translation there is for each phone, and the original when there is none. A code for one language always opens that one: useful on a sheet already written in that language."
+msgstr "“手机语言”是所有人共用的一个码：为每部手机打开最合适的翻译，没有翻译时打开原文。单一语言的码始终打开该语言：适合用在已用该语言书写的印刷品上。"
+
+msgid "The phone's language"
+msgstr "手机语言"
+
+msgid "the phone's language, one code for everybody"
+msgstr "手机语言，所有人共用一个码"
+
+msgid "3. The style"
+msgstr "3. 样式"
+
+msgid "4. Download"
+msgstr "4. 下载"
+
+msgid "Before you print many of them"
+msgstr "大量打印之前"
+
+msgid "The code keeps working if you"
+msgstr "在以下情况下，此码仍然有效"
+
+msgid "change the title, the text or the address (slug) of the page;"
+msgstr "更改页面的标题、文字或地址（别名）；"
+
+msgid "change a translation, or add a language: old codes open the new language too;"
+msgstr "更改翻译或添加语言：旧码也能打开新语言；"
+
+msgid "deactivate TranslateRocket: the page still opens, but only in the original language."
+msgstr "停用 TranslateRocket：页面仍可打开，但只有原文语言。"
+
+msgid "The code stops working if you"
+msgstr "在以下情况下，此码会失效"
+
+msgid "change the domain without sending the old one to the new one;"
+msgstr "更换域名，却没有将旧域名指向新域名；"
+
+msgid "delete the page, or make it again as a new page: change the one you have instead;"
+msgstr "删除页面，或将其重新创建为新页面：请改为修改现有页面；"
+
+msgid "move the content to a new WordPress where the pages get new numbers."
+msgstr "将内容迁移到新的 WordPress，页面因此获得新的编号。"
+
+msgid "Always print one copy first and scan it with two different phones."
+msgstr "请务必先打印一份，并用两部不同的手机扫描。"
+
+msgid "As in the style"
+msgstr "按样式"
+
+msgid "Low (about 7% can be damaged)"
+msgstr "低（约 7% 可受损）"
+
+msgid "Medium (about 15%)"
+msgstr "中（约 15%）"
+
+msgid "High (about 25%)"
+msgstr "高（约 25%）"
+
+msgid "Highest (about 30%)"
+msgstr "最高（约 30%）"
+
+msgid "The language of the code"
+msgstr "二维码的语言"
+
+msgid "Advanced: colours, shapes, words, logo"
+msgstr "高级：颜色、形状、文字、徽标"
+
+msgid "The code"
+msgstr "二维码"
+
+msgid "Corners and frame"
+msgstr "角和边框"
+
+msgid "Back to the colours of the style"
+msgstr "恢复样式的颜色"
+
+msgid "Shapes"
+msgstr "形状"
+
+msgid "Squares"
+msgstr "方格"
+
+msgid "Corners"
+msgstr "角"
+
+msgid "Round centre"
+msgstr "圆形中心"
+
+msgid "Error correction"
+msgstr "纠错"
+
+msgid "How much of the code can be dirty, scratched or covered and still be read. More correction means more and smaller squares. With a logo it is always the highest."
+msgstr "二维码有多少部分弄脏、刮花或被遮挡后仍能读取。纠错越强，方格越多、越小。带徽标时始终为最高。"
+
+msgid "Empty margin (squares)"
+msgstr "空白边距（方格）"
+
+msgid "The empty space around the code tells the phone where it begins. The standard asks for 4 squares: less only on a plain background of the same colour."
+msgstr "二维码周围的空白告诉手机它从哪里开始。标准要求 4 个方格：只有在同色的纯色背景上才可以更小。"
+
+msgid "Words"
+msgstr "文字"
+
+msgid "Words under the code"
+msgstr "二维码下方的文字"
+
+msgid "«Scan me» and the like. Written in the language of your site, they come out translated when your site already has their translation; otherwise write them here in the language you need. A dash (-) means no words."
+msgstr "“扫一扫”之类的文字。用您网站的语言书写时，如果网站已有其翻译，就会显示翻译；否则请在此用您需要的语言填写。短横线（-）表示不显示文字。"
+
+msgid "Language of the words"
+msgstr "文字的语言"
+
+msgid "Title on the card"
+msgstr "卡片上的标题"
+
+msgid "Text on the card"
+msgstr "卡片上的文字"
+
+msgid "Logo in the middle"
+msgstr "中间的徽标"
+
+msgid "The style «With your logo» uses the icon of your site. Any style can have a picture: it stays small enough for the code to be read."
+msgstr "“带您的徽标”样式使用您网站的图标。任何样式都可以加图片：图片会保持足够小，以便二维码可读取。"
+
+msgid "Printed width (cm)"
+msgstr "打印宽度（厘米）"
+
+msgid "Download PNG"
+msgstr "下载 PNG"
+
+msgid "Download SVG"
+msgstr "下载 SVG"
+
+msgid "PNG for Word, e-mail and most printers. SVG for a graphic designer or a print shop: sharp at any size."
+msgstr "PNG 适用于 Word、电子邮件和大多数打印机。SVG 适用于平面设计师或印刷店：任何尺寸都清晰。"
+
+msgid "Show it on a page of the site"
+msgstr "在网站页面上显示"
+
+msgid "In the block editor add «TranslateRocket QR code», or paste this shortcode:"
+msgstr "在区块编辑器中添加“TranslateRocket 二维码”，或粘贴此短代码："
+
+msgid "The address inside the code:"
+msgstr "二维码中的地址："
+
+msgid "Copy the address"
+msgstr "复制地址"
+
+msgid "QR code of this page"
+msgstr "此页面的二维码"
+
+msgid "The language it opens"
+msgstr "打开的语言"
+
+msgid "Colours, words, logo and everything else"
+msgstr "颜色、文字、徽标及其他所有设置"
+
+msgid "TranslateRocket QR code"
+msgstr "TranslateRocket 二维码"
+
+msgid "A QR code of the page: whoever scans it reads the page in their own language."
+msgstr "页面的二维码：扫码的人可以用自己的语言阅读页面。"
+
+msgid "The language of the page it is on"
+msgstr "所在页面的语言"
+
+msgid "A dash (-) means no words."
+msgstr "短横线（-）表示不显示文字。"
+
+msgid "Number of another page (ID)"
+msgstr "其他页面的编号（ID）"
+
+msgid "Empty: the page this block is on."
+msgstr "留空：此区块所在的页面。"
+
+msgid "Colour of the code"
+msgstr "二维码的颜色"
+
+msgid "DeepL: the characters of your plan are used up (quota exceeded). A monthly plan starts again with its next period; the free characters of newer accounts are given once and do not renew."
+msgstr "DeepL:您套餐中的字符已用完(quota exceeded)。月度套餐会在下一周期重新开始;较新账户的免费字符只赠送一次,不会续期。"

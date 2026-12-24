@@ -682,6 +682,40 @@ class FormMails {
 	}
 
 	/**
+	 * Templates written by the owner, for an e-mail that leaves with no page behind it (a scheduled job): made
+	 * translatable, and given back in the language asked for ('' = only made translatable).
+	 *
+	 * @param string   $url   Heading in the translation screens.
+	 * @param string[] $texts Templates, tags not filled in.
+	 * @param string   $lang  Language code or ''.
+	 * @param string[] $own   Fixed words the plugin adds by itself.
+	 * @return string[]
+	 */
+	public static function template_in_language( string $url, array $texts, string $lang, array $own = array() ): array {
+		$lines = array();
+		foreach ( $texts as $t ) {
+			$lines = array_merge( $lines, self::lines( (string) $t ) );
+		}
+		self::remember( $url, array_merge( $lines, $own ) );
+		if ( '' === $lang || ! Strings::has_translations( $lang ) ) {
+			return $texts;
+		}
+		$map = Strings::translate_texts( $lines, $lang );
+		foreach ( $texts as $i => $t ) {
+			$texts[ $i ] = self::put_body( (string) $t, $map );
+		}
+		return $texts;
+	}
+
+	/**
+	 * A finished e-mail with the lines already known put in a language; nothing new is recorded (it holds a
+	 * customer's name and cart).
+	 */
+	public static function known_lines_in_language( string $html, string $lang ): string {
+		return Strings::has_translations( $lang ) ? self::put_body( $html, Strings::translate_texts( self::lines( $html ), $lang ) ) : $html;
+	}
+
+	/**
 	 * A template cut into lines and, when it is HTML, into the text between its tags.
 	 *
 	 * @param string $body Template body.

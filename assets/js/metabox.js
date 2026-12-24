@@ -394,7 +394,8 @@
 			if ( r && r.success ) {
 				render( r.data );
 			} else {
-				root.innerHTML = '<p>' + esc( t( 'error' ) ) + '</p>';
+				// The server says why (a draft has no address yet): show its words, not «Something went wrong».
+				root.innerHTML = '<p>' + esc( ( r && r.data && r.data.error ) ? r.data.error : t( 'error' ) ) + '</p>';
 			}
 		} ).catch( function () {
 			root.innerHTML = '<p>' + esc( t( 'error' ) ) + '</p>';

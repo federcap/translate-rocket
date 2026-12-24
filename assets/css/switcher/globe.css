@@ -1,0 +1,5 @@
+.trrsw-d-globe .trrsw-b{min-width:44px;min-height:44px;padding:0 11px;border-color:var(--trrsw-bd,transparent);border-radius:999px;}
+.trrsw-d-globe .trrsw-b-globe{width:44px;padding:0;}
+.trrsw-d-globe .trrsw-g svg{width:22px;height:22px;}
+.trrsw-d-globe.trrsw-at-float .trrsw-b{border-color:var(--trrsw-bd,rgba(127,127,127,.3));}
+.trrsw-d-globe .trrsw-panel,.trrsw-d-globe .trrsw-panel.trrsw-placed{min-width:210px;}

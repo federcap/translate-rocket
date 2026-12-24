@@ -8628,3 +8628,2460 @@ msgstr "WordPress-sleutel (%s)"
 
 msgid "WordPress blocked this AI request: its AI features are switched off, or another plugin does not allow it."
 msgstr "WordPress heeft dit AI-verzoek geblokkeerd: de AI-functies zijn uitgeschakeld of een andere plugin staat het niet toe."
+
+msgid "Choose your language"
+msgstr "Kies je taal"
+
+msgid "Search a language"
+msgstr "Zoek een taal"
+
+msgid "No language found"
+msgstr "Geen taal gevonden"
+
+msgid "Square"
+msgstr "Vierkant"
+
+msgid "TranslateRocket A-Z glossary"
+msgstr "TranslateRocket: woordenlijst van A tot Z"
+
+msgid "Every word you explain, from A to Z, in the language of the page."
+msgstr "Alle woorden die je uitlegt, van A tot Z, in de taal van de pagina."
+
+msgid "What it shows"
+msgstr "Wat er te zien is"
+
+msgid "Search field"
+msgstr "Zoekveld"
+
+msgid "Letters to jump to"
+msgstr "Letters om naartoe te springen"
+
+msgid "Pictures"
+msgstr "Afbeeldingen"
+
+msgid "Word explanations"
+msgstr "Uitleg bij woorden"
+
+msgid "half board"
+msgstr "halfpension"
+
+msgid "half-board, HB"
+msgstr "half pension, HP"
+
+msgid "Breakfast and one main meal, usually dinner, are included in the price of the room."
+msgstr "Het ontbijt en één hoofdmaaltijd, meestal het diner, zijn bij de kamerprijs inbegrepen."
+
+msgid "A sentence of your page with «%s» in it, as your visitors see it."
+msgstr "Een zin van je pagina met «%s» erin, zoals je bezoekers hem zien."
+
+msgid "Choose a picture"
+msgstr "Kies een afbeelding"
+
+msgid "Use this picture"
+msgstr "Deze afbeelding gebruiken"
+
+msgid "Copied"
+msgstr "Gekopieerd"
+
+msgid "Delete this word and its explanation?"
+msgstr "Dit woord en de uitleg verwijderen?"
+
+msgid "%d characters left"
+msgstr "Nog %d tekens over"
+
+msgid "«%s» is in the list. Open a page that contains it to see it underlined."
+msgstr "«%s» staat in de lijst. Open een pagina waar het op staat om het onderstreept te zien."
+
+msgid "«%s» is saved."
+msgstr "«%s» is opgeslagen."
+
+msgid "Word deleted."
+msgstr "Woord verwijderd."
+
+msgid "Saved. Your pages show the words this way from now on."
+msgstr "Opgeslagen. Je pagina's tonen de woorden vanaf nu zo."
+
+msgid "File read: %1$d words added, %2$d updated, %3$d rows left out (no word or no explanation)."
+msgstr "Bestand gelezen: %1$d woorden toegevoegd, %2$d bijgewerkt, %3$d rijen overgeslagen (geen woord of geen uitleg)."
+
+msgid "That word is no longer in the list."
+msgstr "Dat woord staat niet meer in de lijst."
+
+msgid "The page could not be created. Create it by hand and paste the shortcode in it."
+msgstr "De pagina kon niet worden gemaakt. Maak hem met de hand en plak de shortcode erin."
+
+msgid "Choose a CSV file first."
+msgstr "Kies eerst een CSV-bestand."
+
+msgid "The file is too big: 2 MB at most. Split it in two and import both."
+msgstr "Het bestand is te groot: maximaal 2 MB. Splits het in tweeën en importeer beide delen."
+
+msgid "This file is not a list of words: the first row must have at least «word» and «explanation». Export your list to see the right columns."
+msgstr "Dit bestand is geen woordenlijst: de eerste rij moet minstens «word» en «explanation» bevatten. Exporteer je lijst om de juiste kolommen te zien."
+
+msgid "Technical words, abbreviations, terms of your trade: write the word and a short explanation once, and on every page the word gets a light underline that opens the explanation with the mouse, a tap or the keyboard. It works in every language of your site. Your pages and your translations are not changed: the underline is added when the page is shown, and disappears if you delete the word. Not to be confused with the «Glossary», which decides how a term is translated."
+msgstr "Vakwoorden, afkortingen, termen uit je beroep: schrijf het woord en een korte uitleg één keer op, en op elke pagina krijgt het woord een lichte onderstreping die de uitleg opent met de muis, een tik of het toetsenbord. Het werkt in elke taal van je site. Je pagina's en vertalingen veranderen niet: de onderstreping komt erbij als de pagina wordt getoond en verdwijnt als je het woord verwijdert. Niet te verwarren met de «Woordenlijst», die bepaalt hoe een term wordt vertaald."
+
+msgid "Explain a word once: your visitors can open its meaning on every page, in their language."
+msgstr "Leg een woord één keer uit: je bezoekers kunnen de betekenis op elke pagina openen, in hun taal."
+
+msgid "Our winter offer includes %s for two people."
+msgstr "Onze winteraanbieding is inclusief %s voor twee personen."
+
+msgid "How it works: an example"
+msgstr "Zo werkt het: een voorbeeld"
+
+msgid "Nothing changes on your site until you add the first word."
+msgstr "Er verandert niets op je site tot je het eerste woord toevoegt."
+
+msgid "Start from this example"
+msgstr "Begin met dit voorbeeld"
+
+msgid "Add a word"
+msgstr "Een woord toevoegen"
+
+msgid "Change «%s»"
+msgstr "«%s» wijzigen"
+
+msgid "Word or expression"
+msgstr "Woord of uitdrukking"
+
+msgid "In %s, the language your site is written in."
+msgstr "In het %s, de taal waarin je site is geschreven."
+
+msgid "Other forms (optional)"
+msgstr "Andere vormen (optioneel)"
+
+msgid "The same word written another way: the plural, a synonym, the abbreviation. All of them open the same explanation. An abbreviation in capitals (VAT) is recognised only in capitals, so «IT» is not confused with «it»."
+msgstr "Hetzelfde woord anders geschreven: het meervoud, een synoniem, de afkorting. Ze openen allemaal dezelfde uitleg. Een afkorting in hoofdletters (BTW) wordt alleen in hoofdletters herkend, zodat «EN» niet wordt verward met «en»."
+
+msgid "plural, synonym, abbreviation"
+msgstr "meervoud, synoniem, afkorting"
+
+msgid "Separated by commas."
+msgstr "Gescheiden door komma's."
+
+msgid "Short explanation"
+msgstr "Korte uitleg"
+
+msgid "One or two sentences, in plain words."
+msgstr "Een of twee zinnen, in gewone woorden."
+
+msgid "Picture and link (optional)"
+msgstr "Afbeelding en link (optioneel)"
+
+msgid "Picture"
+msgstr "Afbeelding"
+
+msgid "Choose from the media library"
+msgstr "Kies uit de mediabibliotheek"
+
+msgid "«Read more» address"
+msgstr "Adres van «Lees meer»"
+
+msgid "A page of your site that says more. In each language it leads to that page in the same language."
+msgstr "Een pagina van je site die er meer over vertelt. In elke taal leidt de link naar die pagina in dezelfde taal."
+
+msgid "In your languages (optional)"
+msgstr "In je talen (optioneel)"
+
+msgid "The word and its explanation are translated together with the rest of your site: leave these fields empty to use that translation. Write here what you want to correct, above all the other forms a language needs: German and Polish change the end of the word."
+msgstr "Het woord en de uitleg worden samen met de rest van je site vertaald: laat deze velden leeg om die vertaling te gebruiken. Schrijf hier wat je wilt verbeteren, vooral de andere vormen die een taal nodig heeft: in het Duits en Pools verandert het einde van het woord."
+
+msgid "Read more"
+msgstr "Lees meer"
+
+msgid "Add this word"
+msgstr "Dit woord toevoegen"
+
+msgid "Word"
+msgstr "Woord"
+
+msgid "Other forms"
+msgstr "Andere vormen"
+
+msgid "Reading in kana"
+msgstr "Lezing in kana"
+
+msgid "How the word is read. It puts the word under the right letter of the A-Z page; it is not shown on the pages."
+msgstr "Hoe het woord wordt gelezen. Zo komt het woord onder de juiste letter van de A-Z-pagina; op de pagina's is het niet te zien."
+
+msgid "Explanation"
+msgstr "Uitleg"
+
+msgid "Your words"
+msgstr "Je woorden"
+
+msgid "Search your words"
+msgstr "Zoek in je woorden"
+
+msgid "No word matches your search."
+msgstr "Geen enkel woord past bij je zoekopdracht."
+
+msgid "%s: shown"
+msgstr "%s: zichtbaar"
+
+msgid "%s: waiting for its translation"
+msgstr "%s: wacht op de vertaling"
+
+msgid "Pages of the list"
+msgstr "Pagina's van de lijst"
+
+msgid "The words and the explanations are among the texts of your site, on the Translations screen, under «Word explanations»: translate them there with the engine you already use, or by hand. In a language where an explanation is not translated yet the word is simply not underlined: nobody finds a box in the wrong language."
+msgstr "De woorden en de uitleg staan tussen de teksten van je site, op het scherm Vertalingen, onder «Uitleg bij woorden»: vertaal ze daar met de engine die je al gebruikt, of met de hand. In een taal waarin een uitleg nog niet vertaald is, wordt het woord gewoon niet onderstreept: niemand krijgt een vak in de verkeerde taal te zien."
+
+msgid "%1$d of %2$d ready"
+msgstr "%1$d van %2$d klaar"
+
+msgid "Dotted underline"
+msgstr "Gestippelde onderstreping"
+
+msgid "Thin underline"
+msgstr "Dunne onderstreping"
+
+msgid "Soft background"
+msgstr "Zachte achtergrond"
+
+msgid "How they show"
+msgstr "Hoe ze eruitzien"
+
+msgid "Look of the word"
+msgstr "Uiterlijk van het woord"
+
+msgid "How often on a page"
+msgstr "Hoe vaak op een pagina"
+
+msgid "Only the first time"
+msgstr "Alleen de eerste keer"
+
+msgid "Every time"
+msgstr "Elke keer"
+
+msgid "only the first time, the page stays easy to read"
+msgstr "alleen de eerste keer, zo blijft de pagina goed leesbaar"
+
+msgid "Pages without explanations (optional)"
+msgstr "Pagina's zonder uitleg (optioneel)"
+
+msgid "One address per line, without the language: /contact/ counts in every language. An asterisk stands for anything: /shop/* is the shop and all its pages. Titles, menus, links, buttons, forms and code are always left alone, and so are the cart, the checkout and what you exclude from translation."
+msgstr "Eén adres per regel, zonder de taal: /contact/ geldt in elke taal. Een sterretje staat voor alles: /shop/* is de winkel met al zijn pagina's. Titels, menu's, links, knoppen, formulieren en code blijven altijd ongemoeid, net als de winkelwagen, de kassa en alles wat je van vertaling uitsluit."
+
+msgid "Glossary page from A to Z"
+msgstr "Woordenlijstpagina van A tot Z"
+
+msgid "A page with all your words under their letter, with a search field. In each language it shows that language's words, with the letters of its alphabet. Create it here, or add the block «TranslateRocket A-Z glossary» or the shortcode to a page you already have."
+msgstr "Een pagina met al je woorden onder hun letter, met een zoekveld. In elke taal toont hij de woorden van die taal, met de letters van dat alfabet. Maak hem hier, of voeg het blok «TranslateRocket: woordenlijst van A tot Z» of de shortcode toe aan een pagina die je al hebt."
+
+msgid "All your words on one page, with letters and a search, in every language."
+msgstr "Al je woorden op één pagina, met letters en een zoekveld, in elke taal."
+
+msgid "Create the page (as a draft)"
+msgstr "Maak de pagina (als concept)"
+
+msgid "Copy the shortcode"
+msgstr "Kopieer de shortcode"
+
+msgid "Many words at once"
+msgstr "Veel woorden tegelijk"
+
+msgid "A CSV file, made with Excel, Google Sheets or LibreOffice. The first row names the columns: word, other_forms, explanation, picture, link; for a language add its code, as in word_de, other_forms_de, explanation_de. More forms in a cell are separated by a bar |. A word already in your list is updated, an empty cell changes nothing. A picture is the address of one already in your media library. 2 MB and 2,000 rows at most."
+msgstr "Een CSV-bestand, gemaakt met Excel, Google Spreadsheets of LibreOffice. De eerste rij geeft de kolommen hun naam: word, other_forms, explanation, picture, link; voeg voor een taal de code toe, zoals in word_de, other_forms_de, explanation_de. Meerdere vormen in een cel scheid je met een verticaal streepje |. Een woord dat al in je lijst staat wordt bijgewerkt, een lege cel verandert niets. Een afbeelding is het adres van een afbeelding die al in je mediabibliotheek staat. Maximaal 2 MB en 2.000 rijen."
+
+msgid "CSV file"
+msgstr "CSV-bestand"
+
+msgid "Import the file"
+msgstr "Bestand importeren"
+
+msgid "Export your words"
+msgstr "Je woorden exporteren"
+
+msgid "The first row must be: word,other_forms,explanation"
+msgstr "De eerste rij moet zijn: word,other_forms,explanation"
+
+msgid "Explain a word to your visitors"
+msgstr "Een woord uitleggen aan je bezoekers"
+
+msgid "Write a word of your trade and a short explanation: on every page the word gets a light underline that opens its meaning, with the mouse, a tap or the keyboard, in the visitor's language. An A-Z page with all your words is included."
+msgstr "Schrijf een woord uit je vak en een korte uitleg: op elke pagina krijgt het woord een lichte onderstreping die de betekenis opent, met de muis, een tik of het toetsenbord, in de taal van de bezoeker. Een A-Z-pagina met al je woorden hoort erbij."
+
+msgid "Words explained: %d"
+msgstr "Uitgelegde woorden: %d"
+
+msgid "Add your first word when you like"
+msgstr "Voeg je eerste woord toe wanneer je wilt"
+
+msgid "Write the word to explain."
+msgstr "Schrijf het woord dat je wilt uitleggen."
+
+msgid "Write a short explanation of the word."
+msgstr "Schrijf een korte uitleg van het woord."
+
+msgid "«%s» is already in the list: open it and change it there."
+msgstr "«%s» staat al in de lijst: open het en wijzig het daar."
+
+msgid "The list is full (%d words). Delete one you no longer need."
+msgstr "De lijst is vol (%d woorden). Verwijder er een die je niet meer nodig hebt."
+
+msgid "The list is empty for now: add the words on TranslateRocket → Word explanations and they appear here, in every language."
+msgstr "De lijst is nog leeg: voeg de woorden toe via TranslateRocket → Uitleg bij woorden en ze verschijnen hier, in elke taal."
+
+msgid "No words found."
+msgstr "Geen woorden gevonden."
+
+msgid "Guide"
+msgstr "Handleiding"
+
+msgid "(opens in a new tab)"
+msgstr "(opent in een nieuw tabblad)"
+
+msgid "Find and replace"
+msgstr "Zoeken en vervangen"
+
+msgid "Simple: change the words"
+msgstr "Eenvoudig: de woorden wijzigen"
+
+msgid "Changes the translations already saved."
+msgstr "Wijzigt de vertalingen die al zijn opgeslagen."
+
+msgid "Find and replace on this page"
+msgstr "Zoeken en vervangen op deze pagina"
+
+msgid "Replace in the ticked sentences (%s)"
+msgstr "Vervangen in de aangevinkte zinnen (%s)"
+
+msgid "Tick at least one sentence"
+msgstr "Vink minstens één zin aan"
+
+msgid "Looking through your translations…"
+msgstr "Je vertalingen worden doorzocht…"
+
+msgid "Replacing…"
+msgstr "Bezig met vervangen…"
+
+msgid "Putting the translations back…"
+msgstr "De vertalingen worden teruggezet…"
+
+msgid "No page with this name."
+msgstr "Geen pagina met deze naam."
+
+msgid "For a name that changed, a word translated the wrong way, a phone number: one search instead of opening every page. Links, bold words, codes such as %s and web addresses are never altered. Page addresses do not change either. Each sentence keeps the name of who translated it. The last five replacements can be undone."
+msgstr "Voor een naam die veranderd is, een verkeerd vertaald woord, een telefoonnummer: één zoekopdracht in plaats van elke pagina openen. Links, vette woorden, codes zoals %s en webadressen worden nooit aangetast. Ook de adressen van de pagina's veranderen niet. Bij elke zin blijft staan wie hem heeft vertaald. De laatste vijf vervangingen kun je ongedaan maken."
+
+msgid "Kind of replacement"
+msgstr "Soort vervanging"
+
+msgid "Find"
+msgstr "Zoeken"
+
+msgid "The words as they are now in the translation."
+msgstr "De woorden zoals ze nu in de vertaling staan."
+
+msgid "Replace with"
+msgstr "Vervangen door"
+
+msgid "Leave it empty to take the words out."
+msgstr "Laat leeg om de woorden weg te halen."
+
+msgid "All the languages"
+msgstr "Alle talen"
+
+msgid "More options"
+msgstr "Meer opties"
+
+msgid "Only on one page"
+msgstr "Alleen op één pagina"
+
+msgid "The whole site: type here to choose a page"
+msgstr "De hele site: typ hier om een pagina te kiezen"
+
+msgid "Back to the whole site"
+msgstr "Terug naar de hele site"
+
+msgid "A sentence that is also on other pages changes there too."
+msgstr "Een zin die ook op andere pagina's staat, verandert daar ook."
+
+msgid "Whole words only"
+msgstr "Alleen hele woorden"
+
+msgid "«art» does not change «party». In Chinese, Japanese and Thai, where words are not separated, it makes no difference."
+msgstr "«huis» verandert «huisarts» niet. In het Chinees, Japans en Thai, waar woorden niet gescheiden worden, maakt het geen verschil."
+
+msgid "Same capital letters"
+msgstr "Zelfde hoofdletters"
+
+msgid "Without this, «hotel» also finds «Hotel» and «HOTEL», and the new word takes the same capitals."
+msgstr "Zonder deze optie vindt «hotel» ook «Hotel» en «HOTEL», en krijgt het nieuwe woord dezelfde hoofdletters."
+
+msgid "Also the translations corrected by hand"
+msgstr "Ook de met de hand verbeterde vertalingen"
+
+msgid "Without this they stay as they are, and you are told how many there are."
+msgstr "Zonder deze optie blijven ze zoals ze zijn, en zie je hoeveel het er zijn."
+
+msgid "Show me the changes"
+msgstr "Toon de wijzigingen"
+
+msgid "Nothing changes yet."
+msgstr "Er verandert nog niets."
+
+msgid "This screen needs JavaScript in your browser."
+msgstr "Dit scherm heeft JavaScript in je browser nodig."
+
+msgid "You can close this page: the work goes on by itself, or waits for you to come back."
+msgstr "Je kunt deze pagina sluiten: het werk gaat vanzelf door, of wacht tot je terugkomt."
+
+msgid "This page has been open for too long: reload it and try again."
+msgstr "Deze pagina staat al te lang open: herlaad hem en probeer het opnieuw."
+
+msgid "The database refused this step, and nothing of it was changed. Reload the page to go on from here."
+msgstr "De database heeft deze stap geweigerd en er is niets van gewijzigd. Herlaad de pagina om vanaf hier verder te gaan."
+
+msgid "Write the words to find."
+msgstr "Schrijf de woorden die je zoekt."
+
+msgid "This text is too long: use a shorter one."
+msgstr "Deze tekst is te lang: gebruik een kortere."
+
+msgid "Only plain words here, no HTML tags: the links and the bold of a sentence stay as they are."
+msgstr "Hier alleen gewone woorden, geen HTML-tags: de links en vette tekst van een zin blijven zoals ze zijn."
+
+msgid "The new words are the same as the old ones."
+msgstr "De nieuwe woorden zijn dezelfde als de oude."
+
+msgid "Choose one of the site's languages."
+msgstr "Kies een van de talen van de site."
+
+msgid "Another replacement is in progress on this site: wait for it to end."
+msgstr "Er is al een andere vervanging bezig op deze site: wacht tot die klaar is."
+
+msgid "This list is no longer the latest one: look again."
+msgstr "Deze lijst is niet meer de nieuwste: zoek opnieuw."
+
+msgid "Sentences found so far"
+msgstr "Zinnen gevonden tot nu toe"
+
+msgid "Sentences changed so far"
+msgstr "Zinnen gewijzigd tot nu toe"
+
+msgid "Sentences put back so far"
+msgstr "Zinnen teruggezet tot nu toe"
+
+msgid "taken out"
+msgstr "weggehaald"
+
+msgid "One page"
+msgstr "Eén pagina"
+
+msgid "Sentences that change"
+msgstr "Zinnen die veranderen"
+
+msgid "Corrected by hand, left as they are"
+msgstr "Met de hand verbeterd, zo gelaten"
+
+msgid "Include them"
+msgstr "Neem ze mee"
+
+msgid "The words are cut by a link or a bold word: to change by hand"
+msgstr "De woorden worden onderbroken door een link of een vet woord: met de hand te wijzigen"
+
+msgid "A code or an address in the sentence would be altered: left as they are"
+msgstr "Een code of adres in de zin zou veranderen: zo gelaten"
+
+msgid "Nothing would be left of the sentence: left as they are"
+msgstr "Er zou niets van de zin overblijven: zo gelaten"
+
+msgid "The words are only inside an address or a code: left as they are"
+msgstr "De woorden staan alleen in een adres of een code: zo gelaten"
+
+msgid "Nothing to change."
+msgstr "Niets te wijzigen."
+
+msgid "Try again without «Whole words only» in «More options»: the word may be written with a different ending."
+msgstr "Probeer het opnieuw zonder «Alleen hele woorden» bij «Meer opties»: misschien heeft het woord een andere uitgang."
+
+msgid "Untick all"
+msgstr "Alles uitvinken"
+
+msgid "Tick all"
+msgstr "Alles aanvinken"
+
+msgid "Take the tick off the sentences you want to leave as they are."
+msgstr "Haal het vinkje weg bij de zinnen die je wilt laten zoals ze zijn."
+
+msgid "Show more sentences"
+msgstr "Meer zinnen tonen"
+
+msgid "The ones not shown are ticked too."
+msgstr "De niet getoonde zinnen zijn ook aangevinkt."
+
+msgid "Corrected by hand"
+msgstr "Met de hand verbeterd"
+
+msgid "Changed since the search: it will be left as it is"
+msgstr "Gewijzigd sinds de zoekopdracht: blijft zoals hij is"
+
+msgid "Before:"
+msgstr "Voor:"
+
+msgid "After:"
+msgstr "Na:"
+
+msgid "Open its page"
+msgstr "Open de pagina ervan"
+
+msgid "These are the first ones."
+msgstr "Dit zijn de eerste."
+
+msgid "Undone. Sentences back as they were"
+msgstr "Ongedaan gemaakt. Zinnen teruggezet"
+
+msgid "Done. Sentences changed"
+msgstr "Klaar. Zinnen gewijzigd"
+
+msgid "You stopped it: the other sentences were not changed."
+msgstr "Je hebt het gestopt: de andere zinnen zijn niet gewijzigd."
+
+msgid "Someone had changed these sentences in the meantime, so they were left as they are"
+msgstr "Iemand had deze zinnen intussen gewijzigd, dus ze zijn zo gelaten"
+
+msgid "Sentences changed"
+msgstr "Zinnen gewijzigd"
+
+msgid "Latest replacements"
+msgstr "Laatste vervangingen"
+
+msgid "Change a word or a phrase everywhere. You see every change first, and you can undo it."
+msgstr "Wijzig overal een woord of een zinsdeel. Je ziet eerst elke wijziging en je kunt het ongedaan maken."
+
+msgid "Advanced: formatting and HTML"
+msgstr "Geavanceerd: opmaak en HTML"
+
+msgid "Bold, colour, links or HTML in place of some words, on the page. Articles and saved translations do not change."
+msgstr "Vet, kleur, links of HTML in plaats van bepaalde woorden, op de pagina. Artikelen en opgeslagen vertalingen veranderen niet."
+
+msgid "«Advanced» works in another way: a rule changes the finished page while it is on, and nothing stays when you switch it off."
+msgstr "«Geavanceerd» werkt anders: een regel verandert de afgewerkte pagina zolang hij aan staat, en er blijft niets achter als je hem uitzet."
+
+msgid "Delete this rule? The page goes back to how it was without it."
+msgstr "Deze regel verwijderen? De pagina wordt weer zoals hij zonder de regel was."
+
+msgid "New rule"
+msgstr "Nieuwe regel"
+
+msgid "Change the rule"
+msgstr "Regel wijzigen"
+
+msgid "The words as a visitor reads them on the page. Whole words only."
+msgstr "De woorden zoals een bezoeker ze op de pagina leest. Alleen hele woorden."
+
+msgid "Put this in their place"
+msgstr "Zet dit ervoor in de plaats"
+
+msgid "Formatting"
+msgstr "Opmaak"
+
+msgid "The words found"
+msgstr "De gevonden woorden"
+
+msgid "Address of the link"
+msgstr "Adres van de link"
+
+msgid "Add the link"
+msgstr "Link toevoegen"
+
+msgid "Colour of the text"
+msgstr "Tekstkleur"
+
+msgid "Use this colour"
+msgstr "Deze kleur gebruiken"
+
+msgid "%s stands for the words found, as they are written on the page."
+msgstr "%s staat voor de gevonden woorden, zoals ze op de pagina staan."
+
+msgid "You can also write HTML: scripts and forms are taken out."
+msgstr "Je kunt ook HTML schrijven: scripts en formulieren worden weggehaald."
+
+msgid "You can use bold, italic, links and line breaks. The other HTML tags are for administrators allowed to write HTML."
+msgstr "Je kunt vet, cursief, links en regeleinden gebruiken. De andere HTML-tags zijn voor beheerders die HTML mogen schrijven."
+
+msgid "How many times on a page"
+msgstr "Hoe vaak op een pagina"
+
+msgid "Every time the words appear"
+msgstr "Elke keer dat de woorden voorkomen"
+
+msgid "With no tick, the rule works in all of them, the original one included."
+msgstr "Zonder vinkje werkt de regel in alle talen, ook in de oorspronkelijke."
+
+msgid "Only on these pages"
+msgstr "Alleen op deze pagina's"
+
+msgid "You can also type an address and press Enter: /shop/* means every page under /shop/."
+msgstr "Je kunt ook een adres typen en op Enter drukken: /shop/* betekent elke pagina onder /shop/."
+
+msgid "Without this, «hotel» also finds «Hotel» and «HOTEL»."
+msgstr "Zonder deze optie vindt «hotel» ook «Hotel» en «HOTEL»."
+
+msgid "Show before and after"
+msgstr "Toon voor en na"
+
+msgid "Save and switch on"
+msgstr "Opslaan en aanzetten"
+
+msgid "Save switched off"
+msgstr "Uitgeschakeld opslaan"
+
+msgid "You use «Translate without changing addresses»: on those pages only the rules without formatting work."
+msgstr "Je gebruikt «Vertalen zonder adressen te wijzigen»: op die pagina's werken alleen de regels zonder opmaak."
+
+msgid "Your rules"
+msgstr "Je regels"
+
+msgid "No rules yet."
+msgstr "Nog geen regels."
+
+msgid "They are applied from the first to the last. When two rules look for the same words, the first one wins."
+msgstr "Ze worden van de eerste tot de laatste toegepast. Zoeken twee regels naar dezelfde woorden, dan wint de eerste."
+
+msgid "See it on a page"
+msgstr "Bekijk hem op een pagina"
+
+msgid "Saved: the rule is on."
+msgstr "Opgeslagen: de regel staat aan."
+
+msgid "Saved, switched off: see it on a page before you switch it on."
+msgstr "Opgeslagen, maar nog uit: bekijk hem op een pagina voordat je hem aanzet."
+
+msgid "In «Find» write only plain words, no HTML tags."
+msgstr "Schrijf bij «Zoeken» alleen gewone woorden, geen HTML-tags."
+
+msgid "Write at least one letter or number to find."
+msgstr "Schrijf minstens één letter of cijfer om te zoeken."
+
+msgid "There are already 100 rules: delete one that you no longer use."
+msgstr "Er zijn al 100 regels: verwijder er een die je niet meer gebruikt."
+
+msgid "This rule is no longer there: reload the page."
+msgstr "Deze regel bestaat niet meer: herlaad de pagina."
+
+msgid "Some of the HTML is not allowed here and was taken out. The result is the one shown on this page."
+msgstr "Een deel van de HTML is hier niet toegestaan en is weggehaald. Het resultaat is wat je op deze pagina ziet."
+
+msgid "Before and after"
+msgstr "Voor en na"
+
+msgid "No sentence of your site has these words."
+msgstr "Geen enkele zin van je site bevat deze woorden."
+
+msgid "Check how they are written on the page, and the languages and pages you chose."
+msgstr "Controleer hoe ze op de pagina geschreven zijn, en welke talen en pagina's je hebt gekozen."
+
+msgid "Some sentences of your site. Nothing is saved and nothing changes yet. The colours and sizes of your theme are seen on the page itself."
+msgstr "Enkele zinnen van je site. Er wordt nog niets opgeslagen en er verandert nog niets. De kleuren en maten van je thema zie je op de pagina zelf."
+
+msgid "Preview of a rule: only you see it."
+msgstr "Voorbeeld van een regel: alleen jij ziet het."
+
+msgid "Changes on this page"
+msgstr "Wijzigingen op deze pagina"
+
+msgid "Italic"
+msgstr "Cursief"
+
+msgid "Link"
+msgstr "Link"
+
+msgid "original"
+msgstr "origineel"
+
+msgid "Off"
+msgstr "Uit"
+
+msgid "Switch on"
+msgstr "Aanzetten"
+
+msgid "Switch off"
+msgstr "Uitzetten"
+
+msgid "Move up"
+msgstr "Omhoog"
+
+msgid "Move down"
+msgstr "Omlaag"
+
+msgid "One of the page addresses is not written correctly: remove it and choose the page again."
+msgstr "Een van de paginaadressen is niet goed geschreven: verwijder het en kies de pagina opnieuw."
+
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] "%d uur"
+msgstr[1] "%d uur"
+
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] "%d dag"
+msgstr[1] "%d dagen"
+
+msgid "Publish when translated"
+msgstr "Publiceren zodra vertaald"
+
+msgid "The page stays unpublished until every language is ready, then it goes online by itself."
+msgstr "De pagina blijft ongepubliceerd tot elke taal klaar is en gaat dan vanzelf online."
+
+msgid "TranslateRocket reads the page as a visitor will see it, translates it in the background and publishes it only when every language is complete. Until then nobody can open it, in any language. Sentences marked «keep as they are» and images without a translated version never hold it back. If something stops the work you are told why and what to do; the page is never published half translated unless you press «Publish now anyway»."
+msgstr "TranslateRocket leest de pagina zoals een bezoeker hem zal zien, vertaalt hem op de achtergrond en publiceert hem pas als elke taal compleet is. Tot die tijd kan niemand hem openen, in geen enkele taal. Zinnen met de markering «laten zoals het is» en afbeeldingen zonder vertaalde versie houden hem nooit tegen. Als iets het werk stopt, lees je waarom en wat je kunt doen; de pagina wordt nooit half vertaald gepubliceerd, tenzij je op «Toch nu publiceren» klikt."
+
+msgid "Options"
+msgstr "Opties"
+
+msgid "Languages to wait for"
+msgstr "Talen om op te wachten"
+
+msgid "not online yet"
+msgstr "nog niet online"
+
+msgid "Not before (optional)"
+msgstr "Niet eerder dan (optioneel)"
+
+msgid "Time of the site: %s"
+msgstr "Tijd van de site: %s"
+
+msgid "Wait for my review"
+msgstr "Op mijn controle wachten"
+
+msgid "Machine translations must be approved, language by language, before the page goes online."
+msgstr "Machinevertalingen moeten taal voor taal worden goedgekeurd voordat de pagina online gaat."
+
+msgid "If it is still waiting after"
+msgstr "Als hij nog wacht na"
+
+msgid "What to do then"
+msgstr "Wat er dan gebeurt"
+
+msgid "Tell me, keep waiting"
+msgstr "Laat het me weten, blijf wachten"
+
+msgid "Tell me, stop waiting"
+msgstr "Laat het me weten, stop met wachten"
+
+msgid "Choose at least one language."
+msgstr "Kies minstens één taal."
+
+msgid "Saving the page…"
+msgstr "De pagina wordt opgeslagen…"
+
+msgid "The page could not be saved, so nothing was started. Save it first, then try again."
+msgstr "De pagina kon niet worden opgeslagen, dus er is niets gestart. Sla hem eerst op en probeer het dan opnieuw."
+
+msgid "One moment…"
+msgstr "Een moment…"
+
+msgid "The site did not answer. Try again; if it goes on, reload the page."
+msgstr "De site antwoordde niet. Probeer het opnieuw; blijft het zo, herlaad dan de pagina."
+
+msgid "Publish now anyway"
+msgstr "Toch nu publiceren"
+
+msgid "Publish now? Visitors will see the original text where a translation is missing."
+msgstr "Nu publiceren? Waar een vertaling ontbreekt, zien bezoekers de oorspronkelijke tekst."
+
+msgid "Yes, publish"
+msgstr "Ja, publiceren"
+
+msgid "No, keep waiting"
+msgstr "Nee, blijven wachten"
+
+msgid "«Cancel» stops waiting: the page stays unpublished and the translations made so far are kept."
+msgstr "«Annuleren» stopt het wachten: de pagina blijft ongepubliceerd en de vertalingen tot nu toe blijven bewaard."
+
+msgid "Keep waiting"
+msgstr "Blijven wachten"
+
+msgid "Read the translations"
+msgstr "Vertalingen lezen"
+
+msgid "Correct them"
+msgstr "Verbeteren"
+
+msgid "Approve"
+msgstr "Goedkeuren"
+
+msgid "Still missing"
+msgstr "Ontbreekt nog"
+
+msgid "View the page"
+msgstr "Pagina bekijken"
+
+msgid "Waiting: %1$s of %2$s"
+msgstr "Wacht: %1$s van %2$s"
+
+msgid "Stop waiting"
+msgstr "Stoppen met wachten"
+
+msgid "Needs you"
+msgstr "Jij bent nodig"
+
+msgid "The translations changed while you were reading them: look at them once more, then approve."
+msgstr "De vertalingen zijn veranderd terwijl je ze las: bekijk ze nog een keer en keur ze dan goed."
+
+msgid "Published on %1$s, with %2$d of %3$d languages ready."
+msgstr "Gepubliceerd op %1$s, met %2$d van %3$d talen klaar."
+
+msgid "This page stopped waiting: its time ran out before the translations were ready. It is still unpublished."
+msgstr "Deze pagina wacht niet meer: de tijd was om voordat de vertalingen klaar waren. Hij is nog steeds ongepubliceerd."
+
+msgid "Asked by %1$s on %2$s."
+msgstr "Gevraagd door %1$s op %2$s."
+
+msgid "Not before %s."
+msgstr "Niet eerder dan %s."
+
+msgid "This page is not translated into this language"
+msgstr "Deze pagina wordt niet in deze taal vertaald"
+
+msgid "%1$d of %2$d sentences"
+msgstr "%1$d van %2$d zinnen"
+
+msgid "Not read yet"
+msgstr "Nog niet gelezen"
+
+msgid "Open the page"
+msgstr "Pagina openen"
+
+msgid "stopped waiting: its time ran out before the translations were ready. It is still unpublished."
+msgstr "wacht niet meer: de tijd was om voordat de vertalingen klaar waren. De pagina is nog steeds ongepubliceerd."
+
+msgid "Pages waiting for their translations:"
+msgstr "Pagina's die op hun vertalingen wachten:"
+
+msgid "%d page is waiting for its translations: if you deactivate the plugin, it simply stays unpublished"
+msgid_plural "%d pages are waiting for their translations: if you deactivate the plugin, they simply stay unpublished"
+msgstr[0] "%d pagina wacht op de vertalingen: als je de plugin uitschakelt, blijft hij gewoon ongepubliceerd"
+msgstr[1] "%d pagina's wachten op hun vertalingen: als je de plugin uitschakelt, blijven ze gewoon ongepubliceerd"
+
+msgid "Waiting for translations: %1$d of %2$d languages ready"
+msgstr "Wacht op vertalingen: %1$d van %2$d talen klaar"
+
+msgid "No engine on this site can translate by itself yet. The translator inside Chrome and Edge needs an open page, so the publication would wait for you."
+msgstr "Nog geen enkele engine op deze site kan zelf vertalen. De vertaler in Chrome en Edge heeft een open pagina nodig, dus de publicatie zou op jou wachten."
+
+msgid "Your unpublished text is sent only to the engine you already use: %s."
+msgstr "Je ongepubliceerde tekst gaat alleen naar de engine die je al gebruikt: %s."
+
+msgid "MyMemory is a public service and may keep the sentences it translates."
+msgstr "MyMemory is een openbare dienst en kan de zinnen die het vertaalt bewaren."
+
+msgid "This page is already online, so there is nothing to hold back. Nothing was changed: new or edited sentences are translated as usual."
+msgstr "Deze pagina staat al online, dus er valt niets tegen te houden. Er is niets gewijzigd: nieuwe of bewerkte zinnen worden gewoon vertaald."
+
+msgid "This page is private: visitors never see it, so there is nothing to wait for."
+msgstr "Deze pagina is privé: bezoekers zien hem nooit, dus er is niets om op te wachten."
+
+msgid "Write something and save the page first."
+msgstr "Schrijf eerst iets en sla de pagina op."
+
+msgid "This page is in the Trash."
+msgstr "Deze pagina ligt in de Prullenbak."
+
+msgid "Only someone who may publish this page can do this. Send it for review: the editor who approves it finds this button too."
+msgstr "Alleen iemand die deze pagina mag publiceren kan dit doen. Dien hem in ter beoordeling: de redacteur die hem goedkeurt, vindt deze knop ook."
+
+msgid "No language is online yet: choose at least one language to wait for."
+msgstr "Er staat nog geen taal online: kies minstens één taal om op te wachten."
+
+msgid "This kind of page cannot wait for its translations."
+msgstr "Dit soort pagina kan niet op zijn vertalingen wachten."
+
+msgid "Add a free AI key"
+msgstr "Een gratis AI-sleutel toevoegen"
+
+msgid "Ask the administrator of the site."
+msgstr "Vraag het aan de beheerder van de site."
+
+msgid "TranslateRocket was switched off while this page was waiting, so nothing was published. Press «Keep waiting» to go on."
+msgstr "TranslateRocket werd uitgeschakeld terwijl deze pagina wachtte, dus er is niets gepubliceerd. Klik op «Blijven wachten» om verder te gaan."
+
+msgid "The person who pressed the button can no longer publish this page. Someone who can must press «Keep waiting»."
+msgstr "Degene die op de knop klikte, mag deze pagina niet meer publiceren. Iemand die dat wel mag, moet op «Blijven wachten» klikken."
+
+msgid "The page was changed by someone who may not publish it. Read it again, then press «Keep waiting» to accept the changes."
+msgstr "De pagina is gewijzigd door iemand die hem niet mag publiceren. Lees hem opnieuw en klik dan op «Blijven wachten» om de wijzigingen te accepteren."
+
+msgid "The languages this page was waiting for are no longer on the site, or none is online. Choose the languages again."
+msgstr "De talen waarop deze pagina wachtte, staan niet meer op de site, of er is er geen online. Kies de talen opnieuw."
+
+msgid "The page could not be read as a visitor sees it%s. It is tried again by itself."
+msgstr "De pagina kon niet worden gelezen zoals een bezoeker hem ziet%s. Het wordt vanzelf opnieuw geprobeerd."
+
+msgid "Everything is ready, but WordPress did not publish the page: another plugin may have stopped it. It is tried again by itself; you can also press «Publish now anyway»."
+msgstr "Alles is klaar, maar WordPress heeft de pagina niet gepubliceerd: misschien heeft een andere plugin dat tegengehouden. Het wordt vanzelf opnieuw geprobeerd; je kunt ook op «Toch nu publiceren» klikken."
+
+msgid "No engine on this site can translate without an open browser. Translate this page yourself in Chrome or Edge, or add a free AI key: then it goes on by itself."
+msgstr "Geen enkele engine op deze site kan vertalen zonder open browser. Vertaal deze pagina zelf in Chrome of Edge, of voeg een gratis AI-sleutel toe: dan gaat het vanzelf verder."
+
+msgid "Today's limit of your engine is used up. It goes on by itself after %s. To finish sooner, add another engine."
+msgstr "De daglimiet van je engine is bereikt. Na %s gaat het vanzelf verder. Voeg een andere engine toe om eerder klaar te zijn."
+
+msgid "Today's limit of your engine is used up. It goes on by itself tomorrow. To finish sooner, add another engine."
+msgstr "De daglimiet van je engine is bereikt. Morgen gaat het vanzelf verder. Voeg een andere engine toe om eerder klaar te zijn."
+
+msgid "Your engine is not answering%s. It is tried again every ten minutes. Check the engine, or add another one."
+msgstr "Je engine antwoordt niet%s. Het wordt elke tien minuten opnieuw geprobeerd. Controleer de engine of voeg er nog een toe."
+
+msgid "Check the engines"
+msgstr "Engines controleren"
+
+msgid "Your engine could not translate the sentences below. Write them by hand, or mark them «keep as they are»: then it goes on by itself."
+msgstr "Je engine kon de zinnen hieronder niet vertalen. Schrijf de vertaling met de hand, of markeer ze met «laten zoals het is»: dan gaat het vanzelf verder."
+
+msgid "Everything is translated. Read the translations and approve each language: the page is published after the last one."
+msgstr "Alles is vertaald. Lees de vertalingen en keur elke taal goed: na de laatste wordt de pagina gepubliceerd."
+
+msgid "Everything is ready. The page goes online on %s, as you asked."
+msgstr "Alles is klaar. De pagina gaat online op %s, zoals je hebt gevraagd."
+
+msgid "Another translation is running on this site: this page is next."
+msgstr "Er loopt een andere vertaling op deze site: deze pagina is als volgende aan de beurt."
+
+msgid "Translating in the background. You can close this page: it is published by itself when the last language is ready."
+msgstr "De vertaling loopt op de achtergrond. Je kunt deze pagina sluiten: hij wordt vanzelf gepubliceerd als de laatste taal klaar is."
+
+msgid "Reading the page and preparing the translations. You can close this page."
+msgstr "De pagina wordt gelezen en de vertalingen worden voorbereid. Je kunt deze pagina sluiten."
+
+msgid "The scheduled tasks of WordPress are not running on this site, so the work goes on only while this page is open. Keep it open, or ask your hosting to call wp-cron.php every few minutes."
+msgstr "De geplande taken van WordPress werken niet op deze site, dus het werk gaat alleen door zolang deze pagina open is. Houd hem open, of vraag je hostingprovider om wp-cron.php om de paar minuten aan te roepen."
+
+msgid "Translate into %s"
+msgstr "Vertalen naar het %s"
+
+msgid "%1$s: %2$d of %3$d sentences"
+msgstr "%1$s: %2$d van %3$d zinnen"
+
+msgid "[%1$s] «%2$s» was not published: its translations are not ready"
+msgstr "[%1$s] «%2$s» is niet gepubliceerd: de vertalingen zijn niet klaar"
+
+msgid "[%1$s] «%2$s» is still waiting for its translations"
+msgstr "[%1$s] «%2$s» wacht nog op de vertalingen"
+
+msgid "As you asked, the page stopped waiting. It is still unpublished and nothing was lost: you can press «Publish when translated» again."
+msgstr "Zoals je hebt gevraagd, wacht de pagina niet meer. Hij is nog steeds ongepubliceerd en er is niets verloren: je kunt opnieuw op «Publiceren zodra vertaald» klikken."
+
+msgid "The page is still unpublished and keeps waiting. Open it to see what is missing, publish it anyway or stop waiting:"
+msgstr "De pagina is nog steeds ongepubliceerd en blijft wachten. Open hem om te zien wat er ontbreekt, hem toch te publiceren of te stoppen met wachten:"
+
+msgid "your site showed another page in its place (a «coming soon» or maintenance page?)"
+msgstr "je site toonde een andere pagina in plaats van deze (een «coming soon»- of onderhoudspagina?)"
+
+msgid "no text was found on it (HTTP %d)"
+msgstr "er is geen tekst op gevonden (HTTP %d)"
+
+msgid "your server answered HTTP %d"
+msgstr "je server antwoordde HTTP %d"
+
+msgid "%s (waiting to be published)"
+msgstr "%s (wacht op publicatie)"
+
+msgid "Next to WordPress' «Publish» there is a second button, «Publish when translated»: the new page stays unpublished, is translated in the background and goes online by itself only when every language is ready. You find it in the editor and in the quick actions of the Posts and Pages lists."
+msgstr "Naast «Publiceren» van WordPress staat een tweede knop, «Publiceren zodra vertaald»: de nieuwe pagina blijft ongepubliceerd, wordt op de achtergrond vertaald en gaat pas vanzelf online als elke taal klaar is. Je vindt hem in de editor en in de snelle acties van de lijsten Berichten en Pagina's."
+
+msgid "Ready: next to «Publish» in the editor"
+msgstr "Klaar: naast «Publiceren» in de editor"
+
+msgid "You get one e-mail, and a notice in WordPress. The page is never published only because time ran out."
+msgstr "Je krijgt één e-mail en een melding in WordPress. De pagina wordt nooit gepubliceerd alleen omdat de tijd om is."
+
+msgid "On this site only administrators can use this button. You can still publish as usual."
+msgstr "Op deze site kunnen alleen beheerders deze knop gebruiken. Je kunt nog steeds gewoon publiceren."
+
+msgid "This button is now for administrators only. An administrator can press «Keep waiting» to go on."
+msgstr "Deze knop is nu alleen voor beheerders. Een beheerder kan op «Blijven wachten» klikken om verder te gaan."
+
+msgid "Only administrators can use «Publish when translated»"
+msgstr "Alleen beheerders kunnen «Publiceren zodra vertaald» gebruiken"
+
+msgid "Off: everyone who may publish a page can use it, with your translation engine and its credit."
+msgstr "Uit: iedereen die een pagina mag publiceren kan hem gebruiken, met jouw vertaalengine en het tegoed daarvan."
+
+msgid "Pills"
+msgstr "Pillen"
+
+msgid "A rounded button for each language."
+msgstr "Een afgeronde knop voor elke taal."
+
+msgid "Segmented buttons"
+msgstr "Knoppenbalk"
+
+msgid "One bar, the current language stands out."
+msgstr "Eén balk, de huidige taal valt op."
+
+msgid "Tabs"
+msgstr "Tabbladen"
+
+msgid "A line under the current language."
+msgstr "Een lijn onder de huidige taal."
+
+msgid "Plain text"
+msgstr "Alleen tekst"
+
+msgid "Only the names, like the links of your menu."
+msgstr "Alleen de namen, zoals de links van je menu."
+
+msgid "Codes"
+msgstr "Codes"
+
+msgid "EN / IT / DE: very little space."
+msgstr "EN / IT / DE: heel weinig ruimte."
+
+msgid "Round flags"
+msgstr "Ronde vlaggen"
+
+msgid "Only flags, a ring around the current one."
+msgstr "Alleen vlaggen, met een ring om de huidige."
+
+msgid "Two-language switch"
+msgstr "Schakelaar voor twee talen"
+
+msgid "One tap to the other language."
+msgstr "Eén tik en je hebt de andere taal."
+
+msgid "Cards"
+msgstr "Tegels"
+
+msgid "A tile for each language, for a page."
+msgstr "Een tegel voor elke taal, voor op een pagina."
+
+msgid "Many languages under each other, for a footer."
+msgstr "Veel talen onder elkaar, voor een footer."
+
+msgid "List"
+msgstr "Lijst"
+
+msgid "One language per line, for a sidebar."
+msgstr "Eén taal per regel, voor een zijbalk."
+
+msgid "Drop-down"
+msgstr "Uitklapmenu"
+
+msgid "The current language, the others in a list."
+msgstr "De huidige taal, de andere in een lijst."
+
+msgid "Flag and code"
+msgstr "Vlag en code"
+
+msgid "A small button that opens the full names."
+msgstr "Een kleine knop die de volledige namen opent."
+
+msgid "Globe"
+msgstr "Wereldbol"
+
+msgid "Only an icon: the smallest of all."
+msgstr "Alleen een icoon: de kleinste van allemaal."
+
+msgid "Tab at the edge"
+msgstr "Lipje aan de rand"
+
+msgid "Always at hand on the side of the screen."
+msgstr "Altijd bij de hand aan de zijkant van het scherm."
+
+msgid "Accordion"
+msgstr "Accordeon"
+
+msgid "Opens in place, for phone menus and sidebars."
+msgstr "Klapt ter plekke open, voor telefoonmenu's en zijbalken."
+
+msgid "Full-screen window"
+msgstr "Venster op volledig scherm"
+
+msgid "All the languages on one page, with a search."
+msgstr "Alle talen op één pagina, met een zoekveld."
+
+msgid "Side panel"
+msgstr "Zijpaneel"
+
+msgid "Slides in from the side."
+msgstr "Schuift vanaf de zijkant in beeld."
+
+msgid "Bottom sheet"
+msgstr "Paneel van onderaf"
+
+msgid "Rises from the bottom on phones, a small window on computers."
+msgstr "Komt op telefoons van onderaf omhoog, op computers een klein venster."
+
+msgid "Reset this group"
+msgstr "Deze groep herstellen"
+
+msgid "With your languages this design opens from a button in this place: there would be no room for all of them in a row."
+msgstr "Met jouw talen opent dit ontwerp op deze plek via een knop: er is geen ruimte voor alle talen naast elkaar."
+
+msgid "This switch is for two languages. You have more, so «Segmented buttons» is used instead."
+msgstr "Deze schakelaar is voor twee talen. Jij hebt er meer, dus wordt «Knoppenbalk» gebruikt."
+
+msgid "The tab lives at the edge of the screen: choose a «Floating» place. In any other place it becomes a drop-down."
+msgstr "Het lipje zit aan de rand van het scherm: kies een plek met «Zwevend». Op elke andere plek wordt het een uitklapmenu."
+
+msgid "Every language is one tap away. It works without JavaScript."
+msgstr "Elke taal is één tik weg. Het werkt zonder JavaScript."
+
+msgid "The languages open from a button. Without JavaScript the list opens all the same."
+msgstr "De talen openen via een knop. Ook zonder JavaScript gaat de lijst open."
+
+msgid "Opening your home page as on a phone…"
+msgstr "Je homepage wordt geopend zoals op een telefoon…"
+
+msgid "Good: the languages are in your phone menu. We opened it on your home page and saw them."
+msgstr "Goed: de talen staan in je telefoonmenu. We hebben het op je homepage geopend en ze gezien."
+
+msgid "Good: on a phone the languages are already in view, without opening the menu."
+msgstr "Goed: op een telefoon zijn de talen al zichtbaar, zonder het menu te openen."
+
+msgid "Your phone menu opens, but the languages are not in it: your theme shows another menu there."
+msgstr "Je telefoonmenu gaat open, maar de talen staan er niet in: je thema toont daar een ander menu."
+
+msgid "We could not find or open the phone menu of your theme on the home page, so we cannot say if the languages are in it. Look at the page on your phone."
+msgstr "We konden het telefoonmenu van je thema op de homepage niet vinden of openen, dus we kunnen niet zeggen of de talen erin staan. Bekijk de pagina op je telefoon."
+
+msgid "The home page did not load in the check. Look at the page on your phone."
+msgstr "De homepage werd bij de controle niet geladen. Bekijk de pagina op je telefoon."
+
+msgid "What you can do:"
+msgstr "Wat je kunt doen:"
+
+msgid "Under «Also in these menus», above, tick the menu your theme shows on phones."
+msgstr "Vink hierboven bij «Ook in deze menu's» het menu aan dat je thema op telefoons toont."
+
+msgid "In Appearance → Menus, add the «Language switcher» item to that menu."
+msgstr "Voeg bij Weergave → Menu's het item «Taalwisselaar» toe aan dat menu."
+
+msgid "In the Site Editor, look at which Navigation block the phone menu uses, and choose it under «Which menu»."
+msgstr "Kijk in de site-editor welk navigatieblok het telefoonmenu gebruikt en kies het bij «Welk menu»."
+
+msgid "Or let the switcher float on phones: it is always there, whatever the theme does."
+msgstr "Of laat de taalwisselaar op telefoons zweven: hij is er altijd, wat het thema ook doet."
+
+msgid "Float on phones"
+msgstr "Zwevend op telefoons"
+
+msgid "Done: on phones the switcher floats too. Save to keep it."
+msgstr "Klaar: op telefoons zweeft de taalwisselaar nu ook. Sla op om het te bewaren."
+
+msgid "All the languages in view"
+msgstr "Alle talen in beeld"
+
+msgid "They open from a button"
+msgstr "Ze openen via een knop"
+
+msgid "They open in a window"
+msgstr "Ze openen in een venster"
+
+msgid "Design"
+msgstr "Ontwerp"
+
+msgid "Pick a design, choose the place below, save: done. The live preview shows it before you save."
+msgstr "Kies een ontwerp, kies hieronder de plek, sla op: klaar. Het live voorbeeld toont het voordat je opslaat."
+
+msgid "Every design is made of real links that visitors and search engines can follow, works with the keyboard and with screen readers, and takes the font of your theme. «Classic» is the switcher as it has always been: choose it to go back."
+msgstr "Elk ontwerp bestaat uit echte links die bezoekers en zoekmachines kunnen volgen, werkt met het toetsenbord en met schermlezers en neemt het lettertype van je thema over. «Klassiek» is de taalwisselaar zoals hij altijd was: kies dat om terug te gaan."
+
+msgid "Classic"
+msgstr "Klassiek"
+
+msgid "The layouts of the «Style» card below."
+msgstr "De indelingen van de kaart «Stijl» hieronder."
+
+msgid "Phone menu (☰)"
+msgstr "Telefoonmenu (☰)"
+
+msgid "On phones most themes hide the menu behind the ☰ button. The languages go in there too, with a form made for fingers. The check opens your real home page as a phone does, presses ☰ and looks for the languages: it says honestly what it sees."
+msgstr "Op telefoons verbergen de meeste thema's het menu achter de knop ☰. De talen komen daar ook in, in een vorm die voor vingers is gemaakt. De controle opent je echte homepage zoals een telefoon dat doet, drukt op ☰ en zoekt de talen: ze zegt eerlijk wat ze ziet."
+
+msgid "Check my phone menu"
+msgstr "Mijn telefoonmenu controleren"
+
+msgid "Form in the phone menu"
+msgstr "Vorm in het telefoonmenu"
+
+msgid "Automatic, from the design"
+msgstr "Automatisch, volgens het ontwerp"
+
+msgid "Row of flags"
+msgstr "Rij vlaggen"
+
+msgid "Where in the phone menu"
+msgstr "Waar in het telefoonmenu"
+
+msgid "As in the header"
+msgstr "Zoals in de header"
+
+msgid "At the top"
+msgstr "Bovenaan"
+
+msgid "At the bottom"
+msgstr "Onderaan"
+
+msgid "After an item…"
+msgstr "Na een item…"
+
+msgid "After this item"
+msgstr "Na dit item"
+
+msgid "Float on phones too"
+msgstr "Ook op telefoons zwevend"
+
+msgid "The way out when the theme keeps its phone menu for itself: on phones the switcher also floats in the bottom corner. On computers it stays only in the header."
+msgstr "De uitweg als het thema zijn telefoonmenu voor zichzelf houdt: op telefoons zweeft de taalwisselaar ook in de hoek onderaan. Op computers blijft hij alleen in de header."
+
+msgid "What each language shows"
+msgstr "Wat elke taal toont"
+
+msgid "names, code, flag"
+msgstr "namen, code, vlag"
+
+msgid "Tick what you want to see, in any combination. With nothing ticked, each design shows what suits it."
+msgstr "Vink aan wat je wilt zien, in elke combinatie. Zonder vinkjes toont elk ontwerp wat erbij past."
+
+msgid "Its own name (Deutsch)"
+msgstr "Eigen naam (Deutsch)"
+
+msgid "Name in the language of the page (German, Tedesco…)"
+msgstr "Naam in de taal van de pagina (German, Tedesco…)"
+
+msgid "English name (German)"
+msgstr "Engelse naam (German)"
+
+msgid "Code (DE)"
+msgstr "Code (DE)"
+
+msgid "Your server has no «intl» extension of PHP, so the name in the language of the page is not available: the language’s own name is shown instead."
+msgstr "Je server heeft de PHP-extensie «intl» niet, dus de naam in de taal van de pagina is niet beschikbaar: in plaats daarvan wordt de eigen naam van de taal getoond."
+
+msgid "Order and hidden languages"
+msgstr "Volgorde en verborgen talen"
+
+msgid "which come first, which stay out"
+msgstr "welke eerst komen, welke wegblijven"
+
+msgid "Drag a language, or use the arrows. Untick one to keep it out of the switcher: its pages stay online and in search engines. The language being read is always shown."
+msgstr "Versleep een taal of gebruik de pijlen. Vink er een uit om hem uit de taalwisselaar te houden: de pagina's blijven online en in zoekmachines. De taal die wordt gelezen, is altijd te zien."
+
+msgid "shape and size"
+msgstr "vorm en grootte"
+
+msgid "For every flag of this switcher. Your own flags, chosen in «Languages», take the same shape."
+msgstr "Voor elke vlag van deze taalwisselaar. Je eigen vlaggen, gekozen bij «Talen», krijgen dezelfde vorm."
+
+msgid "Shape"
+msgstr "Vorm"
+
+msgid "As in the design"
+msgstr "Zoals in het ontwerp"
+
+msgid "Rectangle"
+msgstr "Rechthoek"
+
+msgid "Rounded rectangle"
+msgstr "Afgeronde rechthoek"
+
+msgid "Circle"
+msgstr "Cirkel"
+
+msgid "Width in pixels"
+msgstr "Breedte in pixels"
+
+msgid "Button and search"
+msgstr "Knop en zoekveld"
+
+msgid "for the designs that open"
+msgstr "voor de ontwerpen die opengaan"
+
+msgid "What the button says before it is opened, and when a search field helps to find a language."
+msgstr "Wat de knop toont voordat hij wordt geopend, en wanneer een zoekveld helpt om een taal te vinden."
+
+msgid "The button shows"
+msgstr "De knop toont"
+
+msgid "Flag and current language"
+msgstr "Vlag en huidige taal"
+
+msgid "Globe only"
+msgstr "Alleen wereldbol"
+
+msgid "Globe and code"
+msgstr "Wereldbol en code"
+
+msgid "Globe and current language"
+msgstr "Wereldbol en huidige taal"
+
+msgid "Globe and a word"
+msgstr "Wereldbol en een woord"
+
+msgid "A word"
+msgstr "Een woord"
+
+msgid "The word"
+msgstr "Het woord"
+
+msgid "Automatic: from 10 languages"
+msgstr "Automatisch: vanaf 10 talen"
+
+msgid "Always"
+msgstr "Altijd"
+
+msgid "Never"
+msgstr "Nooit"
+
+msgid "Same as on the computer"
+msgstr "Zelfde als op de computer"
+
+msgid "Another design on phones"
+msgstr "Een ander ontwerp op telefoons"
+
+msgid "below 783 pixels"
+msgstr "onder 783 pixels"
+
+msgid "For example a row of names on the computer and a bottom sheet on the phone. In the header the phone has the ☰ menu, with its own form in «Placement»."
+msgstr "Bijvoorbeeld een rij namen op de computer en een paneel van onderaf op de telefoon. In de header heeft de telefoon het menu ☰, met een eigen vorm bij «Plaatsing»."
+
+msgid "Design on phones"
+msgstr "Ontwerp op telefoons"
+
+msgid "its own colours"
+msgstr "haar eigen kleuren"
+
+msgid "The language being read stands out by itself. Give it your colours here; if you choose only the background, the text is made readable for you."
+msgstr "De taal die wordt gelezen, valt vanzelf op. Geef haar hier jouw kleuren; kies je alleen de achtergrond, dan wordt de tekst voor je leesbaar gemaakt."
+
+msgid "Dark colours"
+msgstr "Donkere kleuren"
+
+msgid "for dark sites and dark devices"
+msgstr "voor donkere sites en donkere apparaten"
+
+msgid "«Follow the device» uses these colours when the visitor’s phone or computer is in dark mode: choose it only if your theme turns dark too."
+msgstr "«Volg het apparaat» gebruikt deze kleuren als de telefoon of computer van de bezoeker in donkere modus staat: kies dit alleen als je thema ook donker wordt."
+
+msgid "Use dark colours"
+msgstr "Donkere kleuren gebruiken"
+
+msgid "Follow the device"
+msgstr "Volg het apparaat"
+
+msgid "Space"
+msgstr "Ruimte"
+
+msgid "between and inside the languages"
+msgstr "tussen en binnen de talen"
+
+msgid "On phones every language stays at least 44 pixels tall, so it is easy to touch."
+msgstr "Op telefoons blijft elke taal minstens 44 pixels hoog, zodat je hem makkelijk aantikt."
+
+msgid "Between the languages (pixels)"
+msgstr "Tussen de talen (pixels)"
+
+msgid "Inside each language"
+msgstr "Binnen elke taal"
+
+msgid "Normal"
+msgstr "Normaal"
+
+msgid "Compact"
+msgstr "Compact"
+
+msgid "Roomy"
+msgstr "Ruim"
+
+msgid "As on the Switcher screen"
+msgstr "Zoals op het scherm Taalwisselaar"
+
+msgid "%1$s of %2$s free characters this month"
+msgstr "%1$s van %2$s gratis tekens deze maand"
+
+msgid "%s characters this month"
+msgstr "%s tekens deze maand"
+
+msgid "1,000,000 characters free, once, then paid (older «API Free» keys: 500,000 a month)"
+msgstr "1.000.000 tekens gratis, eenmalig, daarna betaald (oudere «API Free»-sleutels: 500.000 per maand)"
+
+msgid "2,000,000 characters a month with the free Azure plan «F0», then it stops until the next month"
+msgstr "2.000.000 tekens per maand met het gratis Azure-abonnement «F0», daarna stopt het tot de volgende maand"
+
+msgid "A free Azure account and the key of its Translator"
+msgstr "Een gratis Azure-account en de sleutel van de Translator daarvan"
+
+msgid "A new DeepL developer key gives 1,000,000 characters free, once. Free keys end in “:fx”. With the key saved, the characters used and left show below."
+msgstr "Een nieuwe DeepL-sleutel voor ontwikkelaars geeft eenmalig 1.000.000 gratis tekens. Gratis sleutels eindigen op “:fx”. Als de sleutel is opgeslagen, staan hieronder de gebruikte en resterende tekens."
+
+msgid "Add a free AI key (Groq, Cloudflare or OpenRouter): it translates many sentences at once."
+msgstr "Voeg een gratis AI-sleutel toe (Groq, Cloudflare of OpenRouter): die vertaalt veel zinnen tegelijk."
+
+msgid "As pricing tier choose <strong>Free F0</strong>."
+msgstr "Kies als prijscategorie <strong>Free F0</strong>."
+
+msgid "Azure plan"
+msgstr "Azure-abonnement"
+
+msgid "Delete the selected copies for good? This cannot be undone. The original pages stay."
+msgstr "De geselecteerde kopieën definitief verwijderen? Dit kan niet ongedaan worden gemaakt. De originele pagina's blijven."
+
+msgid "Every step with pictures: %s."
+msgstr "Elke stap met afbeeldingen: %s."
+
+msgid "FREE · with a limit"
+msgstr "GRATIS · met een limiet"
+
+msgid "Free (F0)"
+msgstr "Gratis (F0)"
+
+msgid "Guide to this screen, with pictures"
+msgstr "Handleiding bij dit scherm, met afbeeldingen"
+
+msgid "Has a free tier with limits: create a key in Google AI Studio. Google does not allow the free tier for sites aimed at the EU, Switzerland or the UK."
+msgstr "Heeft een gratis niveau met limieten: maak een sleutel in Google AI Studio. Google staat het gratis niveau niet toe voor sites gericht op de EU, Zwitserland of het Verenigd Koninkrijk."
+
+msgid "How to get this key, step by step"
+msgstr "Hoe je deze sleutel krijgt, stap voor stap"
+
+msgid "Microsoft (Azure)"
+msgstr "Microsoft (Azure)"
+
+msgid "Open %s, sign in with a Microsoft account and create a «Translator» resource."
+msgstr "Open %s, log in met een Microsoft-account en maak een «Translator»-resource."
+
+msgid "Open <strong>Keys and Endpoint</strong> and copy <strong>KEY 1</strong> and the <strong>Location/Region</strong> into the two fields here."
+msgstr "Open <strong>Keys and Endpoint</strong> en kopieer <strong>KEY 1</strong> en de <strong>Location/Region</strong> naar de twee velden hier."
+
+msgid "PAID"
+msgstr "BETAALD"
+
+msgid "Paid"
+msgstr "Betaald"
+
+msgid "Paid (S1 or higher)"
+msgstr "Betaald (S1 of hoger)"
+
+msgid "Region of your resource (for example swedencentral)"
+msgstr "Regio van je resource (bijvoorbeeld swedencentral)"
+
+msgid "Report a problem"
+msgstr "Een probleem melden"
+
+msgid "Show the engines by cost"
+msgstr "Toon de engines op kosten"
+
+msgid "The official translator of Microsoft, with your own Azure key. The free plan «F0» gives 2 million characters a month and then stops by itself. Azure asks for a card to check who you are."
+msgstr "De officiële vertaler van Microsoft, met je eigen Azure-sleutel. Het gratis abonnement «F0» geeft 2 miljoen tekens per maand en stopt dan vanzelf. Azure vraagt om een kaart om te controleren wie je bent."
+
+msgid "TranslateRocket stops a little before 2 million characters a month"
+msgstr "TranslateRocket stopt iets vóór de 2 miljoen tekens per maand"
+
+msgid "Without a key the free engine (MyMemory) translates about %s characters a day for the whole site, all languages together: many languages or many pages take long. Faster and still free: start with 1–2 languages, or add a free AI key (Groq, Cloudflare or OpenRouter) in AI Translation. The time is an estimate from the sentences read on your pages so far, for what is still to translate — not a promise."
+msgstr "Zonder sleutel vertaalt de gratis engine (MyMemory) ongeveer %s tekens per dag voor de hele site, alle talen samen: veel talen of veel pagina's duren lang. Sneller en nog steeds gratis: begin met 1–2 talen, of voeg een gratis AI-sleutel toe (Groq, Cloudflare of OpenRouter) bij AI-vertaling. De tijd is een schatting op basis van de zinnen die tot nu toe op je pagina's zijn gelezen, voor wat nog vertaald moet worden — geen belofte."
+
+msgid "no monthly stop: Microsoft bills what you use"
+msgstr "geen maandelijkse stop: Microsoft brengt in rekening wat je gebruikt"
+
+msgid "the Microsoft key guide"
+msgstr "de handleiding voor de Microsoft-sleutel"
+
+msgid "the key or the region is not right. Copy both from «Keys and Endpoint» in Azure."
+msgstr "de sleutel of de regio klopt niet. Kopieer beide uit «Keys and Endpoint» in Azure."
+
+msgid "this month's free share is used: the next provider in your chain carries on"
+msgstr "het gratis deel van deze maand is op: de volgende aanbieder in je keten gaat verder"
+
+msgid "Profile"
+msgstr "Profiel"
+
+msgid "Automation"
+msgstr "Automatisering"
+
+msgid "Pro"
+msgstr "Pro"
+
+msgid "Background"
+msgstr "Achtergrond"
+
+msgid "Bottom left"
+msgstr "Linksonder"
+
+msgid "Bottom right"
+msgstr "Rechtsonder"
+
+msgid "Floating switcher"
+msgstr "Zwevende taalwisselaar"
+
+msgid "Hover"
+msgstr "Bij aanwijzen"
+
+msgid "Position"
+msgstr "Positie"
+
+msgid "Rounded"
+msgstr "Afgerond"
+
+msgid "Top left"
+msgstr "Linksboven"
+
+msgid "missing"
+msgstr "ontbreekt"
+
+msgid "Menu background"
+msgstr "Menuachtergrond"
+
+msgid "Open this phrase in Google Translate"
+msgstr "Deze zin openen in Google Translate"
+
+msgid "Results"
+msgstr "Resultaten"
+
+msgid "The other models of Z.ai are paid, so none was chosen for you."
+msgstr "De andere modellen van Z.ai zijn betaald, dus er is er geen voor je gekozen."
+
+msgid "free"
+msgstr "gratis"
+
+msgid "paid"
+msgstr "betaald"
+
+msgid "The free model %s is not in this list. Press «Test this text» to see whether it still answers: every model listed here is paid."
+msgstr "Het gratis model %s staat niet in deze lijst. Klik op «Deze tekst testen» om te zien of het nog antwoordt: alle modellen in deze lijst zijn betaald."
+
+msgid "Save the address of the server and choose a model first."
+msgstr "Sla eerst het adres van de server op en kies een model."
+
+msgid "With your own Z.ai key. Its model GLM-4.7-Flash is free and takes one request at a time, so a large site needs patience. The other GLM models are paid: TranslateRocket uses one only if you choose it."
+msgstr "Met je eigen Z.ai-sleutel. Het model GLM-4.7-Flash is gratis en neemt één verzoek tegelijk aan, dus voor een grote site is geduld nodig. De andere GLM-modellen zijn betaald: TranslateRocket gebruikt er alleen een als jij het kiest."
+
+msgid "Who receives your texts: JINGSHENG HENGXING TECHNOLOGY PTE. LTD., Singapore, which says it generally processes the data in Singapore and does not train its models on texts sent through the API, except to prevent abuse and for safety."
+msgstr "Wie je teksten ontvangt: JINGSHENG HENGXING TECHNOLOGY PTE. LTD., Singapore, dat aangeeft de gegevens doorgaans in Singapore te verwerken en zijn modellen niet te trainen met teksten die via de API worden verstuurd, behalve om misbruik te voorkomen en voor de veiligheid."
+
+msgid "Open %s and sign in."
+msgstr "Open %s en log in."
+
+msgid "Create an API key and copy it into «API key». Not the key of a «Coding Plan»: that one works only in coding programs."
+msgstr "Maak een API-sleutel aan en kopieer die naar «API-sleutel». Niet de sleutel van een «Coding Plan»: die werkt alleen in programmeersoftware."
+
+msgid "Save, then press <strong>Test this text</strong>."
+msgstr "Sla op en klik dan op <strong>Deze tekst testen</strong>."
+
+msgid "Before you start, read their %1$s and %2$s."
+msgstr "Lees voordat je begint hun %1$s en %2$s."
+
+msgid "terms"
+msgstr "voorwaarden"
+
+msgid "Your own AI server"
+msgstr "Je eigen AI-server"
+
+msgid "not set up yet"
+msgstr "nog niet ingesteld"
+
+msgid "A Z.ai key"
+msgstr "Een Z.ai-sleutel"
+
+msgid "Z.ai (Singapore)"
+msgstr "Z.ai (Singapore)"
+
+msgid "An AI program such as Ollama or LM Studio, on a computer your website can reach"
+msgstr "Een AI-programma zoals Ollama of LM Studio, op een computer die je website kan bereiken"
+
+msgid "Your own computer"
+msgstr "Je eigen computer"
+
+msgid "Free models GLM-4.7-Flash and GLM-4.5-Flash, one request at a time; the other GLM models are paid"
+msgstr "Gratis modellen GLM-4.7-Flash en GLM-4.5-Flash, één verzoek tegelijk; de andere GLM-modellen zijn betaald"
+
+msgid "Runs on your own computer: no bill and no daily limit"
+msgstr "Draait op je eigen computer: geen rekening en geen daglimiet"
+
+msgid "You chose a paid model: Z.ai bills what you use"
+msgstr "Je hebt een betaald model gekozen: Z.ai brengt in rekening wat je gebruikt"
+
+msgid "How to set it up, step by step"
+msgstr "Zo stel je het in, stap voor stap"
+
+msgid "Write the address of the server and save first."
+msgstr "Vul eerst het adres van de server in en sla op."
+
+msgid "The server answers, but it has no model for text yet. Download one in the AI program (Ollama: «ollama pull» and the name; LM Studio: the search page), then test again."
+msgstr "De server antwoordt, maar heeft nog geen model voor tekst. Download er een in het AI-programma (Ollama: «ollama pull» en de naam; LM Studio: de zoekpagina) en test dan opnieuw."
+
+msgid "The server answers and has %d model. Choose it below and save."
+msgid_plural "The server answers and has %d models. Choose one below and save."
+msgstr[0] "De server antwoordt en heeft %d model. Kies het hieronder en sla op."
+msgstr[1] "De server antwoordt en heeft %d modellen. Kies er hieronder een en sla op."
+
+msgid "The server answers, but it does not have the model %s any more. Choose another one below and save."
+msgstr "De server antwoordt, maar heeft het model %s niet meer. Kies hieronder een ander model en sla op."
+
+msgid "The server answers and has the model %s. Press «Test this text» to try a translation: the first one can take a minute, while the model is loaded."
+msgstr "De server antwoordt en heeft het model %s. Klik op «Deze tekst testen» om een vertaling te proberen: de eerste kan een minuut duren, terwijl het model wordt geladen."
+
+msgid "Careful: this address is on the Internet and starts with http, so your texts and your key travel without encryption. Use https."
+msgstr "Let op: dit adres staat op internet en begint met http, dus je teksten en je sleutel worden onversleuteld verstuurd. Gebruik https."
+
+msgid "Translates with an AI program on a computer of yours: Ollama, LM Studio, vLLM, llama.cpp or another one that speaks the OpenAI format. Your texts go to that computer and nowhere else."
+msgstr "Vertaalt met een AI-programma op een computer van jou: Ollama, LM Studio, vLLM, llama.cpp of een ander programma dat de OpenAI-indeling gebruikt. Je teksten gaan naar die computer en nergens anders heen."
+
+msgid "Your website must be able to reach that computer."
+msgstr "Je website moet die computer kunnen bereiken."
+
+msgid "It works when both are on the same machine or on the same network. If your website is at a hosting company and the AI is on your computer at home, it does not work without extra setup."
+msgstr "Het werkt als beide op dezelfde machine of in hetzelfde netwerk staan. Staat je website bij een hostingbedrijf en de AI op je computer thuis, dan werkt het niet zonder extra instellingen."
+
+msgid "Address of the server"
+msgstr "Adres van de server"
+
+msgid "Set by the administrator of the network. Only they can change it."
+msgstr "Ingesteld door de netwerkbeheerder. Alleen die kan het wijzigen."
+
+msgid "Not set. On a network of sites only the administrator of the network can set it."
+msgstr "Niet ingesteld. In een netwerk van sites kan alleen de netwerkbeheerder het instellen."
+
+msgid "The address was not saved."
+msgstr "Het adres is niet opgeslagen."
+
+msgid "On the same machine as the website:"
+msgstr "Op dezelfde machine als de website:"
+
+msgid "On another computer of the same network, its address in place of «localhost»:"
+msgstr "Op een andere computer in hetzelfde netwerk, het adres daarvan in plaats van «localhost»:"
+
+msgid "Key (only if the server asks for one)"
+msgstr "Sleutel (alleen als de server erom vraagt)"
+
+msgid "Ollama and LM Studio normally have none: leave it empty."
+msgstr "Ollama en LM Studio hebben er normaal geen: laat het leeg."
+
+msgid "Asking the server…"
+msgstr "Server wordt bevraagd…"
+
+msgid "The address or the key changed: save first, the test uses what is saved."
+msgstr "Het adres of de sleutel is gewijzigd: sla eerst op, de test gebruikt wat is opgeslagen."
+
+msgid "The test did not finish. Reload the page and try again."
+msgstr "De test is niet afgerond. Laad de pagina opnieuw en probeer het nog eens."
+
+msgid "Test the connection"
+msgstr "Verbinding testen"
+
+msgid "The list comes from the server: save the address, press «Test the connection», choose a model and save again."
+msgstr "De lijst komt van de server: sla het adres op, klik op «Verbinding testen», kies een model en sla opnieuw op."
+
+msgid "Longest wait for an answer"
+msgstr "Maximale wachttijd voor een antwoord"
+
+msgid "%d minute"
+msgid_plural "%d minutes"
+msgstr[0] "%d minuut"
+msgstr[1] "%d minuten"
+
+msgid "A computer without a powerful graphics card needs time. TranslateRocket sends five sentences at a time."
+msgstr "Een computer zonder krachtige grafische kaart heeft tijd nodig. TranslateRocket verstuurt vijf zinnen tegelijk."
+
+msgid "Requests today: %1$s (sentences: %2$s)"
+msgstr "Verzoeken vandaag: %1$s (zinnen: %2$s)"
+
+msgid "The address is not right. Write it like this: http://192.168.1.20:11434/v1 — http or https, no user name, no question mark."
+msgstr "Het adres klopt niet. Schrijf het zo: http://192.168.1.20:11434/v1 — http of https, zonder gebruikersnaam, zonder vraagteken."
+
+msgid "This address is not allowed: it is one of those where cloud servers keep their own secrets, or not the address of a computer. For this same machine write localhost."
+msgstr "Dit adres is niet toegestaan: het is een van de adressen waar cloudservers hun eigen geheimen bewaren, of het is geen adres van een computer. Schrijf voor deze machine zelf localhost."
+
+msgid "Your website does not know this computer name. Write its IP address instead, for example 192.168.1.20."
+msgstr "Je website kent deze computernaam niet. Vul in plaats daarvan het IP-adres in, bijvoorbeeld 192.168.1.20."
+
+msgid "This WordPress does not allow requests to other addresses (WP_HTTP_BLOCK_EXTERNAL in wp-config.php). Add the server to WP_ACCESSIBLE_HOSTS."
+msgstr "Deze WordPress staat geen verzoeken naar andere adressen toe (WP_HTTP_BLOCK_EXTERNAL in wp-config.php). Voeg de server toe aan WP_ACCESSIBLE_HOSTS."
+
+msgid "The secure connection failed: the certificate of the server is not valid for your website. On your own network you can use http instead of https."
+msgstr "De beveiligde verbinding is mislukt: het certificaat van de server is niet geldig voor je website. In je eigen netwerk kun je http gebruiken in plaats van https."
+
+msgid "Your website cannot reach this server. Check that the AI program is running and that its server is switched on, that the address and the port are right, and that no firewall is in between. If your website is at a hosting company, it cannot see a computer at your home or office without extra setup: see the guide."
+msgstr "Je website kan deze server niet bereiken. Controleer of het AI-programma draait en de server ervan aanstaat, of het adres en de poort kloppen en of er geen firewall tussen zit. Staat je website bij een hostingbedrijf, dan kan die een computer bij je thuis of op kantoor niet zien zonder extra instellingen: zie de handleiding."
+
+msgid "The server is there, but the model did not finish in time. The next request will be smaller. You can also choose a longer wait, or a smaller model."
+msgstr "De server is er, maar het model was niet op tijd klaar. Het volgende verzoek wordt kleiner. Je kunt ook een langere wachttijd of een kleiner model kiezen."
+
+msgid "This address sends to another one, and TranslateRocket does not follow it. Write the final address of the server."
+msgstr "Dit adres stuurt door naar een ander, en TranslateRocket volgt dat niet. Vul het uiteindelijke adres van de server in."
+
+msgid "The server asks for a key, or refuses this one. Write the key you set when you started the server."
+msgstr "De server vraagt om een sleutel, of weigert deze. Vul de sleutel in die je hebt ingesteld toen je de server startte."
+
+msgid "The server does not have this model. Press «Test the connection» and choose one from its list."
+msgstr "De server heeft dit model niet. Klik op «Verbinding testen» en kies er een uit de lijst."
+
+msgid "Something answers at this address, but not where an AI server should. The address usually ends with /v1."
+msgstr "Er antwoordt iets op dit adres, maar niet waar een AI-server dat hoort te doen. Het adres eindigt meestal op /v1."
+
+msgid "Something answers at this address, but it is not an AI server of the expected type (OpenAI-compatible). Check the address and the port."
+msgstr "Er antwoordt iets op dit adres, maar het is geen AI-server van het verwachte type (OpenAI-compatibel). Controleer het adres en de poort."
+
+msgid "The server answered without a translation. Some models only «think» and never get to the answer: choose another model, or a longer wait."
+msgstr "De server antwoordde zonder vertaling. Sommige modellen «denken» alleen maar en komen nooit tot een antwoord: kies een ander model of een langere wachttijd."
+
+msgid "The answer of the server was far too long and was dropped."
+msgstr "Het antwoord van de server was veel te lang en is weggegooid."
+
+msgid "The AI server answered with an error. Look at the window of the AI program: it says why. Often the model is too large for the memory of that computer."
+msgstr "De AI-server antwoordde met een fout. Kijk in het venster van het AI-programma: daar staat waarom. Vaak is het model te groot voor het geheugen van die computer."
+
+msgid "Z.ai takes one request at a time, and another translation of this site is using it now. Wait a minute and try again."
+msgstr "Z.ai neemt één verzoek tegelijk aan, en een andere vertaling van deze site gebruikt het nu. Wacht een minuut en probeer het opnieuw."
+
+msgid "This Z.ai model is paid and your account has no balance. Choose the free model %s, or add credit on Z.ai."
+msgstr "Dit Z.ai-model is betaald en je account heeft geen tegoed. Kies het gratis model %s, of voeg tegoed toe bij Z.ai."
+
+msgid "Z.ai does not offer this model any more, or your key cannot use it. TranslateRocket never moves you to a paid model by itself: choose a model on AI Translation."
+msgstr "Z.ai biedt dit model niet meer aan, of je sleutel kan het niet gebruiken. TranslateRocket zet je nooit zelf over op een betaald model: kies een model bij AI-vertaling."
+
+msgid "Z.ai does not accept this key for this model. Use a normal API key, not one of a coding plan, and check your account on Z.ai."
+msgstr "Z.ai accepteert deze sleutel niet voor dit model. Gebruik een gewone API-sleutel, niet die van een «Coding Plan», en controleer je account bij Z.ai."
+
+msgid "The usage limit of your Z.ai account is reached. TranslateRocket asks again in an hour; meanwhile the next engine in your chain carries on, if there is one."
+msgstr "De gebruikslimiet van je Z.ai-account is bereikt. TranslateRocket probeert het over een uur opnieuw; intussen gaat de volgende engine in je reeks verder, als die er is."
+
+msgid "Z.ai asks to slow down: its free models take one request at a time, and at busy hours it can be full. Try again in a minute; a translation already running goes on by itself after a short pause."
+msgstr "Z.ai vraagt om te vertragen: de gratis modellen nemen één verzoek tegelijk aan, en op drukke uren kan het vol zijn. Probeer het over een minuut opnieuw; een vertaling die al loopt, gaat na een korte pauze vanzelf verder."
+
+msgid "The countdown needs a date that exists, written like this: %s. Only people who write on this site see this message."
+msgstr "De afteller heeft een datum nodig die bestaat, zo geschreven: %s. Alleen mensen die op deze site schrijven, zien dit bericht."
+
+msgid "Countdown"
+msgstr "Afteller"
+
+msgid "Boxes"
+msgstr "Vakken"
+
+msgid "Large numbers"
+msgstr "Grote cijfers"
+
+msgid "Inside a sentence"
+msgstr "Binnen een zin"
+
+msgid "Flip cards"
+msgstr "Omklapkaarten"
+
+msgid "Rings"
+msgstr "Ringen"
+
+msgid "Strip at the top"
+msgstr "Balk bovenaan"
+
+msgid "Card with picture"
+msgstr "Kaart met afbeelding"
+
+msgid "Small label"
+msgstr "Klein label"
+
+msgid "Choose a day and a time."
+msgstr "Kies een dag en een tijd."
+
+msgid "This moment has already passed: visitors see only the message for when the time is up."
+msgstr "Dit moment is al voorbij: bezoekers zien alleen het bericht voor als de tijd om is."
+
+msgid "A countdown to a sale, an event, an opening. The words «days, hours, minutes» and their plurals follow the language of the page by themselves; your sentences are translated with the rest of the page. The date is one, the same for every visitor: it never starts again for each person. With a page cache it stays right."
+msgstr "Een afteller naar een uitverkoop, een evenement, een opening. De woorden «dagen, uren, minuten» en hun meervouden volgen vanzelf de taal van de pagina; je zinnen worden met de rest van de pagina vertaald. Er is één datum, voor elke bezoeker dezelfde: hij begint nooit per persoon opnieuw. Ook met een paginacache blijft hij kloppen."
+
+msgid "Choose a style, a date and a sentence. Copy the shortcode and paste it in any page: it speaks every language of your site."
+msgstr "Kies een stijl, een datum en een zin. Kopieer de shortcode en plak die in een pagina: hij spreekt elke taal van je site."
+
+msgid "Date and time"
+msgstr "Datum en tijd"
+
+msgid "The sale starts in"
+msgstr "De uitverkoop begint over"
+
+msgid "Write {count} where the time goes: «The new menu opens in {count}.»"
+msgstr "Schrijf {count} waar de tijd moet komen: «Het nieuwe menu komt over {count}.»"
+
+msgid "Message when the time is up"
+msgstr "Bericht als de tijd om is"
+
+msgid "The sale is on!"
+msgstr "De uitverkoop is begonnen!"
+
+msgid "Leave it empty and the countdown disappears."
+msgstr "Laat het leeg en de afteller verdwijnt."
+
+msgid "Size"
+msgstr "Grootte"
+
+msgid "The colours of the site"
+msgstr "De kleuren van de site"
+
+msgid "As the style"
+msgstr "Volgens de stijl"
+
+msgid "Start of the line"
+msgstr "Begin van de regel"
+
+msgid "End of the line"
+msgstr "Einde van de regel"
+
+msgid "Where the strip goes"
+msgstr "Waar de balk komt"
+
+msgid "Top of the page"
+msgstr "Bovenaan de pagina"
+
+msgid "Where it is written"
+msgstr "Waar hij is geplaatst"
+
+msgid "Pick a colour"
+msgstr "Kies een kleur"
+
+msgid "Empty: the colour of the style."
+msgstr "Leeg: de kleur van de stijl."
+
+msgid "Rounded corners (0 to 40)"
+msgstr "Afgeronde hoeken (0 tot 40)"
+
+msgid "Show the seconds"
+msgstr "Seconden tonen"
+
+msgid "Show the date below"
+msgstr "Datum eronder tonen"
+
+msgid "Text of the button"
+msgstr "Tekst van de knop"
+
+msgid "Address of the button"
+msgstr "Adres van de knop"
+
+msgid "Picture: its address, or its number in the media library"
+msgstr "Afbeelding: het adres, of het nummer in de mediabibliotheek"
+
+msgid "See it on a page in"
+msgstr "Bekijk op een pagina in het"
+
+msgid "Your sentences are translated later, with the page."
+msgstr "Je zinnen worden later vertaald, met de pagina."
+
+msgid "Shortcode"
+msgstr "Shortcode"
+
+msgid "In the block editor you can also add the block «TranslateRocket countdown»."
+msgstr "In de blokeditor kun je ook het blok «TranslateRocket-afteller» toevoegen."
+
+msgid "Open a whole page at a set time"
+msgstr "Een hele pagina op een vaste tijd openen"
+
+msgid "Until that moment nobody can read the page, in any language: it is still an unpublished page of WordPress, so it is not in the site search, in the feeds, in the sitemap or in the source of the countdown page. Your server opens it at the first visit after the hour."
+msgstr "Tot dat moment kan niemand de pagina lezen, in geen enkele taal: voor WordPress is hij nog niet gepubliceerd, dus hij staat niet in de zoekfunctie van de site, de feeds, de sitemap of de broncode van de aftelpagina. Je server opent hem bij het eerste bezoek na het gekozen uur."
+
+msgid "A page can show only its title and a countdown until the hour you choose, then open in all your languages together. Write the page, open «Publish when translated» in its editor, choose the date under «Options» and tick «Until then, show the title and a countdown»."
+msgstr "Een pagina kan tot het uur dat je kiest alleen de titel en een afteller tonen, en dan in al je talen tegelijk opengaan. Schrijf de pagina, open «Publiceren zodra vertaald» in de editor, kies de datum onder «Opties» en vink «Toon tot dan de titel en een afteller» aan."
+
+msgid "Write a new page"
+msgstr "Nieuwe pagina schrijven"
+
+msgid "Until then, show the title and a countdown"
+msgstr "Toon tot dan de titel en een afteller"
+
+msgid "The countdown starts when every translation is ready. At the hour the page opens in all the languages together; until then nobody can read it."
+msgstr "Het aftellen begint als alle vertalingen klaar zijn. Op het gekozen uur gaat de pagina in alle talen tegelijk open; tot dan kan niemand hem lezen."
+
+msgid "Sentence above the countdown (optional)"
+msgstr "Zin boven de afteller (optioneel)"
+
+msgid "Style of the countdown"
+msgstr "Stijl van de afteller"
+
+msgid "Choose the day and the time under «Not before»: the countdown needs them."
+msgstr "Kies de dag en de tijd bij «Niet eerder dan»: de afteller heeft ze nodig."
+
+msgid "See what visitors see now"
+msgstr "Bekijk wat bezoekers nu zien"
+
+msgid "Address to share"
+msgstr "Adres om te delen"
+
+msgid "To open the page with a countdown, choose a day and a time still to come under «Not before»."
+msgstr "Om de pagina met een afteller te openen, kies je bij «Niet eerder dan» een dag en een tijd die nog moeten komen."
+
+msgid "Everything is ready. Visitors see the title and the countdown; the page opens in every language on %s."
+msgstr "Alles is klaar. Bezoekers zien de titel en de afteller; de pagina gaat in alle talen open op %s."
+
+msgid "The countdown is online, but the page has changed and is not complete in every language."
+msgstr "De afteller is online, maar de pagina is gewijzigd en is niet in alle talen volledig."
+
+msgid "The countdown has ended, but the page is not complete in every language, so it has not opened."
+msgstr "Het aftellen is voorbij, maar de pagina is niet in alle talen volledig en is dus niet opengegaan."
+
+msgid "TranslateRocket countdown"
+msgstr "TranslateRocket-afteller"
+
+msgid "Counts down to a date, in the language of each page."
+msgstr "Telt af naar een datum, in de taal van elke pagina."
+
+msgid "In the time of your site."
+msgstr "In de tijd van je site."
+
+msgid "Button and picture"
+msgstr "Knop en afbeelding"
+
+msgid "Choose the date and time in the panel on the side."
+msgstr "Kies de datum en tijd in het paneel aan de zijkant."
+
+#. translators: 1: name of the site, 2: how many.
+msgid "[%1$s] Translation suggestions waiting: %2$d"
+msgstr "[%1$s] Wachtende vertaalsuggesties: %2$d"
+
+msgid "Your visitors have suggested better translations. Nothing changes on your site until you approve them."
+msgstr "Je bezoekers hebben betere vertalingen voorgesteld. Er verandert niets op je site tot je ze goedkeurt."
+
+msgid "You asked for this e-mail in TranslateRocket → Visitor suggestions, where you can switch it off."
+msgstr "Je hebt om deze e-mail gevraagd in TranslateRocket → Suggesties van bezoekers, waar je hem kunt uitzetten."
+
+msgid "Suggest a better translation"
+msgstr "Stel een betere vertaling voor"
+
+msgid "Choose on the page the sentence you would improve."
+msgstr "Kies op de pagina de zin die je zou verbeteren."
+
+msgid "Previous sentence"
+msgstr "Vorige zin"
+
+msgid "Next sentence"
+msgstr "Volgende zin"
+
+msgid "Choose this sentence"
+msgstr "Deze zin kiezen"
+
+msgid "On this page there is no sentence you can improve here."
+msgstr "Op deze pagina staat geen zin die je hier kunt verbeteren."
+
+msgid "You cannot suggest anything for this text. Choose one of the marked sentences."
+msgstr "Voor deze tekst kun je niets voorstellen. Kies een van de gemarkeerde zinnen."
+
+msgid "Original text"
+msgstr "Oorspronkelijke tekst"
+
+msgid "Translation now"
+msgstr "Huidige vertaling"
+
+msgid "Not translated yet"
+msgstr "Nog niet vertaald"
+
+msgid "Your translation"
+msgstr "Jouw vertaling"
+
+msgid "Keep the numbers in brackets, like [1]: they hold the place of a link or of a formatted word. You can move them."
+msgstr "Laat de cijfers tussen haakjes staan, zoals [1]: ze houden de plek van een link of een opgemaakt woord vast. Je mag ze verplaatsen."
+
+msgid "A note for the site (optional)"
+msgstr "Een opmerking voor de site (optioneel)"
+
+msgid "Please do not write personal data. You are not asked who you are, and nothing about you is kept with the suggestion."
+msgstr "Vul geen persoonlijke gegevens in. We vragen niet wie je bent, en bij de suggestie wordt niets over jou bewaard."
+
+msgid "Send the suggestion"
+msgstr "Suggestie versturen"
+
+msgid "Another sentence"
+msgstr "Andere zin"
+
+msgid "Thank you! Whoever runs this site will read your suggestion. The page stays as it is until they approve it."
+msgstr "Bedankt! De beheerder van deze site leest je suggestie. De pagina blijft zoals hij is tot de suggestie is goedgekeurd."
+
+msgid "Write your translation first."
+msgstr "Schrijf eerst je vertaling."
+
+msgid "This is much longer than the original. Please shorten it."
+msgstr "Dit is veel langer dan het origineel. Maak het korter, alsjeblieft."
+
+msgid "Only plain text, please: no HTML, no code."
+msgstr "Alleen gewone tekst, alsjeblieft: geen HTML, geen code."
+
+msgid "Please do not add links or e-mail addresses."
+msgstr "Voeg geen links of e-mailadressen toe, alsjeblieft."
+
+msgid "A number in brackets is missing or repeated. Each one must be there exactly as in the original, like [1]…[/1]."
+msgstr "Een cijfer tussen haakjes ontbreekt of staat er dubbel. Elk cijfer moet er precies zo staan als in het origineel, zoals [1]…[/1]."
+
+#. translators: %s and {name} are examples to be left as they are.
+msgid "Keep the parts like %s or {name} exactly as they are in the original: the site fills them in."
+msgstr "Laat delen zoals %s of {name} precies zoals ze in het origineel staan: de site vult ze in."
+
+msgid "This is the same as the translation now. Write what you would change."
+msgstr "Dit is hetzelfde als de huidige vertaling. Schrijf wat je zou veranderen."
+
+msgid "The note is too long."
+msgstr "De opmerking is te lang."
+
+msgid "That was very quick. Wait a few seconds and send it again."
+msgstr "Dat was heel snel. Wacht een paar seconden en verstuur het opnieuw."
+
+msgid "This sentence has changed, or the page has been open for a long time. Choose the sentence again."
+msgstr "Deze zin is gewijzigd, of de pagina staat al lang open. Kies de zin opnieuw."
+
+msgid "You have sent many suggestions, thank you. Please go on a little later."
+msgstr "Je hebt veel suggesties verstuurd, bedankt. Ga later nog even verder."
+
+msgid "The site has many suggestions to read for now. Please try again another day."
+msgstr "De site heeft nu veel suggesties te lezen. Probeer het een andere dag nog eens."
+
+msgid "It did not work. Please try again."
+msgstr "Het is niet gelukt. Probeer het opnieuw."
+
+msgid "Visitor suggestions"
+msgstr "Suggesties van bezoekers"
+
+#. translators: %d: number of suggestions
+msgid "Waiting for you: %d"
+msgstr "Wachten op jou: %d"
+
+msgid "That suggestion is no longer in the list: perhaps somebody already answered it."
+msgstr "Die suggestie staat niet meer in de lijst: misschien heeft iemand er al op gereageerd."
+
+msgid "The original sentence is no longer on your site, so there is nothing to translate. You can discard this suggestion."
+msgstr "De oorspronkelijke zin staat niet meer op je site, dus er is niets te vertalen. Je kunt deze suggestie negeren."
+
+msgid "This language is no longer on your site."
+msgstr "Deze taal staat niet meer op je site."
+
+msgid "You excluded this text from translation, or fixed it in the glossary. Change it there, or discard this suggestion."
+msgstr "Je hebt deze tekst uitgesloten van vertaling, of vastgelegd in de woordenlijst. Wijzig het daar, of negeer deze suggestie."
+
+msgid "The translation changed while you were deciding. It is shown again below as it is now: look at it before approving."
+msgstr "De vertaling is gewijzigd terwijl je aan het beslissen was. Hieronder staat hij zoals hij nu is: bekijk hem voordat je goedkeurt."
+
+msgid "Not saved: every mark such as <1>…</1> must be there once, as in the original, because it holds the place of a link or a formatted word."
+msgstr "Niet opgeslagen: elke markering zoals <1>…</1> moet er één keer staan, zoals in het origineel, want die houdt de plek van een link of een opgemaakt woord vast."
+
+msgid "Approved: your visitors read it from now on."
+msgstr "Goedgekeurd: vanaf nu lezen je bezoekers deze vertaling."
+
+msgid "Discarded. Your translation stays as it was."
+msgstr "Genegeerd. Je vertaling blijft zoals die was."
+
+msgid "Saved. The button is on your translated pages."
+msgstr "Opgeslagen. De knop staat op je vertaalde pagina's."
+
+msgid "Saved. The button is not shown on your site."
+msgstr "Opgeslagen. De knop wordt niet op je site getoond."
+
+#. translators: %d: how many.
+msgid "Approved: %d."
+msgstr "Goedgekeurd: %d."
+
+#. translators: %d: how many.
+msgid "Left in the list: %d. Their translation changed after the suggestion, or something else needs your eyes: look at them one by one."
+msgstr "Nog in de lijst: %d. De vertaling is na de suggestie gewijzigd, of er is iets anders waar je naar moet kijken: bekijk ze een voor een."
+
+#. translators: %d: how many.
+msgid "Discarded: %d."
+msgstr "Genegeerd: %d."
+
+msgid "Tick at least one suggestion first."
+msgstr "Vink eerst minstens één suggestie aan."
+
+msgid "Choose at least one language: until then the button is not shown."
+msgstr "Kies minstens één taal: tot dan wordt de knop niet getoond."
+
+msgid "This screen had been open for too long. Nothing was changed: please do it again."
+msgstr "Dit scherm stond te lang open. Er is niets gewijzigd: doe het opnieuw, alsjeblieft."
+
+msgid "On your translated pages a small button lets a visitor choose a sentence and write a better translation. No account is needed. The proposals arrive here, and nothing changes on your site until you approve them. Visitors never see what others proposed. No name, e-mail or IP address is kept."
+msgstr "Op je vertaalde pagina's kan een bezoeker met een kleine knop een zin kiezen en een betere vertaling schrijven. Een account is niet nodig. De voorstellen komen hier binnen, en er verandert niets op je site tot je ze goedkeurt. Bezoekers zien nooit wat anderen hebben voorgesteld. Er wordt geen naam, e-mailadres of IP-adres bewaard."
+
+msgid "Your readers often know their language better than a machine: let them tell you, and decide yourself."
+msgstr "Je lezers kennen hun taal vaak beter dan een machine: laat het je vertellen en beslis zelf."
+
+msgid "Another translation plugin is active, so visitors do not see your TranslateRocket pages yet, nor this button."
+msgstr "Er is een andere vertaalplugin actief, dus bezoekers zien je TranslateRocket-pagina's nog niet, en deze knop ook niet."
+
+msgid "The button on your site"
+msgstr "De knop op je site"
+
+msgid "Choose the languages of your site first: the button is shown only on translated pages."
+msgstr "Kies eerst de talen van je site: de knop wordt alleen op vertaalde pagina's getoond."
+
+msgid "Let visitors suggest a better translation"
+msgstr "Laat bezoekers een betere vertaling voorstellen"
+
+msgid "In these languages"
+msgstr "In deze talen"
+
+msgid "(offline: visitors do not see it yet)"
+msgstr "(offline: bezoekers zien hem nog niet)"
+
+msgid "Corner of the page"
+msgstr "Hoek van de pagina"
+
+msgid "In a language read from right to left the corners are swapped by themselves. If the language switcher or the chat is in the same corner, the button moves above it."
+msgstr "In een taal die van rechts naar links wordt gelezen, wisselen de hoeken vanzelf om. Staat de taalwisselaar of de chat in dezelfde hoek, dan komt de knop erboven."
+
+msgid "Pages without the button (optional)"
+msgstr "Pagina's zonder de knop (optioneel)"
+
+msgid "One address per line, without the language: /contact/ counts in every language. An asterisk stands for anything: /shop/* is the shop and all its pages. The cart, the checkout, the account, private pages and pages with a password never have it."
+msgstr "Eén adres per regel, zonder de taal: /contact/ geldt in elke taal. Een sterretje staat voor alles: /shop/* is de winkel met alle pagina's ervan. De winkelwagen, het afrekenen, het account, privépagina's en pagina's met een wachtwoord hebben hem nooit."
+
+msgid "Send me an e-mail when new suggestions arrive, once a day at most"
+msgstr "Stuur me een e-mail als er nieuwe suggesties zijn, hoogstens één keer per dag"
+
+msgid "To this address"
+msgstr "Naar dit adres"
+
+msgid "Empty: the address of the site in Settings → General."
+msgstr "Leeg: het adres van de site in Instellingen → Algemeen."
+
+#. translators: 1: days, 2: days.
+msgid "Suggestions without an answer are deleted after %1$d days, the answered ones after %2$d."
+msgstr "Suggesties zonder antwoord worden na %1$d dagen verwijderd, beantwoorde na %2$d."
+
+msgid "Waiting for you"
+msgstr "Wachten op jou"
+
+msgid "Nothing to read for now. When a visitor suggests a translation you find it here."
+msgstr "Voorlopig niets te lezen. Als een bezoeker een vertaling voorstelt, vind je die hier."
+
+msgid "Filter by language"
+msgstr "Filteren op taal"
+
+msgid "Select all on this page"
+msgstr "Alles op deze pagina selecteren"
+
+msgid "Approve selected"
+msgstr "Selectie goedkeuren"
+
+msgid "Discard selected"
+msgstr "Selectie negeren"
+
+#. translators: %d: how many visitors wrote the same words.
+msgid "Proposed %d times"
+msgstr "%d keer voorgesteld"
+
+msgid "See the page"
+msgstr "Pagina bekijken"
+
+msgid "The translation has changed since the visitor wrote this. Compare the proposal with the one of today."
+msgstr "De vertaling is gewijzigd sinds de bezoeker dit schreef. Vergelijk het voorstel met de vertaling van nu."
+
+msgid "Today"
+msgstr "Vandaag"
+
+msgid "When proposed"
+msgstr "Toen het werd voorgesteld"
+
+msgid "Proposed"
+msgstr "Voorstel"
+
+msgid "Correct it first"
+msgstr "Eerst corrigeren"
+
+msgid "Your version"
+msgstr "Jouw versie"
+
+msgid "Keep the marks such as <1>…</1>: they hold the place of a link or a formatted word. You can move them."
+msgstr "Laat de markeringen zoals <1>…</1> staan: ze houden de plek van een link of een opgemaakt woord vast. Je mag ze verplaatsen."
+
+msgid "Save my version"
+msgstr "Mijn versie opslaan"
+
+msgid "Visitors suggest a better translation"
+msgstr "Bezoekers stellen een betere vertaling voor"
+
+msgid "A small button on your translated pages: a visitor who finds a clumsy sentence chooses it and writes a better one, with no account. You find the proposals in a list and approve, correct or discard them. Nothing changes on your site until you approve."
+msgstr "Een kleine knop op je vertaalde pagina's: een bezoeker die een kromme zin tegenkomt, kiest die en schrijft een betere, zonder account. Je vindt de voorstellen in een lijst en keurt ze goed, corrigeert of negeert ze. Er verandert niets op je site tot je goedkeurt."
+
+msgid "On, nothing waiting"
+msgstr "Aan, niets in afwachting"
+
+msgid "Off: turn it on when you like"
+msgstr "Uit: zet het aan wanneer je wilt"
+
+msgid "Dots"
+msgstr "Stippen"
+
+msgid "Your colours"
+msgstr "Jouw kleuren"
+
+msgid "With your logo"
+msgstr "Met je logo"
+
+msgid "Framed"
+msgstr "Met kader"
+
+msgid "Card to print"
+msgstr "Kaart om te printen"
+
+msgid "With the languages"
+msgstr "Met de talen"
+
+msgid "The colours are too close to each other: phones cannot read this code. Choose a darker colour, or a lighter background."
+msgstr "De kleuren lijken te veel op elkaar: telefoons kunnen deze code niet lezen. Kies een donkerdere kleur of een lichtere achtergrond."
+
+msgid "Low contrast: some phones may struggle, above all in poor light. A darker colour is safer."
+msgstr "Weinig contrast: sommige telefoons kunnen er moeite mee hebben, vooral bij weinig licht. Een donkerdere kleur is veiliger."
+
+msgid "Light code on a dark background: recent phones read it, older ones and many scanner apps do not. Dark on light is safer."
+msgstr "Lichte code op een donkere achtergrond: nieuwe telefoons lezen die, oudere en veel scanapps niet. Donker op licht is veiliger."
+
+msgid "The empty margin is smaller than the standard asks (4 squares). It works only if what is printed around the code is plain and of the same colour as its background."
+msgstr "De lege marge is kleiner dan de standaard vraagt (4 blokjes). Het werkt alleen als wat er rond de code wordt gedrukt effen is en dezelfde kleur heeft als de achtergrond ervan."
+
+#. translators: %s: a width in centimetres, e.g. 2.5.
+msgid "At this size the squares are very small. Print it at least %s cm wide."
+msgstr "Bij dit formaat zijn de blokjes heel klein. Print de code minstens %s cm breed."
+
+#. translators: %s: title of a page.
+msgid "QR code: %s"
+msgstr "QR-code: %s"
+
+msgid "QR code"
+msgstr "QR-code"
+
+msgid "Checked: the code has been read back and it is right."
+msgstr "Gecontroleerd: de code is teruggelezen en klopt."
+
+msgid "This picture could not be read back, so it is not offered. Change the colours or the style."
+msgstr "Deze afbeelding kon niet worden teruggelezen en wordt daarom niet aangeboden. Wijzig de kleuren of de stijl."
+
+msgid "Something went wrong. Reload the page and try again."
+msgstr "Er ging iets mis. Laad de pagina opnieuw en probeer het nog eens."
+
+msgid "No page found."
+msgstr "Geen pagina gevonden."
+
+msgid "The code could not be made."
+msgstr "De code kon niet worden gemaakt."
+
+#. translators: 1: width, 2: height in centimetres, 3: a distance in centimetres.
+msgid "%1$s × %2$s cm on paper, read from up to about %3$s cm away."
+msgstr "%1$s × %2$s cm op papier, leesbaar tot ongeveer %3$s cm afstand."
+
+#. translators: %d: number of a page.
+msgid "Page %d (no title)"
+msgstr "Pagina %d (zonder titel)"
+
+#. translators: %s: name of a language.
+msgid "It opens the page in: %s."
+msgstr "Hij opent de pagina in het: %s."
+
+#. translators: %s: name of a language.
+msgid "Today it opens the page in %s only: no translation of this page is online yet. The code needs no change when they are."
+msgstr "Vandaag opent hij de pagina alleen in het %s: er is nog geen vertaling van deze pagina online. Zodra die er zijn, hoeft de code niet te worden aangepast."
+
+#. translators: 1: names of languages, 2: the language of the site.
+msgid "It opens the page in: %1$s. A phone in any other language gets %2$s."
+msgstr "Hij opent de pagina in het: %1$s. Een telefoon in een andere taal krijgt: %2$s."
+
+#. translators: %s: address of the site.
+msgid "This is a test address (%s): do not print this code, make it again on the real site."
+msgstr "Dit is een testadres (%s): print deze code niet, maak hem opnieuw op de echte site."
+
+msgid "This page is not online yet. The code is already the final one: it will work as soon as you publish the page."
+msgstr "Deze pagina is nog niet online. De code is al de definitieve: hij werkt zodra je de pagina publiceert."
+
+#. translators: %s: name of a language.
+msgid "This page is not online in %s yet: until it is, the code opens the original. No need to print it again later."
+msgstr "Deze pagina is nog niet online in het %s: tot dan opent de code het origineel. Je hoeft hem later niet opnieuw te printen."
+
+msgid "There is no picture to put in the middle: choose one under Advanced, or set the site icon in Settings → General. PNG, JPG or WebP, up to 300 KB."
+msgstr "Er is geen afbeelding voor in het midden: kies er een onder Geavanceerd, of stel het site-icoon in via Instellingen → Algemeen. PNG, JPG of WebP, tot 300 KB."
+
+msgid "A code to print on menus, signs, packaging or business cards. One code is enough for every language: whoever scans it gets the page in the language of their phone. The code is made on your site: no outside service, no expiry, no limit."
+msgstr "Een code om te printen op menukaarten, borden, verpakkingen of visitekaartjes. Eén code is genoeg voor alle talen: wie hem scant, krijgt de pagina in de taal van zijn telefoon. De code wordt op je site gemaakt: geen externe dienst, geen vervaldatum, geen limiet."
+
+msgid "One code to print, and everybody reads the page in their own language."
+msgstr "Eén code om te printen, en iedereen leest de pagina in zijn eigen taal."
+
+msgid "Publish a page first: its code will be here."
+msgstr "Publiceer eerst een pagina: de code ervan komt hier te staan."
+
+msgid "1. The page"
+msgstr "1. De pagina"
+
+msgid "Pages found"
+msgstr "Gevonden pagina's"
+
+msgid "Write a few letters of its title."
+msgstr "Typ een paar letters van de titel."
+
+msgid "2. The language it opens"
+msgstr "2. De taal waarin hij opent"
+
+msgid "«The phone's language» is one code for everybody: it opens the best translation there is for each phone, and the original when there is none. A code for one language always opens that one: useful on a sheet already written in that language."
+msgstr "«De taal van de telefoon» is één code voor iedereen: hij opent de beste vertaling die er is voor elke telefoon, en het origineel als er geen is. Een code voor één taal opent altijd die taal: handig op een blad dat al in die taal is geschreven."
+
+msgid "The phone's language"
+msgstr "De taal van de telefoon"
+
+msgid "the phone's language, one code for everybody"
+msgstr "de taal van de telefoon, één code voor iedereen"
+
+msgid "3. The style"
+msgstr "3. De stijl"
+
+msgid "4. Download"
+msgstr "4. Downloaden"
+
+msgid "Before you print many of them"
+msgstr "Voordat je er veel print"
+
+msgid "The code keeps working if you"
+msgstr "De code blijft werken als je"
+
+msgid "change the title, the text or the address (slug) of the page;"
+msgstr "de titel, de tekst of het adres (slug) van de pagina wijzigt;"
+
+msgid "change a translation, or add a language: old codes open the new language too;"
+msgstr "een vertaling wijzigt of een taal toevoegt: oude codes openen ook de nieuwe taal;"
+
+msgid "deactivate TranslateRocket: the page still opens, but only in the original language."
+msgstr "TranslateRocket deactiveert: de pagina opent nog steeds, maar alleen in de oorspronkelijke taal."
+
+msgid "The code stops working if you"
+msgstr "De code werkt niet meer als je"
+
+msgid "change the domain without sending the old one to the new one;"
+msgstr "van domein verandert zonder het oude naar het nieuwe door te sturen;"
+
+msgid "delete the page, or make it again as a new page: change the one you have instead;"
+msgstr "de pagina verwijdert of opnieuw maakt als nieuwe pagina: wijzig in plaats daarvan de pagina die je hebt;"
+
+msgid "move the content to a new WordPress where the pages get new numbers."
+msgstr "de inhoud verhuist naar een nieuwe WordPress waar de pagina's nieuwe nummers krijgen."
+
+msgid "Always print one copy first and scan it with two different phones."
+msgstr "Print altijd eerst één exemplaar en scan het met twee verschillende telefoons."
+
+msgid "As in the style"
+msgstr "Zoals in de stijl"
+
+msgid "Low (about 7% can be damaged)"
+msgstr "Laag (ongeveer 7% mag beschadigd zijn)"
+
+msgid "Medium (about 15%)"
+msgstr "Gemiddeld (ongeveer 15%)"
+
+msgid "High (about 25%)"
+msgstr "Hoog (ongeveer 25%)"
+
+msgid "Highest (about 30%)"
+msgstr "Hoogst (ongeveer 30%)"
+
+msgid "The language of the code"
+msgstr "De taal van de code"
+
+msgid "Advanced: colours, shapes, words, logo"
+msgstr "Geavanceerd: kleuren, vormen, tekst, logo"
+
+msgid "The code"
+msgstr "De code"
+
+msgid "Corners and frame"
+msgstr "Hoeken en kader"
+
+msgid "Back to the colours of the style"
+msgstr "Terug naar de kleuren van de stijl"
+
+msgid "Shapes"
+msgstr "Vormen"
+
+msgid "Squares"
+msgstr "Blokjes"
+
+msgid "Corners"
+msgstr "Hoeken"
+
+msgid "Round centre"
+msgstr "Rond midden"
+
+msgid "Error correction"
+msgstr "Foutcorrectie"
+
+msgid "How much of the code can be dirty, scratched or covered and still be read. More correction means more and smaller squares. With a logo it is always the highest."
+msgstr "Hoeveel van de code vies, bekrast of bedekt mag zijn terwijl hij toch leesbaar blijft. Meer correctie betekent meer en kleinere blokjes. Met een logo staat die altijd op het hoogst."
+
+msgid "Empty margin (squares)"
+msgstr "Lege marge (blokjes)"
+
+msgid "The empty space around the code tells the phone where it begins. The standard asks for 4 squares: less only on a plain background of the same colour."
+msgstr "De lege ruimte rond de code vertelt de telefoon waar die begint. De standaard vraagt 4 blokjes: minder alleen op een effen achtergrond van dezelfde kleur."
+
+msgid "Words"
+msgstr "Tekst"
+
+msgid "Words under the code"
+msgstr "Tekst onder de code"
+
+msgid "«Scan me» and the like. Written in the language of your site, they come out translated when your site already has their translation; otherwise write them here in the language you need. A dash (-) means no words."
+msgstr "«Scan mij» en dergelijke. Geschreven in de taal van je site verschijnt de tekst vertaald als je site de vertaling al heeft; schrijf hem anders hier in de taal die je nodig hebt. Een streepje (-) betekent geen tekst."
+
+msgid "Language of the words"
+msgstr "Taal van de tekst"
+
+msgid "Title on the card"
+msgstr "Titel op de kaart"
+
+msgid "Text on the card"
+msgstr "Tekst op de kaart"
+
+msgid "Logo in the middle"
+msgstr "Logo in het midden"
+
+msgid "The style «With your logo» uses the icon of your site. Any style can have a picture: it stays small enough for the code to be read."
+msgstr "De stijl «Met je logo» gebruikt het icoon van je site. Elke stijl kan een afbeelding hebben: die blijft klein genoeg om de code leesbaar te houden."
+
+msgid "Printed width (cm)"
+msgstr "Breedte op papier (cm)"
+
+msgid "Download PNG"
+msgstr "PNG downloaden"
+
+msgid "Download SVG"
+msgstr "SVG downloaden"
+
+msgid "PNG for Word, e-mail and most printers. SVG for a graphic designer or a print shop: sharp at any size."
+msgstr "PNG voor Word, e-mail en de meeste printers. SVG voor een grafisch ontwerper of drukkerij: scherp op elk formaat."
+
+msgid "Show it on a page of the site"
+msgstr "Op een pagina van de site tonen"
+
+msgid "In the block editor add «TranslateRocket QR code», or paste this shortcode:"
+msgstr "Voeg in de blokeditor «TranslateRocket-QR-code» toe, of plak deze shortcode:"
+
+msgid "The address inside the code:"
+msgstr "Het adres in de code:"
+
+msgid "Copy the address"
+msgstr "Adres kopiëren"
+
+msgid "QR code of this page"
+msgstr "QR-code van deze pagina"
+
+msgid "The language it opens"
+msgstr "De taal waarin hij opent"
+
+msgid "Colours, words, logo and everything else"
+msgstr "Kleuren, tekst, logo en al het andere"
+
+msgid "TranslateRocket QR code"
+msgstr "TranslateRocket-QR-code"
+
+msgid "A QR code of the page: whoever scans it reads the page in their own language."
+msgstr "Een QR-code van de pagina: wie hem scant, leest de pagina in zijn eigen taal."
+
+msgid "The language of the page it is on"
+msgstr "De taal van de pagina waarop hij staat"
+
+msgid "A dash (-) means no words."
+msgstr "Een streepje (-) betekent geen tekst."
+
+msgid "Number of another page (ID)"
+msgstr "Nummer van een andere pagina (ID)"
+
+msgid "Empty: the page this block is on."
+msgstr "Leeg: de pagina waarop dit blok staat."
+
+msgid "Colour of the code"
+msgstr "Kleur van de code"
+
+msgid "DeepL: the characters of your plan are used up (quota exceeded). A monthly plan starts again with its next period; the free characters of newer accounts are given once and do not renew."
+msgstr "DeepL: de tekens van je abonnement zijn op (quota exceeded). Een maandabonnement begint opnieuw in de volgende periode; de gratis tekens van nieuwere accounts krijg je één keer en worden niet vernieuwd."

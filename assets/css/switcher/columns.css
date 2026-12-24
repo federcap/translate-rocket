@@ -1,0 +1,5 @@
+.trrsw-d-columns{width:100%;}
+.trrsw-d-columns .trrsw-l{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));align-items:stretch;gap:var(--trrsw-gap,4px);}
+.trrsw-d-columns .trrsw-a{display:flex;justify-content:flex-start;width:100%;padding:calc(7px*var(--trrsw-p,1)) 10px;border-radius:var(--trrsw-r,6px);background:var(--trrsw-bg,none);white-space:normal;}
+.trrsw-d-columns .trrsw-a:hover{background:var(--trrsw-hbg,rgba(127,127,127,.14));}
+.trrsw-d-columns .trrsw-t{flex-wrap:wrap;gap:0 .45em;}

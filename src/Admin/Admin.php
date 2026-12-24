@@ -72,6 +72,7 @@ class Admin {
 		// Standing reminder while translations are in admin-only preview mode.
 		add_action( 'admin_notices', array( $this, 'preview_mode_notice' ) );
 		add_action( 'admin_notices', array( $this, 'provider_down_notice' ) );
+		OwnServerCard::boot();
 		( new WordPressKey() )->register(); // 23/12/2026: the AI key saved in WordPress 7.0+
 		add_action( 'admin_notices', array( $this, 'changed_pages_notice' ) );
 		add_action( 'in_admin_header', array( $this, 'quiet_wizard' ) );
@@ -439,7 +440,7 @@ class Admin {
 	/**
 	 * Screens kept out of the side menu (still open from the buttons at the top of the plugin).
 	 */
-	const MENU_HIDDEN = array( 'translate-rocket-next', 'translate-rocket-memory', 'translate-rocket-import', 'translate-rocket-exclusions', 'translate-rocket-copies', 'translate-rocket-diagnostics', 'translate-rocket-wizard', 'translate-rocket-help' );
+	const MENU_HIDDEN = array( 'translate-rocket-next', 'translate-rocket-memory', 'translate-rocket-import', 'translate-rocket-exclusions', 'translate-rocket-copies', 'translate-rocket-diagnostics', 'translate-rocket-wizard', 'translate-rocket-help', FindReplacePage::SLUG );
 
 	/**
 	 * The style that keeps MENU_HIDDEN out of the side menu, on every admin screen (the menu is
@@ -458,7 +459,7 @@ class Admin {
 		}
 		if ( View::simple() ) {
 			// Simple view (1.8.8): only its three screens in the side menu (and the open one), the rest under Advanced.
-			$keep = array_merge( View::SIMPLE_PAGES, array( $current ) );
+			$keep = array_merge( View::SIMPLE_MAIN, array( $current ) );
 			$css  = '#toplevel_page_translate-rocket .wp-submenu li:not(.wp-submenu-head){display:none!important}';
 			foreach ( array_unique( $keep ) as $slug ) {
 				if ( '' !== $slug ) {
@@ -665,6 +666,7 @@ class Admin {
 					'empty'   => __( 'Add target languages to see the preview.', 'translate-rocket' ),
 				)
 			);
+			SwitcherScreen::assets(); // 23/12/2026: ready designs
 		}
 
 		if ( false !== strpos( $hook, 'translate-rocket-ai' ) ) {
@@ -973,7 +975,17 @@ class Admin {
 				)
 			);
 		}
-		wp_send_json_success( array( 'models' => array_values( $models ) ) );
+		$out = array( 'models' => array_values( $models ) );
+		if ( 'zai' === $id ) {
+			// Free and paid in the same list: each one says which it is.
+			foreach ( $out['models'] as $m ) {
+				$out['notes'][ $m ] = \TranslateRocket\Providers\ZaiProvider::is_free( $m ) ? __( 'free', 'translate-rocket' ) : __( 'paid', 'translate-rocket' );
+			}
+			if ( ! array_intersect( \TranslateRocket\Providers\ZaiProvider::FREE_MODELS, $out['models'] ) ) {
+				$out['warn'] = sprintf( /* translators: %s: AI model name. */ __( 'The free model %s is not in this list. Press «Test this text» to see whether it still answers: every model listed here is paid.', 'translate-rocket' ), \TranslateRocket\Providers\ZaiProvider::FREE_MODELS[0] );
+			}
+		}
+		wp_send_json_success( $out );
 	}
 
 	/**
@@ -1069,6 +1081,9 @@ class Admin {
 			}
 			if ( 'wpai' === $id ) {
 				wp_send_json_error( array( 'error' => __( 'No key ready to use was found in WordPress. Add one in Settings → Connectors.', 'translate-rocket' ) ) );
+			}
+			if ( 'ownai' === $id ) {
+				wp_send_json_error( array( 'error' => __( 'Save the address of the server and choose a model first.', 'translate-rocket' ) ) );
 			}
 			wp_send_json_error( array( 'error' => __( 'Add the API key first.', 'translate-rocket' ) ) );
 		}
@@ -1185,7 +1200,10 @@ class Admin {
 			}
 			return $riga;
 		}
-		return ( $p && in_array( $id, array( 'groq', 'openrouter', 'cloudflare' ), true ) ) ? \TranslateRocket\Providers\FreeUsage::line( $id ) : '';
+		if ( $p instanceof \TranslateRocket\Providers\MicrosoftProvider ) {
+			return $p->line();
+		}
+		return ( $p && in_array( $id, array( 'groq', 'openrouter', 'cloudflare', 'zai', 'ownai' ), true ) ) ? \TranslateRocket\Providers\FreeUsage::line( $id ) : '';
 	}
 
 	/**
@@ -1237,7 +1255,7 @@ class Admin {
 	 */
 	public static function provider_fingerprint( string $id ): string {
 		$conf = (array) ( Settings::get()['providers'][ $id ] ?? array() );
-		return md5( (string) ( $conf['api_key'] ?? '' ) . '|' . (string) ( $conf['model'] ?? '' ) . '|' . (string) ( $conf['account'] ?? '' ) . ( isset( $conf['region'] ) ? '|' . (string) $conf['region'] : '' ) );
+		return md5( (string) ( $conf['api_key'] ?? '' ) . '|' . (string) ( $conf['model'] ?? '' ) . '|' . (string) ( $conf['account'] ?? '' ) . ( isset( $conf['region'] ) ? '|' . (string) $conf['region'] : '' ) . ( isset( $conf['address'] ) ? '|' . (string) $conf['address'] : '' ) );
 	}
 
 	/**
@@ -1280,6 +1298,12 @@ class Admin {
 	 * @param string $raw The provider's error.
 	 */
 	public static function plain_provider_error( string $raw ): string {
+		// 24/12/2026: engines that know their own refusals say them in their own words.
+		$suo = \TranslateRocket\Providers\ZaiProvider::plain( $raw );
+		$suo = '' !== $suo ? $suo : \TranslateRocket\Providers\OwnServerProvider::plain( $raw );
+		if ( '' !== $suo ) {
+			return $suo . ( preg_match( '/HTTP (\d{3})\b/', $raw, $m ) ? ' (HTTP ' . $m[1] . ')' : '' );
+		}
 		// 9/10/2026 (a customer's site: the e-mail address typed as Cloudflare Account ID → «HTTP 404: Could
 		// not route to /client/v4/accounts/…», shown as «try again in a few minutes», which was wrong).
 		if ( preg_match( '/Could not route|object identifier is invalid|accounts\/[^\/]*\/ai\/run.*404|HTTP 404.*accounts/i', $raw ) ) {
@@ -1635,8 +1659,9 @@ class Admin {
 
 		$rifiutate = 0;
 		if ( isset( $_POST['tr'] ) && is_array( $_POST['tr'] ) ) {
-			foreach ( wp_unslash( $_POST['tr'] ) as $string_id => $translation ) { // phpcs:ignore
-				if ( ! Strings::save_translation( (int) $string_id, $lang, \TranslateRocket\Frontend\InlineText::sanitize( (string) $translation ) ) ) {
+			$scritte = Strings::changed_only( wp_unslash( $_POST['tr'] ), $lang ); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput -- sanitized in changed_only().
+			foreach ( $scritte as $string_id => $translation ) {
+				if ( ! Strings::save_translation( (int) $string_id, $lang, $translation, 2, 'manual' ) ) {
 					++$rifiutate;
 				}
 			}
@@ -2697,7 +2722,7 @@ class Admin {
 		$font              = isset( $_POST['sw_font_family'] ) ? sanitize_key( $_POST['sw_font_family'] ) : '';
 		$sw['font_family'] = isset( \TranslateRocket\Frontend\Switcher::font_stacks()[ $font ] ) ? $font : '';
 		$sw['font_weight'] = ( isset( $_POST['sw_font_weight'] ) && 'bold' === $_POST['sw_font_weight'] ) ? 'bold' : 'normal';
-		$fsz               = isset( $_POST['sw_font_size'] ) ? sanitize_text_field( wp_unslash( $_POST['sw_font_size'] ) ) : '';
+		$fsz               = isset( $_POST['sw_font_size'] ) ? preg_replace( '/\s*px$/i', '', sanitize_text_field( wp_unslash( $_POST['sw_font_size'] ) ) ) : ''; // «14px», as the field itself suggests, was thrown away
 		$sw['font_size']   = preg_match( '/^\d+(?:\.\d+)?$/', $fsz ) ? $fsz : '';
 		$sw['uppercase']   = ! empty( $_POST['sw_uppercase'] );
 		$div               = isset( $_POST['sw_divider'] ) ? sanitize_key( $_POST['sw_divider'] ) : 'none';
@@ -2722,7 +2747,7 @@ class Admin {
 			$sw[ $ck ] = isset( $_POST[ 'sw_' . $ck ] ) ? min( 50, max( 0, (int) $_POST[ 'sw_' . $ck ] ) ) : 0;
 		}
 		// phpcs:enable WordPress.Security.NonceVerification.Missing
-		return $sw;
+		return SwitcherScreen::from_post( $sw ); // 23/12/2026: ready designs
 	}
 
 	/**
@@ -2877,9 +2902,10 @@ class Admin {
 				?>
 			</p>
 			<div style="display:flex;gap:24px;flex-wrap:wrap;align-items:flex-start">
-				<form method="post" action="" style="flex:1 1 380px;min-width:340px">
+				<form method="post" action="" class="<?php echo esc_attr( SwitcherScreen::form_class( $sw ) ); ?>" style="flex:1 1 380px;min-width:340px">
 					<?php wp_nonce_field( 'trrocket_save_switcher', 'trrocket_switcher_nonce' ); ?>
 					<input type="hidden" name="sw_profile" value="<?php echo esc_attr( $profile ); ?>" />
+					<?php SwitcherScreen::gallery( $sw ); // 23/12/2026: ready designs ?>
 
 					<?php // 5/10/2026: prima dove va il selettore, poi come appare; colori e rifiniture in «More style options». ?>
 					<div class="trrocket-card">
@@ -3018,7 +3044,8 @@ class Admin {
 										<br><span class="description"><?php esc_html_e( 'For a site with one menu on the computer and a different one on tablets and phones: tick the other one too.', 'translate-rocket' ); ?></span>
 									</p>
 								<?php endif; ?>
-								<p class="description"><?php esc_html_e( 'The languages become an item of that menu, drawn by your theme like its other items — in the phone menu too, at the top or at the bottom as chosen. With «Dropdown» the other languages open under the current one. On a page without that menu the switcher floats in the corner, so it is never missing.', 'translate-rocket' ); ?></p>
+								<p class="description trr-only-classic"><?php esc_html_e( 'The languages become an item of that menu, drawn by your theme like its other items — in the phone menu too, at the top or at the bottom as chosen. With «Dropdown» the other languages open under the current one. On a page without that menu the switcher floats in the corner, so it is never missing.', 'translate-rocket' ); ?></p>
+								<?php SwitcherScreen::burger( $sw, $trr_labels ); // 23/12/2026: the phone menu ?>
 							<?php else : ?>
 								<p class="description trr-sw-nomenu"><?php esc_html_e( 'Your theme shows no menu yet. Create one in Appearance → Menus (or in the Site Editor) and put it in the header; until then the switcher floats in the corner.', 'translate-rocket' ); ?></p>
 							<?php endif; ?>
@@ -3067,7 +3094,7 @@ class Admin {
 						<p id="sw-manual-hint" class="description"><?php echo esc_html( 'default' === $profile ? __( 'Add it where you want with the [translaterocket_switcher] shortcode or the “Language switcher” block.', 'translate-rocket' ) : sprintf( /* translators: %s: the shortcode with this profile's name */ __( 'Add it where you want with %s or the “Language switcher” block.', 'translate-rocket' ), '[translaterocket_switcher id="' . $profile . '"]' ) ); ?></p>
 					</div>
 
-					<div class="trrocket-card">
+					<div class="trrocket-card trr-only-classic">
 						<h2><?php esc_html_e( 'Style', 'translate-rocket' ); ?></h2>
 						<table class="form-table" role="presentation">
 							<tr><th scope="row"><?php esc_html_e( 'Layout', 'translate-rocket' ); ?></th><td>
@@ -3312,6 +3339,7 @@ class Admin {
 					</div>
 
 					</details>
+					<?php SwitcherScreen::options( $sw ); // 23/12/2026: small groups, Advanced view ?>
 
 					<?php submit_button( __( 'Save switcher', 'translate-rocket' ) ); ?>
 				</form>
@@ -3482,6 +3510,7 @@ class Admin {
 		echo ' <label><input type="checkbox" name="onlymiss" value="1" ' . checked( $only, true, false ) . '> ' . esc_html__( 'Only missing', 'translate-rocket' ) . '</label> ';
 		echo ' <label><input type="checkbox" name="kept" value="1" ' . checked( $kept, true, false ) . '> ' . esc_html__( 'Only kept as they were', 'translate-rocket' ) . '</label> ';
 		submit_button( __( 'Search', 'translate-rocket' ), 'secondary', '', false );
+		FindReplacePage::button( $lang, '', $term );
 		echo '</form>';
 
 		// 14/10/2026: 50 at a time, with the real total and the pages (it was the first 300, said «300 strings»).
@@ -3700,8 +3729,9 @@ JS;
 		}
 		$rifiutate = 0;
 		if ( isset( $_POST['tr'] ) && is_array( $_POST['tr'] ) ) {
-			foreach ( wp_unslash( $_POST['tr'] ) as $sid => $tr ) { // phpcs:ignore WordPress.Security.ValidatedSanitizedInput
-				if ( ! Strings::save_translation( (int) $sid, $lang, \TranslateRocket\Frontend\InlineText::sanitize( (string) $tr ) ) ) {
+			$scritte = Strings::changed_only( wp_unslash( $_POST['tr'] ), $lang ); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput -- sanitized in changed_only().
+			foreach ( $scritte as $sid => $tr ) {
+				if ( ! Strings::save_translation( (int) $sid, $lang, $tr, 2, 'manual' ) ) {
 					++$rifiutate;
 				}
 			}
@@ -3872,10 +3902,59 @@ JS;
 					__( 'Save, then press <strong>Load available models</strong>: the free models appear.', 'translate-rocket' ),
 				),
 			),
+			'zai'        => array(
+				'label'  => 'Z.ai',
+				'model'  => true,
+				'free'   => true,
+				'help'   => __( 'With your own Z.ai key. Its model GLM-4.7-Flash is free and takes one request at a time, so a large site needs patience. The other GLM models are paid: TranslateRocket uses one only if you choose it.', 'translate-rocket' ) . ' ' . __( 'Who receives your texts: JINGSHENG HENGXING TECHNOLOGY PTE. LTD., Singapore, which says it generally processes the data in Singapore and does not train its models on texts sent through the API, except to prevent abuse and for safety.', 'translate-rocket' ),
+				'models' => \TranslateRocket\Providers\ZaiProvider::FREE_MODELS,
+				'recommended' => \TranslateRocket\Providers\ZaiProvider::FREE_MODELS[0],
+				'signup' => 'https://z.ai/manage-apikey/apikey-list',
+				'guide'  => array(
+					/* translators: %s: link to Z.ai */
+					sprintf( __( 'Open %s and sign in.', 'translate-rocket' ), '<a href="https://z.ai/manage-apikey/apikey-list" target="_blank" rel="noopener">z.ai</a>' ),
+					__( 'Create an API key and copy it into «API key». Not the key of a «Coding Plan»: that one works only in coding programs.', 'translate-rocket' ),
+					__( 'Save, then press <strong>Test this text</strong>.', 'translate-rocket' ),
+					/* translators: 1: link to the terms, 2: link to the privacy policy */
+					sprintf( __( 'Before you start, read their %1$s and %2$s.', 'translate-rocket' ), '<a href="https://docs.z.ai/legal-agreement/terms-of-use" target="_blank" rel="noopener">' . esc_html__( 'terms', 'translate-rocket' ) . '</a>', '<a href="https://docs.z.ai/legal-agreement/privacy-policy" target="_blank" rel="noopener">' . esc_html__( 'privacy policy', 'translate-rocket' ) . '</a>' ),
+				),
+			),
+			'ownai'      => array(
+				'label'    => __( 'Your own AI server', 'translate-rocket' ),
+				'model'    => false,
+				'free'     => true,
+				'help'     => '',
+				'no_terms' => true,
+			),
+			'microsoft'  => array(
+				'label'  => 'Microsoft Translator',
+				'model'  => false,
+				'help'   => __( 'The official translator of Microsoft, with your own Azure key. The free plan «F0» gives 2 million characters a month and then stops by itself. Azure asks for a card to check who you are.', 'translate-rocket' ),
+				'signup' => 'https://portal.azure.com/#create/Microsoft.CognitiveServicesTextTranslation',
+				'guide'  => array(
+					/* translators: %s: link to Azure */
+					sprintf( __( 'Open %s, sign in with a Microsoft account and create a «Translator» resource.', 'translate-rocket' ), '<a href="https://portal.azure.com/#create/Microsoft.CognitiveServicesTextTranslation" target="_blank" rel="noopener">portal.azure.com</a>' ),
+					__( 'As pricing tier choose <strong>Free F0</strong>.', 'translate-rocket' ),
+					__( 'Open <strong>Keys and Endpoint</strong> and copy <strong>KEY 1</strong> and the <strong>Location/Region</strong> into the two fields here.', 'translate-rocket' ),
+					/* translators: %s: link to the guide */
+					sprintf( __( 'Every step with pictures: %s.', 'translate-rocket' ), '<a href="https://translaterocket.com/api-keys/microsoft-translator-api-key/" target="_blank" rel="noopener">' . esc_html__( 'the Microsoft key guide', 'translate-rocket' ) . '</a>' ),
+				),
+				'fields' => array(
+					'region' => array( 'text', __( 'Region of your resource (for example swedencentral)', 'translate-rocket' ), '' ),
+					'plan'   => array(
+						'select',
+						__( 'Azure plan', 'translate-rocket' ),
+						array(
+							'free' => array( __( 'Free (F0)', 'translate-rocket' ), __( 'TranslateRocket stops a little before 2 million characters a month', 'translate-rocket' ) ),
+							'paid' => array( __( 'Paid (S1 or higher)', 'translate-rocket' ), __( 'no monthly stop: Microsoft bills what you use', 'translate-rocket' ) ),
+						),
+					),
+				),
+			),
 			'deepl'     => array(
 				'label'  => 'DeepL',
 				'model'  => false,
-				'help'   => __( 'Free keys end in “:fx”. Use “Check usage” below for your live monthly quota.', 'translate-rocket' ),
+				'help'   => __( 'A new DeepL developer key gives 1,000,000 characters free, once. Free keys end in “:fx”. With the key saved, the characters used and left show below.', 'translate-rocket' ),
 				'signup' => 'https://www.deepl.com/your-account/keys',
 			),
 			'openai'    => array(
@@ -3896,7 +3975,7 @@ JS;
 			'gemini'    => array(
 				'label'  => 'Google Gemini',
 				'model'  => true,
-				'help'   => __( 'Has a free tier — create a key in Google AI Studio at no cost.', 'translate-rocket' ),
+				'help'   => __( 'Has a free tier with limits: create a key in Google AI Studio. Google does not allow the free tier for sites aimed at the EU, Switzerland or the UK.', 'translate-rocket' ),
 				'models' => array( 'gemini-flash-lite-latest', 'gemini-flash-latest', 'gemini-3.5-flash-lite', 'gemini-2.5-flash-lite' ),
 				'recommended' => 'gemini-flash-lite-latest',
 				'signup' => 'https://aistudio.google.com/apikey',
@@ -3967,6 +4046,9 @@ JS;
 		 * @param array $extra id => array( label, help, model, models, signup, nokey ).
 		 */
 		$extra = apply_filters( 'trrocket_provider_defs', array() );
+		if ( ! \TranslateRocket\Providers\ZaiProvider::offered() ) {
+			unset( $defs['zai'] );
+		}
 		foreach ( (array) $extra as $id => $def ) {
 			$id = sanitize_key( (string) $id );
 			if ( '' !== $id && ! isset( $defs[ $id ] ) && is_array( $def ) && ! empty( $def['label'] ) ) {
@@ -4039,6 +4121,10 @@ JS;
 			if ( 'wpai' === $pid ) {
 				$settings['providers'][ $pid ] = WordPressKey::save( $settings['providers'][ $pid ], (array) ( $posted[ $pid ] ?? array() ) );
 				continue; // No key of its own to save: it stays in WordPress.
+			}
+			if ( 'ownai' === $pid ) {
+				$settings['providers'][ $pid ] = OwnServerCard::save( $settings['providers'][ $pid ], (array) ( $posted[ $pid ] ?? array() ) );
+				continue;
 			}
 			if ( ! empty( self::provider_defs()[ $pid ]['nokey'] ) ) {
 				continue; // A provider without a key (added by another plugin) has none to save.
@@ -4366,7 +4452,7 @@ JS;
 				'label'     => (string) ( $def['label'] ?? $id ) . ( '' !== $resto ? ' — ' . $resto : '' ),
 				'group'     => 'ai',
 				'ok'        => $p && $p->is_configured(),
-				'why'       => ( $p && $p->is_configured() ) ? '' : __( 'no key yet', 'translate-rocket' ),
+				'why'       => ( $p && $p->is_configured() ) ? '' : ( 'ownai' === $id ? __( 'not set up yet', 'translate-rocket' ) : __( 'no key yet', 'translate-rocket' ) ),
 				'provider'  => (string) $id,
 				'labs'      => '',
 				'switch_on' => false,
@@ -4455,6 +4541,9 @@ JS;
 			'groq'          => array( 'limit', 'very-good', __( 'About 1,000 requests a day', 'translate-rocket' ), __( 'A free Groq key: 2 minutes, no card', 'translate-rocket' ), $srv, __( 'Groq (USA)', 'translate-rocket' ) ),
 			'cloudflare'    => array( 'limit', 'good', __( '10,000 neurons a day (a few thousand sentences)', 'translate-rocket' ), __( 'A free Cloudflare account and its API token', 'translate-rocket' ), $srv, __( 'Cloudflare', 'translate-rocket' ) ),
 			'openrouter'    => array( 'limit', 'very-good', __( '50 requests a day with the free models (1,000 after a one-off $10 of credit)', 'translate-rocket' ), __( 'A free OpenRouter key', 'translate-rocket' ), $srv, __( 'OpenRouter and the provider of the model', 'translate-rocket' ) ),
+			'microsoft'     => array( 'limit', 'very-good', '', __( 'A free Azure account and the key of its Translator', 'translate-rocket' ), $srv, __( 'Microsoft (Azure)', 'translate-rocket' ) ),
+			'zai'           => array( 'limit', '', '', __( 'A Z.ai key', 'translate-rocket' ), $srv, __( 'Z.ai (Singapore)', 'translate-rocket' ) ),
+			'ownai'         => array( 'free', '', '', __( 'An AI program such as Ollama or LM Studio, on a computer your website can reach', 'translate-rocket' ), $srv, __( 'Your own computer', 'translate-rocket' ) ),
 			'labs:mymemory' => array( 'limit', 'fair', __( 'About 5,000 characters a day, 50,000 with an e-mail address', 'translate-rocket' ), __( 'TranslateRocket Labs (free)', 'translate-rocket' ), $srv, __( 'MyMemory / Translated (it may keep it in its public translation memory)', 'translate-rocket' ) ),
 			'deepl'         => array( 'paid', 'excellent', __( 'Free plan with a monthly character allowance, then paid', 'translate-rocket' ), __( 'A DeepL key', 'translate-rocket' ), $srv, __( 'DeepL (EU)', 'translate-rocket' ) ),
 			'openai'        => array( 'paid', 'excellent', __( 'Paid per use', 'translate-rocket' ), __( 'An OpenAI key with credit', 'translate-rocket' ), $srv, __( 'OpenAI', 'translate-rocket' ) ),
@@ -4470,10 +4559,11 @@ JS;
 		foreach ( $out as $k => $c ) {
 			$m = $meta[ $c['value'] ] ?? array( 'paid', '', __( 'Paid per use', 'translate-rocket' ), __( 'A key', 'translate-rocket' ), $srv, '' );
 			$out[ $k ]['labsg']   = in_array( $c['group'], array( 'labs-ok', 'labs-no' ), true ) ? $c['group'] : '';
-			$out[ $k ]['group']   = '' === $c['value'] ? '' : $m[0];
+			$costo = EngineCost::of( (string) $c['value'], (array) ( self::provider_defs()[ $c['provider'] ] ?? array() ) );
+			$out[ $k ]['group']   = '' === $c['value'] ? '' : $costo['tier'];
 			$out[ $k ]['quality'] = '' !== $m[1] ? $q[ $m[1] ] : '';
 			$out[ $k ]['qkey']    = $m[1];
-			$out[ $k ]['limit']   = $m[2];
+			$out[ $k ]['limit']   = '' === $c['value'] ? $m[2] : $costo['line'];
 			$out[ $k ]['needs']   = $m[3];
 			$out[ $k ]['where']   = $m[4];
 			$out[ $k ]['goes']    = $m[5];
@@ -4510,6 +4600,7 @@ JS;
 			'mymemory-free' => 'fair',
 			'groq'          => 'very-good',
 			'cloudflare'    => 'good',
+			'microsoft'     => 'very-good',
 			'openrouter'    => 'very-good',
 			'deepl'         => 'excellent',
 			'openai'        => 'excellent',
@@ -4741,7 +4832,7 @@ JS;
 	 * messages (limit reached, no key yet) stay as they are.
 	 */
 	public static function shown_error( string $errore ): string {
-		return preg_match( '/HTTP \d{3}\b|curl error|unreadable answer|safety filter|could not match \d+ items|item count mismatch/i', $errore ) ? self::plain_provider_error( $errore ) : $errore;
+		return preg_match( '/HTTP \d{3}\b|curl error|unreadable answer|safety filter|could not match \d+ items|item count mismatch|\[own-[a-z]+\]/i', $errore ) ? self::plain_provider_error( $errore ) : $errore;
 	}
 
 	/**
@@ -5025,6 +5116,11 @@ JS;
 		);
 		$altre = array(
 			'translate-rocket-next'        => array( __( 'Next steps', 'translate-rocket' ), 'dashicons-yes-alt' ), // 1.8.8: among the others, the drawer already says what is left
+			'translate-rocket-explanations' => array( __( 'Word explanations', 'translate-rocket' ), 'dashicons-editor-help' ),
+			FindReplacePage::SLUG          => array( __( 'Find and replace', 'translate-rocket' ), 'dashicons-search' ),
+			CountdownPage::SLUG            => array( __( 'Countdown', 'translate-rocket' ), 'dashicons-clock' ),
+			SuggestionsPage::SLUG          => array( __( 'Visitor suggestions', 'translate-rocket' ), 'dashicons-testimonial' ),
+			QrPage::SLUG                   => array( __( 'QR code', 'translate-rocket' ), 'dashicons-smartphone' ),
 			'translate-rocket-import'      => array( __( 'Import', 'translate-rocket' ), 'dashicons-download' ),
 			'translate-rocket-exclusions'  => array( __( 'Exclusions', 'translate-rocket' ), 'dashicons-shield' ),
 			'translate-rocket-copies'      => array( __( 'Copies', 'translate-rocket' ), 'dashicons-admin-page' ),
@@ -5041,7 +5137,7 @@ JS;
 				'translate-rocket-strings'  => array( __( 'Translations', 'translate-rocket' ), 'dashicons-edit' ),
 				'translate-rocket-switcher' => array( __( 'Switcher', 'translate-rocket' ), 'dashicons-flag' ),
 			);
-			$altre = array();
+			$altre = array_intersect_key( $altre, array_flip( View::SIMPLE_PAGES ) ); // 24/12/2026: the tools under «More», three buttons stay three
 		}
 
 		$unseen = \TranslateRocket\Logger::count_unseen();
@@ -5073,6 +5169,10 @@ JS;
 				$cls  .= ' has-steps';
 				$badge = ' <span class="trr-nav-badge trr-nav-steps">' . esc_html( (string) $in_attesa ) . '</span>';
 			}
+			if ( SuggestionsPage::SLUG === $slug && \TranslateRocket\Suggestions::count() > 0 ) {
+				$cls  .= ' has-steps';
+				$badge = ' <span class="trr-nav-badge trr-nav-steps">' . esc_html( number_format_i18n( \TranslateRocket\Suggestions::count() ) ) . '</span>';
+			}
 			return '<a class="' . esc_attr( $cls . $extra ) . '" href="' . esc_url( admin_url( 'admin.php?page=' . $slug ) ) . '">'
 				. '<span class="dashicons ' . esc_attr( $p[1] ) . '"></span> ' . esc_html( $p[0] )
 				. $badge
@@ -5081,21 +5181,22 @@ JS;
 		foreach ( $pages as $slug => $p ) {
 			echo wp_kses( $pillola( $slug, $p ), \TranslateRocket\Kses::html_rules() );
 		}
-		if ( $semplice && ! isset( $pages[ $current ] ) && 0 === strpos( $current, 'translate-rocket' ) && ! in_array( $current, array( \TranslateRocket\Admin\PremiumNote::SLUG, \TranslateRocket\Admin\LabsPromo::slug() ), true ) ) {
+		if ( $semplice && ! isset( $pages[ $current ] ) && ! isset( $altre[ $current ] ) && 0 === strpos( $current, 'translate-rocket' ) && ! in_array( $current, array( \TranslateRocket\Admin\PremiumNote::SLUG, \TranslateRocket\Admin\LabsPromo::slug() ), true ) ) {
 			// A screen of Advanced opened from a link (a notice, Diagnostics with an error): its button, so the bar says where you are.
 			echo '<span class="trr-nav-item is-active">' . esc_html( (string) get_admin_page_title() ) . '</span>';
 		}
-		if ( ! $semplice ) :
+		if ( $altre ) :
 		// «More ▾»: on a computer a drop-down; it shows which page is open in it, and the problems badge of Diagnostics.
 		$dentro = isset( $altre[ $current ] );
+		$guai   = isset( $altre['translate-rocket-diagnostics'] ) ? $unseen : 0;
 		$menu   = '';
 		foreach ( $altre as $slug => $p ) {
 			$menu .= $pillola( $slug, $p );
 		}
 		echo wp_kses(
-			'<details class="trr-nav-more' . ( $dentro ? ' is-current' : '' ) . '"><summary class="trr-nav-item' . ( $dentro ? ' is-active' : '' ) . ( $unseen > 0 ? ' has-issues' : '' ) . '">'
+			'<details class="trr-nav-more' . ( $dentro ? ' is-current' : '' ) . '"><summary class="trr-nav-item' . ( $dentro ? ' is-active' : '' ) . ( $guai > 0 ? ' has-issues' : '' ) . '">'
 			. '<span class="dashicons dashicons-ellipsis"></span> ' . esc_html( $dentro ? sprintf( /* translators: %s: name of the open page, e.g. Diagnostics. */ __( 'More: %s', 'translate-rocket' ), $altre[ $current ][0] ) : __( 'More', 'translate-rocket' ) )
-			. ( $unseen > 0 ? ' <span class="trr-nav-badge">' . esc_html( (string) $unseen ) . '</span>' : '' )
+			. ( $guai > 0 ? ' <span class="trr-nav-badge">' . esc_html( (string) $guai ) . '</span>' : '' )
 			. ' <span aria-hidden="true">&#9662;</span></summary><div class="trr-nav-more-menu">' . $menu . '</div></details>',
 			\TranslateRocket\Kses::html_rules()
 		);
@@ -5125,6 +5226,7 @@ JS;
 		endif;
 		echo View::toggle( $current ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in toggle().
 		echo '</nav>';
+		Guides::link( $current ); // 23/12/2026: every screen has its guide
 		// On a phone the buttons are one row that scrolls sideways: bring the current one into view.
 		echo '<script>(function(){var n=document.querySelector(".trr-nav"),a=n&&n.querySelector(":scope > a.is-active:not(.trr-nav-phone),:scope > a.trr-nav-phone.is-active");if(a&&n.scrollWidth>n.clientWidth){var q=a.getBoundingClientRect(),w=n.getBoundingClientRect();n.scrollLeft+="rtl"===getComputedStyle(n).direction?q.right-w.right+16:q.left-w.left-16;}'
 			. 'var m=n&&n.querySelector(".trr-nav-more");if(m){document.addEventListener("click",function(e){if(m.open&&!m.contains(e.target)){m.open=false;}});document.addEventListener("keydown",function(e){if("Escape"===e.key){m.open=false;}});}})();</script>';
@@ -5262,7 +5364,7 @@ JS;
 			<?php wp_nonce_field( 'trr_copies', 'trr_copies_nonce' ); ?>
 			<input type="hidden" name="lang" value="<?php echo esc_attr( $lang ); ?>" />
 			<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0 12px">
-				<select name="bulk_action" style="max-width:100%">
+				<select name="bulk_action" style="max-width:100%" data-sure="<?php esc_attr_e( 'Delete the selected copies for good? This cannot be undone. The original pages stay.', 'translate-rocket' ); ?>">
 					<option value="create"><?php esc_html_e( 'Create independent copy', 'translate-rocket' ); ?></option>
 					<option value="pause"><?php esc_html_e( 'Back to strings (reattach)', 'translate-rocket' ); ?></option>
 					<option value="delete"><?php esc_html_e( 'Delete copy', 'translate-rocket' ); ?></option>
@@ -5296,6 +5398,11 @@ JS;
 ( function () {
 	var all = document.getElementById( 'trr-copies-all' );
 	if ( ! all ) { return; }
+	// 23/12/2026: «Delete copy» deletes for good, and it did so without asking.
+	all.form.addEventListener( 'submit', function ( e ) {
+		var a = all.form.querySelector( '[name="bulk_action"]' );
+		if ( a && 'delete' === a.value && ! window.confirm( a.getAttribute( 'data-sure' ) ) ) { e.preventDefault(); }
+	} );
 	all.addEventListener( 'change', function () {
 		Array.prototype.forEach.call( document.querySelectorAll( 'input[name="ids[]"]' ), function ( c ) { c.checked = all.checked; } );
 	} );
@@ -5463,20 +5570,30 @@ JS
 						<?php $this->info( __( 'The service used when you click “Translate with AI”. Leave on “None” to translate only by hand or copy-paste.', 'translate-rocket' ) ); ?>
 						<select id="trrocket-active" name="active_provider">
 							<option value="" <?php selected( '', $active ); ?>><?php esc_html_e( '— None —', 'translate-rocket' ); ?></option>
-							<?php foreach ( $defs as $pid => $def ) : ?>
+							<?php foreach ( EngineCost::TIERS as $trr_t ) : ?>
+								<?php $trr_g = array_filter( $defs, static fn( $d, $i ) => EngineCost::of( (string) $i, $d )['tier'] === $trr_t, ARRAY_FILTER_USE_BOTH ); ?>
+								<?php if ( ! $trr_g ) { continue; } ?>
+								<optgroup label="<?php echo esc_attr( EngineCost::word( $trr_t ) ); ?>">
+							<?php foreach ( $trr_g as $pid => $def ) : ?>
 								<?php $trr_q = self::engine_quality( (string) $pid ); ?>
 								<option value="<?php echo esc_attr( $pid ); ?>" <?php selected( $pid, $active ); ?>><?php echo esc_html( $def['label'] . ( $trr_q ? '   ' . str_repeat( '★', $trr_q[2] ) . str_repeat( '☆', 4 - $trr_q[2] ) . ' ' . $trr_q[1] : '' ) ); ?></option>
+							<?php endforeach; ?>
+								</optgroup>
 							<?php endforeach; ?>
 						</select>
 					</div>
 
+					<?php
+					EngineCost::filter( $defs );
+					wp_add_inline_script( 'trrocket-admin-info', EngineCost::js() );
+					?>
 					<div class="trr-ai-providers">
 					<?php
 					foreach ( $defs as $pid => $def ) :
 						$is_active = ( $pid === $active );
 						$has_key   = '' !== (string) ( $providers[ $pid ]['api_key'] ?? '' );
 						$senza_chiave = ! empty( $def['nokey'] );
-						if ( $senza_chiave ) {
+						if ( $senza_chiave || 'ownai' === $pid ) {
 							$trr_p   = \TranslateRocket\Providers\Registry::get( $pid );
 							$has_key = $trr_p && $trr_p->is_configured();
 						}
@@ -5486,7 +5603,8 @@ JS
 						// quelli nella catena di riserva; gli altri su una riga, «Show» li apre.
 						$aperto = $is_active || ! empty( $order_prio[ $pid ] );
 						?>
-						<div class="trr-ai-provider<?php echo $is_active ? ' is-active' : ''; ?><?php echo $aperto ? '' : ' is-folded'; ?>" data-provider="<?php echo esc_attr( $pid ); ?>" id="trr-prov-<?php echo esc_attr( $pid ); ?>">
+						<?php $trr_costo = EngineCost::of( (string) $pid, $def ); ?>
+						<div data-costo="<?php echo 'paid' === $trr_costo['tier'] ? 'paid' : 'free'; ?>" class="trr-ai-provider<?php echo $is_active ? ' is-active' : ''; ?><?php echo $aperto ? '' : ' is-folded'; ?>" data-provider="<?php echo esc_attr( $pid ); ?>" id="trr-prov-<?php echo esc_attr( $pid ); ?>">
 							<div class="trr-ai-phead">
 								<strong class="trr-ai-pname"><?php echo esc_html( $def['label'] ); ?></strong>
 								<?php
@@ -5496,7 +5614,7 @@ JS
 									?>
 									<span class="trr-equal trr-equal-<?php echo esc_attr( $trr_q[0] ); ?> trr-ai-quality" title="<?php echo esc_attr( sprintf( /* translators: 1: quality word, 2: level out of 4. */ __( 'Translation quality: %1$s (%2$d/4)', 'translate-rocket' ), $trr_q[1], $trr_q[2] ) ); ?>"><span class="trr-qbars" aria-hidden="true"><?php for ( $trr_j = 1; $trr_j <= 4; $trr_j++ ) : ?><i<?php echo $trr_j <= $trr_q[2] ? ' class="on"' : ''; ?>></i><?php endfor; ?></span><?php echo esc_html( sprintf( /* translators: %s: quality word (Fair, Good, Very good, Excellent). */ __( 'Quality: %s', 'translate-rocket' ), $trr_q[1] ) ); ?></span>
 								<?php endif; ?>
-								<?php if ( ! empty( $def['free'] ) ) : ?><span class="trr-ai-badge" style="background:#00a32a;color:#fff;border:0"><?php esc_html_e( 'Free', 'translate-rocket' ); ?></span><?php endif; ?>
+								<?php echo wp_kses_post( EngineCost::flag( $trr_costo['tier'] ) ); // 23/12/2026: free or paid, on every card ?>
 								<?php $provato = self::provider_tested( (string) $pid ); ?>
 								<span class="trr-ai-badge trr-ai-tested" <?php echo $provato ? '' : 'hidden'; ?> title="<?php echo esc_attr( $provato ? wp_date( get_option( 'date_format' ) . ' ' . get_option( 'time_format' ), $provato ) : '' ); ?>">&#10003; <?php esc_html_e( 'Tested', 'translate-rocket' ); ?></span>
 								<?php
@@ -5505,12 +5623,17 @@ JS
 								$trr_reach_b = $trr_reach ? \TranslateRocket\Providers\Reach::badge( $trr_reach ) : '';
 								?>
 								<span class="trr-ai-badge trr-reach-badge" data-provider="<?php echo esc_attr( $pid ); ?>" style="background:#b32d2e;color:#fff;border:0" <?php echo '' !== $trr_reach_b ? '' : 'hidden'; ?>>&#9888; <span><?php echo esc_html( $trr_reach_b ); ?></span></span>
-								<?php if ( $is_active ) : ?><span class="trr-ai-badge is-on"><?php esc_html_e( 'Active', 'translate-rocket' ); ?></span><?php elseif ( $has_key ) : ?><span class="trr-ai-badge"><?php echo $senza_chiave ? esc_html__( 'Ready', 'translate-rocket' ) : esc_html__( 'Key set', 'translate-rocket' ); ?></span><?php endif; ?>
+								<?php if ( $is_active ) : ?><span class="trr-ai-badge is-on"><?php esc_html_e( 'Active', 'translate-rocket' ); ?></span><?php elseif ( $has_key ) : ?><span class="trr-ai-badge"><?php echo $senza_chiave || 'ownai' === $pid ? esc_html__( 'Ready', 'translate-rocket' ) : esc_html__( 'Key set', 'translate-rocket' ); ?></span><?php endif; ?>
 								<button type="button" class="button-link trr-ai-fold" aria-expanded="<?php echo $aperto ? 'true' : 'false'; ?>" data-show="<?php esc_attr_e( 'Show', 'translate-rocket' ); ?>" data-hide="<?php esc_attr_e( 'Hide', 'translate-rocket' ); ?>"><?php echo $aperto ? esc_html__( 'Hide', 'translate-rocket' ) : esc_html__( 'Show', 'translate-rocket' ); ?></button>
 							</div>
+							<?php if ( '' !== $trr_costo['line'] ) : ?>
+								<p class="trr-ecosto-riga"><?php echo esc_html( $trr_costo['line'] ); ?></p>
+							<?php endif; ?>
 							<div class="trr-ai-pbody">
 						<table class="form-table" role="presentation">
-							<?php if ( $senza_chiave ) : ?>
+							<?php if ( 'ownai' === $pid ) : ?>
+								<?php OwnServerCard::rows( (array) ( $providers[ $pid ] ?? array() ) ); ?>
+							<?php elseif ( $senza_chiave ) : ?>
 							<tr>
 								<th scope="row"><?php esc_html_e( 'How it works', 'translate-rocket' ); ?></th>
 								<td>
@@ -5542,6 +5665,7 @@ JS
 									<?php if ( isset( \TranslateRocket\Providers\Reach::urls()[ $pid ] ) ) : ?>
 										<p class="description trr-reach is-<?php echo esc_attr( $trr_reach ? (string) $trr_reach['state'] : 'pending' ); ?>" data-provider="<?php echo esc_attr( $pid ); ?>" role="status"><span class="trr-reach-text"><?php echo esc_html( $trr_reach ? ( 'ok' === $trr_reach['state'] ? '✓ ' : '⚠ ' ) . \TranslateRocket\Providers\Reach::sentence( $trr_reach, (string) $def['label'] ) : __( 'Checking whether your server reaches this engine…', 'translate-rocket' ) ); ?></span></p>
 									<?php endif; ?>
+									<?php Guides::engine( (string) $pid ); ?>
 									<?php if ( ! empty( $def['guide'] ) ) : ?>
 										<details class="trr-ai-guide" style="margin:8px 0;padding:6px 10px;background:#f6f7f7;border:1px solid #dcdcde;border-radius:6px"<?php echo $has_key ? '' : ' open'; ?>>
 											<summary style="cursor:pointer;font-weight:600">&#128273; <?php esc_html_e( 'Get your free key in 2 minutes', 'translate-rocket' ); ?></summary>
@@ -5566,6 +5690,10 @@ JS
 											</fieldset>
 										<?php endif; ?>
 									<?php endforeach; ?>
+									<?php $trr_ms = 'microsoft' === $pid ? \TranslateRocket\Providers\Registry::get( 'microsoft' ) : null; ?>
+									<?php if ( $trr_ms instanceof \TranslateRocket\Providers\MicrosoftProvider ) : ?>
+										<p class="description trr-ai-usage" data-provider="microsoft" style="margin-top:8px">&#128202; <?php echo esc_html( $trr_ms->line() ); ?></p>
+									<?php endif; ?>
 									<?php if ( ! empty( $def['free'] ) ) : ?>
 										<p class="description trr-ai-usage" data-provider="<?php echo esc_attr( $pid ); ?>" style="margin-top:8px">&#128202; <?php echo esc_html( \TranslateRocket\Providers\FreeUsage::line( $pid ) ); ?></p>
 									<?php endif; ?>
@@ -6772,6 +6900,10 @@ JS
 		foreach ( (array) ( $s['providers'] ?? array() ) as $id => $cfg ) {
 			if ( 'wpai' === $id ) {
 				$r[] = '  wpai (key saved in WordPress): ' . ( empty( $cfg['on'] ) ? 'off' : ( $cfg['connector'] ?? '?' ) . ', ' . ( \TranslateRocket\Providers\WordPressAiProvider::problem( (string) ( $cfg['connector'] ?? '' ) ) ?: 'ready' ) );
+				continue;
+			}
+			if ( 'ownai' === $id ) {
+				$r[] = '  ownai (own AI server): ' . ( '' !== (string) ( $cfg['address'] ?? '' ) ? 'address set, model ' . ( $cfg['model'] ?? '' ) : 'off' );
 				continue;
 			}
 			$r[] = '  ' . $id . ': ' . ( '' !== (string) ( $cfg['api_key'] ?? '' ) ? 'key present' : 'no key' );
@@ -8582,6 +8714,7 @@ JS;
 		<div class="trr-actionbar">
 			<button type="button" class="button button-secondary" id="trr-scan-btn">&#128269; <?php esc_html_e( 'Scan site for text', 'translate-rocket' ); ?></button>
 			<?php $this->info( __( 'Automatically visits every published page to detect translatable text — no need to open them one by one.', 'translate-rocket' ) ); ?>
+			<?php FindReplacePage::button( $lang ); ?>
 
 			<span class="trr-actionbar-sep" aria-hidden="true"></span>
 
@@ -8720,8 +8853,8 @@ JS;
 					data-l-goes="<?php esc_attr_e( 'Your text goes to', 'translate-rocket' ); ?>"
 					data-l-setup="<?php esc_attr_e( 'Set up this engine', 'translate-rocket' ); ?>"
 					data-t-free="<?php esc_attr_e( 'FREE', 'translate-rocket' ); ?>"
-					data-t-limit="<?php esc_attr_e( 'FREE · daily limit', 'translate-rocket' ); ?>"
-					data-t-paid="<?php esc_attr_e( 'Your paid key', 'translate-rocket' ); ?>"
+					data-t-limit="<?php esc_attr_e( 'FREE · with a limit', 'translate-rocket' ); ?>"
+					data-t-paid="<?php echo esc_attr( EngineCost::word( 'paid' ) ); ?>"
 					data-l-more="<?php esc_attr_e( 'Details', 'translate-rocket' ); ?>"></span>
 				<span class="trr-engine-labsnote" id="trr-engine-labsnote" role="note" hidden></span>
 				<?php
@@ -9197,6 +9330,7 @@ JS;
 			echo '<h2>' . esc_html( \TranslateRocket\Strings::heading_name( (string) $info->url, (string) $info->title ) ) . '</h2>';
 			echo '<p class="description">' . esc_html( $info->url ) . '</p>';
 		}
+		FindReplacePage::button( $lang, $loc );
 
 		\TranslateRocket\Admin\PremiumNote::hint( 'check' );
 		$post_id = ( $info && $info->url ) ? (int) url_to_postid( home_url( $info->url ) ) : 0;
@@ -9386,7 +9520,7 @@ JS;
 				</select>
 			</label>
 			&nbsp;
-			<label><input type="checkbox" id="trr-eonlymiss" /> <?php esc_html_e( 'Show only missing strings', 'translate-rocket' ); ?></label> <?php $this->info( __( 'Hide strings that already have a translation, so you can focus on what is left.', 'translate-rocket' ) ); ?>
+			<label style="display:inline-block"><input type="checkbox" id="trr-eonlymiss" /> <?php esc_html_e( 'Show only missing strings', 'translate-rocket' ); ?></label> <?php $this->info( __( 'Hide strings that already have a translation, so you can focus on what is left.', 'translate-rocket' ) ); ?>
 		</p>
 
 		<form method="post" action="">

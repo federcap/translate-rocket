@@ -272,7 +272,7 @@ class BrowserEngine {
 					<?php esc_html_e( 'Your browser has no translator of its own — Chrome and Edge on a computer do. You can still work without a key: copy the missing strings out, run them through any translator you like, and paste the result back.', 'translate-rocket' ); ?>
 				</p>
 				<p style="margin:0">
-					<a class="button" href="<?php echo esc_url( add_query_arg( array( 'page' => 'translate-rocket', 'lang' => $lang ), admin_url( 'admin.php' ) ) ); ?>">
+					<a class="button" href="<?php echo esc_url( add_query_arg( array( 'page' => 'translate-rocket-import', 'lang' => $lang ), admin_url( 'admin.php' ) ) ); ?>#trr-external-ai">
 						<?php esc_html_e( 'Open the copy &amp; paste tool', 'translate-rocket' ); ?>
 					</a>
 				</p>

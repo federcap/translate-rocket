@@ -36,6 +36,7 @@ class Optimizers {
 	private const NOSTRI = array(
 		'trrocket-redirect',
 		'trrocket-switcher',
+		'trrocket-switcher-designs',
 		'trrocket-dynamic',
 		'trrocket-dynamic-collect',
 		'trrocket-forms',
@@ -122,7 +123,7 @@ class Optimizers {
 		if ( ! is_array( $lista ) ) {
 			return $lista;
 		}
-		return array_values( array_unique( array_merge( $lista, array( '/wp-content/plugins/translate-rocket/assets/css/(.*).css', '.trrocket-dd' ) ) ) );
+		return array_values( array_unique( array_merge( $lista, array( '/wp-content/plugins/translate-rocket/assets/css/(.*).css', '.trrocket-dd', '.trrsw' ) ) ) );
 	}
 
 	/**

@@ -32,7 +32,12 @@ class View {
 	/**
 	 * Screens shown in the Simple view (the rest is one click away, under Advanced).
 	 */
-	const SIMPLE_PAGES = array( 'translate-rocket', 'translate-rocket-strings', 'translate-rocket-switcher' );
+	const SIMPLE_PAGES = array( 'translate-rocket', 'translate-rocket-strings', 'translate-rocket-switcher', FindReplacePage::SLUG, CountdownPage::SLUG, QrPage::SLUG, SuggestionsPage::SLUG, 'translate-rocket-explanations' );
+
+	/**
+	 * The ones with a button of their own in the Simple view; the others are under «More».
+	 */
+	const SIMPLE_MAIN = array( 'translate-rocket', 'translate-rocket-strings', 'translate-rocket-switcher' );
 
 	/**
 	 * Hook into WordPress.

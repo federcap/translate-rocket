@@ -15,8 +15,18 @@
 	var ATTRS = [ 'title', 'alt', 'placeholder', 'aria-label', 'data-title', 'data-tooltip' ];
 	var SKIP = { SCRIPT: 1, STYLE: 1, NOSCRIPT: 1, TEMPLATE: 1, IFRAME: 1, SVG: 1, svg: 1, CODE: 1, PRE: 1, TEXTAREA: 1 };
 
+	/* What was chosen on the pages seen before. Left there, a page came back translated after the visitor had returned to
+	   the site's own language, or in the language before the last one (24/12/2026). */
+	function forget() {
+		var i, k;
+		for ( i = sessionStorage.length - 1; i >= 0; i-- ) {
+			k = sessionStorage.key( i );
+			if ( k && 0 === k.indexOf( 'trrInPlace:' ) ) { sessionStorage.removeItem( k ); }
+		}
+	}
 	function store( lang ) {
 		try {
+			if ( ! lang || 'site' === C.mode ) { forget(); }
 			if ( 'site' === C.mode ) {
 				if ( lang ) { localStorage.setItem( KEY, lang ); } else { localStorage.removeItem( KEY ); }
 			}
@@ -66,7 +76,7 @@
 			a.value = b.getAttribute( 'value' );
 		}
 		// «only these pages»: the rest of the site has its own addresses, the links go there
-		if ( 'pages' === C.mode && 'A' === a.nodeName && b.getAttribute( 'href' ) && a.getAttribute( 'href' ) && ! a.closest( '.trrocket-switcher,.trrocket-dd,.trrocket-floating,.trrocket-menu-lang' ) ) {
+		if ( 'pages' === C.mode && 'A' === a.nodeName && b.getAttribute( 'href' ) && a.getAttribute( 'href' ) && ! a.closest( '.trrocket-switcher,.trrocket-dd,.trrocket-floating,.trrocket-menu-lang,.trrsw' ) ) {
 			if ( a.getAttribute( 'href' ) !== b.getAttribute( 'href' ) ) { a.setAttribute( 'href', b.getAttribute( 'href' ) ); }
 		}
 	}
@@ -102,13 +112,59 @@
 		}
 		// Our own switcher: taken whole from the translated page, so the language shown as current is the new one
 		// and the site's own language becomes a link back (its clicks are handled on the document, nothing is lost).
-		if ( a.classList && ( a.classList.contains( 'trrocket-switcher' ) || a.classList.contains( 'trrocket-dd' ) ) && a.className === b.className.replace( /\s+$/, '' ) ) {
+		if ( a.classList && ( a.classList.contains( 'trrocket-switcher' ) || a.classList.contains( 'trrocket-dd' ) || a.classList.contains( 'trrsw' ) ) && a.className === b.className.replace( /\s+$/, '' ) ) {
 			if ( a.innerHTML !== b.innerHTML ) { a.innerHTML = b.innerHTML; }
 			return;
 		}
 		if ( SKIP[ a.nodeName ] || a.hasAttribute( 'data-no-translation' ) || 'trr-in-place-css' === a.id ) { return; }
 		attrs( a, b );
 		sync( a, b );
+		if ( b.trrWords ) { remark( a, b.trrWords ); }
+	}
+
+	/* Word explanations: the marks cut a sentence in pieces, and the words are not the same in the two languages.
+	   Off in both pages before they are compared; the translated page's ones are put back afterwards. */
+	function unmark( root, keep ) {
+		Array.prototype.slice.call( root.querySelectorAll( '.trrocket-we' ) ).forEach( function ( s ) {
+			var p = s.parentNode, words = [];
+			if ( ! p ) { return; }
+			Array.prototype.slice.call( p.childNodes ).forEach( function ( n ) {
+				if ( 1 === n.nodeType && n.classList.contains( 'trrocket-we' ) ) {
+					words.push( n.cloneNode( true ) );
+					p.replaceChild( document.createTextNode( n.textContent ), n );
+				}
+			} );
+			p.normalize();
+			if ( keep ) { keep.push( [ p, words ] ); }
+		} );
+	}
+	function remark( a, words ) {
+		words.forEach( function ( w ) {
+			var walk = document.createTreeWalker( a, NodeFilter.SHOW_TEXT, null ), t = w.textContent, n, at;
+			while ( ( n = walk.nextNode() ) ) {
+				at = n.parentNode === a ? n.nodeValue.indexOf( t ) : -1;
+				if ( at > -1 ) {
+					n = n.splitText( at );
+					n.splitText( t.length );
+					a.replaceChild( document.importNode( w, true ), n );
+					return;
+				}
+			}
+		} );
+	}
+	function boxes( doc ) {
+		var b = doc.querySelector( '.trrocket-we-boxes' ), old = document.querySelector( '.trrocket-we-boxes' ), s, n;
+		if ( old ) { old.parentNode.removeChild( old ); }
+		if ( ! b ) { return; }
+		document.body.appendChild( document.importNode( b, true ) );
+		[ 'css', 'js' ].forEach( function ( k ) {
+			s = doc.getElementById( 'trrocket-explanations-' + k );
+			if ( ! s || document.getElementById( s.id ) ) { return; }
+			n = document.createElement( s.nodeName );
+			n.id = s.id;
+			if ( 'css' === k ) { n.rel = 'stylesheet'; n.href = s.getAttribute( 'href' ); } else { n.src = s.getAttribute( 'src' ); }
+			document.head.appendChild( n );
+		} );
 	}
 
 	function apply( doc, lang ) {
@@ -116,7 +172,14 @@
 		if ( t && t.textContent ) { document.title = t.textContent; }
 		root.setAttribute( 'lang', doc.documentElement.getAttribute( 'lang' ) || lang );
 		if ( C.langs[ lang ] && 'rtl' === C.langs[ lang ].dir ) { root.setAttribute( 'dir', 'rtl' ); } else if ( 'rtl' === root.getAttribute( 'dir' ) && ! C.rtl ) { root.removeAttribute( 'dir' ); }
-		if ( doc.body && document.body ) { sync( document.body, doc.body ); }
+		if ( doc.body && document.body ) {
+			var marks = [];
+			unmark( document.body );
+			unmark( doc.body, marks );
+			marks.forEach( function ( m ) { m[0].trrWords = m[1]; } );
+			sync( document.body, doc.body );
+			boxes( doc );
+		}
 		cur = lang;
 		root.setAttribute( 'data-trr-in-place', lang );
 		try { document.dispatchEvent( new CustomEvent( 'trrocket:in-place', { detail: { lang: lang } } ) ); } catch ( e ) {}
@@ -193,10 +256,11 @@
 	}, true );
 
 	// A language already chosen (here or, «only these pages», on the address that sent the visitor here).
-	var m = new RegExp( '#' + C.param + '=([a-z-]{2,5})' ).exec( location.hash ), first = m && C.langs[ m[1] ] ? m[1] : stored();
+	var m = new RegExp( '#' + C.param + '=([a-z-]{2,5})' ).exec( location.hash ), first = m && C.langs[ m[1] ] ? m[1] : ( m && m[1] === C.def ? '' : stored() );
 	if ( m ) {
 		try { history.replaceState( null, '', location.pathname + location.search ); } catch ( e ) {}
 	}
+	if ( m && m[1] === C.def ) { store( '' ); } // a QR code «in the original language»
 	if ( first ) { translate( first ); } else { show(); }
 
 	window.TRRocketInPlaceGo = function ( lang ) { if ( lang === C.def ) { original(); } else { translate( lang ); } };

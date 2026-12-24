@@ -1,0 +1,3 @@
+.trrsw-d-chip{--trrsw-fd:24px;}
+.trrsw-d-chip .trrsw-b{gap:7px;min-height:38px;padding:calc(6px*var(--trrsw-p,1)) calc(12px*var(--trrsw-p,1));padding-inline-start:calc(6px*var(--trrsw-p,1));border-radius:var(--trrsw-r,999px);font-weight:600;}
+.trrsw-d-chip .trrsw-panel,.trrsw-d-chip .trrsw-panel.trrsw-placed{min-width:220px;}

@@ -99,6 +99,15 @@ class Overview {
 				'url'  => $page( 'translate-rocket-strings' ),
 			),
 			array(
+				'ok'   => true,
+				'ico'  => 'clock',
+				'tit'  => __( 'Publish when translated', 'translate-rocket' ),
+				'doc'  => '/features/publish-when-translated/',
+				'info' => __( 'Next to WordPress\' «Publish» there is a second button, «Publish when translated»: the new page stays unpublished, is translated in the background and goes online by itself only when every language is ready. You find it in the editor and in the quick actions of the Posts and Pages lists.', 'translate-rocket' ),
+				'stat' => __( 'Ready: next to «Publish» in the editor', 'translate-rocket' ),
+				'url'  => admin_url( 'edit.php?post_status=draft&post_type=page' ),
+			),
+			array(
 				'ok'   => '' !== $dove,
 				'ico'  => 'flag',
 				'tit'  => __( 'Language switcher', 'translate-rocket' ),
@@ -115,6 +124,26 @@ class Overview {
 				'info' => __( 'Each language has its own addresses (/de/, /fr/…) and you can translate the page addresses too. Hreflang tags tell Google which page is in which language, and the translated pages go into your sitemap. Search engines get real HTML in every language.', 'translate-rocket' ),
 				'stat' => __( 'On by itself', 'translate-rocket' ),
 				'url'  => $page( 'translate-rocket' ) . '#trr-set-seo',
+			),
+			array(
+				'ok'   => true,
+				'ico'  => 'editor-help',
+				'tit'  => __( 'Explain a word to your visitors', 'translate-rocket' ),
+				'info' => __( 'Write a word of your trade and a short explanation: on every page the word gets a light underline that opens its meaning, with the mouse, a tap or the keyboard, in the visitor\'s language. An A-Z page with all your words is included.', 'translate-rocket' ),
+				/* translators: %d: number of words */
+				'stat' => \TranslateRocket\Explanations::settings()['count'] > 0 ? sprintf( __( 'Words explained: %d', 'translate-rocket' ), \TranslateRocket\Explanations::settings()['count'] ) : __( 'Add your first word when you like', 'translate-rocket' ),
+				'url'  => $page( ExplanationsPage::SLUG ),
+				'doc'  => ExplanationsPage::GUIDE,
+			),
+			array(
+				'ok'   => (bool) \TranslateRocket\Suggestions::languages(),
+				'ico'  => 'testimonial',
+				'tit'  => __( 'Visitors suggest a better translation', 'translate-rocket' ),
+				'info' => __( 'A small button on your translated pages: a visitor who finds a clumsy sentence chooses it and writes a better one, with no account. You find the proposals in a list and approve, correct or discard them. Nothing changes on your site until you approve.', 'translate-rocket' ),
+				/* translators: %d: number of suggestions */
+				'stat' => \TranslateRocket\Suggestions::count() > 0 ? sprintf( __( 'Waiting for you: %d', 'translate-rocket' ), \TranslateRocket\Suggestions::count() ) : ( \TranslateRocket\Suggestions::languages() ? __( 'On, nothing waiting', 'translate-rocket' ) : __( 'Off: turn it on when you like', 'translate-rocket' ) ),
+				'url'  => $page( SuggestionsPage::SLUG ),
+				'doc'  => SuggestionsPage::GUIDE,
 			),
 			array(
 				'ok'   => true,

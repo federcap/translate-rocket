@@ -1,0 +1,43 @@
+/* TranslateRocket — what every ready design of the switcher shares. Printed inline and only when a design is in use;
+   «!important» is added on the way out (SwitcherDesigns::css_file()), so keep one declaration per «;». */
+.trrsw{display:block;position:relative;box-sizing:border-box;width:auto;max-width:100%;margin:0;padding:0;border:0;float:none;font-size:var(--trrsw-fs,var(--trrsw-afs,inherit));line-height:1.3;letter-spacing:normal;text-transform:none;text-align:start;color:var(--trrsw-text,var(--trrsw-auto,inherit));}
+.trrsw *,.trrsw *::before,.trrsw *::after{box-sizing:border-box;}
+.trrsw .trrsw-l{display:flex;flex-wrap:wrap;align-items:center;gap:var(--trrsw-gap,6px);position:static;list-style:none;width:auto;height:auto;max-height:none;min-width:0;margin:0;padding:0;border:0;background:none;box-shadow:none;opacity:1;visibility:visible;transform:none;}
+.trrsw .trrsw-i{display:block;position:static;list-style:none;width:auto;max-width:100%;min-width:0;margin:0;padding:0;border:0;background:none;float:none;line-height:inherit;}
+.trrsw .trrsw-i::before,.trrsw .trrsw-i::after,.trrsw .trrsw-i::marker,.trrsw .trrsw-a::before,.trrsw .trrsw-a::after{content:none;}
+.trrsw .trrsw-a{display:inline-flex;position:relative;align-items:center;justify-content:center;gap:8px;width:auto;max-width:100%;height:auto;min-height:0;margin:0;padding:calc(7px*var(--trrsw-p,1)) calc(13px*var(--trrsw-p,1));border:0;border-radius:var(--trrsw-r,6px);background:none;box-shadow:none;font:inherit;letter-spacing:inherit;text-transform:inherit;text-decoration:none;text-shadow:none;white-space:nowrap;color:var(--trrsw-text,var(--trrsw-auto,inherit));opacity:1;cursor:pointer;}
+.trrsw .trrsw-a:hover{color:var(--trrsw-hov,var(--trrsw-hovd,var(--trrsw-text,var(--trrsw-auto,inherit))));background:var(--trrsw-hbg,rgba(127,127,127,.14));text-decoration:none;}
+.trrsw .trrsw-a[aria-current]{color:var(--trrsw-cur,var(--trrsw-curd,var(--trrsw-text,var(--trrsw-auto,inherit))));background:var(--trrsw-cbg,rgba(127,127,127,.2));font-weight:600;}
+.trrsw .trrsw-a:focus-visible,.trrsw .trrsw-b:focus-visible,.trrsw .trrsw-x:focus-visible{outline:2px solid currentColor;outline-offset:2px;}
+.trrsw .trrsw-f{display:inline-flex;flex:0 0 auto;align-items:center;justify-content:center;width:var(--trrsw-fl,var(--trrsw-fd,22px));height:calc(var(--trrsw-fl,var(--trrsw-fd,22px))*2/3);margin:0;padding:0;overflow:hidden;border-radius:2px;box-shadow:0 0 0 1px rgba(127,127,127,.28);font-size:calc(var(--trrsw-fl,var(--trrsw-fd,22px))*.72);line-height:1;}
+.trrsw .trrsw-f svg,.trrsw .trrsw-f img{display:block;flex:0 0 auto;width:auto;height:100%;max-width:none;margin:0;padding:0;border-radius:0;}
+.trrsw-flag-rounded .trrsw-f{border-radius:4px;}
+.trrsw-flag-square .trrsw-f,.trrsw-flag-circle .trrsw-f{height:var(--trrsw-fl,var(--trrsw-fd,22px));}
+.trrsw-flag-circle .trrsw-f{border-radius:50%;}
+.trrsw .trrsw-t{display:inline-flex;align-items:baseline;gap:.45em;min-width:0;margin:0;padding:0;color:inherit;font:inherit;}
+.trrsw .trrsw-n,.trrsw .trrsw-n2,.trrsw .trrsw-c{display:inline-block;min-width:0;margin:0;padding:0;color:inherit;font-family:inherit;}
+.trrsw .trrsw-n2{font-size:.88em;font-weight:400;opacity:.75;}
+.trrsw .trrsw-c{text-transform:uppercase;letter-spacing:.02em;}
+.trrsw .trrsw-t+.trrsw-c{font-size:.84em;font-weight:400;opacity:.72;}
+.trrsw .trrsw-sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;border:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap;}
+.trrsw.trrsw [hidden]{display:none;}
+.trrsw-float .trrsw-k-inline{width:max-content;max-height:60vh;overflow:auto;padding:5px;border:var(--trrsw-bw,1px) solid var(--trrsw-bd,rgba(127,127,127,.3));border-radius:min(var(--trrsw-r,12px),22px);background:var(--trrsw-bg,#fff);color:var(--trrsw-text,#1f2937);box-shadow:0 6px 20px rgba(0,0,0,.16);}
+.trrsw-float .trrsw-k-inline .trrsw-a{color:var(--trrsw-text,#1f2937);}
+.trrsw-float{position:fixed;z-index:99990;box-sizing:border-box;width:max-content;max-width:calc(100vw - 24px);margin:0;}
+.trrsw-pos-bottom-right{right:16px;bottom:max(16px,env(safe-area-inset-bottom,0px));}
+.trrsw-pos-bottom-left{left:16px;bottom:max(16px,env(safe-area-inset-bottom,0px));}
+.trrsw-pos-top-right{right:16px;top:16px;}
+.trrsw-pos-top-left{left:16px;top:16px;}
+.admin-bar .trrsw-pos-top-right,.admin-bar .trrsw-pos-top-left{top:62px;}
+.trrsw-away{opacity:0;pointer-events:none;}
+.trrsw-foot{display:flex;justify-content:center;box-sizing:border-box;width:100%;max-width:1200px;margin:0 auto;padding:18px 16px;}
+.trrsw-foot-left{justify-content:flex-start;}
+.trrsw-foot-right{justify-content:flex-end;}
+.trrsw-foot>*{min-width:0;max-width:100%;}
+@media(max-width:782.98px){.trrsw .trrsw-a{min-height:44px;min-width:44px;}.trrsw-wide{display:none;}.trrsw-only-phone{display:block;}}
+@media(min-width:783px){.trrsw-narrow{display:none;}.trrsw-only-phone{display:none;}}
+@media(pointer:coarse){.trrsw .trrsw-a{min-height:44px;min-width:44px;}}
+@media(prefers-reduced-motion:no-preference){.trrsw .trrsw-a,.trrsw .trrsw-b{transition:background-color .15s ease,color .15s ease,border-color .15s ease,transform .15s ease;}}
+@media(prefers-reduced-motion:reduce){.trrsw *{transition:none;animation:none;}}
+@media(prefers-reduced-motion:no-preference){.trrsw-fx-lift .trrsw-a:hover{transform:translateY(-2px);}.trrsw-fx-grow .trrsw-a:hover{transform:scale(1.05);}}
+.trrsw-fx-underline .trrsw-a:hover .trrsw-n,.trrsw-fx-underline .trrsw-a:hover .trrsw-c{text-decoration:underline;text-underline-offset:.3em;}

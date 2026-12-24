@@ -75,6 +75,7 @@ class ModelWatch {
 			'anthropic'  => 'claude-haiku-4-5',
 			'deepseek'   => \TranslateRocket\Providers\DeepSeekProvider::MODELS[0],
 			'qwen'       => \TranslateRocket\Providers\QwenProvider::MODELS[0],
+			'zai'        => Providers\ZaiProvider::FREE_MODELS[0],
 		);
 		return $all[ $id ] ?? '';
 	}
@@ -182,8 +183,15 @@ class ModelWatch {
 				if ( $old === ( $state['hold'][ $id ] ?? '' ) ) {
 					continue;
 				}
+				if ( $provider instanceof Providers\ZaiProvider ) {
+					// Its list may leave out the free models: the model itself is asked before anything is said or changed.
+					if ( ! $provider->gone( $old ) ) {
+						continue;
+					}
+					$lists['answers'] = array_values( array_filter( self::pick( $id, $old, $lists ), static function ( $m ) use ( $provider ) { return ! $provider->gone( $m ); } ) );
+				}
 				$answer = 'Not in the list of models this key can use (' . count( $lists['all'] ) . ' listed).';
-				$new    = self::pick( $id, $old, $lists );
+				$new    = $lists['answers'] ?? self::pick( $id, $old, $lists );
 				if ( ! empty( $new ) ) {
 					self::switched( $provider, $old, $saved, $new[0], $answer );
 				} else {
@@ -272,6 +280,10 @@ class ModelWatch {
 	 * @return string[]
 	 */
 	public static function pick( string $id, string $old, array $lists ): array {
+		if ( Providers\ZaiProvider::ID === $id ) {
+			// Its other models are billed: only a free one ever takes the place of another by itself.
+			return array_values( array_diff( Providers\ZaiProvider::FREE_MODELS, array( $old ) ) );
+		}
 		$rec   = self::recommended( $id );
 		$all   = (array) ( $lists['all'] ?? array() );
 		$offer = array_values( array_diff( (array) ( $lists['list'] ?? array() ), array( $old ) ) );
@@ -632,6 +644,9 @@ class ModelWatch {
 					'<strong>' . esc_html( $label ) . '</strong>',
 					$code( (string) ( $event['model'] ?? '' ) ) // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in $code.
 				);
+				if ( Providers\ZaiProvider::ID === $id ) {
+					echo ' ' . esc_html__( 'The other models of Z.ai are paid, so none was chosen for you.', 'translate-rocket' );
+				}
 			} else {
 				printf(
 					/* translators: 1: provider name (e.g. Groq), 2: the retired AI model, 3: the model used instead. */

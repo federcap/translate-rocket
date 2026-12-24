@@ -29,6 +29,13 @@ class Slugs {
 	const OLD_ANY = 'trrocket_slug_old_any';
 
 	/**
+	 * True while set() writes: what is refused to a plugin that duplicates pages (CopiedMeta) is allowed here.
+	 *
+	 * @var bool
+	 */
+	public static $writing = false;
+
+	/**
 	 * Get the translated slug for a post + language ('' if none).
 	 */
 	public static function get( int $post_id, string $lang ): string {
@@ -151,7 +158,8 @@ class Slugs {
 		if ( $post_id <= 0 ) {
 			return;
 		}
-		$slug = self::clean( $slug, $lang );
+		$slug          = self::clean( $slug, $lang );
+		self::$writing = true;
 		// 1.8.38 (10/11/2026, an address changed by hand in the visual editor: the one of before answered 404):
 		// the address it had until now is kept, and leads to the new one with a 301.
 		$before = (string) get_post_meta( $post_id, self::META_PREFIX . $lang, true );
@@ -176,6 +184,7 @@ class Slugs {
 			update_post_meta( $post_id, self::META_PREFIX . $lang, $slug );
 			delete_post_meta( $post_id, self::OLD_PREFIX . $lang, $slug ); // back to an address it had before
 		}
+		self::$writing = false;
 	}
 
 	/**

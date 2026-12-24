@@ -198,7 +198,8 @@
 	} );
 
 	function soloTendina() {
-		var tendina = el( 'sw_type' ) && 'dropdown' === el( 'sw_type' ).value;
+		var scelto  = document.querySelector( '[name="sw_design"]:checked' );
+		var tendina = ( el( 'sw_type' ) && 'dropdown' === el( 'sw_type' ).value ) || !! ( scelto && scelto.value ); // 23/12/2026: the ready designs open too
 		SOLO_TENDINA.forEach( function ( id ) {
 			var e = el( id );
 			if ( ! e ) { return; }
