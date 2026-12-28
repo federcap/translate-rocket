@@ -57,13 +57,13 @@ class Search {
 	}
 
 	/**
-	 * Option read by suggest.php, which runs without the rest of WordPress (SHORTINIT): the languages, their
+	 * Option read by QuickSuggest, which answers before the rest of WordPress starts: the languages, their
 	 * addresses and the searchable kinds of page. Written when the settings change and when the index is built.
 	 */
 	const LIGHT = 'trrocket_search_light';
 
 	/**
-	 * Refresh what suggest.php needs to know (18/10/2026: the suggestions took 2–7 s on a shared host, all of it
+	 * Refresh what QuickSuggest needs to know (18/10/2026: the suggestions took 2–7 s on a shared host, all of it
 	 * WordPress and the other plugins starting up — the search itself took a tenth of a second).
 	 */
 	public static function light_snapshot(): void {
@@ -76,7 +76,7 @@ class Search {
 			$bases[ $l ] = $router->language_base( $l );
 		}
 		// The kind of page («Product», «Page») in every language: the REST route gets it from the request's
-		// locale; suggest.php cannot, so each label is translated here through every loaded text domain.
+		// locale; QuickSuggest cannot, so each label is translated here through every loaded text domain.
 		$labels = array();
 		$tipi   = array();
 		foreach ( self::post_types() as $t ) {
@@ -266,7 +266,7 @@ class Search {
 		if ( ! $link ) {
 			return 0;
 		}
-		// The page itself, for suggest.php: it cannot ask WordPress for permalinks or post types.
+		// The page itself, for QuickSuggest: it cannot ask WordPress for permalinks or post types.
 		$tipo = get_post_type_object( $post->post_type );
 		$wpdb->replace(
 			self::posts_table(),

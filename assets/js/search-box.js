@@ -194,7 +194,7 @@
 			box.classList.remove( 'trrocket-search--loading' );
 		};
 		var dati = 'q=' + encodeURIComponent( q ) + '&lang=' + encodeURIComponent( box.getAttribute( 'data-lang' ) || '' ) + '&types=' + encodeURIComponent( types ) + '&all=' + all + '&n=' + ( parseInt( box.getAttribute( 'data-count' ) || '6', 10 ) + 1 );
-		// 1.8.10: the light endpoint (suggest.php) answers in a fraction of the time of the REST one, because it
+		// 1.8.10: the quick answer (QuickSuggest) takes a fraction of the time of the REST one, because it
 		// starts only a slice of WordPress. If a host blocks it, or it errs, the REST one takes over for the visit.
 		var leggero = box.getAttribute( 'data-light' );
 		var usaLeggero = leggero && ! window.trrNoLight;

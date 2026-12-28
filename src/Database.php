@@ -361,7 +361,7 @@ class Database {
 		) {$charset};";
 
 		// The pages of the search index (8, 1.8.10): address, title and kind of every indexed page, so the light
-		// suggestions endpoint (suggest.php, loaded with SHORTINIT) can answer without WordPress's permalinks.
+		// suggestions (Frontend/QuickSuggest) can answer without WordPress's permalinks.
 		$posts     = \TranslateRocket\Frontend\Search::posts_table();
 		$sql_posts = "CREATE TABLE {$posts} (
 			post_id BIGINT UNSIGNED NOT NULL,

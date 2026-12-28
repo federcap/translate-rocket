@@ -1760,6 +1760,72 @@ class Router {
 	}
 
 	/**
+	 * 28/12/2026 (defendrocket.com, permalinks «/blog/%postname%/»: /it/funzionalita/ → 404): when the structure starts
+	 * with a name, a category, a tag or an author, WordPress checks that a page exists before it accepts a page address.
+	 * A translated address is no page it knows, so the request arrives as «error 404», or as a category or an author
+	 * that does not exist. The path becomes a page name again, only if a page of the site is behind it.
+	 *
+	 * @param array $query_vars Parsed query vars.
+	 * @return array
+	 */
+	private function page_behind_verbose_rules( array $query_vars ): array {
+		global $wp, $wp_rewrite;
+		if ( ! is_object( $wp ) || ! is_object( $wp_rewrite ) || empty( $wp_rewrite->use_verbose_page_rules ) ) {
+			return $query_vars;
+		}
+		$persa = '404' === (string) ( $query_vars['error'] ?? '' );
+		if ( ! $persa && empty( $query_vars['pagename'] ) && empty( $query_vars['attachment'] ) ) {
+			if ( ! empty( $query_vars['category_name'] ) ) {
+				$persa = ! term_exists( basename( (string) $query_vars['category_name'] ), 'category' );
+			} elseif ( ! empty( $query_vars['tag'] ) ) {
+				$persa = ! term_exists( (string) $query_vars['tag'], 'post_tag' );
+			} elseif ( ! empty( $query_vars['author_name'] ) ) {
+				$persa = ! get_user_by( 'slug', (string) $query_vars['author_name'] );
+			}
+		}
+		if ( ! $persa || $this->old_term ) {
+			return $query_vars;
+		}
+		// /funktionen/brandmauer/ read as the post «brandmauer» of the category «funktionen»: a post called so comes first
+		$articolo = empty( $query_vars['name'] ) ? 0 : Slugs::resolve( (string) $query_vars['name'], $this->current_language(), array( 'post' ) );
+		if ( $articolo && 'post' === get_post_type( $articolo ) ) {
+			return $query_vars;
+		}
+		$lingua   = $this->current_language();
+		$percorso = trim( (string) preg_replace( '#^' . preg_quote( $lingua, '#' ) . '/#', '', trim( (string) $wp->request, '/' ) . '/' ), '/' );
+		$in_piu   = array();
+		// the second page of a list, or of a text split in pages
+		if ( preg_match( '#^(.+?)/' . preg_quote( (string) $wp_rewrite->pagination_base, '#' ) . '/(\d+)$#', $percorso, $m ) ) {
+			$percorso = $m[1];
+			$in_piu   = array( 'paged' => $m[2] );
+		} elseif ( preg_match( '#^(.+?)/(\d+)$#', $percorso, $m ) ) {
+			$percorso = $m[1];
+			$in_piu   = array( 'page' => $m[2] );
+		}
+		$segs = explode( '/', $percorso );
+		if ( '' === $percorso || count( $segs ) > 10 ) {
+			return $query_vars;
+		}
+		$ultimo = (string) end( $segs );
+		$id     = Slugs::resolve( $ultimo, $lingua, array( 'page' ) );
+		$id     = $id ? $id : Slugs::resolve_old( $ultimo, $lingua );
+		if ( ! $id || 'page' !== get_post_type( $id ) ) {
+			// the page keeps its own address but a parent is translated
+			$veri = array();
+			foreach ( $segs as $seg ) {
+				$pid    = Slugs::resolve( $seg, $lingua, array( 'page' ) );
+				$veri[] = $pid && 'page' === get_post_type( $pid ) ? (string) get_post_field( 'post_name', $pid ) : $seg;
+			}
+			if ( $veri === $segs || ! get_page_by_path( implode( '/', $veri ) ) ) {
+				return $query_vars;
+			}
+		}
+		unset( $query_vars['error'], $query_vars['name'], $query_vars['category_name'], $query_vars['tag'], $query_vars['author_name'], $query_vars['paged'], $query_vars['page'] );
+		$query_vars['pagename'] = $percorso;
+		return array_merge( $query_vars, $in_piu );
+	}
+
+	/**
 	 * Resolve an incoming translated slug back to the real post.
 	 *
 	 * @param array $query_vars Parsed query vars.
@@ -1821,6 +1887,8 @@ class Router {
 				}
 			}
 		}
+
+		$query_vars = $this->page_behind_verbose_rules( $query_vars );
 
 		$slug = '';
 		if ( ! empty( $query_vars['pagename'] ) ) {
