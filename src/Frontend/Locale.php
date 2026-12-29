@@ -93,6 +93,47 @@ class Locale {
 		self::$active = true;
 		add_filter( 'determine_locale', array( $this, 'filter' ), 20 );
 		add_filter( 'locale', array( $this, 'filter' ), 20 );
+		add_filter( 'option_woocommerce_brand_permalink', array( $this, 'brand_base' ), 20 );
+		add_filter( 'default_option_woocommerce_brand_permalink', array( $this, 'brand_base' ), 20 );
+	}
+
+	/**
+	 * WooCommerce: the base of the brand addresses, when the owner typed none in Settings → Permalinks.
+	 *
+	 * WooCommerce then takes the word «brand» in the language of the REQUEST: on /de/ links and canonical said
+	 * /de/Marke/…, on /en/ /en/brand/… (404), while WordPress only knows the base its rules were built with; and rules
+	 * rebuilt during a German visit left the Spanish brands on a 404 (ticket 53, 28/12/2026). The base is one for every
+	 * language: the one in the saved rules or, while they are being rebuilt, the word in the site's language.
+	 *
+	 * @param mixed $base The saved base.
+	 * @return mixed
+	 */
+	public function brand_base( $base ) {
+		if ( is_string( $base ) && '' !== $base ) {
+			return $base;
+		}
+		if ( empty( Plugin::instance()->router()->secondary_languages() ) ) {
+			return $base;
+		}
+		$rules = get_option( 'rewrite_rules' );
+		if ( is_array( $rules ) && $rules ) {
+			$rule = array_search( 'index.php?product_brand=$matches[1]', $rules, true );
+			if ( is_string( $rule ) && preg_match( '#^([^()\\[\\]?*+]+)/\\(#', $rule, $m ) ) {
+				return $m[1];
+			}
+		}
+		// Only while the rules are missing: the word in the site's own language, whatever the page's is.
+		// Read from the setting: get_locale() answers from a global that WordPress filled with the page's language.
+		$site = is_multisite() ? get_option( 'WPLANG', get_site_option( 'WPLANG' ) ) : get_option( 'WPLANG' );
+		if ( ! is_string( $site ) || '' === $site ) {
+			$site = defined( 'WPLANG' ) && '' !== (string) WPLANG ? (string) WPLANG : 'en_US';
+		}
+		$switched = switch_to_locale( $site );
+		$word            = __( 'brand', 'woocommerce' ); // phpcs:ignore WordPress.WP.I18n.TextDomainMismatch -- WooCommerce's own word, as it reads it.
+		if ( $switched ) {
+			restore_previous_locale();
+		}
+		return $word;
 	}
 
 	/**

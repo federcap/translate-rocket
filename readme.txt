@@ -5,7 +5,7 @@ Tags: translate, translation, multilingual, language, woocommerce
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.10.1
+Stable tag: 1.10.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -241,6 +241,11 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 
 == Changelog ==
 
+= 1.10.2 =
+* Fix: WooCommerce brands: when the base of the brand addresses is left empty in Settings → Permalinks, WooCommerce wrote it in the language of the page. Links and canonical of the translated brand pages could point to an address that does not exist, and in some cases the brand pages answered «page not found» in every language. The base is now the same in all languages.
+* Fix: with Rank Math or Yoast SEO, a canonical typed by hand with the address of the page itself was printed unchanged on its translations, which told Google they were copies. Each translation now has its own address. A canonical that points to another page stays as you typed it.
+* Improved: «Translate my site» with the translator built into the browser tries again when the site gives a temporary error, instead of stopping.
+
 = 1.10.1 =
 * Fix: with permalinks that start with a prefix, a category or an author (for example /blog/%postname%/), pages with a translated address answered «page not found». Child pages, the page of the posts and texts split in pages are covered too. Posts were not affected.
 * Improved: the suggestions of the search box are now answered inside WordPress, without a separate file.
@@ -345,6 +350,9 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 * Fix: «Translate my site» could stop with «HTTP 500» on hosts that give PHP 30 seconds and do not let plugins ask for more, when the free engine answered slowly. Each step now stays inside the time the host allows, and the free engine stops between one sentence and the next when the step is over. The error report also says which step failed.
 
 == Upgrade Notice ==
+
+= 1.10.2 =
+Fixes the addresses of WooCommerce brands on translated pages and, with Rank Math or Yoast SEO, a canonical typed by hand that made translations look like copies.
 
 = 1.10.1 =
 Fixes pages with a translated address that answered «page not found» when the permalinks start with a prefix, a category or an author.

@@ -419,10 +419,20 @@
 
 	// Sentences a language had to do when it started: the languages still to come have about as many (same site).
 	var perLang = 0;
+	// 28/12/2026 (error report 1453, «HTTP 500 (browser_store)» after 7,396 sentences): one bad answer of the site ended
+	// the whole run in the browser, while onServer() has always tried again. Same patience here: 5 more tries (15 for a
+	// network error), and «Stop» still ends the wait. A site that refuses the request (4xx) is not asked again.
+	function postAgain( data, retry ) {
+		return post( data ).catch( function ( e ) {
+			var no = ! e || STOP === e.message || /^HTTP 4/.test( e.message || '' );
+			if ( no || retry >= ( isNet( e ) ? 15 : 5 ) ) { throw e; }
+			return wait( Math.min( 60, 10 * ( retry + 1 ) ) ).then( gate ).then( function () { return postAgain( data, retry + 1 ); } );
+		} );
+	}
 	function inBrowser( l, tr, share, after ) {
 		var tried = {}, seen = 0, total = Math.max( 1, l.missing ), since = Date.now();
 		function round() {
-			return post( { action: 'trrocket_browser_pending', nonce: C.brNonce, lang: l.code, first: seen ? '' : '1' } ).then( function ( j ) {
+			return postAgain( { action: 'trrocket_browser_pending', nonce: C.brNonce, lang: l.code, first: seen ? '' : '1' }, 0 ).then( function ( j ) {
 				var d = ( j && j.data ) || {};
 				guard( d );
 				var items =( d.items || [] ).filter( function ( it ) { return ! Object.prototype.hasOwnProperty.call( tried, it.text ); } );
@@ -453,7 +463,9 @@
 					} );
 				}, Promise.resolve() ).catch( function ( e ) { halt = e; } ).then( function () {
 					// on Stop too: what the browser has translated so far is saved before stopping
-					return out.length ? post( { action: 'trrocket_browser_store', nonce: C.brNonce, lang: l.code, items: JSON.stringify( out ) } ) : null;
+					if ( ! out.length ) { return null; }
+					var save = { action: 'trrocket_browser_store', nonce: C.brNonce, lang: l.code, items: JSON.stringify( out ) };
+					return halt ? post( save ) : postAgain( save, 0 );
 				} ).then( function () {
 					if ( halt ) { throw halt; }
 					return round();

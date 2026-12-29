@@ -53,6 +53,33 @@ class Seo {
 		// English page then declared the Dutch one as its canonical. On a translated page Yoast builds what it needs for
 		// that request and saves nothing; the next visit in the site's language saves the right address.
 		add_filter( 'wpseo_should_save_indexable', array( $this, 'yoast_save_only_in_site_language' ), 20 );
+		// A canonical typed by hand that is just the page's own address (28/12/2026, ticket 53).
+		add_filter( 'rank_math/frontend/canonical', array( $this, 'own_canonical' ), 20 );
+		add_filter( 'wpseo_canonical', array( $this, 'own_canonical' ), 20 );
+		add_filter( 'wpseo_opengraph_url', array( $this, 'own_canonical' ), 20 );
+	}
+
+	/**
+	 * Rank Math and Yoast: the owner typed the page's OWN address in the canonical box. In the site's language that says
+	 * «this page is the original»; printed as it is on /de/ it told Google that the German page is a copy of the Spanish
+	 * one. On a translated page it becomes that page's address. A canonical that points elsewhere is theirs: untouched.
+	 *
+	 * @param mixed $url The canonical the SEO plugin is about to print.
+	 * @return mixed
+	 */
+	public function own_canonical( $url ) {
+		if ( ! is_string( $url ) || '' === $url || ! $this->translated_front_page() ) {
+			return $url;
+		}
+		$router = Plugin::instance()->router();
+		$bare   = static function ( $u ) {
+			return untrailingslashit( (string) preg_replace( '#^https?://#i', '', (string) $u ) );
+		};
+		if ( $bare( $url ) !== $bare( $router->url_for_language( $router->default_language(), false ) ) ) {
+			return $url;
+		}
+		$here = $this->here();
+		return '' !== $here ? $here : $url;
 	}
 
 	/**
