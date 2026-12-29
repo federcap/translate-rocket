@@ -71,6 +71,11 @@
 		return false;
 	}
 
+	// The site's «Exclude selectors», codes and people's names (a selector the browser does not understand is left out).
+	var SEL = ( cfg.sel || [] ).filter( function ( s ) {
+		try { document.createDocumentFragment().querySelector( s ); return true; } catch ( e ) { return false; }
+	} ).join( ',' );
+
 	// Whether a node lives inside something we must never touch.
 	function skip( node ) {
 		var el = node.nodeType === 3 ? node.parentNode : node;
@@ -79,6 +84,9 @@
 				return true;
 			}
 			if ( el.id === 'wpadminbar' || el.id === 'trrocket-ve-bar' ) {
+				return true;
+			}
+			if ( SEL && el.matches && el.matches( SEL ) ) {
 				return true;
 			}
 			// The visual editor's own popups/panels are chrome, not page content:

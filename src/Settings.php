@@ -134,6 +134,7 @@ class Settings {
 			'exclude_paths'            => array(),
 			'exclude_selectors'        => array(),
 			'exclude_strings'          => array(),
+			'review_note'              => false, // 29/12/2026: «Translated automatically · Show original» under the reviews
 			'ai_daily_limit'           => 0,
 			'ai_batch'                 => 0, // sentences per request: 0 = each provider's own size.
 			'translated_search'        => true, // the site search finds pages by their translated text (14/10/2026)

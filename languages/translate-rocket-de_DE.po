@@ -11083,3 +11083,15 @@ msgstr "Farbe des Codes"
 
 msgid "DeepL: the characters of your plan are used up (quota exceeded). A monthly plan starts again with its next period; the free characters of newer accounts are given once and do not renew."
 msgstr "DeepL: Die Zeichen Ihres Tarifs sind aufgebraucht (quota exceeded). Ein Monatstarif beginnt mit dem nächsten Zeitraum neu; die kostenlosen Zeichen neuerer Konten gibt es nur einmal, sie erneuern sich nicht."
+
+#: src/Admin/Admin.php
+msgid "Reviews and comments"
+msgstr "Bewertungen und Kommentare"
+
+#: src/Admin/Admin.php
+msgid "Show “Translated automatically” and “Show original” under translated reviews"
+msgstr "„Automatisch übersetzt“ und „Original anzeigen“ unter übersetzten Bewertungen anzeigen"
+
+#: src/Admin/Admin.php
+msgid "The names of the people who write reviews and comments are never translated. With this option, a small line under each translated review says that it was translated automatically, and a button shows the original words. A translation you corrected yourself only gets the button. It works with WordPress comments, WooCommerce, Site Reviews and Customer Reviews for WooCommerce."
+msgstr "Die Namen der Personen, die Bewertungen und Kommentare schreiben, werden nie übersetzt. Mit dieser Option steht unter jeder übersetzten Bewertung eine kleine Zeile, dass sie automatisch übersetzt wurde, und eine Schaltfläche zeigt den Originaltext. Eine Übersetzung, die Sie selbst korrigiert haben, bekommt nur die Schaltfläche. Funktioniert mit WordPress-Kommentaren, WooCommerce, Site Reviews und Customer Reviews for WooCommerce."

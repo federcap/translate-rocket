@@ -11889,3 +11889,15 @@ msgstr "二维码的颜色"
 
 msgid "DeepL: the characters of your plan are used up (quota exceeded). A monthly plan starts again with its next period; the free characters of newer accounts are given once and do not renew."
 msgstr "DeepL:您套餐中的字符已用完(quota exceeded)。月度套餐会在下一周期重新开始;较新账户的免费字符只赠送一次,不会续期。"
+
+#: src/Admin/Admin.php
+msgid "Reviews and comments"
+msgstr "评价和评论"
+
+#: src/Admin/Admin.php
+msgid "Show “Translated automatically” and “Show original” under translated reviews"
+msgstr "在已翻译的评价下方显示“自动翻译”和“显示原文”"
+
+#: src/Admin/Admin.php
+msgid "The names of the people who write reviews and comments are never translated. With this option, a small line under each translated review says that it was translated automatically, and a button shows the original words. A translation you corrected yourself only gets the button. It works with WordPress comments, WooCommerce, Site Reviews and Customer Reviews for WooCommerce."
+msgstr "撰写评价和评论的人的姓名永远不会被翻译。启用此选项后，每条已翻译的评价下方会有一小行文字说明它是自动翻译的，并有一个按钮可显示原文。您自己修改过的翻译只显示按钮。适用于 WordPress 评论、WooCommerce、Site Reviews 和 Customer Reviews for WooCommerce。"

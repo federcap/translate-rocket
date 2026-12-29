@@ -1,0 +1,5 @@
+.trrocket-rn{display:flex;flex:0 0 100%;width:100%;flex-wrap:wrap;align-items:center;gap:.25em .75em;margin:.4em 0 .8em;font-size:.85em;line-height:1.5}
+.trrocket-rn-auto{opacity:.75}
+.trrocket-rn button.trrocket-rn-btn{appearance:none;width:auto;min-height:24px;margin:0;padding:.15em 0;border:0;background:none;box-shadow:none;color:inherit;font:inherit;letter-spacing:normal;text-transform:none;text-decoration:underline;cursor:pointer}
+.trrocket-rn button.trrocket-rn-btn:hover{background:none;color:inherit;text-decoration:none}
+.trrocket-rn button.trrocket-rn-btn:focus-visible{outline:2px solid currentColor;outline-offset:2px}

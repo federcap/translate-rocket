@@ -12666,3 +12666,15 @@ msgstr ""
 #: assets/js/countdown-block.js
 msgid "Choose the date and time in the panel on the side."
 msgstr ""
+
+#: src/Admin/Admin.php
+msgid "Reviews and comments"
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "Show “Translated automatically” and “Show original” under translated reviews"
+msgstr ""
+
+#: src/Admin/Admin.php
+msgid "The names of the people who write reviews and comments are never translated. With this option, a small line under each translated review says that it was translated automatically, and a button shows the original words. A translation you corrected yourself only gets the button. It works with WordPress comments, WooCommerce, Site Reviews and Customer Reviews for WooCommerce."
+msgstr ""

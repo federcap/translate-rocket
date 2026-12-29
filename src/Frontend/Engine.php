@@ -1654,7 +1654,7 @@ class Engine {
 		}
 
 		// User-configured CSS selectors to leave untranslated.
-		$extra = NoTranslate::xpath_skip();
+		$extra = NoTranslate::xpath_skip( $html );
 		if ( '' !== $extra ) {
 			$skip    .= ' or ' . $extra;
 			$skip_el .= ' or ' . $extra;
@@ -1735,6 +1735,19 @@ class Engine {
 				$schema_texts[ $token ] = Schema::strings( $this->raw_blocks[ $token ] );
 			}
 		}
+		// The text of the reviews (29/12/2026: the review read in Italian on the page was described to Google in
+		// English). Looked up only, never filed: the page that shows the review files it, as the visitor reads it.
+		$review_texts = array();
+		if ( $this->is_secondary ) {
+			foreach ( $this->schema_tokens as $token ) {
+				if ( isset( $this->raw_blocks[ $token ] ) && false !== strpos( $this->raw_blocks[ $token ], 'reviewBody' ) ) {
+					foreach ( Schema::review_paragraphs( $this->raw_blocks[ $token ] ) as $text ) {
+						// WordPress prints a comment with curly quotes; the structured data keeps the straight ones.
+						$review_texts[ $text ] = trim( html_entity_decode( wptexturize( $text ), ENT_QUOTES | ENT_HTML5, 'UTF-8' ) );
+					}
+				}
+			}
+		}
 		// Sentences a theme or plugin hands to its scripts (wp_localize_script).
 		$extra_texts = array();
 		foreach ( $this->extra_tokens as $token ) {
@@ -1762,6 +1775,10 @@ class Engine {
 						$candidates[] = $piece;
 					}
 				}
+			}
+			foreach ( $review_texts as $text => $printed ) {
+				$candidates[] = (string) $text;
+				$candidates[] = $printed;
 			}
 			foreach ( $extra_texts as $texts ) {
 				foreach ( $texts as $text ) {
@@ -1868,6 +1885,8 @@ class Engine {
 		// dalla traduzione). Se la traduzione non c'e' ancora, o i segnaposto non
 		// tornano, non si tocca niente: i pezzi vecchi restano e il visitatore vede
 		// quello che vedeva prima.
+		// «Show original» under the reviews: how they read before the translation (off unless the owner wants it).
+		$review_notes = $this->is_secondary && ! $editing && ReviewNote::on() ? ReviewNote::before( $xpath ) : array();
 		$unit_done = array();
 		foreach ( $units as $unit ) {
 			$src = $unit['src'];
@@ -1979,6 +1998,10 @@ class Engine {
 				$node->parentNode->replaceChild( $span, $node );
 				$changed = true;
 			}
+		}
+
+		if ( $review_notes && ReviewNote::after( $review_notes, (string) $this->current ) ) {
+			$changed = true;
 		}
 
 		// ⚠️ Le frasi riscritte hanno sostituito i loro figli con delle COPIE: i nodi
@@ -2260,7 +2283,13 @@ class Engine {
 				}
 			}
 			if ( $this->is_secondary && isset( $this->raw_blocks[ $token ] ) ) {
-				$translated = Schema::translate( $this->raw_blocks[ $token ], $map, $this->current );
+				$known = $map;
+				foreach ( $review_texts as $text => $printed ) {
+					if ( empty( $known[ $text ] ) && ! empty( $known[ $printed ] ) ) {
+						$known[ $text ] = $known[ $printed ];
+					}
+				}
+				$translated = Schema::translate( $this->raw_blocks[ $token ], $known, $this->current );
 				if ( null !== $translated ) {
 					$this->raw_blocks[ $token ] = $translated;
 					$changed                    = true;

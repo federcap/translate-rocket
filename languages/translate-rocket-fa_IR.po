@@ -11930,3 +11930,15 @@ msgstr "رنگ کد"
 
 msgid "DeepL: the characters of your plan are used up (quota exceeded). A monthly plan starts again with its next period; the free characters of newer accounts are given once and do not renew."
 msgstr "DeepL: نویسه‌های طرح شما تمام شده است (quota exceeded). طرح ماهانه با دورهٔ بعدی از نو شروع می‌شود؛ نویسه‌های رایگان حساب‌های جدیدتر فقط یک بار داده می‌شوند و تمدید نمی‌شوند."
+
+#: src/Admin/Admin.php
+msgid "Reviews and comments"
+msgstr "نقدها و دیدگاه‌ها"
+
+#: src/Admin/Admin.php
+msgid "Show “Translated automatically” and “Show original” under translated reviews"
+msgstr "نمایش «ترجمهٔ خودکار» و «نمایش متن اصلی» زیر نقدهای ترجمه‌شده"
+
+#: src/Admin/Admin.php
+msgid "The names of the people who write reviews and comments are never translated. With this option, a small line under each translated review says that it was translated automatically, and a button shows the original words. A translation you corrected yourself only gets the button. It works with WordPress comments, WooCommerce, Site Reviews and Customer Reviews for WooCommerce."
+msgstr "نام کسانی که نقد و دیدگاه می‌نویسند هرگز ترجمه نمی‌شود. با این گزینه، زیر هر نقد ترجمه‌شده یک خط کوچک می‌گوید که به‌صورت خودکار ترجمه شده و یک دکمه متن اصلی را نشان می‌دهد. ترجمه‌ای که خودتان اصلاح کرده‌اید فقط دکمه را دارد. با دیدگاه‌های WordPress، WooCommerce، Site Reviews و Customer Reviews for WooCommerce کار می‌کند."

@@ -92,6 +92,8 @@ class DynamicContent {
 				'lang' => $lang,
 				'edit' => $editing,
 				'pre'  => (object) $this->preload( $lang ),
+				// 29/12/2026: the excluded selectors count for what the page loads later too.
+				'sel'  => array_values( array_unique( array_merge( \TranslateRocket\NoTranslate::selectors(), \TranslateRocket\NoTranslate::factory_selectors() ) ) ),
 			)
 		);
 		wp_enqueue_script( $handle );

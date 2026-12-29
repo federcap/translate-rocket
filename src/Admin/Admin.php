@@ -6382,6 +6382,7 @@ JS
 		$settings['exclude_paths']     = $lines( 'exclude_paths' );
 		$settings['exclude_selectors'] = $lines( 'exclude_selectors' );
 		$settings['exclude_strings']   = $lines( 'exclude_strings' );
+		$settings['review_note']       = ! empty( $_POST['review_note'] );
 
 		// Glossary: one "source = translation" list per target language.
 		$glossary = array();
@@ -6556,6 +6557,11 @@ JS
 							?>
 						</p>
 					<?php endif; ?>
+				</div>
+
+				<div class="trrocket-card" id="trr-review-note">
+					<h2><?php esc_html_e( 'Reviews and comments', 'translate-rocket' ); ?> <?php $this->info( __( 'The names of the people who write reviews and comments are never translated. With this option, a small line under each translated review says that it was translated automatically, and a button shows the original words. A translation you corrected yourself only gets the button. It works with WordPress comments, WooCommerce, Site Reviews and Customer Reviews for WooCommerce.', 'translate-rocket' ) ); ?></h2>
+					<label><input type="checkbox" name="review_note" value="1" <?php checked( ! empty( $settings['review_note'] ) ); ?> /> <?php esc_html_e( 'Show “Translated automatically” and “Show original” under translated reviews', 'translate-rocket' ); ?></label>
 				</div>
 
 				<?php

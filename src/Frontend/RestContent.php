@@ -228,7 +228,9 @@ class RestContent {
 			}
 			return $new;
 		}
-		if ( ! in_array( $key, self::CONTENT_KEYS, true ) || ! preg_match( '/\p{L}/u', $node ) ) {
+		// 29/12/2026: the reviews loaded after the page (Site Reviews' «load more», WooCommerce's reviews block) come as markup.
+		$review = in_array( $key, array( 'review', 'reviews' ), true ) && false !== strpos( $node, '<' );
+		if ( ( ! $review && ! in_array( $key, self::CONTENT_KEYS, true ) ) || ! preg_match( '/\p{L}/u', $node ) ) {
 			return $node;
 		}
 		$new = false !== strpos( $node, '<' ) ? Fragment::translate( $node, $lang ) : Fragment::text( $node, $lang );

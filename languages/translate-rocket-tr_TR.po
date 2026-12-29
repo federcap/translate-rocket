@@ -11930,3 +11930,15 @@ msgstr "Kodun rengi"
 
 msgid "DeepL: the characters of your plan are used up (quota exceeded). A monthly plan starts again with its next period; the free characters of newer accounts are given once and do not renew."
 msgstr "DeepL: planınızdaki karakterler tükendi (quota exceeded). Aylık plan bir sonraki dönemde yeniden başlar; yeni hesaplardaki ücretsiz karakterler yalnızca bir kez verilir ve yenilenmez."
+
+#: src/Admin/Admin.php
+msgid "Reviews and comments"
+msgstr "Değerlendirmeler ve yorumlar"
+
+#: src/Admin/Admin.php
+msgid "Show “Translated automatically” and “Show original” under translated reviews"
+msgstr "Çevrilen değerlendirmelerin altında “Otomatik olarak çevrildi” ve “Orijinalini göster” yazısını göster"
+
+#: src/Admin/Admin.php
+msgid "The names of the people who write reviews and comments are never translated. With this option, a small line under each translated review says that it was translated automatically, and a button shows the original words. A translation you corrected yourself only gets the button. It works with WordPress comments, WooCommerce, Site Reviews and Customer Reviews for WooCommerce."
+msgstr "Değerlendirme ve yorum yazan kişilerin adları asla çevrilmez. Bu seçenekle, çevrilen her değerlendirmenin altındaki küçük bir satır otomatik olarak çevrildiğini belirtir ve bir düğme orijinal metni gösterir. Kendi düzelttiğiniz bir çeviride yalnızca düğme görünür. WordPress yorumları, WooCommerce, Site Reviews ve Customer Reviews for WooCommerce ile çalışır."

@@ -76,21 +76,37 @@ class Fragment {
 			return $orig;
 		}
 
-		$texts = $xpath->query( './/text()[not(ancestor::script) and not(ancestor::style) and not(ancestor::textarea)]', $scope );
+		// What the page engine leaves alone is left alone here too (29/12/2026): the «do not translate» marks, the owner's
+		// excluded selectors, codes and people's names came back translated in anything loaded after the page.
+		$marks = "ancestor-or-self::*[@translate='no' or @data-no-translation or @data-wg-notranslate or @data-notranslate or contains(concat(' ',normalize-space(@class),' '),' notranslate ') or contains(concat(' ',normalize-space(@class),' '),' skiptranslate ')][not(self::html or self::body)]";
+		$extra = \TranslateRocket\NoTranslate::xpath_skip( $html );
+		$leave = 'not(' . $marks . ( '' !== $extra ? ' or ' . $extra : '' ) . ')';
+
+		$texts = $xpath->query( './/text()[not(ancestor::script) and not(ancestor::style) and not(ancestor::textarea) and ' . $leave . ']', $scope );
 		$nodes = $texts ? iterator_to_array( $texts ) : array();
 		$attrs = array();
 		foreach ( self::ATTRIBUTES as $attr ) {
-			$found = $xpath->query( './/*[@' . $attr . ']', $scope );
+			$found = $xpath->query( './/*[@' . $attr . '][' . $leave . ']', $scope );
 			foreach ( $found ? $found : array() as $el ) {
 				$attrs[] = array( $el, $attr );
 			}
 		}
-		$inputs = $xpath->query( ".//input[@value][translate(@type,'ABCDEFGHIJKLMNOPQRSTUVWXYZ','abcdefghijklmnopqrstuvwxyz')='submit' or translate(@type,'ABCDEFGHIJKLMNOPQRSTUVWXYZ','abcdefghijklmnopqrstuvwxyz')='button']", $scope );
+		$inputs = $xpath->query( ".//input[@value][translate(@type,'ABCDEFGHIJKLMNOPQRSTUVWXYZ','abcdefghijklmnopqrstuvwxyz')='submit' or translate(@type,'ABCDEFGHIJKLMNOPQRSTUVWXYZ','abcdefghijklmnopqrstuvwxyz')='button'][{$leave}]", $scope );
 		foreach ( $inputs ? $inputs : array() as $el ) {
 			$attrs[] = array( $el, 'value' );
 		}
 
-		$candidates = array();
+		// A sentence with a line break, a link or a bold word in it is known whole, as the page files it (29/12/2026: a
+		// review on two lines came back in the source language when it was loaded after the page).
+		$units = array();
+		foreach ( InlineText::units( $xpath, $marks . ( '' !== $extra ? ' or ' . $extra : '' ) ) as $el ) {
+			$src = InlineText::source( $el );
+			if ( '' !== $src ) {
+				$units[] = array( $el, $src );
+			}
+		}
+
+		$candidates = array_column( $units, 1 );
 		foreach ( $nodes as $node ) {
 			$candidates[] = trim( (string) $node->nodeValue );
 			// «Add to cart: “Blue mug”»: the quoted name may be known when the sentence is not.
@@ -117,6 +133,7 @@ class Fragment {
 		// (6/10/2026: a portfolio's second page, loaded by AJAX, linked «Read more» out of /en/).
 		$map = empty( $candidates ) ? array() : Strings::translate_texts( $candidates, $lang );
 
+		$notes   = ReviewNote::on() ? ReviewNote::before( $xpath, $scope ) : array();
 		$changed = false;
 		foreach ( $nodes as $node ) {
 			$val = (string) $node->nodeValue;
@@ -141,6 +158,15 @@ class Fragment {
 				$el->setAttribute( $attr, $new );
 				$changed = true;
 			}
+		}
+		// Last: the rewritten sentence is made of copies of its elements, which must carry the attributes translated above.
+		foreach ( $units as $unit ) {
+			if ( ! empty( $map[ $unit[1] ] ) && $map[ $unit[1] ] !== $unit[1] && InlineText::apply( $unit[0], $map[ $unit[1] ] ) ) {
+				$changed = true;
+			}
+		}
+		if ( $notes ) {
+			ReviewNote::after( $notes, $lang );
 		}
 		// Internal links: to the same language as the page that asked (the home_url
 		// filter stays off on admin-ajax, so they arrived in the source language).

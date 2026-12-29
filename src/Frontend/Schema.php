@@ -116,6 +116,97 @@ class Schema {
 	}
 
 	/**
+	 * The paragraphs of every «reviewBody», written the way the page's own sentences are filed (see paragraphs()).
+	 *
+	 * @param string $json Script body.
+	 * @return string[]
+	 */
+	public static function review_paragraphs( string $json ): array {
+		$data = self::decode( $json );
+		$out  = array();
+		if ( null !== $data ) {
+			array_walk_recursive(
+				$data,
+				static function ( $value, $key ) use ( &$out ) {
+					if ( 'reviewBody' === $key && is_string( $value ) ) {
+						foreach ( self::paragraphs( $value ) as $p ) {
+							$out[] = $p;
+							// Site Reviews prints every line as a paragraph of its own: its lines are sentences by themselves.
+							foreach ( self::lines( $p ) as $line ) {
+								$out[] = $line;
+							}
+						}
+					}
+				}
+			);
+		}
+		return array_values( array_unique( $out ) );
+	}
+
+	/**
+	 * A review as WordPress shows it: a paragraph per blank line, a <br> per line inside it. The page files
+	 * «first line<1/> second line», so the same key is built here. Text holding markup is left alone.
+	 *
+	 * @param string $value reviewBody.
+	 * @return string[]
+	 */
+	private static function paragraphs( string $value ): array {
+		if ( false !== strpos( $value, '<' ) || strlen( $value ) > self::MAX_LENGTH * 4 ) {
+			return array();
+		}
+		$out = array();
+		foreach ( (array) preg_split( '/\R\s*\R/u', trim( $value ) ) as $p ) {
+			$key = '';
+			foreach ( (array) preg_split( '/\R/u', trim( (string) $p ) ) as $n => $line ) {
+				$key .= ( 0 === $n ? '' : '<' . $n . '/> ' ) . trim( (string) preg_replace( '/\s+/u', ' ', (string) $line ) );
+			}
+			if ( preg_match( '/\p{L}/u', $key ) ) {
+				$out[] = $key;
+			}
+		}
+		return $out;
+	}
+
+	/**
+	 * The lines of a paragraph made by paragraphs(), or none when it has a single one.
+	 *
+	 * @param string $p «first line<1/> second line».
+	 * @return string[]
+	 */
+	private static function lines( string $p ): array {
+		$lines = array_values( array_filter( array_map( 'trim', (array) preg_split( '#<\d+/>#', $p ) ), 'strlen' ) );
+		return count( $lines ) > 1 ? $lines : array();
+	}
+
+	/**
+	 * A review with every known paragraph translated, or null.
+	 *
+	 * @param string               $value reviewBody.
+	 * @param array<string,string> $map   Translations.
+	 */
+	private static function translate_review( string $value, array $map ): ?string {
+		$parts = self::paragraphs( $value );
+		$some  = false;
+		foreach ( $parts as $i => $p ) {
+			if ( isset( $map[ $p ] ) && '' !== $map[ $p ] && $map[ $p ] !== $p ) {
+				$parts[ $i ] = $map[ $p ];
+				$some        = true;
+			} elseif ( self::lines( $p ) ) {
+				$lines = self::lines( $p );
+				foreach ( $lines as $n => $line ) {
+					if ( isset( $map[ $line ] ) && '' !== $map[ $line ] && $map[ $line ] !== $line ) {
+						$lines[ $n ] = $map[ $line ];
+						$some        = true;
+					}
+				}
+				$parts[ $i ] = implode( "\n", $lines );
+			}
+			$parts[ $i ] = (string) preg_replace( '#\s*<\d+/>\s*#', "\n", $parts[ $i ] );
+		}
+		return $some ? implode( "\n\n", $parts ) : null;
+	}
+
+	/**
 	 * Translate a JSON-LD body.
 	 *
 	 * @param string               $json     Script body.
@@ -336,6 +427,12 @@ class Schema {
 				$html = self::translate_markup( $value, $map );
 				if ( null !== $html ) {
 					$node[ $key ] = $html;
+					$changed      = true;
+				}
+			} elseif ( 'reviewBody' === $key && is_string( $value ) ) {
+				$review = self::translate_review( $value, $map );
+				if ( null !== $review ) {
+					$node[ $key ] = $review;
 					$changed      = true;
 				}
 			} elseif ( in_array( $key, self::LIST_KEYS, true ) && ( is_string( $value ) || is_array( $value ) ) ) {

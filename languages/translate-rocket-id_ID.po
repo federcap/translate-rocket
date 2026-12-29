@@ -11889,3 +11889,15 @@ msgstr "Warna kode"
 
 msgid "DeepL: the characters of your plan are used up (quota exceeded). A monthly plan starts again with its next period; the free characters of newer accounts are given once and do not renew."
 msgstr "DeepL: karakter pada paket Anda sudah habis (quota exceeded). Paket bulanan dimulai lagi pada periode berikutnya; karakter gratis untuk akun yang lebih baru hanya diberikan sekali dan tidak diperbarui."
+
+#: src/Admin/Admin.php
+msgid "Reviews and comments"
+msgstr "Ulasan dan komentar"
+
+#: src/Admin/Admin.php
+msgid "Show “Translated automatically” and “Show original” under translated reviews"
+msgstr "Tampilkan “Diterjemahkan secara otomatis” dan “Tampilkan teks asli” di bawah ulasan yang diterjemahkan"
+
+#: src/Admin/Admin.php
+msgid "The names of the people who write reviews and comments are never translated. With this option, a small line under each translated review says that it was translated automatically, and a button shows the original words. A translation you corrected yourself only gets the button. It works with WordPress comments, WooCommerce, Site Reviews and Customer Reviews for WooCommerce."
+msgstr "Nama orang yang menulis ulasan dan komentar tidak pernah diterjemahkan. Dengan opsi ini, baris kecil di bawah setiap ulasan yang diterjemahkan menyatakan bahwa ulasan itu diterjemahkan secara otomatis, dan sebuah tombol menampilkan kata-kata aslinya. Terjemahan yang Anda koreksi sendiri hanya mendapat tombol. Berfungsi dengan komentar WordPress, WooCommerce, Site Reviews, dan Customer Reviews for WooCommerce."

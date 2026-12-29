@@ -236,6 +236,9 @@ final class HtmlWords {
 		$classes = array();
 		$ids     = array( 'wpadminbar' => true );
 		foreach ( array_merge( NoTranslate::factory_selectors(), NoTranslate::selectors() ) as $sel ) {
+			if ( preg_match( '/\s/', $sel ) ) {
+				continue; // two selectors («.comment-author .fn»): this walk knows single names only
+			}
 			$name = (string) preg_replace( '/[^A-Za-z0-9_-]/', '', ltrim( $sel, '.#' ) );
 			if ( '' === $name ) {
 				continue;

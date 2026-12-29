@@ -308,6 +308,8 @@ final class Plugin {
 			( new \TranslateRocket\Frontend\Explain() )->boot();
 			// «Suggest a better translation»: the button on translated pages, and its answers.
 			( new \TranslateRocket\Frontend\SuggestButton() )->boot();
+			// «Translated automatically · Show original» under the reviews (off until the owner turns it on).
+			( new \TranslateRocket\Frontend\ReviewNote() )->boot();
 			// Detect strings (admin) and replace them per language.
 			( new \TranslateRocket\Frontend\Engine() )->boot();
 			// Interface (menus, buttons, theme/plugin labels): use WordPress' own

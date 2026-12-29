@@ -79,10 +79,35 @@ class NoTranslate {
 		/**
 		 * Filters the selectors TranslateRocket never translates, whatever the settings say.
 		 *
-		 * @param string[] $selectors Simple selectors: tag, .class or #id.
+		 * @param string[] $selectors Simple selectors: tag, .class or #id, or two of them («.box .name»).
 		 */
-		return self::clean_list( apply_filters( 'trrocket_factory_exclude_selectors', array( '.sku' ) ) );
+		return self::clean_list( apply_filters( 'trrocket_factory_exclude_selectors', array_merge( array( '.sku' ), self::PERSON_SELECTORS ) ) );
 	}
+
+	/**
+	 * The name of who wrote a review or a comment (29/12/2026: «Mark Hill» became «Segna Collina» under his own review,
+	 * and every customer's name was filed among the sentences and sent to the engine): WooCommerce's product page,
+	 * its review blocks, WordPress' comment list and its comment block.
+	 */
+	const PERSON_SELECTORS = array(
+		'.woocommerce-review__author',
+		'.wc-block-components-review-list-item__author',
+		'.wc-block-review-list-item__author',
+		'.wp-block-woocommerce-product-review-author-name',
+		'.wp-block-comment-author-name',
+		'.comment-author .fn',
+		// Site Reviews
+		'.glsr-review-author',
+		'.glsr-review-avatar',
+		// Customer Reviews for WooCommerce: grid, slider, replies, questions and answers
+		'.reviewer .reviewer-name',
+		'.cr-reviewer-name-text',
+		'.cr-grid-reply-author-name',
+		'.cr-grid-reply-thumbnail',
+		'.cr-review-card .review-thumbnail',
+		'.cr-qna-list-q-author-b',
+		'.wp-block-avatar', // the photo: its alternative text is «Penny Brook Avatar»
+	);
 
 	/**
 	 * @return string[]
@@ -188,13 +213,23 @@ class NoTranslate {
 	 * XPath predicate fragment matching any element covered by the configured
 	 * selectors (for skipping in the engine), or '' if there are none. Selector
 	 * names are sanitized to [A-Za-z0-9_-] so they are safe to interpolate.
+	 *
+	 * @param string $html The page, when known: a class or id that is nowhere in it is left out (each one costs an
+	 *                     ancestor walk for every piece of text).
 	 */
-	public static function xpath_skip(): string {
+	public static function xpath_skip( string $html = '' ): string {
 		$parts = array();
 		foreach ( array_merge( self::factory_selectors(), self::selectors() ) as $sel ) {
+			// «.box .name»: an element of the second class inside one of the first.
+			if ( preg_match( '/^\.([A-Za-z0-9_-]+)\s+\.([A-Za-z0-9_-]+)$/', $sel, $two ) ) {
+				if ( '' === $html || ( false !== strpos( $html, $two[1] ) && false !== strpos( $html, $two[2] ) ) ) {
+					$parts[] = "ancestor-or-self::*[contains(concat(' ', normalize-space(@class), ' '), ' {$two[2]} ')][ancestor::*[contains(concat(' ', normalize-space(@class), ' '), ' {$two[1]} ')]]";
+				}
+				continue;
+			}
 			$type = $sel[0] ?? '';
 			$name = preg_replace( '/[^A-Za-z0-9_-]/', '', substr( $sel, ( '.' === $type || '#' === $type ) ? 1 : 0 ) );
-			if ( '' === $name ) {
+			if ( '' === $name || ( '' !== $html && ( '.' === $type || '#' === $type ) && false === strpos( $html, $name ) ) ) {
 				continue;
 			}
 			if ( '.' === $type ) {
