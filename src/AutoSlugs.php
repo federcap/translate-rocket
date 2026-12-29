@@ -27,8 +27,30 @@ class AutoSlugs {
 	const AUTO   = '_trrocket_slug_auto_'; // meta: this language's address was made here (not typed by hand)
 	const BLOCK  = 40;
 
-	public static function enabled(): bool {
-		return ! empty( Settings::get()['translate_slugs'] );
+	/**
+	 * @param string $lang '' = the site setting; a language = whether its addresses are translated too.
+	 */
+	public static function enabled( string $lang = '' ): bool {
+		return ! empty( Settings::get()['translate_slugs'] ) && ! self::keeps_original( $lang );
+	}
+
+	/**
+	 * 29/12/2026 (ticket 55: Japanese addresses copied from the browser become «%e6%9c%80…»): a language whose
+	 * addresses stay the original ones — pages, categories, fixed words. What the owner typed by hand stays in use.
+	 *
+	 * @param string $lang Language ('' = none).
+	 */
+	public static function keeps_original( string $lang ): bool {
+		return '' !== $lang && in_array( strtolower( $lang ), self::original_list( Settings::get() ), true );
+	}
+
+	/**
+	 * @param mixed $settings Plugin settings.
+	 * @return string[]
+	 */
+	private static function original_list( $settings ): array {
+		$l = is_array( $settings ) ? ( $settings['slugs_original'] ?? array() ) : array();
+		return is_array( $l ) ? array_map( 'strtolower', array_map( 'strval', $l ) ) : array();
 	}
 
 	/**
@@ -86,7 +108,8 @@ class AutoSlugs {
 	public static function settings_changed( $old, $new ): void {
 		$was = is_array( $old ) && ! empty( $old['translate_slugs'] );
 		$is  = is_array( $new ) && ! empty( $new['translate_slugs'] );
-		if ( $is && ! $was ) {
+		// A language translates its addresses again: its pages are waited for no longer than after switching on.
+		if ( $is && ( ! $was || array_diff( self::original_list( $old ), self::original_list( $new ) ) ) ) {
 			delete_option( self::CURSOR );
 			wp_clear_scheduled_hook( self::HOOK );
 			wp_schedule_single_event( time() + 5, self::HOOK );
@@ -129,7 +152,9 @@ class AutoSlugs {
 		global $wpdb;
 		$t0     = microtime( true );
 		$router = Plugin::instance()->router();
-		$langs  = array_values( array_filter( array_map( 'strval', (array) $router->secondary_languages() ) ) );
+		$langs  = array_values( array_filter( array_map( 'strval', (array) $router->secondary_languages() ), static function ( $l ) {
+			return '' !== $l && ! self::keeps_original( $l );
+		} ) );
 		$types  = self::types();
 		$made   = 0;
 		$read   = 0;

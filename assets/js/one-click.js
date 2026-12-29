@@ -114,7 +114,11 @@
 				} );
 			}
 			if ( ! r.ok ) { throw new Error( 'HTTP ' + r.status + ' (' + String( data.action || '' ).replace( /^trrocket_/, '' ) + ')' ); } // 1.8.85: which step, in «Send the error»
-			return r.json();
+			return r.json().catch( function ( e ) {
+				// 29/12/2026 (error report 1460, «Unexpected token '<'… is not valid JSON»): a page instead of the answer; say which step
+				if ( e && 'SyntaxError' === e.name ) { throw new Error( e.message + ' (' + String( data.action || '' ).replace( /^trrocket_/, '' ) + ')' ); }
+				throw e;
+			} );
 		} );
 	}
 	// «already running in another tab» / «Stop» pressed next to an hourglass (maybe in another tab): end the run here.
@@ -598,7 +602,9 @@
 		var tries = 0;
 		function ask() {
 			return post( { action: 'trrocket_oneclick_done', nonce: C.nonce } ).catch( function ( e ) {
-				if ( isNet( e ) && tries < 6 ) { tries++; return wait( 10 * tries ).then( ask ); }
+				// 29/12/2026 (error report 1460): one bad answer (HTTP 500, an error page) here ended a finished run on
+				// «Something went wrong»: tried again as in postAgain(). A refusal (4xx) is not asked again.
+				if ( ! /^HTTP 4/.test( ( e && e.message ) || '' ) && tries < ( isNet( e ) ? 6 : 5 ) ) { tries++; return wait( 10 * tries ).then( ask ); }
 				throw e;
 			} );
 		}

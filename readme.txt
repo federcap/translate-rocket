@@ -5,7 +5,7 @@ Tags: translate, translation, multilingual, language, woocommerce
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.10.3
+Stable tag: 1.10.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -241,6 +241,12 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 
 == Changelog ==
 
+= 1.10.4 =
+* Fix: a site in formal German («Deutsch (Sie)»), British English, Belgian Dutch or another variant keeps it: with the plugin on, WordPress' own texts went back to the standard variant. Plugins that have no translation for the variant show the language's main one instead of English. Thanks to Birgit, who reported it.
+* New: formal or informal address for each translated language (TranslateRocket → AI Translation → House style). DeepL and the AI models follow it; in German and Dutch, WordPress' own texts do too.
+* New: languages that keep the original addresses (TranslateRocket → Settings). Useful for Japanese, Chinese and Korean, whose translated addresses turn into a long code when copied. Thanks to William for the idea.
+* Fix: «Translate my site» no longer stops on «Something went wrong» when the site gives one bad answer at the very last step: it tries again.
+
 = 1.10.3 =
 * New: reviews and comments. A small «Translated automatically» line and a «Show original» button under each translated review: turn it on in TranslateRocket → Exclusions (off at the start). It works with WordPress comments, WooCommerce, Site Reviews and Customer Reviews for WooCommerce.
 * Fix: the names of the people who write reviews and comments are never translated, nor added to the sentences to translate.
@@ -356,6 +362,9 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 * Fix: «Translate my site» could stop with «HTTP 500» on hosts that give PHP 30 seconds and do not let plugins ask for more, when the free engine answered slowly. Each step now stays inside the time the host allows, and the free engine stops between one sentence and the next when the step is over. The error report also says which step failed.
 
 == Upgrade Notice ==
+
+= 1.10.4 =
+Formal German and other language variants stay as chosen in WordPress; formal or informal address per language; languages that keep the original addresses.
 
 = 1.10.3 =
 Reviews: author names stay as they are, reviews loaded later are translated, and an optional «Translated automatically · Show original» line under each one.

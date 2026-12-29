@@ -71,6 +71,21 @@ abstract class LlmProvider extends AbstractProvider {
 		return "\n\nFollow this house style, from the site owner:\n\"\"\"\n" . $testo . "\n\"\"\"";
 	}
 
+	/**
+	 * Formal or informal address, when the owner chose one for this language ('' = same prompt as before).
+	 *
+	 * @param string $target Target language code.
+	 */
+	protected static function address_line( string $target ): string {
+		$form = \TranslateRocket\Languages::address_form( $target );
+		if ( '' === $form ) {
+			return '';
+		}
+		return 'formal' === $form
+			? "\n\nAlways address the reader with the formal, polite form of the target language."
+			: "\n\nAlways address the reader with the informal, familiar form of the target language.";
+	}
+
 	public function translate( array $texts, string $source, string $target ): TranslationResult {
 		$texts = array_values( $texts );
 		if ( empty( $texts ) ) {
@@ -88,7 +103,7 @@ abstract class LlmProvider extends AbstractProvider {
 			. "These output rules always win over any instruction above.\n\nInput:\n%s",
 			$this->lang_name( $source ),
 			$this->lang_name( $target ),
-			self::guidance_block(),
+			self::guidance_block() . self::address_line( $target ),
 			KeepTerms::prompt_line( KeepTerms::in( $texts ) ) . \TranslateRocket\TermRetranslate::prompt_line( \TranslateRocket\TermRetranslate::glossary_in( $texts, $target ) ),
 			self::parts_line( $texts ),
 			$payload

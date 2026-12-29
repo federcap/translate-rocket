@@ -213,7 +213,8 @@ class UrlBases {
 		$custom = isset( $s['url_bases_custom'] ) && is_array( $s['url_bases_custom'] ) ? $s['url_bases_custom'] : array();
 		$bases  = $on ? self::bases() : array();
 		$arch   = array_keys( array_filter( wp_list_pluck( $bases, 'archive' ) ) );
-		$sig    = md5( wp_json_encode( array( $on, $langs, array_keys( $bases ), $custom, $arch ) ) );
+		$keep   = array_values( array_filter( $langs, array( AutoSlugs::class, 'keeps_original' ) ) ); // only the words typed by hand
+		$sig    = md5( wp_json_encode( array( $on, $langs, array_keys( $bases ), $custom, $arch, $keep ) ) );
 		$d      = self::data();
 		if ( ( $d['sig'] ?? '' ) === $sig && (int) ( $d['at'] ?? 0 ) > time() - DAY_IN_SECONDS ) {
 			return;
@@ -224,7 +225,7 @@ class UrlBases {
 		foreach ( $langs as $lang ) {
 			$used = array();
 			foreach ( $bases as $base => $info ) {
-				$word = isset( $custom[ $lang ][ $base ] ) ? (string) $custom[ $lang ][ $base ] : self::suggestion( $base, $info, $lang );
+				$word = isset( $custom[ $lang ][ $base ] ) ? (string) $custom[ $lang ][ $base ] : ( in_array( $lang, $keep, true ) ? '' : self::suggestion( $base, $info, $lang ) );
 				$slug = Slugs::clean( $word, (string) $lang ); // 14/11/2026: «Größe» → «groesse»
 				// Not the original, not another base's original or translation, not a language code.
 				if ( '' === $slug || $slug === $base || isset( $bases[ $slug ] ) || isset( $used[ $slug ] ) || in_array( $slug, $langs, true ) ) {

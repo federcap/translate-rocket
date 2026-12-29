@@ -124,6 +124,7 @@ class Settings {
 			'translate_interface'      => true,
 			'collect_from_visitors'    => true, // 1.8.69: text a script writes for visitors only is filed too
 			'translate_slugs'          => false,
+			'slugs_original'           => array(), // 29/12/2026: languages that keep the original addresses
 			'translate_url_bases'      => false, // 1.8.37: /it/prodotto/… instead of /it/product/…
 			'url_bases_custom'         => array(), // 1.8.37: language => original base => word typed by the owner
 			// 1.8.92: «Translate without changing addresses» (Frontend\InPlace): 'off' | 'site' | 'pages' + the paths.
@@ -144,6 +145,7 @@ class Settings {
 			'menus_per_language'       => array(), // location or nav:ID => lang => menu id (1.8.6)
 			'reuse_mode'               => 'all',
 			'ai_guidance'              => '',
+			'address_form'             => array(), // language => «formal» | «informal»; missing = as the engine decides
 			'ai_reset_day'             => 0,
 			'ai_block_bots'            => true,
 			'switcher'                 => array(

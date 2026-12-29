@@ -11138,3 +11138,27 @@ msgstr "Показывать «Переведено автоматически»
 #: src/Admin/Admin.php
 msgid "The names of the people who write reviews and comments are never translated. With this option, a small line under each translated review says that it was translated automatically, and a button shows the original words. A translation you corrected yourself only gets the button. It works with WordPress comments, WooCommerce, Site Reviews and Customer Reviews for WooCommerce."
 msgstr "Имена авторов отзывов и комментариев никогда не переводятся. С этой настройкой под каждым переведённым отзывом небольшая строка сообщает, что он переведён автоматически, а кнопка показывает исходный текст. Под переводом, который вы исправили сами, будет только кнопка. Работает с комментариями WordPress, WooCommerce, Site Reviews и Customer Reviews for WooCommerce."
+
+#: src/Admin/Admin.php
+msgid "Some languages have a formal and an informal «you» (German Sie or du, Dutch u or je, Italian Lei or tu). Choose one for each language, or leave the choice to the engine."
+msgstr "В некоторых языках есть вежливое и неформальное обращение (Sie или du в немецком, u или je в нидерландском, Lei или tu в итальянском). Выберите форму для каждого языка или предоставьте выбор движку."
+
+#: src/Admin/Admin.php
+msgid "As the engine decides"
+msgstr "Решает движок"
+
+#: src/Admin/Admin.php
+msgid "Followed by DeepL and the AI models; the free machine translators ignore it. In German and Dutch, WordPress' own texts use the formal language pack too. Translations already done stay as they are."
+msgstr "Этому следуют DeepL и модели ИИ; бесплатные машинные переводчики это не учитывают. В немецком и нидерландском собственные тексты WordPress тоже берутся из официального языкового пакета. Готовые переводы не меняются."
+
+#: src/Admin/Admin.php
+msgid "Languages that keep the original addresses"
+msgstr "Языки, сохраняющие исходные адреса"
+
+#: src/Admin/Admin.php
+msgid "For the languages you tick, pages, categories and fixed words keep your own address, for example /ja/about-us/. Useful for Japanese, Chinese, Korean and other scripts, whose translated addresses turn into a long code such as %e6%9c%80 when copied. Translated addresses already made move to the original one with a 301; an address you typed by hand stays in use."
+msgstr "Для отмеченных языков страницы, рубрики и постоянные слова сохраняют ваш собственный адрес, например /ja/about-us/. Это удобно для японского, китайского, корейского и других письменностей: при копировании переведённые адреса превращаются в длинный код вида %e6%9c%80. Уже созданные переведённые адреса перенаправляются на исходный (301); адрес, введённый вручную, продолжает использоваться."
+
+#: src/Admin/Admin.php
+msgid "None ticked: every language follows the choices above and below."
+msgstr "Если ничего не отмечено, все языки следуют настройкам выше и ниже."

@@ -11901,3 +11901,27 @@ msgstr "Tampilkan “Diterjemahkan secara otomatis” dan “Tampilkan teks asli
 #: src/Admin/Admin.php
 msgid "The names of the people who write reviews and comments are never translated. With this option, a small line under each translated review says that it was translated automatically, and a button shows the original words. A translation you corrected yourself only gets the button. It works with WordPress comments, WooCommerce, Site Reviews and Customer Reviews for WooCommerce."
 msgstr "Nama orang yang menulis ulasan dan komentar tidak pernah diterjemahkan. Dengan opsi ini, baris kecil di bawah setiap ulasan yang diterjemahkan menyatakan bahwa ulasan itu diterjemahkan secara otomatis, dan sebuah tombol menampilkan kata-kata aslinya. Terjemahan yang Anda koreksi sendiri hanya mendapat tombol. Berfungsi dengan komentar WordPress, WooCommerce, Site Reviews, dan Customer Reviews for WooCommerce."
+
+#: src/Admin/Admin.php
+msgid "Some languages have a formal and an informal «you» (German Sie or du, Dutch u or je, Italian Lei or tu). Choose one for each language, or leave the choice to the engine."
+msgstr "Beberapa bahasa memiliki sapaan formal dan informal (Sie atau du dalam bahasa Jerman, u atau je dalam bahasa Belanda, Lei atau tu dalam bahasa Italia). Pilih satu untuk setiap bahasa, atau serahkan pilihannya kepada mesin."
+
+#: src/Admin/Admin.php
+msgid "As the engine decides"
+msgstr "Sesuai keputusan mesin"
+
+#: src/Admin/Admin.php
+msgid "Followed by DeepL and the AI models; the free machine translators ignore it. In German and Dutch, WordPress' own texts use the formal language pack too. Translations already done stay as they are."
+msgstr "Diikuti oleh DeepL dan model AI; penerjemah mesin gratis mengabaikannya. Dalam bahasa Jerman dan Belanda, teks bawaan WordPress juga memakai paket bahasa formal. Terjemahan yang sudah ada tidak berubah."
+
+#: src/Admin/Admin.php
+msgid "Languages that keep the original addresses"
+msgstr "Bahasa yang tetap memakai alamat asli"
+
+#: src/Admin/Admin.php
+msgid "For the languages you tick, pages, categories and fixed words keep your own address, for example /ja/about-us/. Useful for Japanese, Chinese, Korean and other scripts, whose translated addresses turn into a long code such as %e6%9c%80 when copied. Translated addresses already made move to the original one with a 301; an address you typed by hand stays in use."
+msgstr "Untuk bahasa yang Anda centang, halaman, kategori, dan kata tetap memakai alamat Anda sendiri, misalnya /ja/about-us/. Ini berguna untuk bahasa Jepang, Tionghoa, Korea, dan aksara lain, yang alamat terjemahannya berubah menjadi kode panjang seperti %e6%9c%80 saat disalin. Alamat terjemahan yang sudah dibuat dialihkan ke alamat asli dengan 301; alamat yang Anda ketik sendiri tetap dipakai."
+
+#: src/Admin/Admin.php
+msgid "None ticked: every language follows the choices above and below."
+msgstr "Jika tidak ada yang dicentang, semua bahasa mengikuti pilihan di atas dan di bawah."

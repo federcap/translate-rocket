@@ -68,7 +68,7 @@ class Slugs {
 	 */
 	public static function active( int $post_id, string $lang ): string {
 		$slug = self::get( $post_id, $lang );
-		if ( '' === $slug || AutoSlugs::enabled() ) {
+		if ( '' === $slug || AutoSlugs::enabled( $lang ) ) {
 			return $slug;
 		}
 		return isset( self::auto_ids( $lang )[ $post_id ] ) ? '' : $slug;

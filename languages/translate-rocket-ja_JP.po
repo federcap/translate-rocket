@@ -11056,3 +11056,27 @@ msgstr "翻訳されたレビューの下に「自動翻訳」と「原文を表
 #: src/Admin/Admin.php
 msgid "The names of the people who write reviews and comments are never translated. With this option, a small line under each translated review says that it was translated automatically, and a button shows the original words. A translation you corrected yourself only gets the button. It works with WordPress comments, WooCommerce, Site Reviews and Customer Reviews for WooCommerce."
 msgstr "レビューやコメントを書いた人の名前は翻訳されません。このオプションを有効にすると、翻訳された各レビューの下に自動翻訳であることを示す小さな行が表示され、ボタンで原文を確認できます。ご自身で修正した翻訳にはボタンだけが表示されます。WordPress のコメント、WooCommerce、Site Reviews、Customer Reviews for WooCommerce に対応しています。"
+
+#: src/Admin/Admin.php
+msgid "Some languages have a formal and an informal «you» (German Sie or du, Dutch u or je, Italian Lei or tu). Choose one for each language, or leave the choice to the engine."
+msgstr "言語によっては、読者への呼びかけに丁寧な形とくだけた形があります（ドイツ語の Sie と du、オランダ語の u と je、イタリア語の Lei と tu）。言語ごとに選ぶか、翻訳エンジンに任せてください。"
+
+#: src/Admin/Admin.php
+msgid "As the engine decides"
+msgstr "翻訳エンジンに任せる"
+
+#: src/Admin/Admin.php
+msgid "Followed by DeepL and the AI models; the free machine translators ignore it. In German and Dutch, WordPress' own texts use the formal language pack too. Translations already done stay as they are."
+msgstr "DeepL と AI モデルに反映されます。無料の機械翻訳には反映されません。ドイツ語とオランダ語では、WordPress 自体のテキストにも丁寧な形の言語パックが使われます。翻訳済みのテキストは変わりません。"
+
+#: src/Admin/Admin.php
+msgid "Languages that keep the original addresses"
+msgstr "元のアドレスを使い続ける言語"
+
+#: src/Admin/Admin.php
+msgid "For the languages you tick, pages, categories and fixed words keep your own address, for example /ja/about-us/. Useful for Japanese, Chinese, Korean and other scripts, whose translated addresses turn into a long code such as %e6%9c%80 when copied. Translated addresses already made move to the original one with a 301; an address you typed by hand stays in use."
+msgstr "チェックした言語では、ページ、カテゴリー、固定の単語に元のアドレスを使います（例：/ja/about-us/）。日本語、中国語、韓国語などでは、翻訳したアドレスをコピーすると %e6%9c%80 のような長いコードになるため便利です。すでに作成された翻訳アドレスは 301 で元のアドレスに転送されます。手入力したアドレスはそのまま使われます。"
+
+#: src/Admin/Admin.php
+msgid "None ticked: every language follows the choices above and below."
+msgstr "何もチェックしない場合、すべての言語が上下の設定に従います。"

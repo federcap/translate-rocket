@@ -115,8 +115,12 @@ class TermSlugs {
 	 * still answers, with a 301 to the plain address.
 	 *
 	 * @param string $taxonomy Taxonomy.
+	 * @param string $lang     Language ('' = the site setting alone).
 	 */
-	public static function enabled( string $taxonomy ): bool {
+	public static function enabled( string $taxonomy, string $lang = '' ): bool {
+		if ( AutoSlugs::keeps_original( $lang ) ) {
+			return false;
+		}
 		$s  = Settings::get();
 		$on = ! array_key_exists( 'translate_term_slugs', $s ) || ! empty( $s['translate_term_slugs'] );
 		/**

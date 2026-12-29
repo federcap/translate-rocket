@@ -48,6 +48,11 @@ class DeepLProvider extends AbstractProvider {
 			'source_lang' => strtoupper( substr( $source, 0, 2 ) ),
 			'target_lang' => $this->deepl_target( $target ),
 		);
+		// «Prefer»: where DeepL has no such choice it translates as usual instead of refusing the batch.
+		$form = \TranslateRocket\Languages::address_form( $target );
+		if ( '' !== $form ) {
+			$params['formality'] = 'formal' === $form ? 'prefer_more' : 'prefer_less';
+		}
 		// Names from "Words & phrases" inside these sentences: DeepL leaves <keep> alone
 		// (tag_handling=xml, ignore_tags=keep). Without such names the request is unchanged.
 		// UNA sola regola per tutto il lotto. ⚠️ Prima era: «se ci sono nomi protetti

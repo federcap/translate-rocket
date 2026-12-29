@@ -11095,3 +11095,27 @@ msgstr "Mostrar “Traduzido automaticamente” e “Mostrar original” abaixo 
 #: src/Admin/Admin.php
 msgid "The names of the people who write reviews and comments are never translated. With this option, a small line under each translated review says that it was translated automatically, and a button shows the original words. A translation you corrected yourself only gets the button. It works with WordPress comments, WooCommerce, Site Reviews and Customer Reviews for WooCommerce."
 msgstr "Os nomes de quem escreve avaliações e comentários nunca são traduzidos. Com esta opção, uma pequena linha abaixo de cada avaliação traduzida diz que ela foi traduzida automaticamente, e um botão mostra as palavras originais. Uma tradução corrigida por você recebe só o botão. Funciona com os comentários do WordPress, WooCommerce, Site Reviews e Customer Reviews for WooCommerce."
+
+#: src/Admin/Admin.php
+msgid "Some languages have a formal and an informal «you» (German Sie or du, Dutch u or je, Italian Lei or tu). Choose one for each language, or leave the choice to the engine."
+msgstr "Alguns idiomas têm um tratamento formal e um informal (Sie ou du em alemão, u ou je em holandês, Lei ou tu em italiano). Escolha um para cada idioma ou deixe o mecanismo decidir."
+
+#: src/Admin/Admin.php
+msgid "As the engine decides"
+msgstr "Como o mecanismo decidir"
+
+#: src/Admin/Admin.php
+msgid "Followed by DeepL and the AI models; the free machine translators ignore it. In German and Dutch, WordPress' own texts use the formal language pack too. Translations already done stay as they are."
+msgstr "O DeepL e os modelos de IA seguem essa escolha; os tradutores automáticos gratuitos a ignoram. Em alemão e holandês, os textos do próprio WordPress também usam o pacote de idioma formal. As traduções já feitas ficam como estão."
+
+#: src/Admin/Admin.php
+msgid "Languages that keep the original addresses"
+msgstr "Idiomas que mantêm os endereços originais"
+
+#: src/Admin/Admin.php
+msgid "For the languages you tick, pages, categories and fixed words keep your own address, for example /ja/about-us/. Useful for Japanese, Chinese, Korean and other scripts, whose translated addresses turn into a long code such as %e6%9c%80 when copied. Translated addresses already made move to the original one with a 301; an address you typed by hand stays in use."
+msgstr "Nos idiomas que você marcar, páginas, categorias e palavras fixas mantêm o seu próprio endereço, por exemplo /ja/about-us/. É útil para japonês, chinês, coreano e outras escritas, cujos endereços traduzidos viram um código longo como %e6%9c%80 ao serem copiados. Os endereços traduzidos já criados levam ao original com um 301; um endereço que você digitou à mão continua em uso."
+
+#: src/Admin/Admin.php
+msgid "None ticked: every language follows the choices above and below."
+msgstr "Se nenhum for marcado, todos os idiomas seguem as opções acima e abaixo."

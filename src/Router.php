@@ -1152,7 +1152,7 @@ class Router {
 	 * @param string $taxonomy Taxonomy name.
 	 */
 	public function filter_term_link( $url, $term, $taxonomy ) {
-		if ( $this->is_default( $this->current_language() ) || ! is_object( $term ) || empty( $term->slug ) || ! TermSlugs::enabled( (string) $taxonomy ) ) {
+		if ( $this->is_default( $this->current_language() ) || ! is_object( $term ) || empty( $term->slug ) || ! TermSlugs::enabled( (string) $taxonomy, $this->current_language() ) ) {
 			return $url;
 		}
 		if ( $term instanceof \WP_Term ) {
@@ -1184,7 +1184,7 @@ class Router {
 		$k = (int) $term->term_id . '|' . $lang;
 		if ( ! isset( $this->term_targets[ $k ] ) ) {
 			$slug = (string) $term->slug;
-			if ( ! $this->is_default( $lang ) && TermSlugs::enabled( (string) $term->taxonomy ) ) {
+			if ( ! $this->is_default( $lang ) && TermSlugs::enabled( (string) $term->taxonomy, $lang ) ) {
 				$t = TermSlugs::ensure( (int) $term->term_id, (string) $term->name, $lang );
 				if ( '' !== $t ) {
 					$slug = $t;
@@ -1584,7 +1584,7 @@ class Router {
 		foreach ( array_chunk( array_keys( $ids ), 500 ) as $blocco ) {
 			$segnaposto = implode( ',', array_fill( 0, count( $blocco ), '%d' ) );
 			foreach ( (array) $wpdb->get_results( $wpdb->prepare( "SELECT post_id, meta_value FROM {$wpdb->postmeta} WHERE meta_key = %s AND post_id IN ({$segnaposto})", array_merge( array( Slugs::META_PREFIX . $lang ), $blocco ) ) ) as $r ) { // phpcs:ignore WordPress.DB
-				if ( ! AutoSlugs::enabled() && Slugs::is_auto( (int) $r->post_id, $lang ) ) {
+				if ( ! AutoSlugs::enabled( $lang ) && Slugs::is_auto( (int) $r->post_id, $lang ) ) {
 					continue; // 31/10/2026: made from the title, «translate slugs» switched off (Slugs::active)
 				}
 				$slug[ (int) $r->post_id ] = sanitize_title( (string) $r->meta_value );
@@ -1872,7 +1872,7 @@ class Router {
 			$real = TermSlugs::resolve( $last, $this->current_language(), $tax );
 			if ( '' !== $real && $real !== $last ) {
 				$query_vars[ $qv ] = ( false !== $cut ) ? substr( $val, 0, $cut + 1 ) . $real : $real;
-				if ( ! TermSlugs::enabled( $tax ) ) {
+				if ( ! TermSlugs::enabled( $tax, $this->current_language() ) ) {
 					// translated addresses switched off: the one already indexed moves to the plain address
 					$t = get_term_by( 'slug', $real, $tax );
 					if ( $t instanceof \WP_Term ) {
@@ -1958,7 +1958,7 @@ class Router {
 		// 31/10/2026 (Garlen): an address made from the title while «translate slugs» was on, reached after it was
 		// switched off (search engines, shared links): the page answers, then template_redirect sends it on with a 301
 		// to the original address the site's links use now.
-		if ( ! AutoSlugs::enabled() && Slugs::is_auto( $id, $this->current_language() ) ) {
+		if ( ! AutoSlugs::enabled( $this->current_language() ) && Slugs::is_auto( $id, $this->current_language() ) ) {
 			$this->old_post = $id;
 		}
 

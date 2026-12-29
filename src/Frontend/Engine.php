@@ -590,7 +590,7 @@ class Engine {
 	 *
 	 * @param string $locale WordPress locale.
 	 */
-	private static function language_of_locale( string $locale ): string {
+	public static function language_of_locale( string $locale ): string {
 		$l       = strtolower( str_replace( '_', '-', $locale ) );
 		$special = array(
 			'pt-br' => 'pt-br',

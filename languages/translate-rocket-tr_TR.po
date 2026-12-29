@@ -11942,3 +11942,27 @@ msgstr "Çevrilen değerlendirmelerin altında “Otomatik olarak çevrildi” v
 #: src/Admin/Admin.php
 msgid "The names of the people who write reviews and comments are never translated. With this option, a small line under each translated review says that it was translated automatically, and a button shows the original words. A translation you corrected yourself only gets the button. It works with WordPress comments, WooCommerce, Site Reviews and Customer Reviews for WooCommerce."
 msgstr "Değerlendirme ve yorum yazan kişilerin adları asla çevrilmez. Bu seçenekle, çevrilen her değerlendirmenin altındaki küçük bir satır otomatik olarak çevrildiğini belirtir ve bir düğme orijinal metni gösterir. Kendi düzelttiğiniz bir çeviride yalnızca düğme görünür. WordPress yorumları, WooCommerce, Site Reviews ve Customer Reviews for WooCommerce ile çalışır."
+
+#: src/Admin/Admin.php
+msgid "Some languages have a formal and an informal «you» (German Sie or du, Dutch u or je, Italian Lei or tu). Choose one for each language, or leave the choice to the engine."
+msgstr "Bazı dillerde okuyucuya resmî ve samimi hitap biçimleri vardır (Almancada Sie veya du, Felemenkçede u veya je, İtalyancada Lei veya tu). Her dil için birini seçin ya da kararı çeviri motoruna bırakın."
+
+#: src/Admin/Admin.php
+msgid "As the engine decides"
+msgstr "Çeviri motoru karar versin"
+
+#: src/Admin/Admin.php
+msgid "Followed by DeepL and the AI models; the free machine translators ignore it. In German and Dutch, WordPress' own texts use the formal language pack too. Translations already done stay as they are."
+msgstr "DeepL ve yapay zekâ modelleri buna uyar; ücretsiz makine çevirmenleri dikkate almaz. Almanca ve Felemenkçede WordPress’in kendi metinleri de resmî dil paketini kullanır. Yapılmış çeviriler olduğu gibi kalır."
+
+#: src/Admin/Admin.php
+msgid "Languages that keep the original addresses"
+msgstr "Özgün adresleri koruyan diller"
+
+#: src/Admin/Admin.php
+msgid "For the languages you tick, pages, categories and fixed words keep your own address, for example /ja/about-us/. Useful for Japanese, Chinese, Korean and other scripts, whose translated addresses turn into a long code such as %e6%9c%80 when copied. Translated addresses already made move to the original one with a 301; an address you typed by hand stays in use."
+msgstr "İşaretlediğiniz dillerde sayfalar, kategoriler ve sabit kelimeler kendi adresinizi korur, örneğin /ja/about-us/. Çevrilen adresleri kopyalandığında %e6%9c%80 gibi uzun bir koda dönüşen Japonca, Çince, Korece ve diğer yazılar için kullanışlıdır. Oluşturulmuş çeviri adresleri 301 ile özgün adrese yönlendirilir; elle yazdığınız adres kullanılmaya devam eder."
+
+#: src/Admin/Admin.php
+msgid "None ticked: every language follows the choices above and below."
+msgstr "Hiçbiri işaretlenmezse tüm diller yukarıdaki ve aşağıdaki seçimleri izler."

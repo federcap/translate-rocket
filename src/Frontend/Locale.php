@@ -93,8 +93,72 @@ class Locale {
 		self::$active = true;
 		add_filter( 'determine_locale', array( $this, 'filter' ), 20 );
 		add_filter( 'locale', array( $this, 'filter' ), 20 );
+		add_filter( 'lang_dir_for_domain', array( $this, 'variant_folder' ), 20, 3 );
+		add_filter( 'load_textdomain_mofile', array( $this, 'variant_file' ), 20, 2 );
 		add_filter( 'option_woocommerce_brand_permalink', array( $this, 'brand_base' ), 20 );
 		add_filter( 'default_option_woocommerce_brand_permalink', array( $this, 'brand_base' ), 20 );
+	}
+
+	/**
+	 * The language's main locale when the given one is a variant of it (de_DE_formal → de_DE, nl_BE → nl_NL), else ''.
+	 *
+	 * @param string $locale WordPress locale.
+	 */
+	private static function main_locale( string $locale ): string {
+		$main = Languages::locale( Engine::language_of_locale( $locale ) );
+		return $main === $locale || 'en_US' === $main ? '' : $main;
+	}
+
+	/**
+	 * Many plugins (this one too) are translated in German but not in formal German: WordPress then shows them in
+	 * English. Where the variant has no file, the language's main one is read.
+	 *
+	 * @param string|false $path   Folder WordPress found.
+	 * @param string       $domain Text domain.
+	 * @param string       $locale Locale asked for.
+	 * @return string|false
+	 */
+	public function variant_folder( $path, $domain, $locale ) {
+		if ( $path || ! isset( $GLOBALS['wp_textdomain_registry'] ) ) {
+			return $path;
+		}
+		$main = self::main_locale( (string) $locale );
+		return '' !== $main ? $GLOBALS['wp_textdomain_registry']->get( $domain, $main ) : $path;
+	}
+
+	/**
+	 * Same as variant_folder(), for the file itself.
+	 *
+	 * @param mixed $file   Path of the .mo file.
+	 * @param mixed $domain Text domain.
+	 * @return mixed
+	 */
+	public function variant_file( $file, $domain ) {
+		if ( ! is_string( $file ) || 'default' === $domain || self::file_there( $file ) ) {
+			return $file;
+		}
+		$locale = determine_locale();
+		$main   = self::main_locale( $locale );
+		$end    = $locale . '.mo';
+		if ( '' === $main || substr( $file, -strlen( $end ) ) !== $end ) {
+			return $file;
+		}
+		$mine = substr( $file, 0, -strlen( $end ) ) . $main . '.mo';
+		foreach ( array( $mine, WP_LANG_DIR . '/plugins/' . basename( $mine ), WP_LANG_DIR . '/themes/' . basename( $mine ) ) as $try ) {
+			if ( self::file_there( $try ) ) {
+				return $try;
+			}
+		}
+		return $file;
+	}
+
+	/**
+	 * Whether a catalogue exists, as .mo or in the .l10n.php form WordPress reads since 6.5.
+	 *
+	 * @param string $mo Path of the .mo file.
+	 */
+	private static function file_there( string $mo ): bool {
+		return is_readable( $mo ) || is_readable( substr( $mo, 0, -3 ) . '.l10n.php' );
 	}
 
 	/**
@@ -153,7 +217,7 @@ class Locale {
 		if ( '' === $lang || $router->is_default( $lang ) ) {
 			return;
 		}
-		$locale = Languages::locale( $lang );
+		$locale = Languages::page_locale( $lang );
 		if ( '' !== $locale ) {
 			update_user_meta( $user_id, 'locale', $locale );
 		}
@@ -203,7 +267,7 @@ class Locale {
 		if ( empty( $router->secondary_languages() ) ) {
 			return $locale;
 		}
-		$target = Languages::locale( $router->current_language() );
+		$target = Languages::page_locale( $router->current_language() );
 		return '' !== $target ? $target : $locale;
 	}
 }

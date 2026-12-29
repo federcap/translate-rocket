@@ -249,7 +249,7 @@ class WooCommerce {
 			$locale = (string) get_user_meta( $item->ID, 'locale', true );
 			if ( '' === $locale ) {
 				$lang   = Plugin::instance()->router()->request_language();
-				$locale = ( '' !== $lang && ! Plugin::instance()->router()->is_default( $lang ) ) ? \TranslateRocket\Languages::locale( $lang ) : '';
+				$locale = ( '' !== $lang && ! Plugin::instance()->router()->is_default( $lang ) ) ? \TranslateRocket\Languages::page_locale( $lang ) : '';
 			}
 			if ( '' !== $locale && $locale !== determine_locale() ) {
 				Locale::force( $locale );
@@ -261,7 +261,7 @@ class WooCommerce {
 		}
 		if ( $email->is_customer_email() ) {
 			$lang   = (string) $item->get_meta( '_trrocket_lang' );
-			$locale = '' !== $lang ? \TranslateRocket\Languages::locale( $lang ) : '';
+			$locale = '' !== $lang ? \TranslateRocket\Languages::page_locale( $lang ) : '';
 		} else {
 			$locale = (string) get_option( 'WPLANG' );
 			$locale = '' !== $locale ? $locale : 'en_US';
@@ -690,7 +690,7 @@ class WooCommerce {
 		$router   = Plugin::instance()->router();
 		$switched = false;
 		if ( '' !== $lang && ! $router->is_default( $lang ) && in_array( $lang, $router->secondary_languages(), true ) ) {
-			$locale = \TranslateRocket\Languages::locale( $lang );
+			$locale = \TranslateRocket\Languages::page_locale( $lang );
 			// Already there when the invoice is attached to an e-mail written in that language.
 			if ( '' !== $locale && $locale !== determine_locale() && function_exists( 'switch_to_locale' ) ) {
 				$switched = (bool) switch_to_locale( $locale );

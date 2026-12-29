@@ -11901,3 +11901,27 @@ msgstr "在已翻译的评价下方显示“自动翻译”和“显示原文”
 #: src/Admin/Admin.php
 msgid "The names of the people who write reviews and comments are never translated. With this option, a small line under each translated review says that it was translated automatically, and a button shows the original words. A translation you corrected yourself only gets the button. It works with WordPress comments, WooCommerce, Site Reviews and Customer Reviews for WooCommerce."
 msgstr "撰写评价和评论的人的姓名永远不会被翻译。启用此选项后，每条已翻译的评价下方会有一小行文字说明它是自动翻译的，并有一个按钮可显示原文。您自己修改过的翻译只显示按钮。适用于 WordPress 评论、WooCommerce、Site Reviews 和 Customer Reviews for WooCommerce。"
+
+#: src/Admin/Admin.php
+msgid "Some languages have a formal and an informal «you» (German Sie or du, Dutch u or je, Italian Lei or tu). Choose one for each language, or leave the choice to the engine."
+msgstr "有些语言对读者有正式和非正式两种称呼（德语的 Sie 或 du、荷兰语的 u 或 je、意大利语的 Lei 或 tu）。请为每种语言选择一种，或交由翻译引擎决定。"
+
+#: src/Admin/Admin.php
+msgid "As the engine decides"
+msgstr "由翻译引擎决定"
+
+#: src/Admin/Admin.php
+msgid "Followed by DeepL and the AI models; the free machine translators ignore it. In German and Dutch, WordPress' own texts use the formal language pack too. Translations already done stay as they are."
+msgstr "DeepL 和 AI 模型会遵循此选择；免费机器翻译会忽略它。在德语和荷兰语中，WordPress 自带的文本也会使用正式语言包。已完成的翻译保持不变。"
+
+#: src/Admin/Admin.php
+msgid "Languages that keep the original addresses"
+msgstr "保留原始地址的语言"
+
+#: src/Admin/Admin.php
+msgid "For the languages you tick, pages, categories and fixed words keep your own address, for example /ja/about-us/. Useful for Japanese, Chinese, Korean and other scripts, whose translated addresses turn into a long code such as %e6%9c%80 when copied. Translated addresses already made move to the original one with a 301; an address you typed by hand stays in use."
+msgstr "在您勾选的语言中，页面、分类和固定词保留您自己的地址，例如 /ja/about-us/。这适用于日语、中文、韩语等文字，它们的翻译地址在复制后会变成类似 %e6%9c%80 的长代码。已生成的翻译地址会通过 301 转到原始地址；您手动输入的地址继续使用。"
+
+#: src/Admin/Admin.php
+msgid "None ticked: every language follows the choices above and below."
+msgstr "如果都不勾选，所有语言都遵循上方和下方的选项。"

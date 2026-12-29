@@ -11942,3 +11942,27 @@ msgstr "نمایش «ترجمهٔ خودکار» و «نمایش متن اصلی
 #: src/Admin/Admin.php
 msgid "The names of the people who write reviews and comments are never translated. With this option, a small line under each translated review says that it was translated automatically, and a button shows the original words. A translation you corrected yourself only gets the button. It works with WordPress comments, WooCommerce, Site Reviews and Customer Reviews for WooCommerce."
 msgstr "نام کسانی که نقد و دیدگاه می‌نویسند هرگز ترجمه نمی‌شود. با این گزینه، زیر هر نقد ترجمه‌شده یک خط کوچک می‌گوید که به‌صورت خودکار ترجمه شده و یک دکمه متن اصلی را نشان می‌دهد. ترجمه‌ای که خودتان اصلاح کرده‌اید فقط دکمه را دارد. با دیدگاه‌های WordPress، WooCommerce، Site Reviews و Customer Reviews for WooCommerce کار می‌کند."
+
+#: src/Admin/Admin.php
+msgid "Some languages have a formal and an informal «you» (German Sie or du, Dutch u or je, Italian Lei or tu). Choose one for each language, or leave the choice to the engine."
+msgstr "بعضی زبان‌ها برای خطاب به خواننده شکل رسمی و غیررسمی دارند (Sie یا du در آلمانی، u یا je در هلندی، Lei یا tu در ایتالیایی). برای هر زبان یکی را انتخاب کنید یا تصمیم را به موتور بسپارید."
+
+#: src/Admin/Admin.php
+msgid "As the engine decides"
+msgstr "به انتخاب موتور"
+
+#: src/Admin/Admin.php
+msgid "Followed by DeepL and the AI models; the free machine translators ignore it. In German and Dutch, WordPress' own texts use the formal language pack too. Translations already done stay as they are."
+msgstr "DeepL و مدل‌های هوش مصنوعی آن را رعایت می‌کنند؛ مترجم‌های ماشینی رایگان آن را نادیده می‌گیرند. در آلمانی و هلندی، متن‌های خود وردپرس هم از بستهٔ زبان رسمی استفاده می‌کنند. ترجمه‌های انجام‌شده همان‌طور می‌مانند."
+
+#: src/Admin/Admin.php
+msgid "Languages that keep the original addresses"
+msgstr "زبان‌هایی که نشانی‌های اصلی را نگه می‌دارند"
+
+#: src/Admin/Admin.php
+msgid "For the languages you tick, pages, categories and fixed words keep your own address, for example /ja/about-us/. Useful for Japanese, Chinese, Korean and other scripts, whose translated addresses turn into a long code such as %e6%9c%80 when copied. Translated addresses already made move to the original one with a 301; an address you typed by hand stays in use."
+msgstr "در زبان‌هایی که علامت می‌زنید، برگه‌ها، دسته‌ها و واژه‌های ثابت نشانی خودتان را نگه می‌دارند، مثلاً /ja/about-us/. این گزینه برای ژاپنی، چینی، کره‌ای و خط‌های دیگری مفید است که نشانی ترجمه‌شدهٔ آن‌ها هنگام کپی به کدی طولانی مانند %e6%9c%80 تبدیل می‌شود. نشانی‌های ترجمه‌شدهٔ موجود با ۳۰۱ به نشانی اصلی می‌روند؛ نشانی‌ای که خودتان نوشته‌اید همچنان استفاده می‌شود."
+
+#: src/Admin/Admin.php
+msgid "None ticked: every language follows the choices above and below."
+msgstr "اگر هیچ‌کدام علامت نخورد، همهٔ زبان‌ها از گزینه‌های بالا و پایین پیروی می‌کنند."

@@ -189,6 +189,71 @@ class Languages {
 	}
 
 	/**
+	 * The locale of the site's own language, as chosen in Settings → General: «Deutsch (Sie)» is de_DE_formal, not the
+	 * catalogue's de_DE, and the same goes for en_GB, nl_BE, es_MX… With the catalogue's one, turning the plugin on made
+	 * a formal German site address its visitors informally (ticket 56, 29/12/2026).
+	 * When WordPress is set to another language than the pages' one, the catalogue's locale stays.
+	 *
+	 * @param string $code The site's source language.
+	 */
+	public static function source_locale( string $code ): string {
+		// Read from the setting: get_locale() goes through our own filter.
+		$site = is_multisite() ? get_option( 'WPLANG', get_site_option( 'WPLANG' ) ) : get_option( 'WPLANG' );
+		if ( ! is_string( $site ) || '' === $site ) {
+			$site = defined( 'WPLANG' ) && '' !== (string) WPLANG ? (string) WPLANG : 'en_US';
+		}
+		return Frontend\Engine::language_of_locale( $site ) === strtolower( $code ) ? $site : self::locale( $code );
+	}
+
+	/**
+	 * Languages with a formal and an informal way to address the reader that DeepL can be asked for.
+	 */
+	const ADDRESS_FORMS = array( 'de', 'fr', 'it', 'es', 'es-mx', 'nl', 'pl', 'pt', 'pt-br', 'ja', 'ru' );
+
+	/**
+	 * How the owner wants visitors addressed in a translated language: «formal», «informal» or '' (not chosen).
+	 *
+	 * @param string $code Language code.
+	 */
+	public static function address_form( string $code ): string {
+		$code = strtolower( $code );
+		$form = Settings::get()['address_form'] ?? array();
+		$form = is_array( $form ) ? (string) ( $form[ $code ] ?? '' ) : '';
+		return in_array( $code, self::ADDRESS_FORMS, true ) && in_array( $form, array( 'formal', 'informal' ), true ) ? $form : '';
+	}
+
+	/**
+	 * WordPress' formal language pack of a language ('' = WordPress has none).
+	 *
+	 * @param string $code Language code.
+	 */
+	public static function formal_locale( string $code ): string {
+		$map = array(
+			'de' => 'de_DE_formal',
+			'nl' => 'nl_NL_formal',
+		);
+		return $map[ strtolower( $code ) ] ?? '';
+	}
+
+	/**
+	 * The locale WordPress' own texts are read in for a language: the one of Settings → General for the site's
+	 * language, the formal pack for a translated language the owner wants formal (only once it is installed:
+	 * without its files WordPress would fall back to English), the catalogue's otherwise.
+	 *
+	 * @param string $code Language code.
+	 */
+	public static function page_locale( string $code ): string {
+		if ( Plugin::instance()->router()->is_default( $code ) ) {
+			return self::source_locale( $code );
+		}
+		$formal = 'formal' === self::address_form( $code ) ? self::formal_locale( $code ) : '';
+		if ( '' !== $formal && ( is_readable( WP_LANG_DIR . '/' . $formal . '.mo' ) || is_readable( WP_LANG_DIR . '/' . $formal . '.l10n.php' ) ) ) {
+			return $formal;
+		}
+		return self::locale( $code );
+	}
+
+	/**
 	 * Full WordPress locale for a short language code (e.g. it => it_IT), so we
 	 * can load WordPress' own theme/plugin/core translations for that language.
 	 */

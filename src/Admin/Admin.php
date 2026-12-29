@@ -1492,6 +1492,10 @@ class Admin {
 		$settings['translate_meta']      = ! empty( $_POST['translate_meta'] );
 		$settings['translate_term_slugs'] = ! empty( $_POST['translate_term_slugs'] );
 		$settings['translate_slugs']      = ! empty( $_POST['translate_slugs'] );
+		if ( isset( $_POST['slugs_original_shown'] ) ) {
+			$trr_so = isset( $_POST['slugs_original'] ) && is_array( $_POST['slugs_original'] ) ? array_map( 'strtolower', array_map( 'sanitize_text_field', wp_unslash( $_POST['slugs_original'] ) ) ) : array();
+			$settings['slugs_original'] = array_values( array_intersect( array_map( 'strtolower', (array) $settings['target_languages'] ), $trr_so ) );
+		}
 		// 1.8.92: «Translate without changing addresses»: off, some pages, or the whole site.
 		$trr_ipm = isset( $_POST['inplace_mode'] ) ? sanitize_key( wp_unslash( $_POST['inplace_mode'] ) ) : 'off';
 		$trr_ipp = array();
@@ -1612,8 +1616,14 @@ class Admin {
 		}
 		$installed = get_available_languages();
 		$added     = false;
+		$wanted    = array();
 		foreach ( $targets as $code ) {
-			$loc = Languages::locale( $code );
+			$wanted[] = Languages::locale( $code );
+			if ( 'formal' === Languages::address_form( $code ) ) {
+				$wanted[] = Languages::formal_locale( $code );
+			}
+		}
+		foreach ( $wanted as $loc ) {
 			if ( '' === $loc || 'en_US' === $loc || in_array( $loc, $installed, true ) ) {
 				continue;
 			}
@@ -4096,6 +4106,24 @@ JS;
 		$settings['ai_guidance']     = isset( $_POST['ai_guidance'] )
 			? mb_substr( sanitize_textarea_field( wp_unslash( $_POST['ai_guidance'] ) ), 0, \TranslateRocket\Providers\LlmProvider::GUIDANCE_MAX )
 			: '';
+		if ( isset( $_POST['address_form'] ) && is_array( $_POST['address_form'] ) ) {
+			$prima = (array) ( $settings['address_form'] ?? array() );
+			$forme = array();
+			foreach ( array_map( 'sanitize_key', wp_unslash( $_POST['address_form'] ) ) as $code => $forma ) {
+				$code = strtolower( sanitize_text_field( (string) $code ) );
+				if ( in_array( $code, Languages::ADDRESS_FORMS, true ) && in_array( $forma, array( 'formal', 'informal' ), true ) ) {
+					$forme[ $code ] = $forma;
+				}
+			}
+			$settings['address_form'] = $forme;
+			if ( $forme !== $prima ) {
+				Settings::update( $settings ); // ensure_language_packs() reads the choice.
+				\TranslateRocket\Cache::flush();
+				if ( ! empty( $settings['translate_interface'] ) ) {
+					$this->ensure_language_packs( array_keys( $forme, 'formal', true ) );
+				}
+			}
+		}
 		$settings['ai_reset_day']    = isset( $_POST['ai_reset_day'] ) ? max( 0, min( 31, (int) $_POST['ai_reset_day'] ) ) : 0;
 		$settings['ai_block_bots']   = ! empty( $_POST['ai_block_bots'] );
 		$riuso                       = isset( $_POST['reuse_mode'] ) ? sanitize_key( wp_unslash( $_POST['reuse_mode'] ) ) : 'all';
@@ -4890,7 +4918,7 @@ JS;
 			$to   = $pre . $router->translated_link_path( $path, $lang );
 			return '<span class="trr-addr-line is-done">&rarr; ' . esc_html( $to ) . '</span>';
 		}
-		if ( \TranslateRocket\AutoSlugs::enabled() ) {
+		if ( \TranslateRocket\AutoSlugs::enabled( $lang ) ) {
 			return '<span class="trr-addr-line is-wait">' . esc_html__( 'Address not translated yet', 'translate-rocket' ) . '</span>';
 		}
 		return '';
@@ -5979,6 +6007,26 @@ JS
 									?>
 								</td>
 							</tr>
+							<?php
+							$con_forma = array_values( array_intersect( array_map( 'strtolower', (array) $settings['target_languages'] ), Languages::ADDRESS_FORMS ) );
+							if ( $con_forma ) :
+								$nomi_lingue = Languages::all();
+								?>
+							<tr id="trr-address-form">
+								<th scope="row"><?php esc_html_e( 'Addressing visitors', 'translate-rocket' ); ?> <?php $this->info( __( 'Some languages have a formal and an informal «you» (German Sie or du, Dutch u or je, Italian Lei or tu). Choose one for each language, or leave the choice to the engine.', 'translate-rocket' ) ); ?></th>
+								<td>
+									<?php foreach ( $con_forma as $code ) : ?>
+										<p><label><span style="display:inline-block;min-width:150px"><?php echo esc_html( (string) ( $nomi_lingue[ $code ][0] ?? $code ) ); ?></span>
+										<select name="address_form[<?php echo esc_attr( $code ); ?>]">
+											<option value=""><?php esc_html_e( 'As the engine decides', 'translate-rocket' ); ?></option>
+											<option value="formal" <?php selected( Languages::address_form( $code ), 'formal' ); ?>><?php esc_html_e( 'formal', 'translate-rocket' ); ?></option>
+											<option value="informal" <?php selected( Languages::address_form( $code ), 'informal' ); ?>><?php esc_html_e( 'informal', 'translate-rocket' ); ?></option>
+										</select></label></p>
+									<?php endforeach; ?>
+									<p class="description"><?php esc_html_e( 'Followed by DeepL and the AI models; the free machine translators ignore it. In German and Dutch, WordPress\' own texts use the formal language pack too. Translations already done stay as they are.', 'translate-rocket' ); ?></p>
+								</td>
+							</tr>
+							<?php endif; ?>
 						</table>
 
 					<h3><?php esc_html_e( 'Translation memory', 'translate-rocket' ); ?> <?php $this->info( __( 'Every translation is kept. Before sending a sentence to the AI, TranslateRocket looks for the same sentence already translated elsewhere on your site and reuses it for free. Here you choose which of those saved translations the AI may reuse.', 'translate-rocket' ) ); ?></h3>
@@ -8230,6 +8278,24 @@ JS;
 								<?php \TranslateRocket\Admin\PremiumNote::hint( 'addresses' ); ?>
 							</td>
 						</tr>
+						<?php
+						$trr_so_langs = array_values( array_map( 'strtolower', (array) ( $settings['target_languages'] ?? array() ) ) );
+						if ( $trr_so_langs ) :
+							?>
+						<tr id="trr-set-slugs-original">
+							<th scope="row"><?php esc_html_e( 'Languages that keep the original addresses', 'translate-rocket' ); ?> <?php $this->info( __( 'For the languages you tick, pages, categories and fixed words keep your own address, for example /ja/about-us/. Useful for Japanese, Chinese, Korean and other scripts, whose translated addresses turn into a long code such as %e6%9c%80 when copied. Translated addresses already made move to the original one with a 301; an address you typed by hand stays in use.', 'translate-rocket' ) ); ?></th>
+							<td>
+								<input type="hidden" name="slugs_original_shown" value="1" />
+								<?php foreach ( $trr_so_langs as $trr_l ) : ?>
+									<label style="display:inline-flex;align-items:center;gap:5px;margin:0 0 6px;margin-inline-end:14px;">
+										<input type="checkbox" name="slugs_original[]" value="<?php echo esc_attr( $trr_l ); ?>" <?php checked( in_array( $trr_l, array_map( 'strtolower', (array) ( $settings['slugs_original'] ?? array() ) ), true ) ); ?> />
+										<?php echo esc_html( Languages::label( $trr_l ) ); ?>
+									</label>
+								<?php endforeach; ?>
+								<p class="description"><?php esc_html_e( 'None ticked: every language follows the choices above and below.', 'translate-rocket' ); ?></p>
+							</td>
+						</tr>
+						<?php endif; ?>
 						<tr id="trr-set-term-slugs">
 							<th scope="row"><?php esc_html_e( 'Category and tag addresses', 'translate-rocket' ); ?> <?php $this->info( __( 'On: the address of a category or tag uses its translated name in each language, for example /de/product-category/drucker/. Off: every language keeps your own slug, for example /de/product-category/printers/ — useful if search engines already know those addresses. Translated addresses already visited keep working: with this off they move to the plain address with a 301.', 'translate-rocket' ) ); ?></th>
 							<td>
