@@ -5,7 +5,7 @@ Tags: translate, translation, multilingual, language, woocommerce
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.10.9
+Stable tag: 1.10.10
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -241,6 +241,9 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 
 == Changelog ==
 
+= 1.10.10 =
+* Fix: with a plugin that moves the login screen to its own address (WPS Hide Login and similar), on a translated page the login and logout links became «/it/login/». Logging out gave a 404 and logging in «too many redirects». The login screen now has one address for every language, and old «/it/login/» links lead to it.
+
 = 1.10.9 =
 * Fix: on the plugin's screens the line «1 notice from another plugin» could open on nothing. It counted a hidden piece of our own page, and empty or hidden boxes of other plugins. Now it shows only when there is something to read.
 
@@ -381,6 +384,9 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 * Fix: «Translate my site» could stop with «HTTP 500» on hosts that give PHP 30 seconds and do not let plugins ask for more, when the free engine answered slowly. Each step now stays inside the time the host allows, and the free engine stops between one sentence and the next when the step is over. The error report also says which step failed.
 
 == Upgrade Notice ==
+
+= 1.10.10 =
+Login and logout from translated pages work with plugins that move the login screen.
 
 = 1.10.9 =
 The line «1 notice from another plugin» no longer opens on nothing.

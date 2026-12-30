@@ -1463,6 +1463,10 @@ class Engine {
 		if ( 0 === strpos( $rest, '/wp-' ) || preg_match( '/\.[a-z0-9]{2,5}$/i', $rest ) ) {
 			return $href;
 		}
+		// A login screen moved to its own address by another plugin: no language either (ticket 61).
+		if ( '/' !== $rest && Plugin::instance()->router()->is_login_path( $rest ) ) {
+			return $href;
+		}
 		// Already carrying a language prefix — ours or another configured language's
 		// (e.g. switcher links) — including via a nulled-prefix exact match.
 		foreach ( array_merge( array( $current ), $secondary ) as $code ) {
@@ -1474,6 +1478,10 @@ class Engine {
 					$router = Plugin::instance()->router();
 					if ( null !== $router ) {
 						$dentro = (string) substr( $rest, strlen( '/' . $code ) );
+						// /it/login/ written by a plugin that moved the login screen: back to /login/ (ticket 61).
+						if ( $router->is_login_path( $dentro ) ) {
+							return $router->login_url_without_language( $href );
+						}
 						$nuovo  = $router->translated_link_path( $dentro, $current );
 						if ( $nuovo !== $dentro ) {
 							$suffix = ( isset( $parts['query'] ) ? '?' . $parts['query'] : '' ) . ( isset( $parts['fragment'] ) ? '#' . $parts['fragment'] : '' );

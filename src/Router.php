@@ -179,6 +179,10 @@ class Router {
 		add_filter( 'rank_math/redirection/add_query_string', array( $this, 'watch_rank_math' ) );
 		if ( ! $this->is_default( $this->current_language() ) ) {
 			add_filter( 'pre_get_ready_cron_jobs', array( $this, 'leave_for_cron' ) );
+			add_action( 'init', array( $this, 'login_without_language' ), 0 );
+			foreach ( array( 'login_url', 'logout_url', 'lostpassword_url', 'register_url' ) as $hook ) {
+				add_filter( $hook, array( $this, 'login_url_without_language' ), PHP_INT_MAX );
+			}
 		}
 
 		if ( ! is_admin() ) {
@@ -339,6 +343,17 @@ class Router {
 		if ( preg_match( '#/(wp-admin|wp-login\.php|wp-json|xmlrpc\.php)(/|$|\?)#', $location ) ) {
 			return $location;
 		}
+		// The login screen moved to its own address by another plugin has no language either (ticket 61).
+		if ( '' !== $this->login_path() ) {
+			$there = (string) wp_parse_url( $location, PHP_URL_PATH );
+			$root  = rtrim( (string) wp_parse_url( (string) get_option( 'home' ), PHP_URL_PATH ), '/' );
+			if ( '' !== $root && 0 === strpos( $there, $root . '/' ) ) {
+				$there = (string) substr( $there, strlen( $root ) );
+			}
+			if ( $this->is_login_path( $there ) ) {
+				return $location;
+			}
+		}
 		// 15/10/2026 (found by a full check, since 1.7.11): a language kept offline, or preview mode, sends the
 		// visitor to the default-language page — and this filter put «/de/» back in front of it: a 302 to the
 		// same address, for ever («too many redirects» for people, a redirect loop for Google). A language the
@@ -350,6 +365,96 @@ class Router {
 		$host = (string) wp_parse_url( $home, PHP_URL_HOST );
 		$path = rtrim( (string) wp_parse_url( $home, PHP_URL_PATH ), '/' );
 		return \TranslateRocket\Frontend\Engine::localize_link( $location, $host, $path, $lang, $this->secondary_languages() );
+	}
+
+	/** @var string|null The address of a login screen that is not wp-login.php, without language ('' when there is none). */
+	private $login_path = null;
+
+	/** @var bool wp_login_url() is being asked for the address without language. */
+	private $finding_login = false;
+
+	/**
+	 * Ticket 61 (30/12/2026, reproduced with WPS Hide Login): a plugin that moves the login screen to its own address
+	 * (/login/) builds it with home_url(), so on a translated page it became /it/login/. Logging out from there was a
+	 * 404 and logging in «too many redirects». That address is the login screen, not a page: it has no language.
+	 * A real page used for logging in (WooCommerce «My account», a page with a login form) is left alone.
+	 *
+	 * @return string The path after the home address («/login»), or '' when the login screen is wp-login.php or a page.
+	 */
+	public function login_path(): string {
+		if ( null !== $this->login_path ) {
+			return $this->login_path;
+		}
+		if ( $this->finding_login || ! did_action( 'init' ) ) {
+			return ''; // too early: the other plugin may not be there yet. Asked again later.
+		}
+		$this->finding_login = true;
+		$url                 = (string) wp_login_url();
+		$this->finding_login = false;
+		$home                = (string) get_option( 'home' );
+		$base                = rtrim( (string) wp_parse_url( $home, PHP_URL_PATH ), '/' );
+		$path                = (string) wp_parse_url( $url, PHP_URL_PATH );
+		$found               = '';
+		if ( 0 === strcasecmp( (string) wp_parse_url( $url, PHP_URL_HOST ), (string) wp_parse_url( $home, PHP_URL_HOST ) ) ) {
+			if ( '' !== $base && 0 === strpos( $path, $base . '/' ) ) {
+				$path = (string) substr( $path, strlen( $base ) );
+			}
+			$path = '/' . trim( $path, '/' );
+			if ( '/' !== $path && 0 !== strpos( $path, '/wp-' ) && ! preg_match( '/\.[a-z0-9]{2,5}$/i', $path ) && null === get_page_by_path( trim( $path, '/' ) ) ) {
+				$found = $path;
+			}
+		}
+		$this->login_path = $found;
+		return $found;
+	}
+
+	/**
+	 * Whether a path (after the home address, with or without a query) is the moved login screen.
+	 *
+	 * @param string $rest Path such as «/login/?action=logout».
+	 */
+	public function is_login_path( string $rest ): bool {
+		$login = $this->login_path();
+		return '' !== $login && '/' . trim( (string) strtok( $rest, '?#' ), '/' ) === $login;
+	}
+
+	/**
+	 * /it/login/?action=logout → /login/?action=logout, when /login is the moved login screen. Anything else comes
+	 * back as it was. The plugin that moved it joins home_url( '/' ) and its own word, so home_url() cannot tell.
+	 *
+	 * @param mixed $url A login, logout, lost password or registration address.
+	 * @return mixed
+	 */
+	public function login_url_without_language( $url ) {
+		if ( ! is_string( $url ) || '' === $url || $this->finding_login || '' === $this->login_path() ) {
+			return $url;
+		}
+		$lang = $this->current_language();
+		$root = rtrim( (string) wp_parse_url( (string) get_option( 'home' ), PHP_URL_PATH ), '/' );
+		$from = preg_match( '#^https?://[^/]+#i', $url, $m ) ? $m[0] : '';
+		$tail = (string) substr( $url, strlen( $from ) );
+		$pre  = $root . '/' . $lang . '/';
+		if ( $this->is_default( $lang ) || 0 !== strpos( $tail, $pre ) ) {
+			return $url;
+		}
+		$rest = '/' . (string) substr( $tail, strlen( $pre ) );
+		return $this->is_login_path( $rest ) ? $from . $root . $rest : $url;
+	}
+
+	/**
+	 * /it/login/ asked by a visitor (an old link, a menu item written by hand): on to the login screen itself.
+	 */
+	public function login_without_language(): void {
+		$method = isset( $_SERVER['REQUEST_METHOD'] ) ? strtoupper( (string) $_SERVER['REQUEST_METHOD'] ) : 'GET'; // phpcs:ignore WordPress.Security.ValidatedSanitizedInput
+		if ( ! in_array( $method, array( 'GET', 'HEAD' ), true ) || is_admin() || wp_doing_ajax() || ! $this->is_login_path( $this->clean_path ) ) {
+			return;
+		}
+		$query = isset( $_SERVER['QUERY_STRING'] ) ? (string) wp_unslash( $_SERVER['QUERY_STRING'] ) : ''; // phpcs:ignore WordPress.Security.ValidatedSanitizedInput
+		$to    = rtrim( (string) get_option( 'home' ), '/' ) . $this->clean_path . ( '' !== $query ? '?' . $query : '' );
+		nocache_headers();
+		if ( wp_safe_redirect( $to, 302, 'TranslateRocket' ) ) {
+			exit;
+		}
 	}
 
 	/** @var bool This request's redirect is settled: it went through wp_redirect(), or it must leave as it was written. */
@@ -885,7 +990,7 @@ class Router {
 	 */
 	public function filter_home_url( $url, $path ) {
 		// Never touch admin, AJAX or REST URLs.
-		if ( is_admin() || wp_doing_ajax() || ( defined( 'REST_REQUEST' ) && REST_REQUEST ) ) {
+		if ( $this->finding_login || is_admin() || wp_doing_ajax() || ( defined( 'REST_REQUEST' ) && REST_REQUEST ) ) {
 			return $url;
 		}
 
@@ -914,6 +1019,10 @@ class Router {
 		// add-ons, WP Fastest Cache's minified CSS, Everest Forms, ShortPixel, which build file addresses with
 		// home_url()): a file is the same file in every language. TranslatePress (url_is_file) and Polylang do the same.
 		if ( preg_match( '#^/+(wp-content|wp-includes|wp-admin)(/|$)#i', $rest ) ) {
+			return $url;
+		}
+		// The login screen another plugin moved to its own address is one for every language (ticket 61).
+		if ( '/' !== $rest && $this->is_login_path( $rest ) ) {
 			return $url;
 		}
 
