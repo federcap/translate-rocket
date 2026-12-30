@@ -194,8 +194,8 @@ class AutoSlugs {
 				foreach ( $rows as $r ) {
 					$id = (int) $r->ID;
 					++$read;
-					if ( $id === $front || '' === (string) $r->post_name || ! isset( $titles[ $id ] ) || '' !== Slugs::get( $id, $lang ) ) {
-						continue; // the home has no slug in its address; a typed or already made address stays
+					if ( $id === $front || '' === (string) $r->post_name || ! isset( $titles[ $id ] ) || '' !== Slugs::get( $id, $lang ) || Slugs::keeps_original( $id, $lang ) ) {
+						continue; // the home has no slug in its address; a typed, emptied or already made address stays
 					}
 					// the menu label first (short), then the title — each only if translated and short enough
 					$slug = '';

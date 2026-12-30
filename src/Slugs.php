@@ -22,6 +22,12 @@ class Slugs {
 	 */
 	const OLD_PREFIX = '_trrocket_slugold_';
 
+	/**
+	 * 30/12/2026 (ticket 59: addresses put back to the original came back translated a few minutes later): the owner
+	 * emptied the address of this page in this language — «Leave empty to keep the original» — so AutoSlugs makes none.
+	 */
+	const KEEP_PREFIX = '_trrocket_slugkeep_';
+
 	/** 1.8.59: how many old addresses are kept per page (or term) and language. */
 	const OLD_KEEP = 5;
 
@@ -160,6 +166,7 @@ class Slugs {
 		}
 		$slug          = self::clean( $slug, $lang );
 		self::$writing = true;
+		delete_post_meta( $post_id, self::KEEP_PREFIX . $lang ); // set_by_hand() puts it back when the field was emptied
 		// 1.8.38 (10/11/2026, an address changed by hand in the visual editor: the one of before answered 404):
 		// the address it had until now is kept, and leads to the new one with a 301.
 		$before = (string) get_post_meta( $post_id, self::META_PREFIX . $lang, true );
@@ -195,11 +202,28 @@ class Slugs {
 		if ( $post_id <= 0 ) {
 			return;
 		}
+		// 30/12/2026 (ticket 59): the whole address pasted in the field («https://site/ro/contatti/»): only its last part.
+		if ( false !== strpos( $slug, '/' ) ) {
+			$slug = basename( untrailingslashit( (string) strtok( $slug, '?#' ) ) );
+			if ( '' === self::clean( $slug, $lang ) ) {
+				return; // nothing usable in it: the address stays as it was
+			}
+		}
 		if ( self::clean( $slug, $lang ) === self::get( $post_id, $lang ) ) {
 			return;
 		}
 		self::set( $post_id, $lang, $slug );
 		delete_post_meta( $post_id, AutoSlugs::AUTO . $lang );
+		if ( '' === self::get( $post_id, $lang ) ) {
+			update_post_meta( $post_id, self::KEEP_PREFIX . $lang, 1 );
+		}
+	}
+
+	/**
+	 * Did the owner empty this page's address in the language, to keep the original one?
+	 */
+	public static function keeps_original( int $post_id, string $lang ): bool {
+		return $post_id > 0 && '' !== (string) get_post_meta( $post_id, self::KEEP_PREFIX . $lang, true );
 	}
 
 	/**

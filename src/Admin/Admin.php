@@ -4918,7 +4918,7 @@ JS;
 			$to   = $pre . $router->translated_link_path( $path, $lang );
 			return '<span class="trr-addr-line is-done">&rarr; ' . esc_html( $to ) . '</span>';
 		}
-		if ( \TranslateRocket\AutoSlugs::enabled( $lang ) ) {
+		if ( \TranslateRocket\AutoSlugs::enabled( $lang ) && ! Slugs::keeps_original( $id, $lang ) ) {
 			return '<span class="trr-addr-line is-wait">' . esc_html__( 'Address not translated yet', 'translate-rocket' ) . '</span>';
 		}
 		return '';
