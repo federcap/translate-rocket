@@ -27,6 +27,18 @@ class NoticeTidy {
 	const ORDER = array( 'coexist-live', 'coexist', 'publish-wait', 'wpai', 'provider-down', 'preview', 'copy', 'copy-cleanup', 'changed', 'model-watch', 'welcome', 'review', 'donate' );
 
 	/**
+	 * Keeps the folded line out of sight while there is nothing to read in it: other plugins print empty boxes, or
+	 * notices hidden until their own script shows them, and the line opened on nothing (ticket 60, 30/12/2026).
+	 */
+	const EMPTY_JS = '(function(){var b=document.currentScript.previousElementSibling;if(!b||!b.classList.contains("trr-altri-avvisi")){return;}'
+		. 'var d=b.querySelector(".trr-altri-avvisi-dentro"),no=/^(SCRIPT|STYLE|TEMPLATE|NOSCRIPT)$/,si=/^(IMG|SVG|PICTURE|VIDEO|CANVAS|IFRAME|INPUT|SELECT|TEXTAREA|BUTTON)$/i;'
+		. 'function v(e){if(no.test(e.nodeName)||getComputedStyle(e).display==="none"){return false;}if(si.test(e.nodeName)){return true;}'
+		. 'for(var c=e.firstChild;c;c=c.nextSibling){if(c.nodeType===3?c.nodeValue.trim()!=="":c.nodeType===1&&v(c)){return true;}}return false;}'
+		. 'function g(){var s=false;for(var c=d.firstElementChild;c;c=c.nextElementSibling){if(v(c)){s=true;break;}}b.style.display=s?"":"none";}'
+		. 'g();document.addEventListener("DOMContentLoaded",g);window.addEventListener("load",g);'
+		. 'if(window.MutationObserver){new MutationObserver(g).observe(d,{childList:true,subtree:true,attributes:true,characterData:true});}})();';
+
+	/**
 	 * Whether output is being captured.
 	 *
 	 * @var bool
@@ -69,12 +81,15 @@ class NoticeTidy {
 			return;
 		}
 		$this->on = false;
+		// Taken before printing anything: our own <noscript> below ended up in the captured text and was counted
+		// as «1 notice from another plugin», an empty line on every screen (ticket 60).
+		$html = (string) ob_get_clean();
 		// Until the header script moves them under the title they stay out of the flow and unseen:
 		// on a busy server the browser could paint them above the page first, and then everything
 		// jumped up 200-300 px (6/10/2026). Without JavaScript nothing moves them, so they show.
 		$sel = '#wpbody-content>div.notice:not(.inline):not(.below-h2),#wpbody-content>div.updated:not(.inline):not(.below-h2),#wpbody-content>div.error:not(.inline):not(.below-h2)';
 		echo '<style>' . $sel . '{visibility:hidden;position:absolute}</style><noscript><style>' . $sel . '{visibility:visible;position:static}</style></noscript>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- fixed string.
-		echo self::tidy( (string) ob_get_clean() ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- other plugins' own markup, already escaped by them.
+		echo self::tidy( $html ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- other plugins' own markup, already escaped by them.
 	}
 
 	/**
@@ -106,7 +121,7 @@ class NoticeTidy {
 				continue;
 			}
 			$tag = strtolower( $node->nodeName );
-			if ( in_array( $tag, array( 'script', 'style', 'template' ), true ) ) {
+			if ( in_array( $tag, array( 'script', 'style', 'template', 'noscript', 'link', 'meta' ), true ) ) {
 				$rest .= $doc->saveHTML( $node );
 				continue;
 			}
@@ -169,7 +184,7 @@ class NoticeTidy {
 					$errors
 				);
 			}
-			$out .= '<div class="notice trr-altri-avvisi' . ( $errors > 0 ? ' ha-errori' : '' ) . '"><details><summary>' . esc_html( $label ) . '</summary><div class="trr-altri-avvisi-dentro">' . implode( '', $foreign ) . '</div></details></div>';
+			$out .= '<div class="notice trr-altri-avvisi' . ( $errors > 0 ? ' ha-errori' : '' ) . '"><details><summary>' . esc_html( $label ) . '</summary><div class="trr-altri-avvisi-dentro">' . implode( '', $foreign ) . '</div></details></div>' . ( function_exists( 'wp_get_inline_script_tag' ) ? wp_get_inline_script_tag( self::EMPTY_JS ) : '<script>' . self::EMPTY_JS . '</script>' );
 		}
 		return $out . $rest;
 	}

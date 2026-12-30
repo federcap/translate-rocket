@@ -5,7 +5,7 @@ Tags: translate, translation, multilingual, language, woocommerce
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.10.8
+Stable tag: 1.10.9
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -241,6 +241,9 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 
 == Changelog ==
 
+= 1.10.9 =
+* Fix: on the plugin's screens the line «1 notice from another plugin» could open on nothing. It counted a hidden piece of our own page, and empty or hidden boxes of other plugins. Now it shows only when there is something to read.
+
 = 1.10.8 =
 * Fix: when you emptied the address of a page to keep the original one, the automatic addresses filled it in again some time later. It now stays original in that language until you type an address yourself.
 * Fix: pasting a whole address in that field («https://example.com/ro/contact/») made a wrong one. Now only the last part is used.
@@ -378,6 +381,9 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 * Fix: «Translate my site» could stop with «HTTP 500» on hosts that give PHP 30 seconds and do not let plugins ask for more, when the free engine answered slowly. Each step now stays inside the time the host allows, and the free engine stops between one sentence and the next when the step is over. The error report also says which step failed.
 
 == Upgrade Notice ==
+
+= 1.10.9 =
+The line «1 notice from another plugin» no longer opens on nothing.
 
 = 1.10.8 =
 A page address emptied to keep the original one is no longer translated again on its own.
