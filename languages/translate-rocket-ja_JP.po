@@ -11080,3 +11080,287 @@ msgstr "チェックした言語では、ページ、カテゴリー、固定の
 #: src/Admin/Admin.php
 msgid "None ticked: every language follows the choices above and below."
 msgstr "何もチェックしない場合、すべての言語が上下の設定に従います。"
+
+#: src/Flags.php
+msgid "Luxembourg"
+msgstr "ルクセンブルク"
+
+#: src/Flags.php
+msgid "South Africa"
+msgstr "南アフリカ"
+
+#: src/Flags.php
+msgid "India"
+msgstr "インド"
+
+#: src/Flags.php
+msgid "Singapore"
+msgstr "シンガポール"
+
+#: src/Flags.php
+msgid "Philippines"
+msgstr "フィリピン"
+
+#: src/Flags.php
+msgid "Nigeria"
+msgstr "ナイジェリア"
+
+#: src/Flags.php
+msgid "Kenya"
+msgstr "ケニア"
+
+#: src/Flags.php
+msgid "Peru"
+msgstr "ペルー"
+
+#: src/Flags.php
+msgid "Venezuela"
+msgstr "ベネズエラ"
+
+#: src/Flags.php
+msgid "Ecuador"
+msgstr "エクアドル"
+
+#: src/Flags.php
+msgid "Bolivia"
+msgstr "ボリビア"
+
+#: src/Flags.php
+msgid "Uruguay"
+msgstr "ウルグアイ"
+
+#: src/Flags.php
+msgid "Costa Rica"
+msgstr "コスタリカ"
+
+#: src/Flags.php
+msgid "Cuba"
+msgstr "キューバ"
+
+#: src/Flags.php
+msgid "Dominican Republic"
+msgstr "ドミニカ共和国"
+
+#: src/Flags.php
+msgid "Guatemala"
+msgstr "グアテマラ"
+
+#: src/Flags.php
+msgid "Honduras"
+msgstr "ホンジュラス"
+
+#: src/Flags.php
+msgid "El Salvador"
+msgstr "エルサルバドル"
+
+#: src/Flags.php
+msgid "Panama"
+msgstr "パナマ"
+
+#: src/Flags.php
+msgid "Puerto Rico"
+msgstr "プエルトリコ"
+
+#: src/Flags.php
+msgid "Monaco"
+msgstr "モナコ"
+
+#: src/Flags.php
+msgid "Côte d’Ivoire"
+msgstr "コートジボワール"
+
+#: src/Flags.php
+msgid "Senegal"
+msgstr "セネガル"
+
+#: src/Flags.php
+msgid "Cameroon"
+msgstr "カメルーン"
+
+#: src/Flags.php
+msgid "Congo (DR)"
+msgstr "コンゴ民主共和国(キンシャサ)"
+
+#: src/Flags.php
+msgid "Algeria"
+msgstr "アルジェリア"
+
+#: src/Flags.php
+msgid "Morocco"
+msgstr "モロッコ"
+
+#: src/Flags.php
+msgid "Tunisia"
+msgstr "チュニジア"
+
+#: src/Flags.php
+msgid "Suriname"
+msgstr "スリナム"
+
+#: src/Flags.php
+msgid "Angola"
+msgstr "アンゴラ"
+
+#: src/Flags.php
+msgid "Mozambique"
+msgstr "モザンビーク"
+
+#: src/Flags.php
+msgid "Cape Verde"
+msgstr "カーボベルデ"
+
+#: src/Flags.php
+msgid "Saudi Arabia"
+msgstr "サウジアラビア"
+
+#: src/Flags.php
+msgid "United Arab Emirates"
+msgstr "アラブ首長国連邦"
+
+#: src/Flags.php
+msgid "Egypt"
+msgstr "エジプト"
+
+#: src/Flags.php
+msgid "Jordan"
+msgstr "ヨルダン"
+
+#: src/Flags.php
+msgid "Lebanon"
+msgstr "レバノン"
+
+#: src/Flags.php
+msgid "Iraq"
+msgstr "イラク"
+
+#: src/Flags.php
+msgid "Kuwait"
+msgstr "クウェート"
+
+#: src/Flags.php
+msgid "Qatar"
+msgstr "カタール"
+
+#: src/Flags.php
+msgid "Bahrain"
+msgstr "バーレーン"
+
+#: src/Flags.php
+msgid "Oman"
+msgstr "オマーン"
+
+#: src/Flags.php
+msgid "Libya"
+msgstr "リビア"
+
+#: src/Flags.php
+msgid "Sudan"
+msgstr "スーダン"
+
+#: src/Flags.php
+msgid "Syria"
+msgstr "シリア"
+
+#: src/Flags.php
+msgid "Yemen"
+msgstr "イエメン"
+
+#: src/Flags.php
+msgid "Palestine"
+msgstr "パレスチナ"
+
+#: src/Flags.php
+msgid "China"
+msgstr "中国"
+
+#: src/Flags.php
+msgid "Taiwan"
+msgstr "台湾"
+
+#: src/Flags.php
+msgid "Hong Kong"
+msgstr "香港"
+
+#: src/Flags.php
+msgid "Macao"
+msgstr "マカオ"
+
+#: src/Flags.php
+msgid "Russia"
+msgstr "ロシア"
+
+#: src/Flags.php
+msgid "Belarus"
+msgstr "ベラルーシ"
+
+#: src/Flags.php
+msgid "Kazakhstan"
+msgstr "カザフスタン"
+
+#: src/Flags.php
+msgid "Kyrgyzstan"
+msgstr "キルギス"
+
+#: src/Flags.php
+msgid "Serbia"
+msgstr "セルビア"
+
+#: src/Flags.php
+msgid "Bosnia and Herzegovina"
+msgstr "ボスニア・ヘルツェゴビナ"
+
+#: src/Flags.php
+msgid "Croatia"
+msgstr "クロアチア"
+
+#: src/Flags.php
+msgid "Albania"
+msgstr "アルバニア"
+
+#: src/Flags.php
+msgid "North Macedonia"
+msgstr "北マケドニア"
+
+#: src/Flags.php
+msgid "Sweden"
+msgstr "スウェーデン"
+
+#: src/Flags.php
+msgid "Finland"
+msgstr "フィンランド"
+
+#: src/Flags.php
+msgid "Greece"
+msgstr "ギリシャ"
+
+#: src/Flags.php
+msgid "Cyprus"
+msgstr "キプロス"
+
+#: src/Flags.php
+msgid "Pakistan"
+msgstr "パキスタン"
+
+#: src/Flags.php
+msgid "Bangladesh"
+msgstr "バングラデシュ"
+
+#: src/Flags.php
+msgid "Sri Lanka"
+msgstr "スリランカ"
+
+#: src/Flags.php
+msgid "Malaysia"
+msgstr "マレーシア"
+
+#: src/Flags.php
+msgid "Brunei"
+msgstr "ブルネイ"
+
+#: src/Flags.php
+msgid "Tanzania"
+msgstr "タンザニア"
+
+#: src/Flags.php
+msgid "Uganda"
+msgstr "ウガンダ"

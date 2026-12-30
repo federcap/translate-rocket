@@ -138,6 +138,7 @@ class Farewell {
 				// 9/10/2026: one click, for who does not want to type (most answers had no text).
 				'chips' => array(
 					'translatepress' => 'TranslatePress',
+					'webt'           => 'WEB-T',
 					'weglot' => 'Weglot',
 					'wpml' => 'WPML',
 					'polylang' => 'Polylang',

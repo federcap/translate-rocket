@@ -88,7 +88,9 @@ final class Coexistence {
 			// d1054 (26/11/2026): Polylang installed but never set up serves no language: nothing to stand aside for.
 			'polylang'       => array( 'Polylang', ( defined( 'POLYLANG_VERSION' ) || defined( 'POLYLANG_BASENAME' ) ) && self::polylang_set_up() ),
 			// 20/12/2026: TranslatePress with only the site's language translates nothing either.
-			'translatepress' => array( 'TranslatePress', class_exists( 'TRP_Translate_Press', false ) && self::translatepress_set_up() ),
+			'translatepress' => array( 'TranslatePress', class_exists( 'TRP_Translate_Press', false ) && self::translatepress_set_up( 'trp_settings' ) ),
+			// 30/12/2026: WEB-T is a fork of TranslatePress, with the same settings under its own name.
+			'webt'           => array( 'WEB-T', class_exists( 'ETM_eTranslation_Multilingual', false ) && self::translatepress_set_up( 'etm_settings' ) ),
 			'weglot'         => array( 'Weglot', defined( 'WEGLOT_VERSION' ) ),
 			'gtranslate'     => array( 'GTranslate', defined( 'GTRANSLATE_VERSION' ) || class_exists( 'GTranslate', false ) ),
 			'qtranslate'     => array( 'qTranslate-XT', defined( 'QTX_VERSION' ) ),
@@ -117,10 +119,12 @@ final class Coexistence {
 	}
 
 	/**
-	 * Does TranslatePress serve a second language besides the site's own?
+	 * Does TranslatePress (or WEB-T, its fork) serve a second language besides the site's own?
+	 *
+	 * @param string $option The option where the plugin keeps its settings.
 	 */
-	private static function translatepress_set_up(): bool {
-		$o = get_option( 'trp_settings' );
+	private static function translatepress_set_up( string $option ): bool {
+		$o = get_option( $option );
 		if ( ! is_array( $o ) || ! isset( $o['translation-languages'] ) ) {
 			return true; // Unknown layout: keep the old, careful behaviour.
 		}
@@ -818,6 +822,8 @@ final class Coexistence {
 				$still = 'Polylang';
 			} elseif ( class_exists( 'TRP_Translate_Press', false ) && in_array( 'TranslatePress', $pending, true ) ) {
 				$still = 'TranslatePress';
+			} elseif ( class_exists( 'ETM_eTranslation_Multilingual', false ) && in_array( 'WEB-T', $pending, true ) ) {
+				$still = 'WEB-T';
 			}
 			if ( '' !== $still ) {
 				printf(

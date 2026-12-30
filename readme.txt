@@ -5,7 +5,7 @@ Tags: translate, translation, multilingual, language, woocommerce
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.10.4
+Stable tag: 1.10.5
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -23,7 +23,7 @@ https://www.youtube.com/watch?v=WsLpAISB_vo
 
 **You do not need an API key at all, and any browser will do.** Install the plugin, pick your languages and press «Translate my site»: every page is read and translated, and the languages go online. With no key, TranslateRocket uses the translator built into Chrome and Edge on a computer (it runs on the device itself, so the text never leaves your machine), and from Firefox, Safari or a phone it uses MyMemory, the free public translation service of Translated. It costs nothing and needs no account. It is the fastest way to a translated site. Whatever is already translated is kept, so nothing is ever done twice.
 
-**Switching from another translation plugin? Your existing translations come with you.** One click imports everything you have already paid for or typed by hand — from **TranslatePress, Polylang, WPML, Weglot, qTranslate (X and XT), WPGlobus, WP Multilang, Bogo, Multilanguage by BestWebSoft, Falang, Sublanguage, Loco Translate and Autoglot**, plus CSV and TMX for anything else. Most are read straight from the tables, the posts or the files, so the import still works after the other plugin has been deactivated or even deleted — which is the usual state of a site that is moving on. Pages built with Elementor or Bricks come across too, widget by widget.
+**Switching from another translation plugin? Your existing translations come with you.** One click imports everything you have already paid for or typed by hand — from **TranslatePress, WEB-T (eTranslation Multilingual), Polylang, WPML, Weglot, qTranslate (X and XT), WPGlobus, WP Multilang, Bogo, Multilanguage by BestWebSoft, Falang, Sublanguage, Loco Translate and Autoglot**, plus CSV and TMX for anything else. Most are read straight from the tables, the posts or the files, so the import still works after the other plugin has been deactivated or even deleted — which is the usual state of a site that is moving on. Pages built with Elementor or Bricks come across too, widget by widget.
 
 It detects translatable text as you browse — visible text, link titles, image alt, placeholders, ARIA labels, page titles, meta descriptions and the social preview tags a SEO plugin adds (Open Graph, X) — and serves each language under its own clean URL prefix (`/it/`, `/de/`), friendly to SEO and to page caches.
 
@@ -241,6 +241,12 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 
 == Changelog ==
 
+= 1.10.5 =
+* New: import from WEB-T – eTranslation Multilingual, in one click, also after it has been deactivated. While WEB-T is active, TranslateRocket runs next to it and your site does not change.
+* Fix: importing from TranslatePress left out Norwegian.
+* Fix: all the flags checked one by one and redrawn where something was missing: Spain, Croatia, Slovenia, Serbia, Albania, Wales, Malta, Mexico, Brazil, Iran, Sri Lanka, Pakistan, South Africa and others. Thanks to Eken for the report.
+* New: many more countries to choose from for the flag of a language (Languages page): Arabic from 18 countries, Spanish from 19, English, French, Portuguese, Russian, Swahili and others. A language added by hand can use the flag of almost any country or region.
+
 = 1.10.4 =
 * Fix: a site in formal German («Deutsch (Sie)»), British English, Belgian Dutch or another variant keeps it: with the plugin on, WordPress' own texts went back to the standard variant. Plugins that have no translation for the variant show the language's main one instead of English. Thanks to Birgit, who reported it.
 * New: formal or informal address for each translated language (TranslateRocket → AI Translation → House style). DeepL and the AI models follow it; in German and Dutch, WordPress' own texts do too.
@@ -362,6 +368,9 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 * Fix: «Translate my site» could stop with «HTTP 500» on hosts that give PHP 30 seconds and do not let plugins ask for more, when the free engine answered slowly. Each step now stays inside the time the host allows, and the free engine stops between one sentence and the next when the step is over. The error report also says which step failed.
 
 == Upgrade Notice ==
+
+= 1.10.5 =
+Import from WEB-T – eTranslation Multilingual; Norwegian is no longer left out when importing from TranslatePress; all the flags checked and corrected, with many more countries to choose from.
 
 = 1.10.4 =
 Formal German and other language variants stay as chosen in WordPress; formal or informal address per language; languages that keep the original addresses.

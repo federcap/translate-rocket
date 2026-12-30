@@ -8149,7 +8149,7 @@ JS;
 								<span class="trr-flagpick" hidden>
 									<button type="button" class="trr-flagpick-item" data-val="" title="<?php esc_attr_e( 'No flag (globe)', 'translate-rocket' ); ?>"><span class="trr-flagpick-globe">&#127760;</span></button>
 									<?php foreach ( $flag_codes as $fc ) : ?>
-										<button type="button" class="trr-flagpick-item" data-val="svg:<?php echo esc_attr( $fc ); ?>" title="<?php echo esc_attr( strtoupper( (string) $fc ) ); ?>"><?php echo wp_kses( \TranslateRocket\Flags::svg( (string) $fc ) , \TranslateRocket\Kses::html_rules() ); ?></button>
+										<button type="button" class="trr-flagpick-item" data-val="svg:<?php echo esc_attr( $fc ); ?>" title="<?php echo esc_attr( strtoupper( (string) preg_replace( '/^c-|-lang$/', '', (string) $fc ) ) ); ?>"><?php echo wp_kses( \TranslateRocket\Flags::svg( (string) $fc ) , \TranslateRocket\Kses::html_rules() ); ?></button>
 									<?php endforeach; ?>
 									<button type="button" class="trr-flagpick-upload"><span class="dashicons dashicons-upload"></span> <?php esc_html_e( 'Upload your own…', 'translate-rocket' ); ?></button>
 								</span>

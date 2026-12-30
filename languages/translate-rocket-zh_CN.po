@@ -11925,3 +11925,287 @@ msgstr "在您勾选的语言中，页面、分类和固定词保留您自己的
 #: src/Admin/Admin.php
 msgid "None ticked: every language follows the choices above and below."
 msgstr "如果都不勾选，所有语言都遵循上方和下方的选项。"
+
+#: src/Flags.php
+msgid "Luxembourg"
+msgstr "卢森堡"
+
+#: src/Flags.php
+msgid "South Africa"
+msgstr "南非"
+
+#: src/Flags.php
+msgid "India"
+msgstr "印度"
+
+#: src/Flags.php
+msgid "Singapore"
+msgstr "新加坡"
+
+#: src/Flags.php
+msgid "Philippines"
+msgstr "菲律宾"
+
+#: src/Flags.php
+msgid "Nigeria"
+msgstr "尼日利亚"
+
+#: src/Flags.php
+msgid "Kenya"
+msgstr "肯尼亚"
+
+#: src/Flags.php
+msgid "Peru"
+msgstr "秘鲁"
+
+#: src/Flags.php
+msgid "Venezuela"
+msgstr "委内瑞拉"
+
+#: src/Flags.php
+msgid "Ecuador"
+msgstr "厄瓜多尔"
+
+#: src/Flags.php
+msgid "Bolivia"
+msgstr "玻利维亚"
+
+#: src/Flags.php
+msgid "Uruguay"
+msgstr "乌拉圭"
+
+#: src/Flags.php
+msgid "Costa Rica"
+msgstr "哥斯达黎加"
+
+#: src/Flags.php
+msgid "Cuba"
+msgstr "古巴"
+
+#: src/Flags.php
+msgid "Dominican Republic"
+msgstr "多米尼加共和国"
+
+#: src/Flags.php
+msgid "Guatemala"
+msgstr "危地马拉"
+
+#: src/Flags.php
+msgid "Honduras"
+msgstr "洪都拉斯"
+
+#: src/Flags.php
+msgid "El Salvador"
+msgstr "萨尔瓦多"
+
+#: src/Flags.php
+msgid "Panama"
+msgstr "巴拿马"
+
+#: src/Flags.php
+msgid "Puerto Rico"
+msgstr "波多黎各"
+
+#: src/Flags.php
+msgid "Monaco"
+msgstr "摩纳哥"
+
+#: src/Flags.php
+msgid "Côte d’Ivoire"
+msgstr "科特迪瓦"
+
+#: src/Flags.php
+msgid "Senegal"
+msgstr "塞内加尔"
+
+#: src/Flags.php
+msgid "Cameroon"
+msgstr "喀麦隆"
+
+#: src/Flags.php
+msgid "Congo (DR)"
+msgstr "刚果（金）"
+
+#: src/Flags.php
+msgid "Algeria"
+msgstr "阿尔及利亚"
+
+#: src/Flags.php
+msgid "Morocco"
+msgstr "摩洛哥"
+
+#: src/Flags.php
+msgid "Tunisia"
+msgstr "突尼斯"
+
+#: src/Flags.php
+msgid "Suriname"
+msgstr "苏里南"
+
+#: src/Flags.php
+msgid "Angola"
+msgstr "安哥拉"
+
+#: src/Flags.php
+msgid "Mozambique"
+msgstr "莫桑比克"
+
+#: src/Flags.php
+msgid "Cape Verde"
+msgstr "佛得角"
+
+#: src/Flags.php
+msgid "Saudi Arabia"
+msgstr "沙特阿拉伯"
+
+#: src/Flags.php
+msgid "United Arab Emirates"
+msgstr "阿拉伯联合酋长国"
+
+#: src/Flags.php
+msgid "Egypt"
+msgstr "埃及"
+
+#: src/Flags.php
+msgid "Jordan"
+msgstr "约旦"
+
+#: src/Flags.php
+msgid "Lebanon"
+msgstr "黎巴嫩"
+
+#: src/Flags.php
+msgid "Iraq"
+msgstr "伊拉克"
+
+#: src/Flags.php
+msgid "Kuwait"
+msgstr "科威特"
+
+#: src/Flags.php
+msgid "Qatar"
+msgstr "卡塔尔"
+
+#: src/Flags.php
+msgid "Bahrain"
+msgstr "巴林"
+
+#: src/Flags.php
+msgid "Oman"
+msgstr "阿曼"
+
+#: src/Flags.php
+msgid "Libya"
+msgstr "利比亚"
+
+#: src/Flags.php
+msgid "Sudan"
+msgstr "苏丹"
+
+#: src/Flags.php
+msgid "Syria"
+msgstr "叙利亚"
+
+#: src/Flags.php
+msgid "Yemen"
+msgstr "也门"
+
+#: src/Flags.php
+msgid "Palestine"
+msgstr "巴勒斯坦"
+
+#: src/Flags.php
+msgid "China"
+msgstr "中国"
+
+#: src/Flags.php
+msgid "Taiwan"
+msgstr "台湾"
+
+#: src/Flags.php
+msgid "Hong Kong"
+msgstr "香港"
+
+#: src/Flags.php
+msgid "Macao"
+msgstr "澳门"
+
+#: src/Flags.php
+msgid "Russia"
+msgstr "俄罗斯"
+
+#: src/Flags.php
+msgid "Belarus"
+msgstr "白俄罗斯"
+
+#: src/Flags.php
+msgid "Kazakhstan"
+msgstr "哈萨克斯坦"
+
+#: src/Flags.php
+msgid "Kyrgyzstan"
+msgstr "吉尔吉斯斯坦"
+
+#: src/Flags.php
+msgid "Serbia"
+msgstr "塞尔维亚"
+
+#: src/Flags.php
+msgid "Bosnia and Herzegovina"
+msgstr "波斯尼亚和黑塞哥维那"
+
+#: src/Flags.php
+msgid "Croatia"
+msgstr "克罗地亚"
+
+#: src/Flags.php
+msgid "Albania"
+msgstr "阿尔巴尼亚"
+
+#: src/Flags.php
+msgid "North Macedonia"
+msgstr "北马其顿"
+
+#: src/Flags.php
+msgid "Sweden"
+msgstr "瑞典"
+
+#: src/Flags.php
+msgid "Finland"
+msgstr "芬兰"
+
+#: src/Flags.php
+msgid "Greece"
+msgstr "希腊"
+
+#: src/Flags.php
+msgid "Cyprus"
+msgstr "塞浦路斯"
+
+#: src/Flags.php
+msgid "Pakistan"
+msgstr "巴基斯坦"
+
+#: src/Flags.php
+msgid "Bangladesh"
+msgstr "孟加拉国"
+
+#: src/Flags.php
+msgid "Sri Lanka"
+msgstr "斯里兰卡"
+
+#: src/Flags.php
+msgid "Malaysia"
+msgstr "马来西亚"
+
+#: src/Flags.php
+msgid "Brunei"
+msgstr "文莱"
+
+#: src/Flags.php
+msgid "Tanzania"
+msgstr "坦桑尼亚"
+
+#: src/Flags.php
+msgid "Uganda"
+msgstr "乌干达"

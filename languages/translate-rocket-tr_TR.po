@@ -11966,3 +11966,287 @@ msgstr "İşaretlediğiniz dillerde sayfalar, kategoriler ve sabit kelimeler ken
 #: src/Admin/Admin.php
 msgid "None ticked: every language follows the choices above and below."
 msgstr "Hiçbiri işaretlenmezse tüm diller yukarıdaki ve aşağıdaki seçimleri izler."
+
+#: src/Flags.php
+msgid "Luxembourg"
+msgstr "Lüksemburg"
+
+#: src/Flags.php
+msgid "South Africa"
+msgstr "Güney Afrika"
+
+#: src/Flags.php
+msgid "India"
+msgstr "Hindistan"
+
+#: src/Flags.php
+msgid "Singapore"
+msgstr "Singapur"
+
+#: src/Flags.php
+msgid "Philippines"
+msgstr "Filipinler"
+
+#: src/Flags.php
+msgid "Nigeria"
+msgstr "Nijerya"
+
+#: src/Flags.php
+msgid "Kenya"
+msgstr "Kenya"
+
+#: src/Flags.php
+msgid "Peru"
+msgstr "Peru"
+
+#: src/Flags.php
+msgid "Venezuela"
+msgstr "Venezuela"
+
+#: src/Flags.php
+msgid "Ecuador"
+msgstr "Ekvador"
+
+#: src/Flags.php
+msgid "Bolivia"
+msgstr "Bolivya"
+
+#: src/Flags.php
+msgid "Uruguay"
+msgstr "Uruguay"
+
+#: src/Flags.php
+msgid "Costa Rica"
+msgstr "Kosta Rika"
+
+#: src/Flags.php
+msgid "Cuba"
+msgstr "Küba"
+
+#: src/Flags.php
+msgid "Dominican Republic"
+msgstr "Dominik Cumhuriyeti"
+
+#: src/Flags.php
+msgid "Guatemala"
+msgstr "Guatemala"
+
+#: src/Flags.php
+msgid "Honduras"
+msgstr "Honduras"
+
+#: src/Flags.php
+msgid "El Salvador"
+msgstr "El Salvador"
+
+#: src/Flags.php
+msgid "Panama"
+msgstr "Panama"
+
+#: src/Flags.php
+msgid "Puerto Rico"
+msgstr "Porto Riko"
+
+#: src/Flags.php
+msgid "Monaco"
+msgstr "Monako"
+
+#: src/Flags.php
+msgid "Côte d’Ivoire"
+msgstr "Côte d’Ivoire"
+
+#: src/Flags.php
+msgid "Senegal"
+msgstr "Senegal"
+
+#: src/Flags.php
+msgid "Cameroon"
+msgstr "Kamerun"
+
+#: src/Flags.php
+msgid "Congo (DR)"
+msgstr "Kongo - Kinşasa"
+
+#: src/Flags.php
+msgid "Algeria"
+msgstr "Cezayir"
+
+#: src/Flags.php
+msgid "Morocco"
+msgstr "Fas"
+
+#: src/Flags.php
+msgid "Tunisia"
+msgstr "Tunus"
+
+#: src/Flags.php
+msgid "Suriname"
+msgstr "Surinam"
+
+#: src/Flags.php
+msgid "Angola"
+msgstr "Angola"
+
+#: src/Flags.php
+msgid "Mozambique"
+msgstr "Mozambik"
+
+#: src/Flags.php
+msgid "Cape Verde"
+msgstr "Cabo Verde"
+
+#: src/Flags.php
+msgid "Saudi Arabia"
+msgstr "Suudi Arabistan"
+
+#: src/Flags.php
+msgid "United Arab Emirates"
+msgstr "Birleşik Arap Emirlikleri"
+
+#: src/Flags.php
+msgid "Egypt"
+msgstr "Mısır"
+
+#: src/Flags.php
+msgid "Jordan"
+msgstr "Ürdün"
+
+#: src/Flags.php
+msgid "Lebanon"
+msgstr "Lübnan"
+
+#: src/Flags.php
+msgid "Iraq"
+msgstr "Irak"
+
+#: src/Flags.php
+msgid "Kuwait"
+msgstr "Kuveyt"
+
+#: src/Flags.php
+msgid "Qatar"
+msgstr "Katar"
+
+#: src/Flags.php
+msgid "Bahrain"
+msgstr "Bahreyn"
+
+#: src/Flags.php
+msgid "Oman"
+msgstr "Umman"
+
+#: src/Flags.php
+msgid "Libya"
+msgstr "Libya"
+
+#: src/Flags.php
+msgid "Sudan"
+msgstr "Sudan"
+
+#: src/Flags.php
+msgid "Syria"
+msgstr "Suriye"
+
+#: src/Flags.php
+msgid "Yemen"
+msgstr "Yemen"
+
+#: src/Flags.php
+msgid "Palestine"
+msgstr "Filistin"
+
+#: src/Flags.php
+msgid "China"
+msgstr "Çin"
+
+#: src/Flags.php
+msgid "Taiwan"
+msgstr "Tayvan"
+
+#: src/Flags.php
+msgid "Hong Kong"
+msgstr "Hong Kong"
+
+#: src/Flags.php
+msgid "Macao"
+msgstr "Makao"
+
+#: src/Flags.php
+msgid "Russia"
+msgstr "Rusya"
+
+#: src/Flags.php
+msgid "Belarus"
+msgstr "Belarus"
+
+#: src/Flags.php
+msgid "Kazakhstan"
+msgstr "Kazakistan"
+
+#: src/Flags.php
+msgid "Kyrgyzstan"
+msgstr "Kırgızistan"
+
+#: src/Flags.php
+msgid "Serbia"
+msgstr "Sırbistan"
+
+#: src/Flags.php
+msgid "Bosnia and Herzegovina"
+msgstr "Bosna-Hersek"
+
+#: src/Flags.php
+msgid "Croatia"
+msgstr "Hırvatistan"
+
+#: src/Flags.php
+msgid "Albania"
+msgstr "Arnavutluk"
+
+#: src/Flags.php
+msgid "North Macedonia"
+msgstr "Kuzey Makedonya"
+
+#: src/Flags.php
+msgid "Sweden"
+msgstr "İsveç"
+
+#: src/Flags.php
+msgid "Finland"
+msgstr "Finlandiya"
+
+#: src/Flags.php
+msgid "Greece"
+msgstr "Yunanistan"
+
+#: src/Flags.php
+msgid "Cyprus"
+msgstr "Kıbrıs"
+
+#: src/Flags.php
+msgid "Pakistan"
+msgstr "Pakistan"
+
+#: src/Flags.php
+msgid "Bangladesh"
+msgstr "Bangladeş"
+
+#: src/Flags.php
+msgid "Sri Lanka"
+msgstr "Sri Lanka"
+
+#: src/Flags.php
+msgid "Malaysia"
+msgstr "Malezya"
+
+#: src/Flags.php
+msgid "Brunei"
+msgstr "Brunei"
+
+#: src/Flags.php
+msgid "Tanzania"
+msgstr "Tanzanya"
+
+#: src/Flags.php
+msgid "Uganda"
+msgstr "Uganda"

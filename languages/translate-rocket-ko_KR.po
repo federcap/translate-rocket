@@ -11925,3 +11925,287 @@ msgstr "선택한 언어에서는 페이지, 카테고리, 고정 단어가 원�
 #: src/Admin/Admin.php
 msgid "None ticked: every language follows the choices above and below."
 msgstr "아무것도 선택하지 않으면 모든 언어가 위아래의 설정을 따릅니다."
+
+#: src/Flags.php
+msgid "Luxembourg"
+msgstr "룩셈부르크"
+
+#: src/Flags.php
+msgid "South Africa"
+msgstr "남아프리카"
+
+#: src/Flags.php
+msgid "India"
+msgstr "인도"
+
+#: src/Flags.php
+msgid "Singapore"
+msgstr "싱가포르"
+
+#: src/Flags.php
+msgid "Philippines"
+msgstr "필리핀"
+
+#: src/Flags.php
+msgid "Nigeria"
+msgstr "나이지리아"
+
+#: src/Flags.php
+msgid "Kenya"
+msgstr "케냐"
+
+#: src/Flags.php
+msgid "Peru"
+msgstr "페루"
+
+#: src/Flags.php
+msgid "Venezuela"
+msgstr "베네수엘라"
+
+#: src/Flags.php
+msgid "Ecuador"
+msgstr "에콰도르"
+
+#: src/Flags.php
+msgid "Bolivia"
+msgstr "볼리비아"
+
+#: src/Flags.php
+msgid "Uruguay"
+msgstr "우루과이"
+
+#: src/Flags.php
+msgid "Costa Rica"
+msgstr "코스타리카"
+
+#: src/Flags.php
+msgid "Cuba"
+msgstr "쿠바"
+
+#: src/Flags.php
+msgid "Dominican Republic"
+msgstr "도미니카 공화국"
+
+#: src/Flags.php
+msgid "Guatemala"
+msgstr "과테말라"
+
+#: src/Flags.php
+msgid "Honduras"
+msgstr "온두라스"
+
+#: src/Flags.php
+msgid "El Salvador"
+msgstr "엘살바도르"
+
+#: src/Flags.php
+msgid "Panama"
+msgstr "파나마"
+
+#: src/Flags.php
+msgid "Puerto Rico"
+msgstr "푸에르토리코"
+
+#: src/Flags.php
+msgid "Monaco"
+msgstr "모나코"
+
+#: src/Flags.php
+msgid "Côte d’Ivoire"
+msgstr "코트디부아르"
+
+#: src/Flags.php
+msgid "Senegal"
+msgstr "세네갈"
+
+#: src/Flags.php
+msgid "Cameroon"
+msgstr "카메룬"
+
+#: src/Flags.php
+msgid "Congo (DR)"
+msgstr "콩고-킨샤사"
+
+#: src/Flags.php
+msgid "Algeria"
+msgstr "알제리"
+
+#: src/Flags.php
+msgid "Morocco"
+msgstr "모로코"
+
+#: src/Flags.php
+msgid "Tunisia"
+msgstr "튀니지"
+
+#: src/Flags.php
+msgid "Suriname"
+msgstr "수리남"
+
+#: src/Flags.php
+msgid "Angola"
+msgstr "앙골라"
+
+#: src/Flags.php
+msgid "Mozambique"
+msgstr "모잠비크"
+
+#: src/Flags.php
+msgid "Cape Verde"
+msgstr "카보베르데"
+
+#: src/Flags.php
+msgid "Saudi Arabia"
+msgstr "사우디아라비아"
+
+#: src/Flags.php
+msgid "United Arab Emirates"
+msgstr "아랍에미리트"
+
+#: src/Flags.php
+msgid "Egypt"
+msgstr "이집트"
+
+#: src/Flags.php
+msgid "Jordan"
+msgstr "요르단"
+
+#: src/Flags.php
+msgid "Lebanon"
+msgstr "레바논"
+
+#: src/Flags.php
+msgid "Iraq"
+msgstr "이라크"
+
+#: src/Flags.php
+msgid "Kuwait"
+msgstr "쿠웨이트"
+
+#: src/Flags.php
+msgid "Qatar"
+msgstr "카타르"
+
+#: src/Flags.php
+msgid "Bahrain"
+msgstr "바레인"
+
+#: src/Flags.php
+msgid "Oman"
+msgstr "오만"
+
+#: src/Flags.php
+msgid "Libya"
+msgstr "리비아"
+
+#: src/Flags.php
+msgid "Sudan"
+msgstr "수단"
+
+#: src/Flags.php
+msgid "Syria"
+msgstr "시리아"
+
+#: src/Flags.php
+msgid "Yemen"
+msgstr "예멘"
+
+#: src/Flags.php
+msgid "Palestine"
+msgstr "팔레스타인"
+
+#: src/Flags.php
+msgid "China"
+msgstr "중국"
+
+#: src/Flags.php
+msgid "Taiwan"
+msgstr "대만"
+
+#: src/Flags.php
+msgid "Hong Kong"
+msgstr "홍콩"
+
+#: src/Flags.php
+msgid "Macao"
+msgstr "마카오"
+
+#: src/Flags.php
+msgid "Russia"
+msgstr "러시아"
+
+#: src/Flags.php
+msgid "Belarus"
+msgstr "벨라루스"
+
+#: src/Flags.php
+msgid "Kazakhstan"
+msgstr "카자흐스탄"
+
+#: src/Flags.php
+msgid "Kyrgyzstan"
+msgstr "키르기스스탄"
+
+#: src/Flags.php
+msgid "Serbia"
+msgstr "세르비아"
+
+#: src/Flags.php
+msgid "Bosnia and Herzegovina"
+msgstr "보스니아 헤르체고비나"
+
+#: src/Flags.php
+msgid "Croatia"
+msgstr "크로아티아"
+
+#: src/Flags.php
+msgid "Albania"
+msgstr "알바니아"
+
+#: src/Flags.php
+msgid "North Macedonia"
+msgstr "북마케도니아"
+
+#: src/Flags.php
+msgid "Sweden"
+msgstr "스웨덴"
+
+#: src/Flags.php
+msgid "Finland"
+msgstr "핀란드"
+
+#: src/Flags.php
+msgid "Greece"
+msgstr "그리스"
+
+#: src/Flags.php
+msgid "Cyprus"
+msgstr "키프로스"
+
+#: src/Flags.php
+msgid "Pakistan"
+msgstr "파키스탄"
+
+#: src/Flags.php
+msgid "Bangladesh"
+msgstr "방글라데시"
+
+#: src/Flags.php
+msgid "Sri Lanka"
+msgstr "스리랑카"
+
+#: src/Flags.php
+msgid "Malaysia"
+msgstr "말레이시아"
+
+#: src/Flags.php
+msgid "Brunei"
+msgstr "브루나이"
+
+#: src/Flags.php
+msgid "Tanzania"
+msgstr "탄자니아"
+
+#: src/Flags.php
+msgid "Uganda"
+msgstr "우간다"

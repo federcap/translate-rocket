@@ -28,6 +28,14 @@ class TranslatePressImporter implements ImporterInterface {
 	/** Where a stepped import got to (language index, last dictionary row, translations so far). */
 	const CURSOR = 'trrocket_tp_import_cursor';
 
+	/**
+	 * How this plugin names its option and its tables: «trp» for TranslatePress. Its forks keep the same layout under
+	 * another name (see WebTImporter).
+	 */
+	protected function prefix(): string {
+		return 'trp';
+	}
+
 	public function id(): string {
 		return 'translatepress';
 	}
@@ -40,7 +48,7 @@ class TranslatePressImporter implements ImporterInterface {
 	 * @return array<string,mixed>
 	 */
 	private function settings(): array {
-		$s = get_option( 'trp_settings' );
+		$s = get_option( $this->prefix() . '_settings' );
 		return is_array( $s ) ? $s : array();
 	}
 
@@ -56,6 +64,9 @@ class TranslatePressImporter implements ImporterInterface {
 		$tp  = strtolower( $tp );
 		$map = array(
 			'pt_br' => 'pt-br',
+			// 30/12/2026: Norwegian is «no» here; «nb» is not one of our codes and the whole language was skipped.
+			'nb_no' => 'no',
+			'nn_no' => 'no',
 			'zh_cn' => 'zh',
 			'zh_tw' => 'zh-tw',
 		);
@@ -70,7 +81,7 @@ class TranslatePressImporter implements ImporterInterface {
 		$clean = static function ( string $code ): string {
 			return (string) preg_replace( '/[^a-z0-9_]/', '', strtolower( $code ) );
 		};
-		return $wpdb->prefix . 'trp_dictionary_' . $clean( $default ) . '_' . $clean( $target );
+		return $wpdb->prefix . $this->prefix() . '_dictionary_' . $clean( $default ) . '_' . $clean( $target );
 	}
 
 	/**
@@ -125,7 +136,7 @@ class TranslatePressImporter implements ImporterInterface {
 			// the interface is translated via WordPress' own language packs, and that
 			// table is mostly noise (Font Awesome icon names, widget labels, etc.).
 		}
-		$slugs = $wpdb->prefix . 'trp_slug_translations';
+		$slugs = $wpdb->prefix . $this->prefix() . '_slug_translations';
 		if ( $this->table_exists( $slugs ) ) {
 			$total += (int) $wpdb->get_var( "SELECT COUNT(*) FROM `{$slugs}` WHERE translated <> ''" ); // phpcs:ignore WordPress.DB
 		}
@@ -138,7 +149,7 @@ class TranslatePressImporter implements ImporterInterface {
 		if ( empty( $s['default-language'] ) ) {
 			return array(
 				'count' => 0,
-				'error' => __( 'TranslatePress is not configured.', 'translate-rocket' ),
+				'error' => str_replace( 'TranslatePress', $this->label(), __( 'TranslatePress is not configured.', 'translate-rocket' ) ),
 			);
 		}
 
@@ -238,8 +249,8 @@ class TranslatePressImporter implements ImporterInterface {
 	 */
 	private function import_slugs( string $our_default ): int {
 		global $wpdb;
-		$originals    = $wpdb->prefix . 'trp_slug_originals';
-		$translations = $wpdb->prefix . 'trp_slug_translations';
+		$originals    = $wpdb->prefix . $this->prefix() . '_slug_originals';
+		$translations = $wpdb->prefix . $this->prefix() . '_slug_translations';
 		if ( ! $this->table_exists( $originals ) || ! $this->table_exists( $translations ) ) {
 			return 0;
 		}

@@ -22,6 +22,7 @@ class Importers {
 	public static function all(): array {
 		return array(
 			new TranslatePressImporter(),
+			new WebTImporter(),
 			new PolylangImporter(),
 			new WpmlImporter(),
 			new InlineImporter(),
