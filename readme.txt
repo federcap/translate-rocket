@@ -5,7 +5,7 @@ Tags: translate, translation, multilingual, language, woocommerce
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.10.5
+Stable tag: 1.10.6
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -241,6 +241,9 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 
 == Changelog ==
 
+= 1.10.6 =
+* New: importing from WEB-T and from TranslatePress also brings over the theme, plugin and WooCommerce labels you changed by hand there, such as «Add to cart». Labels that only repeat WordPress' own language packs are left to the packs, so install the site's languages first (Dashboard → Updates → Update translations). Thanks to Oliver for the question.
+
 = 1.10.5 =
 * New: import from WEB-T – eTranslation Multilingual, in one click, also after it has been deactivated. While WEB-T is active, TranslateRocket runs next to it and your site does not change.
 * Fix: importing from TranslatePress left out Norwegian.
@@ -368,6 +371,9 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 * Fix: «Translate my site» could stop with «HTTP 500» on hosts that give PHP 30 seconds and do not let plugins ask for more, when the free engine answered slowly. Each step now stays inside the time the host allows, and the free engine stops between one sentence and the next when the step is over. The error report also says which step failed.
 
 == Upgrade Notice ==
+
+= 1.10.6 =
+Importing from WEB-T and TranslatePress also brings over the theme, plugin and WooCommerce labels changed by hand.
 
 = 1.10.5 =
 Import from WEB-T – eTranslation Multilingual; Norwegian is no longer left out when importing from TranslatePress; all the flags checked and corrected, with many more countries to choose from.

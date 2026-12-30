@@ -19,9 +19,9 @@ defined( 'ABSPATH' ) || exit;
  * real, reusable content:
  *   - {prefix}trp_dictionary_{source}_{target} : page-content strings (imported).
  *   - {prefix}trp_slug_translations            : translated post slugs (imported).
- * The {prefix}trp_gettext_{target} table (theme/plugin interface) is intentionally
- * skipped: the interface is translated via WordPress' own language packs, and that
- * table is mostly noise (Font Awesome icon names, widget labels…).
+ * The {prefix}trp_gettext_{target} table (theme/plugin interface) is mostly a copy of the
+ * language packs, which TranslateRocket uses directly: only the labels a person changed
+ * there (different from the language pack) are imported.
  */
 class TranslatePressImporter implements ImporterInterface {
 
@@ -132,9 +132,8 @@ class TranslatePressImporter implements ImporterInterface {
 			if ( $this->table_exists( $table ) ) {
 				$total += (int) $wpdb->get_var( "SELECT COUNT(*) FROM `{$table}` WHERE " . $this->real_rows( $table ) ); // phpcs:ignore WordPress.DB
 			}
-			// The gettext (theme/plugin interface) table is intentionally NOT imported:
-			// the interface is translated via WordPress' own language packs, and that
-			// table is mostly noise (Font Awesome icon names, widget labels, etc.).
+			// The gettext (theme/plugin interface) table is not counted: it is mostly a copy of the
+			// language packs, and only the labels changed by hand come in (see import_labels()).
 		}
 		$slugs = $wpdb->prefix . $this->prefix() . '_slug_translations';
 		if ( $this->table_exists( $slugs ) ) {
@@ -178,7 +177,8 @@ class TranslatePressImporter implements ImporterInterface {
 
 			// 1) Page-content dictionary.
 			$table = $this->dictionary_table( $s['default-language'], $target );
-			if ( $this->table_exists( $table ) ) {
+			$labels_from = $n_lang === (int) $cur['lang'] && isset( $cur['labels'] ) ? (int) $cur['labels'] : null;
+			if ( null === $labels_from && $this->table_exists( $table ) ) {
 				// 26/10/2026: the whole dictionary in one query filled the memory on big sites (tens of thousands of rows
 				// per language): it is read in blocks of 2.000 rows, in id order.
 				$dove   = $this->real_rows( $table );
@@ -224,10 +224,16 @@ class TranslatePressImporter implements ImporterInterface {
 				} while ( 2000 === count( $rows ) );
 			}
 
-			// Note: the gettext (theme/plugin interface) table is deliberately skipped.
-			// TranslateRocket translates the interface through WordPress' own language
-			// packs (see Frontend\Locale), so importing it would only add noise
-			// (Font Awesome icon names, widget labels…) that is never used.
+			// 2) Theme and plugin labels changed by hand.
+			$after = $this->import_labels( (string) $target, $lang, (int) $labels_from, $fino, $count );
+			if ( null !== $after ) {
+				update_option( self::CURSOR, array( 'lang' => $n_lang, 'id' => 0, 'labels' => $after, 'count' => $count ), false );
+				return array(
+					'count' => $count,
+					'error' => '',
+					'more'  => true,
+				);
+			}
 		}
 
 		// 3) Translated post slugs (one shared table for all target languages).
@@ -238,6 +244,73 @@ class TranslatePressImporter implements ImporterInterface {
 			'count' => $count,
 			'error' => '',
 		);
+	}
+
+	/**
+	 * 30/12/2026 (Oliver, a shop moving from WEB-T: «will it preserve manually edited WooCommerce strings?»): the labels
+	 * of themes and plugins a person changed in the other plugin. Its gettext table marks as «reviewed» every label it
+	 * copied from a language pack too, so the status alone says nothing: a label was changed by hand when it differs from
+	 * what WordPress itself prints in that language. It is stored under that printed text, the one the page shows.
+	 *
+	 * @param string $target Locale in the other plugin (it_IT).
+	 * @param string $lang   Our language code.
+	 * @param int    $after  Last row already done.
+	 * @param float  $until  When this step must stop.
+	 * @param int    $count  Translations imported so far (updated).
+	 * @return int|null The last row done when time ran out, null when the language is finished.
+	 */
+	private function import_labels( string $target, string $lang, int $after, float $until, int &$count ): ?int {
+		global $wpdb;
+		$table  = $wpdb->prefix . $this->prefix() . '_gettext_' . preg_replace( '/[^a-z0-9_]/', '', strtolower( $target ) );
+		$locale = Languages::page_locale( $lang );
+		if ( ! $this->table_exists( $table ) ) {
+			return null;
+		}
+		// Without the language installed every label would look changed.
+		if ( 'en_US' !== $locale && ! in_array( $locale, get_available_languages(), true ) ) {
+			return null;
+		}
+		$switched = switch_to_locale( $locale );
+		if ( ! $switched && determine_locale() !== $locale ) {
+			return null;
+		}
+		$stop = null;
+		do {
+			$rows = $wpdb->get_results( $wpdb->prepare( "SELECT id, original, translated, domain FROM `{$table}` WHERE status = 2 AND translated <> '' AND ( plural_form IS NULL OR plural_form = 0 ) AND id > %d ORDER BY id LIMIT 2000", $after ) ); // phpcs:ignore WordPress.DB
+			foreach ( (array) $rows as $row ) {
+				if ( microtime( true ) >= $until ) {
+					$stop = $after;
+					break 2;
+				}
+				$after  = (int) $row->id;
+				$domain = (string) $row->domain;
+				if ( '' === $domain || 'default' === $domain || 'translate-rocket' === $domain ) {
+					continue; // WordPress' own labels: the language pack.
+				}
+				$printed = trim( translate( (string) $row->original, $domain ) ); // phpcs:ignore WordPress.WP.I18n
+				$chosen  = trim( (string) $row->translated );
+				if ( '' === $printed || self::same_label( $printed, $chosen ) || self::only_address( $printed ) ) {
+					continue;
+				}
+				if ( Strings::store_imported( $printed, $lang, $chosen, 'gettext', $domain ) ) {
+					++$count;
+				}
+			}
+		} while ( 2000 === count( (array) $rows ) );
+		if ( $switched ) {
+			restore_previous_locale();
+		}
+		return $stop;
+	}
+
+	/**
+	 * The same label, written with other entities or spaces.
+	 */
+	private static function same_label( string $a, string $b ): bool {
+		$plain = static function ( string $x ): string {
+			return trim( (string) preg_replace( '/\s+/u', ' ', html_entity_decode( $x, ENT_QUOTES | ENT_HTML5, 'UTF-8' ) ) );
+		};
+		return $plain( $a ) === $plain( $b );
 	}
 
 	/**
