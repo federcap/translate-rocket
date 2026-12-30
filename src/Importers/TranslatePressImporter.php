@@ -183,11 +183,22 @@ class TranslatePressImporter implements ImporterInterface {
 				// per language): it is read in blocks of 2.000 rows, in id order.
 				$dove   = $this->real_rows( $table );
 				$ultimo = $n_lang === (int) $cur['lang'] ? (int) $cur['id'] : 0;
+				// 30/12/2026 (Oliver): the same words can sit in two rows, «&» and «&amp;», one by a machine and one
+				// corrected by a person. They are one sentence here and the last one read stays: the machine rows are
+				// read first, the reviewed ones after, so a correction always wins whatever its place in the table.
+				$da_stato = $n_lang === (int) $cur['lang'] ? (int) ( $cur['status'] ?? 1 ) : 1;
+				foreach ( array( 1, 2 ) as $stato ) {
+				if ( $stato < $da_stato ) {
+					continue; // done in an earlier step
+				}
+				if ( $stato > $da_stato ) {
+					$ultimo = 0;
+				}
 				do {
-				$rows = $wpdb->get_results( $wpdb->prepare( "SELECT id, original, translated, status FROM `{$table}` WHERE {$dove} AND id > %d ORDER BY id LIMIT 2000", $ultimo ) ); // phpcs:ignore WordPress.DB
+				$rows = $wpdb->get_results( $wpdb->prepare( "SELECT id, original, translated, status FROM `{$table}` WHERE {$dove} AND status = %d AND id > %d ORDER BY id LIMIT 2000", $stato, $ultimo ) ); // phpcs:ignore WordPress.DB
 				foreach ( $rows as $row ) {
 					if ( microtime( true ) >= $fino ) {
-						update_option( self::CURSOR, array( 'lang' => $n_lang, 'id' => $ultimo, 'count' => $count ), false );
+						update_option( self::CURSOR, array( 'lang' => $n_lang, 'status' => $stato, 'id' => $ultimo, 'count' => $count ), false );
 						return array(
 							'count' => $count,
 							'error' => '',
@@ -222,6 +233,7 @@ class TranslatePressImporter implements ImporterInterface {
 					}
 				}
 				} while ( 2000 === count( $rows ) );
+				}
 			}
 
 			// 2) Theme and plugin labels changed by hand.
