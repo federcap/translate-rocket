@@ -190,6 +190,22 @@ class FormMails {
 				foreach ( $v as $x ) {
 					$walk( $x );
 				}
+			} elseif ( is_string( $v ) && strlen( $v ) < 20000 && false !== strpos( $v, '=' ) && ( false !== strpos( $v, '@' ) || false !== stripos( $v, '%40' ) ) ) {
+				// 31/12/2026 (ticket 62, Avada Forms): the whole form travels in one field, written like a query
+				// string («formData=name=Anna&email=anna%40example.com»). The address typed by the visitor is in
+				// there. Looked at before the plain case: is_email() accepts «name=Anna&email=anna@example.com» whole.
+				$fields = array();
+				parse_str( $v, $fields );
+				$found  = false;
+				foreach ( $fields as $x ) {
+					if ( is_string( $x ) && strlen( $x ) < 200 && is_email( trim( $x ) ) ) {
+						$out[ strtolower( trim( $x ) ) ] = true;
+						$found                           = true;
+					}
+				}
+				if ( ! $found && strlen( $v ) < 200 && is_email( trim( $v ) ) ) {
+					$out[ strtolower( trim( $v ) ) ] = true;
+				}
 			} elseif ( is_string( $v ) && strlen( $v ) < 200 && is_email( trim( $v ) ) ) {
 				$out[ strtolower( trim( $v ) ) ] = true;
 			}

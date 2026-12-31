@@ -5,7 +5,7 @@ Tags: translate, translation, multilingual, language, woocommerce
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.10.10
+Stable tag: 1.10.11
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -241,6 +241,9 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 
 == Changelog ==
 
+= 1.10.11 =
+* Fix: Avada Forms. The e-mail a form sends to the visitor now arrives in the language of the page the form was sent from, like the other form plugins: subject and text. It stayed in the original language because Avada sends the whole form in a single field.
+
 = 1.10.10 =
 * Fix: with a plugin that moves the login screen to its own address (WPS Hide Login and similar), on a translated page the login and logout links became «/it/login/». Logging out gave a 404 and logging in «too many redirects». The login screen now has one address for every language, and old «/it/login/» links lead to it.
 
@@ -384,6 +387,9 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 * Fix: «Translate my site» could stop with «HTTP 500» on hosts that give PHP 30 seconds and do not let plugins ask for more, when the free engine answered slowly. Each step now stays inside the time the host allows, and the free engine stops between one sentence and the next when the step is over. The error report also says which step failed.
 
 == Upgrade Notice ==
+
+= 1.10.11 =
+Avada Forms: the e-mail to the visitor follows the language of the page.
 
 = 1.10.10 =
 Login and logout from translated pages work with plugins that move the login screen.
