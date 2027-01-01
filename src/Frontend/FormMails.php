@@ -90,6 +90,32 @@ class FormMails {
 	public static $handled = false;
 
 	/**
+	 * End of an Avada notification already read from its template (never seen by anyone: removed before sending).
+	 */
+	const AVADA_MARK = '<!--trr-avada-->';
+
+	/**
+	 * The next wp_mail is an Avada notification already put in the visitor's language.
+	 *
+	 * @var bool
+	 */
+	private static $avada_next = false;
+
+	/**
+	 * Avada form being submitted, and the names of its fields holding an address the visitor typed.
+	 *
+	 * @var array{0:int,1:string[]}
+	 */
+	private static $avada_form = array( 0, array() );
+
+	/**
+	 * Its notifications, worked out once per submission (Avada reads the form's settings many times).
+	 *
+	 * @var mixed
+	 */
+	private static $avada_ready = null;
+
+	/**
 	 * Hooks.
 	 */
 	public function boot(): void {
@@ -101,6 +127,9 @@ class FormMails {
 		// newsletter, directory — in the language of the page it was sent from. Only when the recipient is an
 		// address the visitor typed in this very request: the owner's own e-mails never change language.
 		add_filter( 'wp_mail', array( $this, 'visitor_mail' ), 20 );
+		// Avada Forms (1M sites): the notification to the visitor, read from the form's settings before [name] is filled in.
+		add_action( 'fusion_form_submission_data', array( $this, 'avada_submission' ), 20, 2 );
+		add_filter( 'fusion_form_send_mail_args', array( $this, 'avada_send' ), 20 );
 		// WPForms (6M sites): the notification sent to the address the visitor typed in the form.
 		add_filter( 'wpforms_entry_email_atts', array( $this, 'wpforms_notification' ), 20, 5 );
 		// Fluent Forms (600k sites): its notifications, before the {inputs.name} shortcodes are filled in.
@@ -145,6 +174,10 @@ class FormMails {
 	 * @return mixed
 	 */
 	public function visitor_mail( $args ) {
+		if ( self::$avada_next ) {
+			self::$avada_next = false;
+			return $args;
+		}
 		if ( ! is_array( $args ) || self::$handled || wp_doing_cron() || ( is_admin() && ! wp_doing_ajax() ) ) {
 			return $args;
 		}
@@ -669,6 +702,114 @@ class FormMails {
 	}
 
 	/**
+	 * Avada Forms: a form is being submitted. From here on its settings are read with the notifications to the visitor
+	 * in the language of the page (31/12/2026, ticket 62: read after filling in, a line with a number, a long one or
+	 * «Hello [name],» could not be told from the visitor's own words and stayed in the original language).
+	 *
+	 * @param mixed $data    Submission (data, field_types…).
+	 * @param mixed $form_id Form.
+	 */
+	public function avada_submission( $data, $form_id = 0 ): void {
+		$fields = array();
+		$types  = is_array( $data ) && is_array( $data['field_types'] ?? null ) ? $data['field_types'] : array();
+		foreach ( is_array( $data ) && is_array( $data['data'] ?? null ) ? $data['data'] : array() as $name => $value ) {
+			// A list of departments to choose from holds addresses too, but not the visitor's.
+			if ( is_string( $value ) && is_email( trim( $value ) ) && ! in_array( $types[ $name ] ?? '', array( 'select', 'radio', 'checkbox', 'image_select', 'hidden' ), true ) ) {
+				$fields[] = (string) $name;
+			}
+		}
+		if ( empty( $fields ) || ! (int) $form_id ) {
+			return;
+		}
+		self::$avada_form  = array( (int) $form_id, $fields );
+		self::$avada_ready = null;
+		add_filter( 'fusion_get_all_meta', array( $this, 'avada_meta' ), 20, 2 );
+	}
+
+	/**
+	 * The settings of the Avada form being submitted.
+	 *
+	 * @param mixed $meta    Form settings.
+	 * @param mixed $post_id Form.
+	 * @return mixed
+	 */
+	public function avada_meta( $meta, $post_id = 0 ) {
+		if ( (int) $post_id !== self::$avada_form[0] || ! is_array( $meta ) || empty( $meta['notifications'] ) ) {
+			return $meta;
+		}
+		if ( null === self::$avada_ready ) {
+			self::$avada_ready = self::avada_notifications( $meta['notifications'] );
+		}
+		$meta['notifications'] = self::$avada_ready;
+		return $meta;
+	}
+
+	/**
+	 * Avada's notifications with the ones to the visitor made translatable and put in the language of the page.
+	 * One without a message of its own (Avada sends the table of the fields) is left to the generic pass.
+	 *
+	 * @param mixed $stored As stored: JSON or array.
+	 * @return mixed Same type.
+	 */
+	private static function avada_notifications( $stored ) {
+		$list = is_string( $stored ) ? json_decode( $stored, true ) : $stored;
+		if ( ! is_array( $list ) ) {
+			return $stored;
+		}
+		$router  = Plugin::instance()->router();
+		$lang    = $router->request_language();
+		$other   = '' !== $lang && ! $router->is_default( $lang ) && in_array( $lang, $router->secondary_languages(), true );
+		$changed = false;
+		foreach ( $list as $i => $n ) {
+			if ( ! is_array( $n ) || empty( $n['email_message'] ) || ! is_string( $n['email_message'] ) || '0' === (string) ( $n['notification_status'] ?? '' ) ) {
+				continue;
+			}
+			$visitor = false;
+			foreach ( self::$avada_form[1] as $field ) {
+				$visitor = $visitor || false !== strpos( (string) ( $n['email'] ?? '' ), '[' . $field . ']' );
+			}
+			if ( ! $visitor ) {
+				continue;
+			}
+			$subject = (string) ( $n['email_subject'] ?? '' );
+			$lines   = array_merge( array( trim( $subject ) ), self::lines( $n['email_message'] ) );
+			self::remember( self::VISITOR_URL, $lines );
+			if ( ! $other ) {
+				continue;
+			}
+			if ( Strings::has_translations( $lang ) ) {
+				$map                         = Strings::translate_texts( $lines, $lang );
+				$list[ $i ]['email_subject'] = self::put( $subject, $map );
+				$list[ $i ]['email_message'] = self::put_body( $n['email_message'], $map );
+			}
+			$list[ $i ]['email_message'] .= self::AVADA_MARK;
+			$changed                      = true;
+		}
+		if ( ! $changed ) {
+			return $stored;
+		}
+		return is_string( $stored ) ? (string) wp_json_encode( $list ) : $list;
+	}
+
+	/**
+	 * An Avada notification about to leave: if it was read from its template, the generic pass must not file its
+	 * lines, now filled in. The names of the fields ([all_fields]) are still put in the language, when known.
+	 *
+	 * @param mixed $args to, subject, message, headers, attachments.
+	 * @return mixed
+	 */
+	public function avada_send( $args ) {
+		self::$avada_next = false;
+		if ( ! is_array( $args ) || ! is_string( $args['message'] ?? null ) || false === strpos( $args['message'], self::AVADA_MARK ) ) {
+			return $args;
+		}
+		$args['message']  = (string) preg_replace( '#<p>\s*' . self::AVADA_MARK . '\s*</p>\n?|' . self::AVADA_MARK . '#', '', $args['message'] );
+		$args['message']  = self::known_lines_in_language( $args['message'], Plugin::instance()->router()->request_language() );
+		self::$avada_next = true;
+		return $args;
+	}
+
+	/**
 	 * Contact Form 7's automatic reply, read while a form is being sent.
 	 *
 	 * @param mixed $mail The «mail_2» property.
@@ -810,8 +951,27 @@ class FormMails {
 	 */
 	private static function without_typed( array $texts ): array {
 		$typed = array();
-		// phpcs:ignore WordPress.Security.NonceVerification.Missing -- read only, to leave the visitor's own words out.
-		array_walk_recursive( $_POST, static function ( $v ) use ( &$typed ) { $v = is_scalar( $v ) ? trim( wp_strip_all_tags( wp_unslash( (string) $v ) ) ) : ''; if ( mb_strlen( $v ) >= 3 ) { $typed[] = mb_strtolower( $v ); } } );
+		$note = static function ( $v ) use ( &$typed ) {
+			$v = is_scalar( $v ) ? (string) $v : '';
+			// 31/12/2026 (ticket 62, Avada Forms): the whole form in one field, written like a query string
+			// («formData=name=Anna&email=…»): what the visitor typed is each value in it, not the field as a whole.
+			if ( preg_match( '/^[^=&\s]+=/', $v ) ) {
+				$fields = array();
+				parse_str( $v, $fields );
+				array_walk_recursive( $fields, static function ( $x ) use ( &$typed ) {
+					$x = trim( wp_strip_all_tags( (string) $x ) );
+					if ( mb_strlen( $x ) >= 3 ) {
+						$typed[] = mb_strtolower( $x );
+					}
+				} );
+			}
+			$v = trim( wp_strip_all_tags( $v ) );
+			if ( mb_strlen( $v ) >= 3 ) {
+				$typed[] = mb_strtolower( $v );
+			}
+		};
+		$posted = wp_unslash( $_POST ); // phpcs:ignore WordPress.Security.NonceVerification.Missing -- read only, to leave the visitor's own words out.
+		array_walk_recursive( $posted, $note );
 		$out = array();
 		foreach ( $texts as $t ) {
 			$t = trim( (string) $t );

@@ -117,6 +117,38 @@ class TranslatePressImporter implements ImporterInterface {
 		return (bool) $wpdb->get_var( $wpdb->prepare( 'SHOW TABLES LIKE %s', $table ) ); // phpcs:ignore WordPress.DB
 	}
 
+	/**
+	 * Languages this plugin still has a dictionary for, but that were taken off its list of languages.
+	 *
+	 * 31/12/2026 (Oliver, a shop moving from WEB-T: «Chinese translations are missing»): the import follows the list
+	 * of languages in the other plugin's settings, so a language removed from that list was left out without a word,
+	 * its table still full. It is still left out — the owner took it off — but the Import page now says so, by name.
+	 *
+	 * @return string[] Language names.
+	 */
+	public function left_out_languages(): array {
+		global $wpdb;
+		$s = $this->settings();
+		if ( empty( $s['default-language'] ) ) {
+			return array();
+		}
+		$head   = $this->dictionary_table( (string) $s['default-language'], '' );
+		$listed = array_map( 'strtolower', array_map( 'strval', (array) ( $s['translation-languages'] ?? array() ) ) );
+		$out    = array();
+		foreach ( (array) $wpdb->get_col( $wpdb->prepare( 'SHOW TABLES LIKE %s', $wpdb->esc_like( $head ) . '%' ) ) as $table ) { // phpcs:ignore WordPress.DB
+			$target = strtolower( substr( (string) $table, strlen( $head ) ) );
+			if ( '' === $target || ! preg_match( '/^[a-z0-9_]+$/', $target ) || in_array( $target, $listed, true ) ) {
+				continue;
+			}
+			if ( ! (int) $wpdb->get_var( "SELECT COUNT(*) FROM `{$table}` WHERE " . $this->real_rows( $table ) ) ) { // phpcs:ignore WordPress.DB
+				continue;
+			}
+			$lang  = $this->map_lang( $target );
+			$out[] = Languages::exists( $lang ) ? Languages::english_label( $lang ) . ' (' . $target . ')' : $target;
+		}
+		return $out;
+	}
+
 	public function count_available(): int {
 		global $wpdb;
 		$s = $this->settings();

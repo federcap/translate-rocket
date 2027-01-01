@@ -5,7 +5,7 @@ Tags: translate, translation, multilingual, language, woocommerce
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.10.11
+Stable tag: 1.10.12
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -241,6 +241,11 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 
 == Changelog ==
 
+= 1.10.12 =
+* Improvement: Avada Forms. The e-mail to the visitor is now read from its template, before the visitor's answers go in. Lines with a number or a link, long paragraphs and the line with the visitor's name can be translated too, and the sentences are found without waiting for a first e-mail in the wrong language.
+* Improvement: the words of the "page not found" page (for example the title and the button of Avada's 404 layout) are now collected among the translations when an administrator opens an address that does not exist. The address itself is not added to the list of pages.
+* Improvement: import from TranslatePress and WEB-T. When a language was taken off the other plugin's list of languages but its translations are still in the database, the Import page now names it and says how to bring it in. Before, it was left out without a word.
+
 = 1.10.11 =
 * Fix: Avada Forms. The e-mail a form sends to the visitor now arrives in the language of the page the form was sent from, like the other form plugins: subject and text. It stayed in the original language because Avada sends the whole form in a single field.
 
@@ -387,6 +392,9 @@ https://www.youtube.com/watch?v=Zsf1PXWFhVI
 * Fix: «Translate my site» could stop with «HTTP 500» on hosts that give PHP 30 seconds and do not let plugins ask for more, when the free engine answered slowly. Each step now stays inside the time the host allows, and the free engine stops between one sentence and the next when the step is over. The error report also says which step failed.
 
 == Upgrade Notice ==
+
+= 1.10.12 =
+Avada Forms e-mails read from their template, 404 page texts collected, and a notice for languages left out of an import.
 
 = 1.10.11 =
 Avada Forms: the e-mail to the visitor follows the language of the page.

@@ -2436,6 +2436,24 @@ class Engine {
 			if ( ! $this->is_secondary ) {
 				GuestScan::schedule( $router->current_clean_path() );
 			}
+		} elseif ( $this->do_collect && ! $this->is_secondary && ! empty( $collected ) && function_exists( 'is_404' ) && is_404() && ! \TranslateRocket\Publish\Door::shown() ) {
+			// D68 (ticket 62, Sergi, 31/12/2026: the title and the button of Avada's «404» layout never reached the
+			// translations): the words of the «not found» page are learnt like any others, but filed under no page, so
+			// an address that does not exist still never shows up in the list of pages. A sentence that repeats the
+			// address asked for («Nothing found for /xyz») is left out: it would be a new one at every wrong address.
+			$trr_chiesto = isset( $_SERVER['REQUEST_URI'] ) ? rawurldecode( (string) wp_parse_url( wp_unslash( $_SERVER['REQUEST_URI'] ), PHP_URL_PATH ) ) : ''; // phpcs:ignore WordPress.Security.ValidatedSanitizedInput -- compared only.
+			$trr_chiesto = trim( (string) basename( untrailingslashit( $trr_chiesto ) ) );
+			if ( strlen( $trr_chiesto ) >= 3 ) {
+				$collected = array_filter(
+					$collected,
+					static function ( $item ) use ( $trr_chiesto ) {
+						return false === stripos( (string) ( $item['original'] ?? '' ), $trr_chiesto );
+					}
+				);
+			}
+			if ( ! empty( $collected ) ) {
+				Strings::remember_batch( array_values( $collected ), $this->secondary, '', '', false );
+			}
 		} elseif ( $this->is_secondary && ! $this->do_collect && function_exists( 'current_user_can' ) && current_user_can( 'manage_options' ) && ! ( function_exists( 'is_404' ) && is_404() ) && ! \TranslateRocket\Publish\Door::shown() ) {
 			// 25/10/2026 (sito di prova su Cloudways: procedura guidata → «Translate my homepage now» → /it/, poi Traduzioni:
 			// «0 strings out of 0 detected», «Everything is translated»): on a translated page nothing is collected (its

@@ -2474,6 +2474,20 @@ class Admin {
 					<?php endif; ?>
 					<?php
 					if ( $available ) {
+						// D66 (Oliver, 31/12/2026): a language taken off the other plugin's list is not imported; say which.
+						if ( $importer instanceof \TranslateRocket\Importers\TranslatePressImporter ) {
+							$trr_fuori = $importer->left_out_languages();
+							if ( ! empty( $trr_fuori ) ) {
+								echo '<p class="description trr-lingue-fuori">' . esc_html(
+									sprintf(
+										/* translators: 1: plugin name, 2: list of languages. */
+										__( 'Not imported: %2$s. %1$s still holds these translations, but the language is no longer in its list of languages. To bring them in, add the language to that list again in the %1$s settings, save, and run the import once more.', 'translate-rocket' ),
+										$importer->label(),
+										implode( ', ', $trr_fuori )
+									)
+								) . '</p>';
+							}
+						}
 						CopyCleanupAdmin::intro( $importer );
 						$avviso_modelli = \TranslateRocket\Importers\BuilderTemplates::notice( $importer->label() );
 						if ( '' !== $avviso_modelli ) {
