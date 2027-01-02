@@ -1776,6 +1776,10 @@ class Router {
 				if ( $paged > 1 ) {
 					$link = trailingslashit( $link ) . 'page/' . $paged . '/';
 				}
+				$coda = $this->endpoint_tail();
+				if ( '' !== $coda ) {
+					$link = user_trailingslashit( trailingslashit( $link ) . rtrim( $coda, '/' ) );
+				}
 				wp_safe_redirect( '' !== $this->query ? $link . ( false === strpos( $link, '?' ) ? '?' : '&' ) . $this->query : $link, 301, 'TranslateRocket' );
 				exit;
 			}
@@ -1911,27 +1915,97 @@ class Router {
 			$percorso = $m[1];
 			$in_piu   = array( 'page' => $m[2] );
 		}
-		$segs = explode( '/', $percorso );
-		if ( '' === $percorso || count( $segs ) > 10 ) {
+		if ( ! $this->translated_page_exists( $percorso, $lingua ) ) {
 			return $query_vars;
-		}
-		$ultimo = (string) end( $segs );
-		$id     = Slugs::resolve( $ultimo, $lingua, array( 'page' ) );
-		$id     = $id ? $id : Slugs::resolve_old( $ultimo, $lingua );
-		if ( ! $id || 'page' !== get_post_type( $id ) ) {
-			// the page keeps its own address but a parent is translated
-			$veri = array();
-			foreach ( $segs as $seg ) {
-				$pid    = Slugs::resolve( $seg, $lingua, array( 'page' ) );
-				$veri[] = $pid && 'page' === get_post_type( $pid ) ? (string) get_post_field( 'post_name', $pid ) : $seg;
-			}
-			if ( $veri === $segs || ! get_page_by_path( implode( '/', $veri ) ) ) {
-				return $query_vars;
-			}
 		}
 		unset( $query_vars['error'], $query_vars['name'], $query_vars['category_name'], $query_vars['tag'], $query_vars['author_name'], $query_vars['paged'], $query_vars['page'] );
 		$query_vars['pagename'] = $percorso;
 		return array_merge( $query_vars, $in_piu );
+	}
+
+	/**
+	 * Is there a page of the site behind this translated path (its own address translated, or only a parent's)?
+	 *
+	 * @param string $percorso Path without the language prefix.
+	 * @param string $lingua   Language.
+	 */
+	private function translated_page_exists( string $percorso, string $lingua ): bool {
+		$segs = explode( '/', $percorso );
+		if ( '' === $percorso || count( $segs ) > 10 ) {
+			return false;
+		}
+		$ultimo = (string) end( $segs );
+		$id     = Slugs::resolve( $ultimo, $lingua, array( 'page' ) );
+		$id     = $id ? $id : Slugs::resolve_old( $ultimo, $lingua );
+		if ( $id && 'page' === get_post_type( $id ) ) {
+			return true;
+		}
+		// the page keeps its own address but a parent is translated
+		$veri = array();
+		foreach ( $segs as $seg ) {
+			$pid    = Slugs::resolve( $seg, $lingua, array( 'page' ) );
+			$veri[] = $pid && 'page' === get_post_type( $pid ) ? (string) get_post_field( 'post_name', $pid ) : $seg;
+		}
+		return $veri !== $segs && (bool) get_page_by_path( implode( '/', $veri ) );
+	}
+
+	/**
+	 * 1/1/2027 (ticket 60): the checkout page had a translated address and the order confirmation behind it
+	 * (/nl/afrekenen/order-received/123/) answered 404, like every section of «My account». WordPress gives such an
+	 * address to the page only when it knows the page's path, and a translated one it does not know. The words after
+	 * the page (WooCommerce's and any other plugin's «endpoints») are read here, only if a page is behind them.
+	 *
+	 * @param array $query_vars Parsed query vars.
+	 * @return array
+	 */
+	private function page_behind_endpoint( array $query_vars ): array {
+		global $wp, $wp_rewrite;
+		if ( ! is_object( $wp ) || ! is_object( $wp_rewrite ) || empty( $wp_rewrite->use_verbose_page_rules ) || empty( $wp_rewrite->endpoints ) || ! empty( $query_vars['pagename'] ) ) {
+			return $query_vars;
+		}
+		$lingua   = $this->current_language();
+		$percorso = trim( (string) preg_replace( '#^' . preg_quote( $lingua, '#' ) . '/#', '', trim( (string) $wp->request, '/' ) . '/' ), '/' );
+		foreach ( (array) $wp_rewrite->endpoints as $e ) {
+			if ( ! is_array( $e ) || ! isset( $e[0], $e[1], $e[2] ) || ! ( (int) $e[0] & EP_PAGES ) || '' === (string) $e[1] || ! is_string( $e[2] ) || '' === $e[2] ) {
+				continue;
+			}
+			// the same form as WordPress's own rule: page/endpoint/ or page/endpoint/value/
+			if ( ! preg_match( '#^(.+?)/' . preg_quote( (string) $e[1], '#' ) . '(?:/(.*))?$#', $percorso, $m ) || ! $this->translated_page_exists( $m[1], $lingua ) ) {
+				continue;
+			}
+			// a post or a file really called like that keeps its address
+			if ( ( ! empty( $query_vars['name'] ) && get_page_by_path( (string) $query_vars['name'], OBJECT, 'post' ) ) || ( ! empty( $query_vars['attachment'] ) && get_page_by_path( (string) $query_vars['attachment'], OBJECT, 'attachment' ) ) ) {
+				return $query_vars;
+			}
+			unset( $query_vars['error'], $query_vars['name'], $query_vars['category_name'], $query_vars['tag'], $query_vars['author_name'], $query_vars['attachment'], $query_vars['paged'], $query_vars['page'] );
+			$query_vars['pagename'] = $m[1];
+			$query_vars[ $e[2] ]    = (string) ( $m[2] ?? '' );
+			return $query_vars;
+		}
+		return $query_vars;
+	}
+
+	/**
+	 * The words after a page in the address being shown («order-received/123/»), or '': a redirect to the page's
+	 * present address must keep them.
+	 */
+	private function endpoint_tail(): string {
+		global $wp, $wp_rewrite;
+		if ( ! is_object( $wp ) || ! is_object( $wp_rewrite ) || ! is_page() ) {
+			return '';
+		}
+		foreach ( (array) $wp_rewrite->endpoints as $e ) {
+			if ( ! is_array( $e ) || ! isset( $e[0], $e[1], $e[2] ) || ! ( (int) $e[0] & EP_PAGES ) || ! is_string( $e[2] ) || ! isset( $wp->query_vars[ $e[2] ] ) || ! is_scalar( $wp->query_vars[ $e[2] ] ) ) {
+				continue;
+			}
+			// only when it is in the path, not in the query string (kept apart by the caller)
+			if ( ! preg_match( '#/' . preg_quote( (string) $e[1], '#' ) . '(?:/|$)#', (string) $wp->request ) ) {
+				continue;
+			}
+			$valore = trim( (string) $wp->query_vars[ $e[2] ], '/' );
+			return $e[1] . '/' . ( '' !== $valore ? implode( '/', array_map( 'rawurlencode', explode( '/', $valore ) ) ) . '/' : '' );
+		}
+		return '';
 	}
 
 	/**
@@ -1997,7 +2071,7 @@ class Router {
 			}
 		}
 
-		$query_vars = $this->page_behind_verbose_rules( $query_vars );
+		$query_vars = $this->page_behind_verbose_rules( $this->page_behind_endpoint( $query_vars ) );
 
 		$slug = '';
 		if ( ! empty( $query_vars['pagename'] ) ) {

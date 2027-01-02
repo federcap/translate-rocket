@@ -88,6 +88,7 @@ class Redirect {
 				'store'   => self::STORE,
 				'current' => $router->current_language(),
 				'urls'    => $urls,
+				'alias'   => \TranslateRocket\Qr\Link::ALIASES,
 			)
 		);
 
@@ -131,12 +132,17 @@ if(scelto){return;}/* already decided, on this visit or an earlier one */
 
 /* Best match between what the browser asks for and what the site offers. */
 var chieste=(navigator.languages&&navigator.languages.length)?navigator.languages:[navigator.language||''];
+/* Browsers send codes that are another code here: Safari in Norwegian says
+   nb-NO and the site has «no», Traditional Chinese comes as zh-Hant-TW or zh-HK,
+   Hebrew and Indonesian still as iw and in. The code as it is always comes first. */
+var al=d.alias||{};
 var best='';
 for(var i=0;i<chieste.length&&!best;i++){
 var l=String(chieste[i]).toLowerCase();
 if(urls[l]){best=l;break;}
-var base=l.split('-')[0];
-if(urls[base]){best=base;}
+var bits=l.split('-'),base=bits[0];
+var prove=[al[l]||'',(base==='zh'&&bits.indexOf('hant')>0)?'zh-tw':'',base,al[base]||''];
+for(var j=0;j<prove.length&&!best;j++){if(prove[j]&&urls[prove[j]]){best=prove[j];}}
 }
 
 /* Decide once, whichever way it goes, so this never runs again. */
